@@ -1,0 +1,53 @@
+import type { ChassisDefinition } from "../domain/chassis.js";
+import { asId } from "../domain/ids.js";
+
+export const CHASSIS_DEFINITIONS: readonly ChassisDefinition[] = Object.freeze([
+  {
+    id: asId<"ChassisDefinitionId">("light"),
+    name: "Light",
+    chassisClass: "LIGHT",
+    armor: 35,
+    structure: 15,
+    relativeSpeed: 10,
+    relativeTurnRate: 10,
+    heatCapacity: 70,
+    coolingPerSecond: 10,
+    equipmentCapacity: 4,
+  },
+  {
+    id: asId<"ChassisDefinitionId">("medium"),
+    name: "Medium",
+    chassisClass: "MEDIUM",
+    armor: 70,
+    structure: 30,
+    relativeSpeed: 8,
+    relativeTurnRate: 8,
+    heatCapacity: 80,
+    coolingPerSecond: 10,
+    equipmentCapacity: 6,
+  },
+  {
+    id: asId<"ChassisDefinitionId">("heavy"),
+    name: "Heavy",
+    chassisClass: "HEAVY",
+    armor: 105,
+    structure: 45,
+    relativeSpeed: 6,
+    relativeTurnRate: 6,
+    heatCapacity: 90,
+    coolingPerSecond: 10,
+    equipmentCapacity: 8,
+  },
+  {
+    id: asId<"ChassisDefinitionId">("assault"),
+    name: "Assault",
+    chassisClass: "ASSAULT",
+    armor: 140,
+    structure: 60,
+    relativeSpeed: 4,
+    relativeTurnRate: 4,
+    heatCapacity: 100,
+    coolingPerSecond: 10,
+    equipmentCapacity: 10,
+  },
+]);

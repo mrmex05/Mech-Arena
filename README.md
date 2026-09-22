@@ -1,0 +1,48 @@
+# Garage Gaming Live Mech Combat Simulator v0.1
+
+This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
+
+## Current milestone
+
+Stage 3 establishes the typed domain and diagnostic content, deterministic primitives, replay identity, and match state-machine foundation. Movement, arena geometry behavior, line of sight, combat, heat behavior, Balanced AI, telemetry accumulation, and batch execution are intentionally not implemented yet.
+
+The permanent repository is `D:\GarageGamingLive\mech-combat-simulator`.
+
+## Commands
+
+Requires Node.js 24.
+
+```text
+npm run typecheck
+npm run build
+npm test
+npm run test:determinism
+npm run test:math-random
+```
+
+## Deterministic replay contract
+
+Given the same simulator/rules version, compatible Node runtime major, arena version, normalized combatant configuration, content version/hash, and 64-bit hexadecimal seed, the simulator must reproduce the same canonical gameplay event stream and canonical final state.
+
+Gameplay randomness uses the project-owned `xoshiro128**-v1` generator with project-owned SplitMix64 seed expansion. RNG is injected explicitly. Authoritative code must never call `Math.random()`. Time is represented with integer ticks. Canonical JSON and SHA-256 hashes provide replay verification. This contract does not claim bit-identical behavior outside its declared runtime compatibility boundary.
+
+## Dependency boundaries
+
+- `domain` defines types and state shapes and does not depend on orchestration.
+- `content` contains versioned definitions and configuration, not combat algorithms.
+- `core` owns deterministic orchestration and mutable match state.
+- `events` contains immutable copied facts with deterministic sequence numbers.
+- Future telemetry may observe events and snapshots but must never mutate simulation state.
+- Future reporting may format results but must never affect combat.
+- Simulation must never depend on rendering, frame rate, camera, audio, livestream state, accounts, popularity, purchases, rarity, bounties, predictions, or human-versus-bot identity.
+- Equipment is the general base concept. Weapons specialize equipment; equipment itself does not imply damage, accuracy, range, cooldown, attacks, or firing.
+
+## Design authority status
+
+- **LOCKED** requirements are mandatory structural behavior for v0.1.
+- **PROVISIONAL** values are test configuration. Passing tests does not make them permanent and does not authorize redesigning or silently tuning them.
+- **FUTURE** systems are architectural extension considerations only and must not be implemented in this milestone.
+
+Deferred work includes the renderer, platform integrations, accounts, persistence, economy, pilot progression, support equipment, ammunition, component damage, teams, melee, indirect fire, advanced terrain, production content, and final balance.
+
+Automated tests validate software behavior against the current authority. They are not permission to reinterpret the design or tune benchmark builds toward equal win rates.

@@ -1,0 +1,160 @@
+import type {
+  BuildDefinition,
+  CombatantConfiguration,
+} from "../domain/combatant.js";
+import type { EquipmentDefinitionBase } from "../domain/equipment.js";
+import type { ChassisDefinition } from "../domain/chassis.js";
+
+export class ConfigurationValidationError extends Error {
+  public constructor(public readonly problems: readonly string[]) {
+    super(`Invalid configuration:\n${problems.map((problem) => `- ${problem}`).join("\n")}`);
+    this.name = "ConfigurationValidationError";
+  }
+}
+
+function duplicateValues(values: readonly string[]): string[] {
+  const seen = new Set<string>();
+  const duplicates = new Set<string>();
+  for (const value of values) {
+    if (seen.has(value)) {
+      duplicates.add(value);
+    }
+    seen.add(value);
+  }
+  return [...duplicates].sort();
+}
+
+export function validateDefinitions(
+  chassisDefinitions: readonly ChassisDefinition[],
+  equipmentDefinitions: readonly EquipmentDefinitionBase[],
+  buildDefinitions: readonly BuildDefinition[],
+): void {
+  const problems: string[] = [];
+  for (const duplicate of duplicateValues(chassisDefinitions.map(({ id }) => id))) {
+    problems.push(`Duplicate chassis definition ID: ${duplicate}`);
+  }
+  for (const duplicate of duplicateValues(equipmentDefinitions.map(({ id }) => id))) {
+    problems.push(`Duplicate equipment definition ID: ${duplicate}`);
+  }
+  for (const duplicate of duplicateValues(buildDefinitions.map(({ id }) => id))) {
+    problems.push(`Duplicate build definition ID: ${duplicate}`);
+  }
+
+  const chassisById = new Map(chassisDefinitions.map((item) => [item.id, item]));
+  const equipmentById = new Map(equipmentDefinitions.map((item) => [item.id, item]));
+
+  for (const build of buildDefinitions) {
+    const chassis = chassisById.get(build.chassisDefinitionId);
+    if (chassis === undefined) {
+      problems.push(`${build.id} references unknown chassis ${build.chassisDefinitionId}`);
+      continue;
+    }
+
+    for (const duplicate of duplicateValues(build.equipment.map(({ slotId }) => slotId))) {
+      problems.push(`${build.id} has duplicate equipment slot ${duplicate}`);
+    }
+    for (const duplicate of duplicateValues(build.weaponGroups.map(({ id }) => id))) {
+      problems.push(`${build.id} has duplicate weapon group ${duplicate}`);
+    }
+
+    let usedCapacity = 0;
+    const slots = new Map(build.equipment.map((slot) => [slot.slotId, slot]));
+    for (const slot of build.equipment) {
+      const definition = equipmentById.get(slot.equipmentDefinitionId);
+      if (definition === undefined) {
+        problems.push(
+          `${build.id} slot ${slot.slotId} references unknown equipment ${slot.equipmentDefinitionId}`,
+        );
+      } else {
+        usedCapacity += definition.equipmentCapacity;
+      }
+    }
+    if (usedCapacity > chassis.equipmentCapacity) {
+      problems.push(
+        `${build.id} uses ${usedCapacity} equipment capacity but ${chassis.id} permits ${chassis.equipmentCapacity}`,
+      );
+    }
+
+    const groupedSlots = new Set<string>();
+    for (const group of build.weaponGroups) {
+      if (group.memberSlotIds.length === 0) {
+        problems.push(`${build.id} group ${group.id} is empty`);
+      }
+      for (const slotId of group.memberSlotIds) {
+        const slot = slots.get(slotId);
+        if (slot === undefined) {
+          problems.push(`${build.id} group ${group.id} references missing slot ${slotId}`);
+          continue;
+        }
+        if (groupedSlots.has(slotId)) {
+          problems.push(`${build.id} slot ${slotId} belongs to multiple groups`);
+        }
+        groupedSlots.add(slotId);
+        const definition = equipmentById.get(slot.equipmentDefinitionId);
+        if (definition !== undefined && definition.kind !== "weapon") {
+          problems.push(`${build.id} group ${group.id} contains non-weapon slot ${slotId}`);
+        }
+      }
+    }
+  }
+
+  if (problems.length > 0) {
+    throw new ConfigurationValidationError(problems);
+  }
+}
+
+export function validateStandardCombatants(
+  combatants: readonly CombatantConfiguration[],
+): void {
+  const problems: string[] = [];
+  if (combatants.length !== 8) {
+    problems.push(`Standard benchmark requires exactly 8 combatants, received ${combatants.length}`);
+  }
+  for (const duplicate of duplicateValues(combatants.map(({ id }) => id))) {
+    problems.push(`Duplicate combatant ID: ${duplicate}`);
+  }
+  for (const combatant of combatants) {
+    if (combatant.chassis.id !== combatant.chassisDefinitionId) {
+      problems.push(`${combatant.id} chassis snapshot ID does not match its chassisDefinitionId`);
+    }
+    const usedCapacity = combatant.equipment.reduce(
+      (total, item) => total + item.definition.equipmentCapacity,
+      0,
+    );
+    if (usedCapacity > combatant.chassis.equipmentCapacity) {
+      problems.push(`${combatant.id} exceeds chassis equipment capacity`);
+    }
+    for (const duplicate of duplicateValues(
+      combatant.equipment.map(({ instanceId }) => instanceId),
+    )) {
+      problems.push(`${combatant.id} has duplicate equipment instance ${duplicate}`);
+    }
+    const equipmentIds = new Set(
+      combatant.equipment.map(({ instanceId }) => instanceId),
+    );
+    for (const item of combatant.equipment) {
+      if (item.definition.id !== item.definitionId) {
+        problems.push(`${item.instanceId} definition snapshot ID does not match definitionId`);
+      }
+    }
+    const grouped = new Set<string>();
+    for (const group of combatant.weaponGroups) {
+      for (const memberId of group.memberInstanceIds) {
+        if (!equipmentIds.has(memberId)) {
+          problems.push(`${group.id} references missing equipment instance ${memberId}`);
+        }
+        const member = combatant.equipment.find((item) => item.instanceId === memberId);
+        if (member !== undefined && member.definition.kind !== "weapon") {
+          problems.push(`${group.id} contains non-weapon equipment ${memberId}`);
+        }
+        if (grouped.has(memberId)) {
+          problems.push(`${memberId} belongs to multiple weapon groups`);
+        }
+        grouped.add(memberId);
+      }
+    }
+  }
+  if (problems.length > 0) {
+    throw new ConfigurationValidationError(problems);
+  }
+}

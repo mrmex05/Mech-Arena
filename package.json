@@ -1,0 +1,21 @@
+{
+  "name": "@garage-gaming-live/mech-combat-simulator",
+  "version": "0.1.0-dev",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run clean && tsc",
+    "test": "npm run build && node --test dist/tests/**/*.test.js",
+    "test:determinism": "npm run build && node --test dist/tests/determinism/*.test.js",
+    "test:math-random": "npm run build && node --test dist/tests/unit/core/math-random-guard.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "24.5.2",
+    "typescript": "5.9.2"
+  }
+}
