@@ -10,11 +10,10 @@ import {
 import { BUILD_DEFINITIONS } from "./builds.js";
 import { CHASSIS_DEFINITIONS } from "./chassis.js";
 import { WEAPON_DEFINITIONS } from "./equipment.js";
+import { SOLARIS_V01_ARENA } from "./arenas/solaris-v01.js";
 
 export const STANDARD_SPAWN_IDS = Object.freeze(
-  Array.from({ length: 8 }, (_, index) =>
-    asId<"SpawnId">(`spawn-${String(index + 1).padStart(2, "0")}`),
-  ),
+  SOLARIS_V01_ARENA.spawns.map(({ id }) => id),
 );
 
 const standardBuildOrder = [

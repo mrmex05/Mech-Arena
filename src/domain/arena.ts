@@ -5,9 +5,10 @@ import type { Vector2 } from "./vector.js";
 export interface RectangleObstacleDefinition {
   readonly id: string;
   readonly shape: "rectangle";
-  readonly center: Vector2;
-  readonly width: number;
-  readonly height: number;
+  readonly minX: number;
+  readonly minY: number;
+  readonly maxX: number;
+  readonly maxY: number;
 }
 
 export interface PolygonObstacleDefinition {
@@ -26,5 +27,5 @@ export interface ArenaDefinition {
   readonly width: number;
   readonly height: number;
   readonly spawns: readonly SpawnDefinition[];
-  readonly obstacles: readonly StaticObstacleDefinition[];
+  readonly obstacles: readonly RectangleObstacleDefinition[];
 }

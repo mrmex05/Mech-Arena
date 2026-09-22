@@ -1,5 +1,8 @@
 import type { CombatantConfiguration } from "../domain/combatant.js";
 import type { MatchConfiguration } from "../domain/match.js";
+import { hashArenaDefinition } from "../arena/arena-hash.js";
+import { validateArenaDefinition } from "../arena/validation.js";
+import { normalizeArenaDefinition } from "../arena/normalization.js";
 import { normalizeSeedHex64 } from "./prng.js";
 import { stableSortById, stableSortStrings } from "./ordering.js";
 import { validateStandardCombatants } from "./validation.js";
@@ -23,11 +26,20 @@ export function normalizeMatchConfiguration(
   configuration: MatchConfiguration,
 ): MatchConfiguration {
   validateStandardCombatants(configuration.combatants);
-  if (configuration.spawnIds.length !== 8) {
-    throw new Error(`Match requires exactly 8 spawn IDs, received ${configuration.spawnIds.length}`);
+  const arena = normalizeArenaDefinition(configuration.arena);
+  const largestCollisionRadius = Math.max(
+    ...configuration.combatants.map(({ chassis }) => chassis.collisionRadius),
+  );
+  validateArenaDefinition(arena, largestCollisionRadius);
+  if (configuration.versions.arenaId !== arena.id) {
+    throw new Error("Version arena ID does not match arena content");
   }
-  if (new Set(configuration.spawnIds).size !== configuration.spawnIds.length) {
-    throw new Error("Spawn IDs must be unique");
+  if (configuration.versions.arenaVersion !== arena.version) {
+    throw new Error("Version arena version does not match arena content");
+  }
+  const arenaConfigurationHashSha256 = hashArenaDefinition(arena);
+  if (arenaConfigurationHashSha256 !== configuration.arenaConfigurationHashSha256) {
+    throw new Error("Arena configuration hash does not match arena content");
   }
   if (configuration.versions.compatibleNodeMajor !== 24) {
     throw new Error("Stage 3 requires compatible Node major 24");
@@ -37,7 +49,8 @@ export function normalizeMatchConfiguration(
     versions: structuredClone(configuration.versions),
     rules: structuredClone(configuration.rules),
     combatants: stableSortById(configuration.combatants).map(normalizeCombatant),
-    spawnIds: stableSortStrings(configuration.spawnIds),
+    arena,
+    arenaConfigurationHashSha256,
     contentHashSha256: configuration.contentHashSha256,
     rulesConfigurationHashSha256: configuration.rulesConfigurationHashSha256,
   };

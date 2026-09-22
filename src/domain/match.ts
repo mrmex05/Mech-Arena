@@ -1,7 +1,8 @@
 import type { AttackState, ProjectileState } from "./attack.js";
+import type { ArenaDefinition } from "./arena.js";
 import type { CombatantConfiguration, CombatantState } from "./combatant.js";
 import type { GameEvent } from "./event.js";
-import type { MatchId, SpawnId } from "./ids.js";
+import type { MatchId } from "./ids.js";
 import type { MatchTelemetryFoundation } from "./telemetry.js";
 import type { VersionIdentities } from "./versions.js";
 
@@ -26,7 +27,8 @@ export interface MatchConfiguration {
   readonly versions: VersionIdentities;
   readonly rules: MatchRulesConfiguration;
   readonly combatants: readonly CombatantConfiguration[];
-  readonly spawnIds: readonly SpawnId[];
+  readonly arena: ArenaDefinition;
+  readonly arenaConfigurationHashSha256: string;
   readonly contentHashSha256: string;
   readonly rulesConfigurationHashSha256: string;
 }

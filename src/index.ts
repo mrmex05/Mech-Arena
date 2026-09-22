@@ -7,6 +7,28 @@ export {
   STANDARD_SPAWN_IDS,
 } from "./content/standard-benchmark.js";
 export { VERSION_IDENTITIES } from "./content/versions.js";
+export { SOLARIS_V01_ARENA } from "./content/arenas/solaris-v01.js";
+export { hashArenaDefinition } from "./arena/arena-hash.js";
+export { normalizeArenaDefinition } from "./arena/normalization.js";
+export {
+  GEOMETRY_EPSILON,
+  SCALAR_EPSILON,
+  centeredBounds,
+  circleOverlapsRectangle,
+  circleWithinBounds,
+  distance,
+  distanceSquared,
+  normalizeAngleRadians,
+  pointInBounds,
+  pointInRectangle,
+  segmentIntersectsRectangle,
+} from "./arena/geometry.js";
+export { hasDirectLineOfSight } from "./arena/line-of-sight.js";
+export {
+  ArenaValidationError,
+  validateArenaDefinition,
+  validateRectangleDefinition,
+} from "./arena/validation.js";
 export { canonicalJson, canonicalUtf8 } from "./core/canonical-json.js";
 export { initializeMatch } from "./core/initialize-match.js";
 export {

@@ -13,6 +13,7 @@ export const CHASSIS_DEFINITIONS: readonly ChassisDefinition[] = Object.freeze([
     heatCapacity: 70,
     coolingPerSecond: 10,
     equipmentCapacity: 4,
+    collisionRadius: 1.5,
   },
   {
     id: asId<"ChassisDefinitionId">("medium"),
@@ -25,6 +26,7 @@ export const CHASSIS_DEFINITIONS: readonly ChassisDefinition[] = Object.freeze([
     heatCapacity: 80,
     coolingPerSecond: 10,
     equipmentCapacity: 6,
+    collisionRadius: 1.8,
   },
   {
     id: asId<"ChassisDefinitionId">("heavy"),
@@ -37,6 +39,7 @@ export const CHASSIS_DEFINITIONS: readonly ChassisDefinition[] = Object.freeze([
     heatCapacity: 90,
     coolingPerSecond: 10,
     equipmentCapacity: 8,
+    collisionRadius: 2.1,
   },
   {
     id: asId<"ChassisDefinitionId">("assault"),
@@ -49,5 +52,6 @@ export const CHASSIS_DEFINITIONS: readonly ChassisDefinition[] = Object.freeze([
     heatCapacity: 100,
     coolingPerSecond: 10,
     equipmentCapacity: 10,
+    collisionRadius: 2.4,
   },
 ]);

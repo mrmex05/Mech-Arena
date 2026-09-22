@@ -25,7 +25,9 @@ export function createReplayManifest(
       seedHex64: match.configuration.seedHex64,
       tickRate: match.configuration.rules.tickRate,
       combatants: structuredClone(match.configuration.combatants),
-      spawnIds: [...match.configuration.spawnIds],
+      arena: structuredClone(match.configuration.arena),
+      arenaConfigurationHashSha256:
+        match.configuration.arenaConfigurationHashSha256,
       rulesConfigurationHashSha256:
         match.configuration.rulesConfigurationHashSha256,
       contentHashSha256: match.configuration.contentHashSha256,

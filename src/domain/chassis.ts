@@ -13,4 +13,5 @@ export interface ChassisDefinition {
   readonly heatCapacity: number;
   readonly coolingPerSecond: number;
   readonly equipmentCapacity: number;
+  readonly collisionRadius: number;
 }

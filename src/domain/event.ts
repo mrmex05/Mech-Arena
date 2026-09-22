@@ -1,4 +1,5 @@
 import type { CombatantId, MatchId, SpawnId } from "./ids.js";
+import type { Vector2 } from "./vector.js";
 
 export type GameEventType =
   | "MATCH_STARTED"
@@ -41,6 +42,8 @@ export interface MatchStateChangedPayload {
 export interface SpawnAssignedPayload {
   readonly combatantId: CombatantId;
   readonly spawnId: SpawnId;
+  readonly position: Vector2;
+  readonly facingRadians: number;
 }
 
 export interface CombatantActivatedPayload {

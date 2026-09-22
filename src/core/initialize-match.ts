@@ -21,20 +21,22 @@ export function deterministicMatchId(configuration: MatchConfiguration): string 
 export function initializeMatch(input: MatchConfiguration): MatchState {
   const configuration = normalizeMatchConfiguration(input);
   const rng = new DeterministicRng(configuration.seedHex64);
-  const shuffledSpawnIds = [...configuration.spawnIds];
-  rng.shuffleInPlace(shuffledSpawnIds, "spawn-shuffle");
+  const shuffledSpawns = [...configuration.arena.spawns];
+  rng.shuffleInPlace(shuffledSpawns, "spawn-shuffle");
   const matchId = asId<"MatchId">(deterministicMatchId(configuration));
 
   const combatants: CombatantState[] = configuration.combatants.map(
     (combatant, index) => {
-      const spawnId = shuffledSpawnIds[index];
-      if (spawnId === undefined) {
+      const spawn = shuffledSpawns[index];
+      if (spawn === undefined) {
         throw new Error(`No spawn available for ${combatant.id}`);
       }
       return {
         id: combatant.id,
         configuration: combatant,
-        spawnId,
+        spawnId: spawn.id,
+        position: { ...spawn.position },
+        facingRadians: spawn.facingRadians,
         lifecycle: "DEPLOYED",
         armor: combatant.chassis.armor,
         structure: combatant.chassis.structure,
@@ -97,6 +99,8 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
     emitEvent<SpawnAssignedPayload>(match, "SPAWN_ASSIGNED", {
       combatantId: combatant.id,
       spawnId: combatant.spawnId!,
+      position: { ...combatant.position! },
+      facingRadians: combatant.facingRadians!,
     });
   }
   return match;

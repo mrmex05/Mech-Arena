@@ -4,7 +4,9 @@ This repository contains the headless deterministic combat simulator used to ans
 
 ## Current milestone
 
-Stage 3 establishes the typed domain and diagnostic content, deterministic primitives, replay identity, and match state-machine foundation. Movement, arena geometry behavior, line of sight, combat, heat behavior, Balanced AI, telemetry accumulation, and batch execution are intentionally not implemented yet.
+Stage 4A establishes the fixed provisional Solaris v0.1 arena, deterministic spatial initialization, pure geometry validation, and static-obstacle direct line of sight. Movement, collision response, navigation, combat, heat behavior, Balanced AI, telemetry accumulation, and batch execution are intentionally not implemented yet.
+
+The provisional arena is 120 by 90 centered world units with five axis-aligned rectangular blockers and eight validated perimeter spawns. Obstacle-edge or corner tangency blocks LOS within the centralized geometry tolerance. LOS considers static obstacles only; live mechs do not block it.
 
 The permanent repository is `D:\GarageGamingLive\mech-combat-simulator`.
 

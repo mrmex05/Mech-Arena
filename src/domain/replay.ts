@@ -1,4 +1,5 @@
 import type { CombatantConfiguration } from "./combatant.js";
+import type { ArenaDefinition } from "./arena.js";
 import type { MatchId } from "./ids.js";
 import type { VersionIdentities } from "./versions.js";
 
@@ -6,7 +7,8 @@ export interface ReplayDeterministicInputs {
   readonly seedHex64: string;
   readonly tickRate: number;
   readonly combatants: readonly CombatantConfiguration[];
-  readonly spawnIds: readonly string[];
+  readonly arena: ArenaDefinition;
+  readonly arenaConfigurationHashSha256: string;
   readonly rulesConfigurationHashSha256: string;
   readonly contentHashSha256: string;
 }
