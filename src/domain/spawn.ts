@@ -1,4 +1,4 @@
-import type { SpawnId } from "./ids.js";
+import type { CombatantId, SpawnId } from "./ids.js";
 import type { Vector2 } from "./vector.js";
 
 export interface SpawnDefinition {
@@ -10,5 +10,5 @@ export interface SpawnDefinition {
 
 export interface SpawnAssignment {
   readonly spawnId: SpawnId;
-  readonly combatantId: string;
+  readonly combatantId: CombatantId;
 }
