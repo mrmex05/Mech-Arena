@@ -1,6 +1,7 @@
 export { BUILD_DEFINITIONS } from "./content/builds.js";
 export { CHASSIS_DEFINITIONS } from "./content/chassis.js";
 export { WEAPON_DEFINITIONS } from "./content/equipment.js";
+export { ACCURACY_RULES, HEAT_RULES } from "./content/combat-rules.js";
 export { createStandardMatchConfiguration } from "./content/standard-match.js";
 export {
   createStandardBenchmarkCombatants,
@@ -47,7 +48,9 @@ export { APPROVED_FUTURE_TICK_PHASES, stepMatch } from "./core/step-match.js";
 export { advanceScheduledTick, secondsToTicks } from "./core/time.js";
 export {
   hashRulesConfiguration,
+  normalizeAccuracyRulesConfiguration,
   normalizeAuthoritativeMovementConfiguration,
+  normalizeHeatRulesConfiguration,
   rulesConfigurationIdentity,
 } from "./core/rules-configuration-identity.js";
 export { validateDefinitions, validateStandardCombatants } from "./core/validation.js";
@@ -56,3 +59,7 @@ export { hashEventStream, serializeEventStream } from "./events/event-serializat
 export * from "./arena/movement.js";
 export * from "./arena/path-clearance.js";
 export * from "./arena/pathfinding.js";
+export * from "./combat/accuracy.js";
+export * from "./combat/heat.js";
+export * from "./combat/range.js";
+export { stepThermal } from "./combat/thermal-update.js";

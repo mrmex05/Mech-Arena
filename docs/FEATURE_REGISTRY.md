@@ -17,9 +17,9 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Visibility-graph pathfinding | IMPLEMENTED | Deterministic radius-aware A* and direct-path optimization. |
 | Live-mech avoidance/separation | IMPLEMENTED / PROVISIONAL | Bounded local avoidance and symmetric pair correction. |
 | Blocked recovery | IMPLEMENTED / PROVISIONAL | Tick-based detection, deterministic replan, safe retry. |
-| Range effectiveness | PLANNED | Stage 5 configurable continuous profiles; absent now. |
-| Accuracy and movement penalties | PLANNED | Stage 5; no hidden chassis evasion modifier. |
-| Heat behavior | PLANNED | State/data scaffolding exists; cooling, thresholds, and firing effects absent. |
+| Range effectiveness | IMPLEMENTED / PROVISIONAL | Five validated piecewise-linear world-unit profiles; range changes hit probability, not damage. |
+| Accuracy and movement penalties | IMPLEMENTED / PROVISIONAL | Actual world speed drives target/shooter curves; pure result clamps to 95%; no chassis modifier or RNG roll. |
+| Heat foundation | IMPLEMENTED / PROVISIONAL | Fixed-tick cooling, capacity hysteresis, projected heat, and pure thermal legality; no firing, shutdown, or damage. |
 | Weapon definitions/groups | IMPLEMENTED-DATA | Five weapons and four grouped builds validate; no firing behavior. |
 | Weapon cooldown/firing | PLANNED | Stage 5. |
 | Missile partial volleys | LOCKED-DESIGN / PLANNED | Stage 5 deterministic resolution. |
@@ -29,7 +29,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Balanced AI | LOCKED-DESIGN / PLANNED | Doctrine/state shapes only; no perception/targeting/tactical objectives. |
 | Target memory/threat override | LOCKED-DESIGN / PLANNED | Shapes only; behavior absent. |
 | FFA behavior | LOCKED-DESIGN / PLANNED | Eight active units exist; autonomous combat absent. |
-| Escalation thermal pressure | PROVISIONAL / PLANNED | State transition exists; pressure behavior absent. |
+| Escalation thermal pressure | IMPLEMENTED-HOOK / PROVISIONAL | Deterministic base-plus-linear-ramp hook; both current rates are zero pending testing. |
 | Telemetry foundation | IMPLEMENTED-SCAFFOLD | Match/spawn/activation basics only. |
 | Full telemetry/outliers | PLANNED | Combatant, weapon, heat, range, movement, targeting, spawn aggregation absent. |
 | Headless match stepping | IMPLEMENTED-PARTIAL | Synthetic lifecycle/movement runs without rendering; autonomous combat absent. |

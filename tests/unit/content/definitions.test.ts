@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { canonicalSha256 } from "../../../src/core/hashes.js";
 import { BUILD_DEFINITIONS } from "../../../src/content/builds.js";
 import { CHASSIS_DEFINITIONS } from "../../../src/content/chassis.js";
 import { WEAPON_DEFINITIONS } from "../../../src/content/equipment.js";
@@ -113,4 +114,12 @@ test("chassis class does not prohibit an otherwise capacity-valid weapon", () =>
   assert.doesNotThrow(() =>
     validateDefinitions(CHASSIS_DEFINITIONS, WEAPON_DEFINITIONS, [build]),
   );
+});
+
+test("weapon range profiles participate in deterministic content identity", () => {
+  const baseline = canonicalSha256(WEAPON_DEFINITIONS);
+  const changed = WEAPON_DEFINITIONS.map((weapon, weaponIndex) => weaponIndex === 0
+    ? { ...weapon, rangeProfile: { ...weapon.rangeProfile, points: weapon.rangeProfile.points.map((point, pointIndex) => pointIndex === 0 ? { ...point, effectiveness: point.effectiveness + 0.01 } : point) } }
+    : weapon);
+  assert.notEqual(canonicalSha256(changed), baseline);
 });

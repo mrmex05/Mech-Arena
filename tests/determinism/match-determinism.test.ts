@@ -5,6 +5,7 @@ import { canonicalJson } from "../../src/core/canonical-json.js";
 import { deterministicMatchId, initializeMatch } from "../../src/core/initialize-match.js";
 import { MOVEMENT_CONFIG } from "../../src/content/movement.js";
 import { BASE_RULES_SECONDS } from "../../src/content/rules.js";
+import { ACCURACY_RULES, HEAT_RULES } from "../../src/content/combat-rules.js";
 import { hashRulesConfiguration } from "../../src/core/rules-configuration-identity.js";
 import {
   createReplayManifest,
@@ -46,11 +47,11 @@ test("identical synthetic inputs produce identical canonical events and state", 
   assert.equal(hashFinalState(first), hashFinalState(second));
   assert.equal(
     hashEventStream(first.events),
-    "fa8ee1ccc6914dda34fdf25ac0b34c8b2311b5c96e0c13f23d94da5dfcb2fc16",
+    "414ec7668abf901034b2d18a07b64b27d6370d0b7e1fce32840c73076d008146",
   );
   assert.equal(
     hashFinalState(first),
-    "e0ff8c26b2c5ef65587263f273fae46a307e3f36f34b626cd981e6709093c5dd",
+    "d29e796825d0cb41cd88cf10e48dd9d6f6a165eb866407ee511b3262ba7810d3",
   );
   assert.equal(first.rngDrawCount, 7);
   assert.equal(second.rngDrawCount, 7);
@@ -76,6 +77,24 @@ test("authoritative movement configuration changes rules and match identity", ()
     BASE_RULES_SECONDS,
     configuration.rules,
     { ...MOVEMENT_CONFIG, waypointTolerance: MOVEMENT_CONFIG.waypointTolerance + 0.01 },
+    ACCURACY_RULES,
+    HEAT_RULES,
+  );
+  assert.notEqual(changedRulesHash, configuration.rulesConfigurationHashSha256);
+  assert.notEqual(
+    deterministicMatchId({ ...configuration, rulesConfigurationHashSha256: changedRulesHash }),
+    deterministicMatchId(configuration),
+  );
+});
+
+test("authoritative Stage 5A rules change rules and match identity", () => {
+  const configuration = createStandardMatchConfiguration("0123456789abcdef");
+  const changedRulesHash = hashRulesConfiguration(
+    BASE_RULES_SECONDS,
+    configuration.rules,
+    MOVEMENT_CONFIG,
+    { ...ACCURACY_RULES, maximumAccuracy: 0.94 },
+    HEAT_RULES,
   );
   assert.notEqual(changedRulesHash, configuration.rulesConfigurationHashSha256);
   assert.notEqual(

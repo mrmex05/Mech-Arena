@@ -4,6 +4,8 @@ import type {
 } from "../domain/combatant.js";
 import type { EquipmentDefinitionBase } from "../domain/equipment.js";
 import type { ChassisDefinition } from "../domain/chassis.js";
+import type { WeaponDefinition } from "../domain/weapon.js";
+import { validateRangeProfile } from "../combat/range.js";
 
 export class ConfigurationValidationError extends Error {
   public constructor(public readonly problems: readonly string[]) {
@@ -42,6 +44,25 @@ export function validateDefinitions(
 
   const chassisById = new Map(chassisDefinitions.map((item) => [item.id, item]));
   const equipmentById = new Map(equipmentDefinitions.map((item) => [item.id, item]));
+
+  for (const chassis of chassisDefinitions) {
+    if (!Number.isFinite(chassis.heatCapacity) || chassis.heatCapacity <= 0) {
+      problems.push(`${chassis.id} heat capacity must be finite and positive`);
+    }
+    if (!Number.isFinite(chassis.coolingPerSecond) || chassis.coolingPerSecond < 0) {
+      problems.push(`${chassis.id} cooling must be finite and non-negative`);
+    }
+  }
+  for (const equipment of equipmentDefinitions) {
+    if (equipment.kind === "weapon") {
+      const weapon = equipment as WeaponDefinition;
+      try {
+        validateRangeProfile(weapon.rangeProfile);
+      } catch (error) {
+        problems.push(`${weapon.id} has invalid range profile: ${(error as Error).message}`);
+      }
+    }
+  }
 
   for (const build of buildDefinitions) {
     const chassis = chassisById.get(build.chassisDefinitionId);

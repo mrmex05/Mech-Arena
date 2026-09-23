@@ -52,6 +52,14 @@ export interface CombatantActivatedPayload {
   readonly activationTick: number;
 }
 
+export interface HeatStateChangedPayload {
+  readonly combatantId: CombatantId;
+  readonly from: "NORMAL" | "HOT" | "CRITICAL";
+  readonly to: "NORMAL" | "HOT" | "CRITICAL";
+  readonly currentHeat: number;
+  readonly heatCapacity: number;
+}
+
 export interface MatchFinishedPayload {
   readonly reason: "LAST_OPERATIONAL" | "HARD_TIMEOUT" | "NO_OPERATIONAL_SURVIVOR";
   readonly winnerId?: CombatantId;

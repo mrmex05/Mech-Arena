@@ -1,6 +1,6 @@
 # Test and Determinism Contract
 
-This document records the implemented deterministic boundary and merge gate through Stage 4B.
+This document records the implemented deterministic boundary and merge gate through Stage 5A.
 
 ## Compatibility contract
 
@@ -49,7 +49,7 @@ SHA-256 hashes canonical arena content, event streams, and final snapshots. Matc
 
 Presentation state is never included.
 
-The rules configuration hash explicitly normalizes all authoritative `MOVEMENT_CONFIG` fields. Diagnostic properties are excluded from that normalized identity. Simulator, rules, and diagnostic-content versions identify the Stage 4B.1 contract.
+The rules configuration hash covers authoritative movement/navigation, accuracy, and heat rules. Weapon range profiles participate in the content hash. Simulator, rules, and diagnostic-content versions identify Stage 5A.
 
 ## Golden regression policy
 
@@ -64,22 +64,22 @@ Never regenerate hashes solely because a test fails.
 
 ## Current known fixtures
 
-### Stage 4A no-movement synthetic match
+### Stage 5A no-combat synthetic match
 
 - Seed: `0123456789abcdef`
 - Spawn assignment by combatant order: `spawn-02`, `spawn-07`, `spawn-01`, `spawn-05`, `spawn-04`, `spawn-08`, `spawn-03`, `spawn-06`
 - RNG draw count: `7`
-- Event stream SHA-256: `fa8ee1ccc6914dda34fdf25ac0b34c8b2311b5c96e0c13f23d94da5dfcb2fc16`
-- Final state SHA-256: `e0ff8c26b2c5ef65587263f273fae46a307e3f36f34b626cd981e6709093c5dd`
+- Event stream SHA-256: `414ec7668abf901034b2d18a07b64b27d6370d0b7e1fce32840c73076d008146`
+- Final state SHA-256: `d29e796825d0cb41cd88cf10e48dd9d6f6a165eb866407ee511b3262ba7810d3`
 
-### Stage 4B obstacle-detour movement
+### Stage 5A obstacle-detour movement regression
 
 - Seed: `0123456789abcdef`
 - Objective: isolated first combatant moves from `(-15, 0)` to `(15, 0)` for 600 ticks after activation.
 - Deterministic path: `(-9.51, 7.51)`, `(9.51, 7.51)`, `(15, 0)`
 - RNG draw count before/after movement: `7` / `7`
-- Event stream SHA-256: `52da3d344c4a0027edeec2a29714e8fee940feb14a8b52be65c5827125276357`
-- Final state SHA-256: `e397320addef9efded192bcfba57929e67df05e7aefe37e08b123e7b843c9d0a`
+- Event stream SHA-256: `098610a8f3991e4203b4dc02197bee3eaf5b3328b065a7a41911a88bdcbbad75`
+- Final state SHA-256: `3fc9410efa97d978ce21287d01ce687626c85605f40280701d83bfd214d71736`
 
 ## Required merge gate
 
@@ -99,4 +99,4 @@ Before merge, also verify the working diff, dependency files, expected RNG draw 
 
 The suite covers configuration/content validation, equipment generality, RNG vectors and draw accounting, canonical JSON, fixed-tick conversion, state transitions and simultaneous activation, immutable events, arena/obstacle/spawn validation, LOS edge behavior, seeded spatial initialization, geometry, turning, direct and obstructed paths, radius-dependent clearance, continuous movement, boundary/static constraints, two- and multi-mech separation, head-on progress, invalid objectives, tick-based blocked recovery, repeated movement hashes, and the source-level `Math.random()` prohibition.
 
-Combat invariants such as cooldown, firing through LOS, missile resolution, armor overflow, destroyed-unit behavior, in-flight attacks, placement, and winner validity remain required future tests because those mechanics do not yet exist.
+Stage 5A adds coverage for all five range profiles, movement-penalty interpolation, structured accuracy/clamping, minimum-fire threshold, cooling, heat hysteresis, projected heat, thermal legality, environmental heat, and configuration identity. Cooldown, firing through LOS, missile resolution, armor overflow, destruction, in-flight attacks, placement, and winner validity remain future tests.

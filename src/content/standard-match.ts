@@ -12,6 +12,7 @@ import { SOLARIS_V01_ARENA } from "./arenas/solaris-v01.js";
 import { createStandardBenchmarkCombatants } from "./standard-benchmark.js";
 import { VERSION_IDENTITIES } from "./versions.js";
 import { MOVEMENT_CONFIG } from "./movement.js";
+import { ACCURACY_RULES, HEAT_RULES } from "./combat-rules.js";
 
 export function createStandardMatchConfiguration(
   seedHex64: string,
@@ -35,6 +36,8 @@ export function createStandardMatchConfiguration(
       BASE_RULES_SECONDS,
       rules,
       MOVEMENT_CONFIG,
+      ACCURACY_RULES,
+      HEAT_RULES,
     ),
   };
 }

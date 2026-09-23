@@ -1,16 +1,16 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 4B. It does not replace the authoritative design specification.
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 5A. It does not replace the authoritative design specification.
 
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
 
-The current repository proves deterministic configuration, deployment, arena geometry, line of sight, continuous movement, and navigation. It does **not** yet produce combat.
+The current repository proves deterministic configuration, deployment, arena geometry, line of sight, continuous movement/navigation, and pure range, accuracy, movement-penalty, and heat calculations. It does **not** yet fire weapons or produce damage.
 
 ## Current status
 
-**IMPLEMENTED through Stage 4B:**
+**IMPLEMENTED through Stage 5A:**
 
 - TypeScript project and strict build/test workflow on Node.js 24.
 - Typed domain models and versioned diagnostic content.
@@ -20,8 +20,9 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Continuous facing, rate-limited turning, continuous movement, radius-aware deterministic pathfinding, local avoidance, symmetric separation, and blocked-path recovery toward externally supplied objectives.
 - Immutable copied events for implemented state changes and telemetry/replay foundation types.
 - Automated tests, deterministic golden fixtures, and a `Math.random()` source guard.
+- Versioned piecewise-linear weapon ranges, world-speed accuracy penalties, clamped probability calculations, fixed-tick cooling, hysteretic heat states, projected heat/thermal legality, and an escalation-heat hook.
 
-**PLANNED/NEXT:** Stage 5 combat calculations: range profiles, accuracy, heat behavior, weapon cooldown/firing, missiles, attacks/projectiles, armor/structure damage, and destruction mechanics. The approved stage packet remains the authority for exact scope when work begins.
+**PLANNED/NEXT:** Stage 5B weapon readiness/firing and deterministic attack/projectile foundations. Stage 5C damage/destruction remains later.
 
 **NOT IMPLEMENTED:** Balanced tactical AI, target selection, combat positioning, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 
@@ -68,7 +69,7 @@ Light, Medium, Heavy, and Assault are exaggerated diagnostic templates. Their ar
 
 The repository defines five provisional test weapons: Medium Laser, Autocannon, SRM Launcher, LRM Launcher, and Heavy Energy. It also defines Light Skirmisher, Medium Generalist, Heavy Fire Support, and Assault Brawler benchmark builds, with two copies of each in the normalized eight-combatant configuration.
 
-Definitions and groups are validated, but weapon behavior is not implemented. Equipment is the general base model; a weapon is one specialization. Equipment itself does not imply firing, damage, range, accuracy, heat, or cooldown.
+Definitions, groups, and range profiles are validated. Probability and heat calculations exist, but weapon firing is not implemented. Equipment is the general base model; a weapon is one specialization. Equipment itself does not imply firing, damage, range, accuracy, heat, or cooldown.
 
 ## Deterministic architecture
 
@@ -112,6 +113,8 @@ Future telemetry observes events/snapshots without changing simulation state. Fu
 - **Stage 3A-3D:** repository/tooling, typed domain/content, deterministic primitives, match/state-machine foundation.
 - **Stage 4A:** fixed arena, geometry, validation, LOS, spawns, deterministic spatial initialization.
 - **Stage 4B:** continuous movement/turning, deterministic visibility-graph navigation, collision/separation, blockage recovery.
+- **Stage 4B.1:** movement/navigation tuning added to replay identity and version labels reconciled.
+- **Stage 5A:** deterministic range effectiveness, accuracy penalties, hit chance, cooling, heat hysteresis, projected heat, and thermal firing eligibility.
 
 ## Definition of done philosophy
 
@@ -121,6 +124,6 @@ Passing unit tests is necessary but not sufficient. The simulator freezes only w
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.
 
-## Stage 4B deterministic identity
+## Deterministic configuration identity
 
-Simulator, rules, and diagnostic-content identities now identify Stage 4B.1. All authoritative fields in `src/content/movement.ts` are explicitly normalized into `rulesConfigurationHashSha256`, so changes to movement, navigation, separation, or recovery tuning alter replay and match identity without duplicating their source values.
+Simulator, rules, and diagnostic-content identities now identify Stage 5A. The rules hash covers movement/navigation plus accuracy and heat rules; the content hash covers weapon-specific range profiles. These hashes feed replay and match identity without duplicating their source values.

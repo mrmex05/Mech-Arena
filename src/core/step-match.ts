@@ -4,6 +4,7 @@ import { emitEvent } from "../events/event-emitter.js";
 import { compareIds } from "../domain/ids.js";
 import { finishMatch, transitionMatch } from "./state-machine.js";
 import { stepMovement } from "../arena/movement.js";
+import { stepThermal } from "../combat/thermal-update.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
   "state-transitions",
@@ -78,6 +79,7 @@ export function stepMatch(match: MatchState): void {
   // Stage 4B implements the two approved movement phases. Tactical movement
   // objectives remain external inputs until Balanced AI is implemented.
   stepMovement(match);
+  stepThermal(match);
 
   if (
     (match.phase === MatchPhase.ACTIVE || match.phase === MatchPhase.ESCALATION) &&

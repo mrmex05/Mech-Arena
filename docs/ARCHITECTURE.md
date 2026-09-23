@@ -1,6 +1,6 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 4B. Planned combat and AI systems are identified explicitly and are not presented as existing behavior.
+This document describes the implemented architecture through Stage 5A. Planned firing, damage, and AI systems are identified explicitly and are not presented as existing behavior.
 
 ## Dependency direction
 
@@ -9,12 +9,13 @@ The intended dependency flow is:
 ```text
 content ──> domain
 arena ────> domain, content, core deterministic helpers, events
+combat ───> domain, content, events
 events ───> domain, core canonical/hash helpers
 core ─────> domain, content, arena, events
 tests ────> public or focused module interfaces
 ```
 
-`domain` is the lowest-level schema layer. `content` supplies data. `core` owns match orchestration. `arena` implements spatial rules. `events` exports immutable facts.
+`domain` is the lowest-level schema layer. `content` supplies data. `core` owns match orchestration. `arena` implements spatial rules. `combat` owns pure range/accuracy/heat rules and thermal stepping. `events` exports immutable facts.
 
 Forbidden dependencies include:
 
@@ -34,7 +35,7 @@ Events are not mutable views of state. `emitEvent` structured-clones payloads, d
 
 ### Content
 
-`src/content` defines provisional chassis, weapons, benchmark builds/groups, movement configuration, match timing, arena content, versions, and the standard eight-combatant configuration. Validation prohibits missing references, duplicate IDs, capacity violations, invalid weapon-group membership, and non-eight-combatant standard matches.
+`src/content` defines provisional chassis, weapons/range profiles, benchmark builds/groups, movement, accuracy and heat configuration, match timing, arena content, versions, and the standard eight-combatant configuration. Validation prohibits missing references, duplicate IDs, capacity violations, invalid weapon-group membership, and non-eight-combatant standard matches.
 
 ### Domain
 
@@ -52,6 +53,10 @@ Events are not mutable views of state. `emitEvent` structured-clones payloads, d
 
 `src/events` owns immutable event construction and canonical newline-delimited event-stream bytes/hashes. It has no renderer-specific payloads.
 
+### Combat
+
+`src/combat` owns validated interpolation, range effectiveness, movement penalties, hit-chance calculation, cooling, heat-state hysteresis, projected heat, thermal firing legality, environmental heat, and the authoritative thermal tick. These calculations consume no RNG and do not fire weapons.
+
 ## Fixed-timestep lifecycle
 
 The provisional tick rate is 60 Hz. Timing is expressed as integer ticks. Seconds-based content is converted once by `secondsToTicks`; repeated schedules advance from a prior scheduled tick rather than accumulated floating elapsed time.
@@ -61,21 +66,22 @@ Implemented lifecycle:
 1. `INITIALIZING` at tick zero.
 2. First step enters `DEPLOYMENT`.
 3. At the configured deployment duration, all eight combatants enter `ACTIVE` on the same tick in stable ID order.
-4. `ACTIVE` enters `ESCALATION` at the configured tick and emits an escalation event. Environmental thermal pressure is not implemented.
+4. `ACTIVE` enters `ESCALATION` at the configured tick. The environmental-heat hook is active, but its provisional rates remain zero pending approved tuning.
 5. The current synthetic match reaches `FINISHED` at hard timeout. Winner/elimination completion is not implemented.
 
 ## Update ordering
 
-The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 4B the actual step performs:
+The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 5A the actual step performs:
 
 1. Increment tick and apply lifecycle transitions.
 2. Activate combatants when deployment completes.
 3. Apply escalation transition when due.
 4. Build movement proposals from the common state.
 5. Apply static constraints, local avoidance, symmetric separation, speed clamping, movement commit, and navigation progress/recovery.
-6. Apply hard-timeout finalization.
+6. Apply fixed-tick cooling and environmental heat, update hysteretic heat state, and emit `HEAT_STATE_CHANGED` only on transition.
+7. Apply hard-timeout finalization.
 
-Perception, tactical AI, thermal update, cooldowns, firing, attacks, damage, placement, and telemetry sampling remain unimplemented extension points.
+Perception, tactical AI, cooldowns, firing, attacks, damage, placement, and telemetry sampling remain unimplemented extension points.
 
 ## Spatial initialization and LOS
 
@@ -101,9 +107,9 @@ Navigation tracks objective, path, waypoint index, status, progress, retries, an
 
 ## Event and replay boundaries
 
-Implemented events include match start/state changes, spawn assignment, activation, movement intent/arrival, pathfinding failure, escalation, and match finish. The event type union reserves future combat event names, but those events are not emitted because combat is absent.
+Implemented events include match start/state changes, spawn assignment, activation, movement intent/arrival, pathfinding failure, heat-state changes, escalation, and match finish. The event type union reserves future firing/damage event names, which are not emitted.
 
-Replay manifests contain version identities, seed, tick rate, normalized combatants, complete arena content/hash, content/rules hashes, and optional expected event/final-state hashes and diagnostics. Presentation state is excluded. The rules hash explicitly includes the normalized authoritative movement configuration.
+Replay manifests contain version identities, seed, tick rate, normalized combatants, complete arena content/hash, content/rules hashes, and optional expected event/final-state hashes and diagnostics. Presentation state is excluded. The rules hash includes authoritative movement, accuracy, and heat configuration; weapon range profiles are covered by the content hash.
 
 ## Future extension points
 
@@ -111,8 +117,6 @@ The architecture preserves state/types and update slots for attacks/projectiles,
 
 Not implemented:
 
-- Range effectiveness and accuracy calculations
-- Heat cooling/states/withholding behavior
 - Weapon readiness, firing, volleys, or missiles
 - Attacks/projectile advancement or hit resolution
 - Armor/structure damage and destruction
