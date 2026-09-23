@@ -1,3 +1,18 @@
+export interface AuthoritativeMovementConfiguration {
+  readonly speedUnitsPerRelativePoint: number;
+  readonly turnRadiansPerSecondPerRelativePoint: number;
+  readonly waypointTolerance: number;
+  readonly arrivalTolerance: number;
+  readonly headingMoveThresholdRadians: number;
+  readonly blockedProgressEpsilon: number;
+  readonly blockedReplanTicks: number;
+  readonly failedRetryTicks: number;
+  readonly waypointMargin: number;
+  readonly localAvoidanceClearance: number;
+  readonly separationClearance: number;
+  readonly separationIterations: number;
+}
+
 export const MOVEMENT_CONFIG = Object.freeze({
   speedUnitsPerRelativePoint: 0.75,
   turnRadiansPerSecondPerRelativePoint: 0.35,
@@ -11,4 +26,4 @@ export const MOVEMENT_CONFIG = Object.freeze({
   localAvoidanceClearance: 5,
   separationClearance: 0.001,
   separationIterations: 4,
-});
+} satisfies AuthoritativeMovementConfiguration);

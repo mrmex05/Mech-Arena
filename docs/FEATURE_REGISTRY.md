@@ -5,7 +5,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Feature | Status | Current boundary |
 |---|---|---|
 | Deterministic RNG | IMPLEMENTED | `xoshiro128**-v1`, SplitMix64 expansion, explicit draws/snapshots. |
-| Replay identity/manifests | IMPLEMENTED | Seed, versions, normalized combatants, arena and hashes; movement-config hash gap is documented. |
+| Replay identity/manifests | IMPLEMENTED | Seed, versions, normalized combatants, arena and hashes, including authoritative movement rules. |
 | Match state machine | IMPLEMENTED | Initialization, deployment, simultaneous activation, escalation transition, hard-timeout finish. |
 | Same-tick elimination convention | PROVISIONAL | Domain/schema support only; destruction not implemented. |
 | Solaris diagnostic arena | IMPLEMENTED / PROVISIONAL | Fixed 120x90 content, five rectangles; not final arena design. |

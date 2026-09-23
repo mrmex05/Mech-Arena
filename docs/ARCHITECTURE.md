@@ -103,9 +103,7 @@ Navigation tracks objective, path, waypoint index, status, progress, retries, an
 
 Implemented events include match start/state changes, spawn assignment, activation, movement intent/arrival, pathfinding failure, escalation, and match finish. The event type union reserves future combat event names, but those events are not emitted because combat is absent.
 
-Replay manifests contain version identities, seed, tick rate, normalized combatants, complete arena content/hash, content/rules hashes, and optional expected event/final-state hashes and diagnostics. Presentation state is excluded.
-
-Known gap: current replay identity does not hash `MOVEMENT_CONFIG`, and version identity strings still identify Stage 4A. See [test and determinism](TEST_AND_DETERMINISM.md).
+Replay manifests contain version identities, seed, tick rate, normalized combatants, complete arena content/hash, content/rules hashes, and optional expected event/final-state hashes and diagnostics. Presentation state is excluded. The rules hash explicitly includes the normalized authoritative movement configuration.
 
 ## Future extension points
 

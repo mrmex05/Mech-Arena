@@ -45,6 +45,11 @@ export {
 export { createMatchSnapshot, hashFinalState } from "./core/snapshots.js";
 export { APPROVED_FUTURE_TICK_PHASES, stepMatch } from "./core/step-match.js";
 export { advanceScheduledTick, secondsToTicks } from "./core/time.js";
+export {
+  hashRulesConfiguration,
+  normalizeAuthoritativeMovementConfiguration,
+  rulesConfigurationIdentity,
+} from "./core/rules-configuration-identity.js";
 export { validateDefinitions, validateStandardCombatants } from "./core/validation.js";
 export { MatchPhase } from "./domain/match.js";
 export { hashEventStream, serializeEventStream } from "./events/event-serialization.js";

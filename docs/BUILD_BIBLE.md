@@ -121,9 +121,6 @@ Passing unit tests is necessary but not sufficient. The simulator freezes only w
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.
 
-## Known documentation-time discrepancies
+## Stage 4B deterministic identity
 
-- `src/content/versions.ts` still labels simulator/content versions as Stage 4A even though Stage 4B is implemented.
-- `src/content/movement.ts` contains authoritative movement tuning used by deterministic movement but is not included in `contentHashSha256` or `rulesConfigurationHashSha256`.
-
-These are recorded, not fixed, because this milestone is documentation-only. They require explicit resolution before adding more authoritative deterministic behavior.
+Simulator, rules, and diagnostic-content identities now identify Stage 4B.1. All authoritative fields in `src/content/movement.ts` are explicitly normalized into `rulesConfigurationHashSha256`, so changes to movement, navigation, separation, or recovery tuning alter replay and match identity without duplicating their source values.

@@ -2,7 +2,10 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { createStandardMatchConfiguration } from "../../src/content/standard-match.js";
 import { canonicalJson } from "../../src/core/canonical-json.js";
-import { initializeMatch } from "../../src/core/initialize-match.js";
+import { deterministicMatchId, initializeMatch } from "../../src/core/initialize-match.js";
+import { MOVEMENT_CONFIG } from "../../src/content/movement.js";
+import { BASE_RULES_SECONDS } from "../../src/content/rules.js";
+import { hashRulesConfiguration } from "../../src/core/rules-configuration-identity.js";
 import {
   createReplayManifest,
   normalizeReplayManifest,
@@ -43,11 +46,11 @@ test("identical synthetic inputs produce identical canonical events and state", 
   assert.equal(hashFinalState(first), hashFinalState(second));
   assert.equal(
     hashEventStream(first.events),
-    "5409cd7a0c63ef28355c7b2b204e92bc2aa7e58d0bdf9a88592205ba6fa2f682",
+    "fa8ee1ccc6914dda34fdf25ac0b34c8b2311b5c96e0c13f23d94da5dfcb2fc16",
   );
   assert.equal(
     hashFinalState(first),
-    "1e7b387a7a0e53811a7e13d0736f168bc2d55f35ddb70b6f6aeac1686c04df65",
+    "e0ff8c26b2c5ef65587263f273fae46a307e3f36f34b626cd981e6709093c5dd",
   );
   assert.equal(first.rngDrawCount, 7);
   assert.equal(second.rngDrawCount, 7);
@@ -61,4 +64,22 @@ test("replay manifests normalize deterministically", () => {
   assert.equal(canonicalJson(first), canonicalJson(second));
   assert.equal(first.expectedVerification?.eventStreamSha256, hashEventStream(match.events));
   assert.equal(first.expectedVerification?.finalStateSha256, hashFinalState(match));
+  assert.equal(
+    first.deterministicInputs.rulesConfigurationHashSha256,
+    match.configuration.rulesConfigurationHashSha256,
+  );
+});
+
+test("authoritative movement configuration changes rules and match identity", () => {
+  const configuration = createStandardMatchConfiguration("0123456789abcdef");
+  const changedRulesHash = hashRulesConfiguration(
+    BASE_RULES_SECONDS,
+    configuration.rules,
+    { ...MOVEMENT_CONFIG, waypointTolerance: MOVEMENT_CONFIG.waypointTolerance + 0.01 },
+  );
+  assert.notEqual(changedRulesHash, configuration.rulesConfigurationHashSha256);
+  assert.notEqual(
+    deterministicMatchId({ ...configuration, rulesConfigurationHashSha256: changedRulesHash }),
+    deterministicMatchId(configuration),
+  );
 });

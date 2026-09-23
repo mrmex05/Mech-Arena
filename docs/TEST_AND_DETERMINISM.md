@@ -49,7 +49,7 @@ SHA-256 hashes canonical arena content, event streams, and final snapshots. Matc
 
 Presentation state is never included.
 
-**Known identity gap:** `MOVEMENT_CONFIG` affects authoritative movement but is not currently included in the content or rules hash, and version labels still identify Stage 4A. This must be resolved deliberately before further authoritative systems are added; any fix will require reviewed fixture/version consequences.
+The rules configuration hash explicitly normalizes all authoritative `MOVEMENT_CONFIG` fields. Diagnostic properties are excluded from that normalized identity. Simulator, rules, and diagnostic-content versions identify the Stage 4B.1 contract.
 
 ## Golden regression policy
 
@@ -69,8 +69,8 @@ Never regenerate hashes solely because a test fails.
 - Seed: `0123456789abcdef`
 - Spawn assignment by combatant order: `spawn-02`, `spawn-07`, `spawn-01`, `spawn-05`, `spawn-04`, `spawn-08`, `spawn-03`, `spawn-06`
 - RNG draw count: `7`
-- Event stream SHA-256: `5409cd7a0c63ef28355c7b2b204e92bc2aa7e58d0bdf9a88592205ba6fa2f682`
-- Final state SHA-256: `1e7b387a7a0e53811a7e13d0736f168bc2d55f35ddb70b6f6aeac1686c04df65`
+- Event stream SHA-256: `fa8ee1ccc6914dda34fdf25ac0b34c8b2311b5c96e0c13f23d94da5dfcb2fc16`
+- Final state SHA-256: `e0ff8c26b2c5ef65587263f273fae46a307e3f36f34b626cd981e6709093c5dd`
 
 ### Stage 4B obstacle-detour movement
 
@@ -78,8 +78,8 @@ Never regenerate hashes solely because a test fails.
 - Objective: isolated first combatant moves from `(-15, 0)` to `(15, 0)` for 600 ticks after activation.
 - Deterministic path: `(-9.51, 7.51)`, `(9.51, 7.51)`, `(15, 0)`
 - RNG draw count before/after movement: `7` / `7`
-- Event stream SHA-256: `757a6d6bcd7e9f501f734b0fb50e6ea2593652c5b01c2a6f0f10527513090710`
-- Final state SHA-256: `b359c1129adec849213dc25163f6a8b734e5b45f4848c6db894e7db65659741e`
+- Event stream SHA-256: `52da3d344c4a0027edeec2a29714e8fee940feb14a8b52be65c5827125276357`
+- Final state SHA-256: `e397320addef9efded192bcfba57929e67df05e7aefe37e08b123e7b843c9d0a`
 
 ## Required merge gate
 

@@ -2,6 +2,7 @@ import type { MatchConfiguration } from "../domain/match.js";
 import { hashArenaDefinition } from "../arena/arena-hash.js";
 import { normalizeArenaDefinition } from "../arena/normalization.js";
 import { canonicalSha256 } from "../core/hashes.js";
+import { hashRulesConfiguration } from "../core/rules-configuration-identity.js";
 import { secondsToTicks } from "../core/time.js";
 import { BUILD_DEFINITIONS } from "./builds.js";
 import { CHASSIS_DEFINITIONS } from "./chassis.js";
@@ -10,6 +11,7 @@ import { BASE_RULES_SECONDS, createTickRules } from "./rules.js";
 import { SOLARIS_V01_ARENA } from "./arenas/solaris-v01.js";
 import { createStandardBenchmarkCombatants } from "./standard-benchmark.js";
 import { VERSION_IDENTITIES } from "./versions.js";
+import { MOVEMENT_CONFIG } from "./movement.js";
 
 export function createStandardMatchConfiguration(
   seedHex64: string,
@@ -29,9 +31,10 @@ export function createStandardMatchConfiguration(
       builds: BUILD_DEFINITIONS,
       arena,
     }),
-    rulesConfigurationHashSha256: canonicalSha256({
-      seconds: BASE_RULES_SECONDS,
-      ticks: rules,
-    }),
+    rulesConfigurationHashSha256: hashRulesConfiguration(
+      BASE_RULES_SECONDS,
+      rules,
+      MOVEMENT_CONFIG,
+    ),
   };
 }
