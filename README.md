@@ -10,6 +10,17 @@ The provisional arena is 120 by 90 centered world units with five axis-aligned r
 
 The permanent repository is `D:\GarageGamingLive\mech-combat-simulator`.
 
+## Project documentation
+
+- [Build Bible](docs/BUILD_BIBLE.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Decision log](docs/DECISION_LOG.md)
+- [Feature registry](docs/FEATURE_REGISTRY.md)
+- [Contributor workflow](docs/CONTRIBUTOR_WORKFLOW.md)
+- [Test and determinism contract](docs/TEST_AND_DETERMINISM.md)
+- [Art handoff](docs/ART_HANDOFF.md)
+- [Task handoffs](docs/handoffs/README.md)
+
 ## Commands
 
 Requires Node.js 24.

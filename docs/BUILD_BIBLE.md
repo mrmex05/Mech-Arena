@@ -1,0 +1,129 @@
+# Garage Gaming Live Mech Combat Simulator Build Bible
+
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 4B. It does not replace the authoritative design specification.
+
+## Purpose
+
+The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
+
+The current repository proves deterministic configuration, deployment, arena geometry, line of sight, continuous movement, and navigation. It does **not** yet produce combat.
+
+## Current status
+
+**IMPLEMENTED through Stage 4B:**
+
+- TypeScript project and strict build/test workflow on Node.js 24.
+- Typed domain models and versioned diagnostic content.
+- Project-owned deterministic RNG, canonical serialization, SHA-256 verification, replay manifests, and deterministic match IDs.
+- Match phases `INITIALIZING`, `DEPLOYMENT`, `ACTIVE`, `ESCALATION`, and `FINISHED` with simultaneous activation.
+- Fixed Solaris v0.1 diagnostic arena, eight seeded perimeter spawn assignments, validation, geometry, and static-obstacle direct LOS.
+- Continuous facing, rate-limited turning, continuous movement, radius-aware deterministic pathfinding, local avoidance, symmetric separation, and blocked-path recovery toward externally supplied objectives.
+- Immutable copied events for implemented state changes and telemetry/replay foundation types.
+- Automated tests, deterministic golden fixtures, and a `Math.random()` source guard.
+
+**PLANNED/NEXT:** Stage 5 combat calculations: range profiles, accuracy, heat behavior, weapon cooldown/firing, missiles, attacks/projectiles, armor/structure damage, and destruction mechanics. The approved stage packet remains the authority for exact scope when work begins.
+
+**NOT IMPLEMENTED:** Balanced tactical AI, target selection, combat positioning, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
+
+## Permanent repository and technology
+
+- Repository: `D:\GarageGamingLive\mech-combat-simulator`
+- Runtime: Node.js 24
+- Language: strict TypeScript targeting ES2023 with NodeNext modules
+- Tests: Node's built-in `node:test`
+- Runtime dependencies: none
+- Development dependencies: TypeScript and Node type declarations
+
+## Source authority hierarchy
+
+1. The approved `Garage_Gaming_Live_Mech_Combat_Simulator_v0.1_Design_Spec.docx` governs game-design decisions.
+2. Current approved repository behavior and tests govern implemented technical contracts.
+3. This Build Bible, [architecture](ARCHITECTURE.md), [decision log](DECISION_LOG.md), and related documentation explain those authorities.
+4. An approved task packet governs bounded implementation scope.
+5. Historical conversations and planning are supporting context only.
+
+If authorities genuinely conflict, stop and request review. Do not silently choose the convenient interpretation.
+
+## Status language
+
+- **IMPLEMENTED:** Exists in current production source and is covered proportionately by tests.
+- **LOCKED design:** Required direction for v0.1. It may be unimplemented.
+- **PROVISIONAL:** Initial test configuration or behavior intended for evidence-driven tuning; it is not a permanent architectural assumption.
+- **PLANNED/NEXT:** Approved near-term work that does not yet exist.
+- **FUTURE/DEFERRED:** Extension point or product concept outside the current simulator milestone. Do not implement it without a new approved scope.
+
+See the [feature registry](FEATURE_REGISTRY.md) for per-system status.
+
+## Diagnostic content
+
+### Arena
+
+Solaris v0.1 is a fixed, provisional, centered 120 by 90 world-unit arena with five axis-aligned rectangular movement/LOS blockers and eight perimeter spawns. The origin is at the center, positive X points east, positive Y points north, and facing is measured counterclockwise from positive X. This is diagnostic content, not final level design or art.
+
+### Chassis templates
+
+Light, Medium, Heavy, and Assault are exaggerated diagnostic templates. Their armor, structure, relative speed/turn rate, heat capacity, cooling, equipment capacity, and collision radii are configuration data. They are not production chassis.
+
+### Weapons and builds
+
+The repository defines five provisional test weapons: Medium Laser, Autocannon, SRM Launcher, LRM Launcher, and Heavy Energy. It also defines Light Skirmisher, Medium Generalist, Heavy Fire Support, and Assault Brawler benchmark builds, with two copies of each in the normalized eight-combatant configuration.
+
+Definitions and groups are validated, but weapon behavior is not implemented. Equipment is the general base model; a weapon is one specialization. Equipment itself does not imply firing, damage, range, accuracy, heat, or cooldown.
+
+## Deterministic architecture
+
+Authoritative simulation advances on integer ticks at a provisional 60 ticks per second. Gameplay randomness is owned by versioned `xoshiro128**` with project-owned SplitMix64 seed expansion. Every deterministic draw requires an explicit purpose and increments the draw count. Movement/navigation consumes zero RNG.
+
+Canonical JSON sorts object keys, preserves array order, rejects unsupported/non-finite values, and feeds SHA-256 event/final-state verification. Stable entity ordering and deterministic event sequence numbers avoid incidental collection-order behavior. See [test and determinism](TEST_AND_DETERMINISM.md).
+
+## Spatial and movement architecture
+
+The simulation uses continuous 2D positions and continuous internal facing. Direct LOS is center-to-center against static rectangles; live mechs do not block LOS. Obstacle contact/tangency blocks under the documented geometry tolerance.
+
+Navigation answers only how to reach a supplied objective. It does not choose tactical objectives. A direct radius-clear path is preferred; otherwise deterministic A* uses a visibility graph built from radius-expanded obstacle corners. Turning is rate-limited, translation follows current facing, and motion is independently validated against boundaries and static geometry. Live units use snapshot-based local avoidance and accumulated symmetric separation rather than rigid-body physics or sequential pushing. Blockage is measured in ticks and triggers deterministic replanning.
+
+## Module boundaries
+
+- `src/content`: versioned configuration and diagnostic content; no combat algorithms.
+- `src/domain`: IDs, state, and schema types; no orchestration.
+- `src/core`: normalization, match initialization/lifecycle, deterministic primitives, snapshots, hashes, and replay manifests.
+- `src/arena`: geometry, arena validation, LOS, path clearance, pathfinding, and movement.
+- `src/events`: immutable event creation and canonical event-stream serialization.
+- `tests`: unit, integration, and determinism contracts.
+
+Future telemetry observes events/snapshots without changing simulation state. Future reporting formats results without affecting combat. A future renderer consumes state/events and never controls the simulation.
+
+## Guardrails
+
+- No renderer or platform/account state may influence combat.
+- Balanced AI must remain generic; behavior emerges from chassis, loadout, world state, and generic rules.
+- Do not introduce chassis-specific tactical functions.
+- Do not add arbitrary chassis-class weapon restrictions.
+- Do not use `Math.random()` in authoritative source.
+- Do not use wall-clock time for gameplay.
+- Do not promote provisional values into permanent assumptions.
+- Do not implement future/deferred systems because an extension appears easy.
+- Do not create the `MECH_SIM_V01_BASELINE` tag before the complete definition of done is met and reviewed.
+
+## Milestone history
+
+- **Stage 1:** repository/environment and complete design-authority review.
+- **Stage 2:** approved module plan, deterministic policy, update ordering, data/event/replay/test strategy.
+- **Stage 3A-3D:** repository/tooling, typed domain/content, deterministic primitives, match/state-machine foundation.
+- **Stage 4A:** fixed arena, geometry, validation, LOS, spawns, deterministic spatial initialization.
+- **Stage 4B:** continuous movement/turning, deterministic visibility-graph navigation, collision/separation, blockage recovery.
+
+## Definition of done philosophy
+
+Passing unit tests is necessary but not sufficient. The simulator freezes only when eight autonomous mechs reliably finish deterministic FFA battles; behavior, heat, mobility, range control, targeting, and build identity are coherent; pathological stuck/dogpile/flicker states are absent; most normal battles are reasonably near the 60-120 second target; headless batches and replayable telemetry diagnose failures; and controlled visual review supports the intended experience. Then, and only then, create `MECH_SIM_V01_BASELINE` and stop adding simulator scope.
+
+## Deferred product systems
+
+Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.
+
+## Known documentation-time discrepancies
+
+- `src/content/versions.ts` still labels simulator/content versions as Stage 4A even though Stage 4B is implemented.
+- `src/content/movement.ts` contains authoritative movement tuning used by deterministic movement but is not included in `contentHashSha256` or `rulesConfigurationHashSha256`.
+
+These are recorded, not fixed, because this milestone is documentation-only. They require explicit resolution before adding more authoritative deterministic behavior.
