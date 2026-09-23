@@ -48,3 +48,6 @@ export { advanceScheduledTick, secondsToTicks } from "./core/time.js";
 export { validateDefinitions, validateStandardCombatants } from "./core/validation.js";
 export { MatchPhase } from "./domain/match.js";
 export { hashEventStream, serializeEventStream } from "./events/event-serialization.js";
+export * from "./arena/movement.js";
+export * from "./arena/path-clearance.js";
+export * from "./arena/pathfinding.js";

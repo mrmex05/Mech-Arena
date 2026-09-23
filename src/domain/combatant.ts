@@ -13,6 +13,7 @@ import type {
   WeaponGroupId,
 } from "./ids.js";
 import type { MutableVector2 } from "./vector.js";
+import type { NavigationState } from "./navigation.js";
 import type { WeaponGroupState } from "./weapon-group.js";
 
 export interface BuildEquipmentSlot {
@@ -73,4 +74,5 @@ export interface CombatantState {
   destructionTick?: number;
   simultaneousEliminationGroupId?: string;
   placement?: number;
+  navigation?: NavigationState;
 }
