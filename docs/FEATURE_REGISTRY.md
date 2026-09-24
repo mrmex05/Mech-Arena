@@ -8,7 +8,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 7A telemetry accumulation | IMPLEMENTED | Event-derived facts, post-resolution samples, final metrics, outlier flags. |
 | Stage 7B batch/reporting | IMPLEMENTED | Sequential headless batches, aggregation, JSON/text output, replay seed evidence. |
 | Stage 8A search/reacquisition | IMPLEMENTED / PROVISIONAL | Zero-RNG public-arena patrol prevents indefinite no-target paralysis without hidden enemy knowledge. |
-| Further Stage 8 remediation/tuning | PLANNED | Requires review of the controlled Stage 8A evidence. |
+| Stage 8B large-cohort validation | IMPLEMENTED | Reporting-only 1,000-seed evidence, including build×spawn and search/outlier analysis. |
+| Further Stage 8 remediation/tuning | PLANNED | Requires review of the isolated Stage 8B timeout and other measured evidence. |
 
 | Feature | Status | Current boundary |
 |---|---|---|

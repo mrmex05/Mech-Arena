@@ -1,6 +1,6 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 6B. It does not replace the authoritative design specification.
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 8B. It does not replace the authoritative design specification.
 
 Stage 6B implements the single Balanced doctrine's collective weapon engagement envelope, deterministic approach/retreat/hold objectives, and autonomous per-group fire control through the existing combat pipeline. The first standard seed is reproducible but reaches hard timeout with two survivors; this remains a Stage 7 diagnostic finding rather than a tuning change.
 
@@ -11,6 +11,8 @@ Stage 7B implements single-match and sequential batch execution, deterministic c
 Stage 8A implements generic no-target search/reacquisition. Search uses only own state and public arena spawn geometry, persists an objective until arrival/failure/reacquisition, advances in stable combatant-relative order, delegates motion to existing navigation, and consumes zero RNG. It does not know hidden enemy locations. In the controlled 100-seed comparison, hard timeouts changed from 30 to 0; this is evidence for the isolated behavior change, not balance approval.
 
 The identical 100-seed Stage 8A cohort produced 96 combat victories, 4 zero-survivor finishes, no timeouts, mean duration 31.81 seconds, median 31.15, P90 42.33, and P95 55.45. It recorded 167 search episodes, 165 reacquisitions, 80,362 search ticks, and two unresolved searches at match finish. Stage 7B remains the normative historical control for comparison; neither report authorizes tuning.
+
+Stage 8B is observational validation of the unchanged Stage 8A simulator over 1,000 consecutive seeds. It produced 965 combat victories, 34 zero-survivor finishes, and one hard timeout; mean/median duration were 31.39/29.98 seconds. Search reacquired in 1,691 of 1,761 episodes (96.02%), with 70 searches unresolved only because their matches finished. The single timeout seed `00000000000001b5` is the primary next diagnostic case. These results are empirical evidence, not locked targets or authority to tune builds/spawns.
 
 ## Purpose
 
@@ -35,7 +37,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review Stage 8A evidence and select the next bounded experiment.
+**PLANNED/NEXT:** inspect the isolated Stage 8B timeout/search outlier as one bounded, evidence-led investigation.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

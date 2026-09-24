@@ -8,6 +8,8 @@ Stage 7B telemetry used `telemetry-v2`; its committed reports remain the pre-sea
 
 Batch seed series `uint64-consecutive-v1` adds the zero-based match index to the normalized 64-bit seed modulo 2^64. Deterministic batch hashes cover ordered match evidence and aggregate data but exclude wall-clock performance.
 
+Stage 8B runs seeds `0000000000000000` through `00000000000003e7`. Its first 100 matches reproduce Stage 8A batch hash `1b86aab93a17bc077b098fb6d1cb8440d23218ad8819188f187be1ca52bc22d9`. The 1,000-match batch hash is `05c19418df94dd51c949f64caf631cd85709ad680e5b037fa37150cd4d665baa`; the separate reporting-analysis hash is `89a6563aa6bc904157a242be600ac634af9a6427f7342e4d926a5e0c5d3282df`. An independent full rerun reproduced both exactly. Neither hash contains performance metadata.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

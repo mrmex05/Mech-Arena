@@ -8,6 +8,8 @@ Stage 7B provides `npm run benchmark -- <count> <start-seed> [output-prefix]` fo
 
 Stage 8A adds the provisional deterministic `arena-spawns-v1` search policy. An operational Balanced combatant with no target, no usable memory, and living enemies patrols validated public arena spawn positions in stable order through existing navigation until ordinary LOS perception reacquires a scored target. Search consumes zero RNG and never reads hidden enemy state. The Stage 7B report remains the historical pre-search control; `benchmarks/stage8a-search-100.*` is the controlled post-change evidence.
 
+Stage 8B validates the unchanged Stage 8A simulator across 1,000 consecutive seeds. The committed `benchmarks/stage8b-validation-1000.*` evidence reproduces the Stage 8A 100-seed prefix and a full independent rerun, while adding reporting-only build×spawn, detailed search, duration, heat, targeting, weapon, movement, and outlier analysis. It does not change gameplay identity or tuning.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone

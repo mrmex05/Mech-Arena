@@ -52,3 +52,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 7B measured 30% hard timeouts and 576,931 final-opponent no-target ticks after LOS/memory loss.
 - **Status:** Implemented; policy remains provisional.
 - **Consequences:** Search has no hidden enemy input and zero RNG. Simulator/rules advance to Stage 8A, events to v5, and observational telemetry to v3. Stage 7B artifacts remain the pre-search control.
+
+## Stage 8B — large-cohort evidence remains observational
+
+- **Decision:** Validate Stage 8A with exactly 1,000 sequential `uint64-consecutive-v1` seeds and keep cohort analysis outside authoritative gameplay identity.
+- **Reason:** A 100-match controlled correction is encouraging but too small to characterize rare timeout/search and spawn×build interactions.
+- **Status:** Implemented reporting evidence; no gameplay change.
+- **Consequences:** The 100-seed prefix must reproduce before interpretation; performance is excluded from deterministic hashes; empirical rates remain investigation inputs, not balance requirements.
