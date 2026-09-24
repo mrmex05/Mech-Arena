@@ -18,7 +18,8 @@
     "diagnose:stage8c": "npm run build && node dist/src/tools/run-stage8c.js",
     "validate:stage8d": "npm run build && node dist/src/tools/run-stage8d.js",
     "diagnose:stage8e": "npm run build && node dist/src/tools/run-stage8e.js",
-    "analyze:stage9a": "npm run build && node dist/src/tools/run-stage9a.js"
+    "analyze:stage9a": "npm run build && node dist/src/tools/run-stage9a.js",
+    "analyze:stage9b": "npm run build && node dist/src/tools/run-stage9b.js"
   },
   "devDependencies": {
     "@types/node": "24.5.2",

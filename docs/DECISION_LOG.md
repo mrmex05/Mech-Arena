@@ -7,6 +7,13 @@
 - **Status:** IMPLEMENTED / DIAGNOSTIC.
 - **Consequences:** Analysis uses schema `stage9a-combat-analysis-v1`; no gameplay version or balance value changes. The full arena remains present in duels so public search geometry is not accidentally changed.
 
+## Stage 9B — body/loadout factorial isolation
+
+- **Decision:** Cross the four authoritative chassis snapshots with the four complete benchmark loadouts in an opt-in diagnostic harness.
+- **Reason:** Standard builds couple durability, motion, thermal capacity, collision radius, and weapons; headline outcomes cannot attribute those effects.
+- **Status:** IMPLEMENTED / DIAGNOSTIC.
+- **Consequences:** Equipment capacity remains a body-owned value. Over-capacity hybrids receive a diagnostic validation exemption only; production remains strict. Analysis schema is `stage9b-chassis-loadout-factorial-v1`; no gameplay identity changes.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)

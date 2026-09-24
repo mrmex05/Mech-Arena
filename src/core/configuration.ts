@@ -26,8 +26,13 @@ export function normalizeMatchConfiguration(
   configuration: MatchConfiguration,
   expectedCombatantCount = 8,
   expectedSpawnCount = expectedCombatantCount,
+  allowExperimentalCapacityOverflow = false,
 ): MatchConfiguration {
-  validateStandardCombatants(configuration.combatants, expectedCombatantCount);
+  validateStandardCombatants(
+    configuration.combatants,
+    expectedCombatantCount,
+    allowExperimentalCapacityOverflow,
+  );
   const arena = normalizeArenaDefinition(configuration.arena);
   const largestCollisionRadius = Math.max(
     ...configuration.combatants.map(({ chassis }) => chassis.collisionRadius),

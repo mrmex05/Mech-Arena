@@ -18,6 +18,8 @@ Stage 8E adds a separate read-only movement diagnostic over that exact cohort. I
 
 Stage 9A adds a non-production deterministic experiment harness and causal-analysis report. It reuses the authoritative simulator for the unchanged 1,000-match control, four 250-seed mirror FFAs, and spawn-filtered/swapped 1v1 matchups. The evidence in `benchmarks/stage9a-combat-analysis.*` is diagnostic only: it measures matchup, spawn, thermal, weapon, engagement-envelope, and survival-opportunity associations without changing gameplay or approving balance changes.
 
+Stage 9B adds a diagnostic 4×4 chassis-body × benchmark-loadout factorial. Sixteen opt-in specimens face the same four original-build controls across three spawn relationships and both orientations. Body-owned thermal, movement, radius, and durability values remain intact; weapon heat and the complete equipment/group package follow the loadout. The report is evidence, not production content or permission to tune.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -50,6 +52,7 @@ npm test
 npm run test:determinism
 npm run test:math-random
 npm run analyze:stage9a
+npm run analyze:stage9b
 ```
 
 ## Deterministic replay contract

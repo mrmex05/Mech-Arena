@@ -22,11 +22,13 @@ export function initializeMatch(
   input: MatchConfiguration,
   experimentalExpectedCombatantCount = 8,
   experimentalExpectedSpawnCount = experimentalExpectedCombatantCount,
+  allowExperimentalCapacityOverflow = false,
 ): MatchState {
   const configuration = normalizeMatchConfiguration(
     input,
     experimentalExpectedCombatantCount,
     experimentalExpectedSpawnCount,
+    allowExperimentalCapacityOverflow,
   );
   const rng = new DeterministicRng(configuration.seedHex64);
   const shuffledSpawns = [...configuration.arena.spawns];

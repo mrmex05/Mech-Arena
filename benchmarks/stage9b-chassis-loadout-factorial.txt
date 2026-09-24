@@ -1,0 +1,37 @@
+Stage 9B — Chassis × Loadout Factorial Isolation
+Analysis hash: 5146db05f2f01921fab28b9c03936f04babb6ec9654deaef1cc1fdb80060628b
+Control hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Factorial duels: 3840
+Runtime: 379.74 sec; 779.89 matches/min
+
+Cells:
+  light body × light-skirmisher: 20/240 wins (8.3%), survival 12.95s, damage/s 4.13, KO/min 0.77, heat withheld 6836
+  light body × medium-generalist: 39/240 wins (16.3%), survival 12.48s, damage/s 4.27, KO/min 0.80, heat withheld 0
+  light body × heavy-fire-support: 34/240 wins (14.2%), survival 12.99s, damage/s 3.99, KO/min 0.67, heat withheld 367
+  light body × assault-brawler: 44/240 wins (18.3%), survival 12.37s, damage/s 5.05, KO/min 0.97, heat withheld 0
+  medium body × light-skirmisher: 75/240 wins (31.3%), survival 18.00s, damage/s 4.15, KO/min 1.04, heat withheld 18979
+  medium body × medium-generalist: 88/240 wins (36.7%), survival 18.53s, damage/s 4.66, KO/min 1.32, heat withheld 0
+  medium body × heavy-fire-support: 97/240 wins (40.4%), survival 19.09s, damage/s 4.44, KO/min 1.28, heat withheld 438
+  medium body × assault-brawler: 106/240 wins (44.2%), survival 17.76s, damage/s 5.28, KO/min 1.65, heat withheld 0
+  heavy body × light-skirmisher: 122/240 wins (50.8%), survival 20.98s, damage/s 4.49, KO/min 1.45, heat withheld 30783
+  heavy body × medium-generalist: 148/240 wins (61.7%), survival 21.38s, damage/s 5.12, KO/min 1.75, heat withheld 0
+  heavy body × heavy-fire-support: 135/240 wins (56.3%), survival 22.76s, damage/s 4.73, KO/min 1.64, heat withheld 165
+  heavy body × assault-brawler: 177/240 wins (73.8%), survival 20.31s, damage/s 5.59, KO/min 2.19, heat withheld 0
+  assault body × light-skirmisher: 143/240 wins (59.6%), survival 24.78s, damage/s 4.39, KO/min 1.44, heat withheld 41628
+  assault body × medium-generalist: 197/240 wins (82.1%), survival 23.34s, damage/s 5.22, KO/min 2.20, heat withheld 0
+  assault body × heavy-fire-support: 178/240 wins (74.2%), survival 25.01s, damage/s 4.73, KO/min 1.81, heat withheld 308
+  assault body × assault-brawler: 206/240 wins (85.8%), survival 20.90s, damage/s 5.87, KO/min 2.56, heat withheld 0
+
+Body main-effect averages:
+  light: win 14.3%, survival 12.70s, damage/s 4.36
+  medium: win 38.1%, survival 18.34s, damage/s 4.63
+  heavy: win 60.6%, survival 21.36s, damage/s 4.98
+  assault: win 75.4%, survival 23.51s, damage/s 5.05
+
+Loadout main-effect averages:
+  light-skirmisher: win 37.5%, survival 19.18s, damage/s 4.29
+  medium-generalist: win 49.2%, survival 18.93s, damage/s 4.82
+  heavy-fire-support: win 46.3%, survival 19.96s, damage/s 4.47
+  assault-brawler: win 55.5%, survival 17.84s, damage/s 5.45
+
+Interpretation: deterministic simulator contrasts, not production balance approval. See JSON for opponent and spawn strata, thermal/envelope/movement/search metrics, and interaction residuals.

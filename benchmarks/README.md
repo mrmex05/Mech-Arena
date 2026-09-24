@@ -2,6 +2,8 @@
 
 `stage9a-combat-analysis.json` and `.txt` are non-authoritative causal-analysis evidence. They contain the unchanged Stage 8D control plus mirror-build FFAs and full-arena spawn-filtered/swapped duels. They are historical experimental results, not balance targets or design authority.
 
+`stage9b-chassis-loadout-factorial.json` and `.txt` are non-authoritative factorial evidence. They preserve separate body, loadout, opponent, spawn-relationship, and side-orientation dimensions. Experimental hybrids are not production builds and the report is not balance authority.
+
 Files in this directory are historical measurement artifacts, not design authority and not locked balance targets.
 
 `stage7b-pre-tuning-100` uses 100 standard autonomous matches, seed series `uint64-consecutive-v1`, starting at `0000000000000000`. The JSON contains machine-readable aggregate and replay evidence; the text file is a concise human summary.

@@ -13,6 +13,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 8D corner-waypoint execution | IMPLEMENTED | Non-final early advancement requires actual-position radius clearance to the following waypoint; tolerance and path geometry are unchanged. |
 | Stage 8E residual-blockage diagnosis | IMPLEMENTED / DIAGNOSTIC | Read-only interval attribution and exposure-normalized cohort analysis; no gameplay change. |
 | Stage 9A combat causal analysis | IMPLEMENTED / DIAGNOSTIC | Unchanged control, mirror FFAs, spawn-filtered/swapped duels, opportunity normalization, and separate analysis identity. |
+| Stage 9B body × loadout factorial | IMPLEMENTED / DIAGNOSTIC | Sixteen opt-in specimens, balanced control opponents/spawn sides, main-effect and interaction contrasts; no production hybrids or tuning. |
 | Further Stage 8 remediation/tuning | PLANNED | Requires review of Stage 8D evidence and separate approval. |
 
 | Feature | Status | Current boundary |

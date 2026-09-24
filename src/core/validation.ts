@@ -148,6 +148,7 @@ export function validateDefinitions(
 export function validateStandardCombatants(
   combatants: readonly CombatantConfiguration[],
   expectedCount = 8,
+  allowExperimentalCapacityOverflow = false,
 ): void {
   const problems: string[] = [];
   if (combatants.length !== expectedCount) {
@@ -164,7 +165,7 @@ export function validateStandardCombatants(
       (total, item) => total + item.definition.equipmentCapacity,
       0,
     );
-    if (usedCapacity > combatant.chassis.equipmentCapacity) {
+    if (!allowExperimentalCapacityOverflow && usedCapacity > combatant.chassis.equipmentCapacity) {
       problems.push(`${combatant.id} exceeds chassis equipment capacity`);
     }
     for (const duplicate of duplicateValues(

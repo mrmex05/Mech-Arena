@@ -158,6 +158,8 @@ Replay manifests contain version identities, seed, tick rate, normalized combata
 
 `src/experiments` may construct diagnostic match configurations and invoke the same initializer, fixed-tick stepper, AI, movement, combat, and telemetry used by production. Normal initialization still defaults to eight combatants and eight spawns; Stage 9A must opt into its diagnostic participant count explicitly. Reports and analysis hashes are outside replay and gameplay identity, consume no gameplay RNG, and cannot mutate completed results. The duel harness retains all eight Solaris public search points and selects seeds by observed deterministic spawn assignment rather than shrinking the search environment.
 
+Stage 9B extends only this opt-in boundary. A specimen copies one authoritative chassis snapshot and one benchmark build's complete equipment/group snapshot. Production validation still enforces equipment capacity; only Stage 9B may explicitly permit an over-capacity diagnostic hybrid, preserving the body's original capacity value because capacity has no runtime combat effect. Generic AI sees capabilities and equipment, never specimen labels.
+
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:

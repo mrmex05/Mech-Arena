@@ -20,6 +20,8 @@ Stage 8E independently ran the same cohort twice. Both runs preserved gameplay b
 
 Stage 9A reproduced the same control batch hash and produced analysis hash `49ae698743a8482e71f8434cfc0da7ca6f54b711362aa4c72899f66bab2380c9` across 1,000 control and 5,800 experimental matches. Mirror FFAs use 250 consecutive seeds per build. Duels deterministically scan consecutive seeds for 100 assignments to each of three symmetric spawn pairs and reverse build order on identical seeds. Ten-match independent repeat checks produced identical mirror evidence hash `b8af702bb8caf2d37dc7ddac083b015b5b8726642f449ccd5f1f8f6948a5b00e` and duel evidence hash `67584fbb2d939feac54abd2efbc3ed74aec9bece0a924a5ff57e39cc75b67143`. Wall-clock performance is excluded from analysis identity.
 
+Stage 9B again reproduces control hash `d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e`. Its 3,840 factorial duels use 10 accepted seeds per spawn relationship and orientation, four fixed control opponents per specimen, and analysis hash `5146db05f2f01921fab28b9c03936f04babb6ec9654deaef1cc1fdb80060628b`. The representative 48-match repeat hash is `008f27ec3699e21625cb6591dc88a3629f1507a52ca976694e5ae42399cacbe4` on both runs. Diagnostic construction uses no RNG beyond the authoritative match RNG already represented in each match result.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.
