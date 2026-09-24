@@ -18,6 +18,8 @@ The Stage 8D 100-seed prefix hash is `c2082d7a8e31e4993ea1f6d22781f807e455d9afb9
 
 Stage 8E independently ran the same cohort twice. Both runs preserved gameplay batch hash `d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e` and produced diagnostic hash `00dc6751b51ac1bcd346f54fad1de18294a8c3073bff74f5a72ac54a313996db`. The observer accounts for all 101,668 blocked ticks and 616 replans without changing event, final-state, telemetry, or RNG identities. Of the replans, 592 regenerated the same route, 24 changed route, 608 were followed by useful displacement, and 8 remained unresolved only at match finish.
 
+Stage 9A reproduced the same control batch hash and produced analysis hash `49ae698743a8482e71f8434cfc0da7ca6f54b711362aa4c72899f66bab2380c9` across 1,000 control and 5,800 experimental matches. Mirror FFAs use 250 consecutive seeds per build. Duels deterministically scan consecutive seeds for 100 assignments to each of three symmetric spawn pairs and reverse build order on identical seeds. Ten-match independent repeat checks produced identical mirror evidence hash `b8af702bb8caf2d37dc7ddac083b015b5b8726642f449ccd5f1f8f6948a5b00e` and duel evidence hash `67584fbb2d939feac54abd2efbc3ed74aec9bece0a924a5ff57e39cc75b67143`. Wall-clock performance is excluded from analysis identity.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

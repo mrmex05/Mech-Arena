@@ -1,5 +1,12 @@
 # Decision Log
 
+## Stage 9A — controlled evidence precedes tuning
+
+- **Decision:** Treat the Stage 8D 1,000-match FFA as control; add same-build mirror FFAs and full-arena, spawn-filtered, side-swapped 1v1s through the authoritative simulator.
+- **Reason:** Headline FFA win rates conflate build effectiveness, matchup, survival opportunity, spawn geometry, and FFA dynamics.
+- **Status:** IMPLEMENTED / DIAGNOSTIC.
+- **Consequences:** Analysis uses schema `stage9a-combat-analysis-v1`; no gameplay version or balance value changes. The full arena remains present in duels so public search geometry is not accidentally changed.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)

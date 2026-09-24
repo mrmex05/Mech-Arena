@@ -18,8 +18,16 @@ export function deterministicMatchId(configuration: MatchConfiguration): string 
   return `match-${canonicalSha256(configuration).slice(0, 20)}`;
 }
 
-export function initializeMatch(input: MatchConfiguration): MatchState {
-  const configuration = normalizeMatchConfiguration(input);
+export function initializeMatch(
+  input: MatchConfiguration,
+  experimentalExpectedCombatantCount = 8,
+  experimentalExpectedSpawnCount = experimentalExpectedCombatantCount,
+): MatchState {
+  const configuration = normalizeMatchConfiguration(
+    input,
+    experimentalExpectedCombatantCount,
+    experimentalExpectedSpawnCount,
+  );
   const rng = new DeterministicRng(configuration.seedHex64);
   const shuffledSpawns = [...configuration.arena.spawns];
   rng.shuffleInPlace(shuffledSpawns, "spawn-shuffle");

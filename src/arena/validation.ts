@@ -70,6 +70,7 @@ function validateSpawnShape(spawn: SpawnDefinition): void {
 export function validateArenaDefinition(
   arena: ArenaDefinition,
   largestCollisionRadius: number,
+  expectedSpawnCount = 8,
 ): void {
   const problems: string[] = [];
   if (arena.id.length === 0) problems.push("Arena ID must not be empty");
@@ -118,8 +119,8 @@ export function validateArenaDefinition(
     }
   }
 
-  if (arena.spawns.length !== 8) {
-    problems.push(`Arena requires exactly 8 spawns, received ${arena.spawns.length}`);
+  if (arena.spawns.length !== expectedSpawnCount) {
+    problems.push(`Arena requires exactly ${expectedSpawnCount} spawns, received ${arena.spawns.length}`);
   }
   const spawnIds = new Set<string>();
   const structurallyValidSpawns: SpawnDefinition[] = [];

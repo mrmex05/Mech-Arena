@@ -147,10 +147,11 @@ export function validateDefinitions(
 
 export function validateStandardCombatants(
   combatants: readonly CombatantConfiguration[],
+  expectedCount = 8,
 ): void {
   const problems: string[] = [];
-  if (combatants.length !== 8) {
-    problems.push(`Standard benchmark requires exactly 8 combatants, received ${combatants.length}`);
+  if (combatants.length !== expectedCount) {
+    problems.push(`Configuration requires exactly ${expectedCount} combatants, received ${combatants.length}`);
   }
   for (const duplicate of duplicateValues(combatants.map(({ id }) => id))) {
     problems.push(`Duplicate combatant ID: ${duplicate}`);

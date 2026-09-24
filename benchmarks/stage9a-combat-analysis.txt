@@ -1,0 +1,69 @@
+Stage 9A Combat & Balance Causal Analysis
+Analysis hash: 49ae698743a8482e71f8434cfc0da7ca6f54b711362aa4c72899f66bab2380c9
+Control hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Matches: 6800 total (5800 experimental)
+Performance: 630.89 matches/min
+
+Control builds:
+  assault-brawler: wins 702/2000 (35.10%), place 2.27, damage/live-sec 7.80, KO/live-min 4.40, within envelope 49.07%
+  heavy-fire-support: wins 168/2000 (8.40%), place 4.08, damage/live-sec 6.77, KO/live-min 2.77, within envelope 94.93%
+  light-skirmisher: wins 8/2000 (0.40%), place 6.79, damage/live-sec 10.49, KO/live-min 1.98, within envelope 92.11%
+  medium-generalist: wins 90/2000 (4.50%), place 4.86, damage/live-sec 8.58, KO/live-min 3.31, within envelope 85.22%
+
+Mirror FFAs:
+  light-skirmisher: 134 victories, 115 zero-survivor, 1 timeout; mean 5.83s
+  medium-generalist: 213 victories, 29 zero-survivor, 8 timeout; mean 18.96s
+  heavy-fire-support: 212 victories, 29 zero-survivor, 9 timeout; mean 49.68s
+  assault-brawler: 208 victories, 39 zero-survivor, 3 timeout; mean 25.30s
+
+Duel pairing rows:
+  light-skirmisher vs light-skirmisher @ spawn-01/spawn-04 [light-skirmisher/light-skirmisher]: 76 victories, 24 zero-survivor, 0 timeout, mean 12.89s
+  light-skirmisher vs light-skirmisher @ spawn-02/spawn-06 [light-skirmisher/light-skirmisher]: 91 victories, 9 zero-survivor, 0 timeout, mean 15.98s
+  light-skirmisher vs light-skirmisher @ spawn-03/spawn-06 [light-skirmisher/light-skirmisher]: 75 victories, 25 zero-survivor, 0 timeout, mean 10.46s
+  light-skirmisher vs medium-generalist @ spawn-01/spawn-04 [light-skirmisher/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 11.46s
+  light-skirmisher vs medium-generalist @ spawn-01/spawn-04 [medium-generalist/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 11.46s
+  light-skirmisher vs medium-generalist @ spawn-02/spawn-06 [light-skirmisher/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 15.50s
+  light-skirmisher vs medium-generalist @ spawn-02/spawn-06 [medium-generalist/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 30.24s
+  light-skirmisher vs medium-generalist @ spawn-03/spawn-06 [light-skirmisher/medium-generalist]: 99 victories, 1 zero-survivor, 0 timeout, mean 9.57s
+  light-skirmisher vs medium-generalist @ spawn-03/spawn-06 [medium-generalist/light-skirmisher]: 99 victories, 1 zero-survivor, 0 timeout, mean 9.57s
+  light-skirmisher vs heavy-fire-support @ spawn-01/spawn-04 [light-skirmisher/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 12.23s
+  light-skirmisher vs heavy-fire-support @ spawn-01/spawn-04 [heavy-fire-support/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 12.23s
+  light-skirmisher vs heavy-fire-support @ spawn-02/spawn-06 [light-skirmisher/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 15.63s
+  light-skirmisher vs heavy-fire-support @ spawn-02/spawn-06 [heavy-fire-support/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 13.83s
+  light-skirmisher vs heavy-fire-support @ spawn-03/spawn-06 [light-skirmisher/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 9.57s
+  light-skirmisher vs heavy-fire-support @ spawn-03/spawn-06 [heavy-fire-support/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 9.57s
+  light-skirmisher vs assault-brawler @ spawn-01/spawn-04 [light-skirmisher/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 10.71s
+  light-skirmisher vs assault-brawler @ spawn-01/spawn-04 [assault-brawler/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 10.71s
+  light-skirmisher vs assault-brawler @ spawn-02/spawn-06 [light-skirmisher/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 12.90s
+  light-skirmisher vs assault-brawler @ spawn-02/spawn-06 [assault-brawler/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 13.09s
+  light-skirmisher vs assault-brawler @ spawn-03/spawn-06 [light-skirmisher/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 8.41s
+  light-skirmisher vs assault-brawler @ spawn-03/spawn-06 [assault-brawler/light-skirmisher]: 100 victories, 0 zero-survivor, 0 timeout, mean 8.41s
+  medium-generalist vs medium-generalist @ spawn-01/spawn-04 [medium-generalist/medium-generalist]: 82 victories, 18 zero-survivor, 0 timeout, mean 19.28s
+  medium-generalist vs medium-generalist @ spawn-02/spawn-06 [medium-generalist/medium-generalist]: 87 victories, 13 zero-survivor, 0 timeout, mean 25.12s
+  medium-generalist vs medium-generalist @ spawn-03/spawn-06 [medium-generalist/medium-generalist]: 87 victories, 13 zero-survivor, 0 timeout, mean 17.55s
+  medium-generalist vs heavy-fire-support @ spawn-01/spawn-04 [medium-generalist/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 19.54s
+  medium-generalist vs heavy-fire-support @ spawn-01/spawn-04 [heavy-fire-support/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 19.54s
+  medium-generalist vs heavy-fire-support @ spawn-02/spawn-06 [medium-generalist/heavy-fire-support]: 99 victories, 1 zero-survivor, 0 timeout, mean 25.91s
+  medium-generalist vs heavy-fire-support @ spawn-02/spawn-06 [heavy-fire-support/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 29.07s
+  medium-generalist vs heavy-fire-support @ spawn-03/spawn-06 [medium-generalist/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 16.92s
+  medium-generalist vs heavy-fire-support @ spawn-03/spawn-06 [heavy-fire-support/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 16.92s
+  medium-generalist vs assault-brawler @ spawn-01/spawn-04 [medium-generalist/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 16.61s
+  medium-generalist vs assault-brawler @ spawn-01/spawn-04 [assault-brawler/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 16.61s
+  medium-generalist vs assault-brawler @ spawn-02/spawn-06 [medium-generalist/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 22.13s
+  medium-generalist vs assault-brawler @ spawn-02/spawn-06 [assault-brawler/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 25.97s
+  medium-generalist vs assault-brawler @ spawn-03/spawn-06 [medium-generalist/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 13.69s
+  medium-generalist vs assault-brawler @ spawn-03/spawn-06 [assault-brawler/medium-generalist]: 100 victories, 0 zero-survivor, 0 timeout, mean 13.69s
+  heavy-fire-support vs heavy-fire-support @ spawn-01/spawn-04 [heavy-fire-support/heavy-fire-support]: 93 victories, 7 zero-survivor, 0 timeout, mean 32.53s
+  heavy-fire-support vs heavy-fire-support @ spawn-02/spawn-06 [heavy-fire-support/heavy-fire-support]: 86 victories, 14 zero-survivor, 0 timeout, mean 40.64s
+  heavy-fire-support vs heavy-fire-support @ spawn-03/spawn-06 [heavy-fire-support/heavy-fire-support]: 85 victories, 15 zero-survivor, 0 timeout, mean 29.98s
+  heavy-fire-support vs assault-brawler @ spawn-01/spawn-04 [heavy-fire-support/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 23.20s
+  heavy-fire-support vs assault-brawler @ spawn-01/spawn-04 [assault-brawler/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 23.20s
+  heavy-fire-support vs assault-brawler @ spawn-02/spawn-06 [heavy-fire-support/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 29.80s
+  heavy-fire-support vs assault-brawler @ spawn-02/spawn-06 [assault-brawler/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 27.22s
+  heavy-fire-support vs assault-brawler @ spawn-03/spawn-06 [heavy-fire-support/assault-brawler]: 100 victories, 0 zero-survivor, 0 timeout, mean 19.72s
+  heavy-fire-support vs assault-brawler @ spawn-03/spawn-06 [assault-brawler/heavy-fire-support]: 100 victories, 0 zero-survivor, 0 timeout, mean 19.72s
+  assault-brawler vs assault-brawler @ spawn-01/spawn-04 [assault-brawler/assault-brawler]: 85 victories, 15 zero-survivor, 0 timeout, mean 29.59s
+  assault-brawler vs assault-brawler @ spawn-02/spawn-06 [assault-brawler/assault-brawler]: 89 victories, 11 zero-survivor, 0 timeout, mean 42.18s
+  assault-brawler vs assault-brawler @ spawn-03/spawn-06 [assault-brawler/assault-brawler]: 78 victories, 22 zero-survivor, 0 timeout, mean 24.99s
+
+Interpretation guardrail: measured associations are not approved balance conclusions. See JSON for full normalized, spawn, weapon, heat, envelope, targeting, and uncertainty fields.

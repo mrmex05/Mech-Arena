@@ -12,6 +12,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 8C timeout diagnosis | IMPLEMENTED | Read-only blockage attribution and one-combatant reproduction; no gameplay correction. |
 | Stage 8D corner-waypoint execution | IMPLEMENTED | Non-final early advancement requires actual-position radius clearance to the following waypoint; tolerance and path geometry are unchanged. |
 | Stage 8E residual-blockage diagnosis | IMPLEMENTED / DIAGNOSTIC | Read-only interval attribution and exposure-normalized cohort analysis; no gameplay change. |
+| Stage 9A combat causal analysis | IMPLEMENTED / DIAGNOSTIC | Unchanged control, mirror FFAs, spawn-filtered/swapped duels, opportunity normalization, and separate analysis identity. |
 | Further Stage 8 remediation/tuning | PLANNED | Requires review of Stage 8D evidence and separate approval. |
 
 | Feature | Status | Current boundary |

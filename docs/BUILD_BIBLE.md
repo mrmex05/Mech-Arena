@@ -20,6 +20,8 @@ Stage 8D applies the approved narrow correction at the shared movement/navigatio
 
 Stage 8E observes the unchanged Stage 8D cohort. Of 101,668 blocked-counter ticks, 91,089 carry turning-in-place evidence, 5,075 static-geometry attribution, 866 deliberate Stage 8D clearance-gate evidence, 4,349 objective/route-change attribution, and only 8 nearby-live-combatant ticks. Assault produces 80.10% of raw blocked ticks but also 78.77% of movement-commanded exposure; its 43.16 blocked ticks per 1,000 commanded ticks is below Heavy's 52.39. These measurements are diagnostic, not approved tuning conclusions.
 
+Stage 9A closes the current movement investigation and establishes non-authoritative combat experiments. The unchanged Stage 8D control hash is reproduced, mirror FFAs hold build constant, and duels use the full Solaris arena with deterministic seeds filtered for three symmetric spawn pairs and reversed build order. Results support both large matchup effects and an arena/spawn confound—especially the Heavy mirror's central/perimeter split—but do not authorize tuning.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -43,7 +45,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review Stage 8E's finding that the generic blocked counter mostly measures turning-related insufficient waypoint progress, then approve at most one bounded diagnostic or semantic investigation. No remediation or balance work is implied.
+**PLANNED/NEXT:** review Stage 9A evidence and approve one bounded Stage 9B experiment. No tuning is implied by the diagnostic results.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

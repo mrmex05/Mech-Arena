@@ -24,13 +24,15 @@ function normalizeCombatant(
 
 export function normalizeMatchConfiguration(
   configuration: MatchConfiguration,
+  expectedCombatantCount = 8,
+  expectedSpawnCount = expectedCombatantCount,
 ): MatchConfiguration {
-  validateStandardCombatants(configuration.combatants);
+  validateStandardCombatants(configuration.combatants, expectedCombatantCount);
   const arena = normalizeArenaDefinition(configuration.arena);
   const largestCollisionRadius = Math.max(
     ...configuration.combatants.map(({ chassis }) => chassis.collisionRadius),
   );
-  validateArenaDefinition(arena, largestCollisionRadius);
+  validateArenaDefinition(arena, largestCollisionRadius, expectedSpawnCount);
   if (configuration.versions.arenaId !== arena.id) {
     throw new Error("Version arena ID does not match arena content");
   }

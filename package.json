@@ -17,7 +17,8 @@
     "benchmark:stage8b": "npm run build && node dist/src/tools/run-stage8b.js",
     "diagnose:stage8c": "npm run build && node dist/src/tools/run-stage8c.js",
     "validate:stage8d": "npm run build && node dist/src/tools/run-stage8d.js",
-    "diagnose:stage8e": "npm run build && node dist/src/tools/run-stage8e.js"
+    "diagnose:stage8e": "npm run build && node dist/src/tools/run-stage8e.js",
+    "analyze:stage9a": "npm run build && node dist/src/tools/run-stage9a.js"
   },
   "devDependencies": {
     "@types/node": "24.5.2",

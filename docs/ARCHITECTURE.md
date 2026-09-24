@@ -154,6 +154,10 @@ Replay manifests contain version identities, seed, tick rate, normalized combata
 
 ## Future extension points
 
+### Non-authoritative experiment boundary
+
+`src/experiments` may construct diagnostic match configurations and invoke the same initializer, fixed-tick stepper, AI, movement, combat, and telemetry used by production. Normal initialization still defaults to eight combatants and eight spawns; Stage 9A must opt into its diagnostic participant count explicitly. Reports and analysis hashes are outside replay and gameplay identity, consume no gameplay RNG, and cannot mutate completed results. The duel harness retains all eight Solaris public search points and selects seeds by observed deterministic spawn assignment rather than shrinking the search environment.
+
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:
