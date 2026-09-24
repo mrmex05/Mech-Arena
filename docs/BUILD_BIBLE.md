@@ -1,16 +1,16 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 5B. It does not replace the authoritative design specification.
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 5C. It does not replace the authoritative design specification.
 
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
 
-The current repository proves deterministic configuration, deployment, arena geometry, movement/navigation, range/accuracy/heat, and scripted deterministic weapon firing through hit/miss resolution. Hits do **not** yet apply damage.
+The current repository proves deterministic configuration, deployment, arena geometry, movement/navigation, range/accuracy/heat, and complete scripted mechanical combat through match finish.
 
 ## Current status
 
-**IMPLEMENTED through Stage 5B:**
+**IMPLEMENTED through Stage 5C:**
 
 - TypeScript project and strict build/test workflow on Node.js 24.
 - Typed domain models and versioned diagnostic content.
@@ -22,8 +22,9 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Automated tests, deterministic golden fixtures, and a `Math.random()` source guard.
 - Versioned piecewise-linear weapon ranges, world-speed accuracy penalties, clamped probability calculations, fixed-tick cooling, hysteretic heat states, projected heat/thermal legality, and an escalation-heat hook.
 - Independent physical cooldowns, partial-ready weapon groups, gathered immutable firing intents, stable commit order, launch-time RNG, deterministic travel, and partial missile hits.
+- Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 
-**PLANNED/NEXT:** Stage 5C armor/structure damage, destruction, KO credit, simultaneous elimination, and placement.
+**PLANNED/NEXT:** Stage 6 generic Balanced AI perception, targeting, positioning, and firing decisions.
 
 **NOT IMPLEMENTED:** Balanced tactical AI, target selection, combat positioning, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 
@@ -119,6 +120,7 @@ Future telemetry observes events/snapshots without changing simulation state. Fu
 - **Stage 4B.1:** movement/navigation tuning added to replay identity and version labels reconciled.
 - **Stage 5A:** deterministic range effectiveness, accuracy penalties, hit chance, cooling, heat hysteresis, projected heat, and thermal firing eligibility.
 - **Stage 5B:** independent weapon readiness, gathered firing intents, attacks/projectiles, launch-time rolls, and partial missile success without damage.
+- **Stage 5C:** armor/structure damage, destruction, KO and contribution accounting, simultaneous elimination, placement, and combat finish.
 
 ## Definition of done philosophy
 
@@ -130,4 +132,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 
 ## Deterministic configuration identity
 
-Simulator and diagnostic-content identities identify Stage 5B; rules remain at Stage 5A because no global rule configuration changed. Content identity covers weapon-specific range, cooldown, heat, damage, attack mode, projectile speed, and missile count.
+Simulator identity identifies Stage 5C. Rules remain at Stage 5A and diagnostic content at Stage 5B because Stage 5C adds structural algorithms without new tuning or content. Events use `mech-events-v3` for damage, destruction, and explicit combat-finish payloads.

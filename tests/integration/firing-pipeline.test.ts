@@ -25,18 +25,17 @@ test("committed physical weapons receive independent cooldowns and heat", () => 
   assert.equal(held.readyTick, match.tick + 120);
 });
 
-test("two opposing requests gather before stable commit and both launch without damage", () => {
+test("two opposing requests gather before stable commit and both launch before damage resolution", () => {
   const match = activeMatch(); const first = match.combatants[0]!; const second = match.combatants[1]!;
   placePair(first, second, 15);
-  const armor = match.combatants.map((item) => item.armor); const structure = match.combatants.map((item) => item.structure);
   stepMatch(match, { firingRequests: [
     { attackerId: second.id, targetId: first.id, weaponGroupId: groupId(second, "lasers") },
     { attackerId: first.id, targetId: second.id, weaponGroupId: groupId(first, "lasers") },
   ] });
   assert.equal(match.attacks.length, 8);
   assert.deepEqual(match.events.filter((event) => event.type === "WEAPON_GROUP_FIRED").slice(-2).map((event) => (event.payload as { attackerId: string }).attackerId), [first.id, second.id]);
-  assert.deepEqual(match.combatants.map((item) => item.armor), armor);
-  assert.deepEqual(match.combatants.map((item) => item.structure), structure);
+  assert.equal(match.attacks.filter((attack) => attack.attackerId === first.id).length, 4);
+  assert.equal(match.attacks.filter((attack) => attack.attackerId === second.id).length, 4);
   assert.ok(match.combatants.every((item) => item.lifecycle === "ACTIVE"));
   assert.ok(match.combatants.every((item) => item.placement === undefined));
   assert.equal(match.telemetry.winnerId, undefined);

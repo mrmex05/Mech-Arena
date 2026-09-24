@@ -12,6 +12,7 @@ import { emitEvent } from "../events/event-emitter.js";
 import { DeterministicRng } from "../core/prng.js";
 import { HEAT_RULES } from "../content/combat-rules.js";
 import { determineHeatState } from "./heat.js";
+import { applyResolvedHitDamage } from "./damage.js";
 
 function attackId(tick: number, weaponId: string, ordinal: number): string {
   return `attack:${String(tick).padStart(8, "0")}:${weaponId}:${String(ordinal).padStart(2, "0")}`;
@@ -146,5 +147,6 @@ export function advanceAndResolveAttacks(match: MatchState): void {
       finalHitChance: attack.finalHitChance,
     };
     emitEvent(match, attack.result === "HIT" ? "ATTACK_HIT" : "ATTACK_MISSED", payload);
+    if (attack.result === "HIT") applyResolvedHitDamage(match, attack);
   }
 }

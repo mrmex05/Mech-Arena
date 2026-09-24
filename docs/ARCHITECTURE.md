@@ -1,6 +1,6 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 5B. Planned damage and AI systems are identified explicitly and are not presented as existing behavior.
+This document describes the implemented architecture through Stage 5C. Planned AI systems are identified explicitly and are not presented as existing behavior.
 
 ## Dependency direction
 
@@ -59,7 +59,7 @@ Events are not mutable views of state. `emitEvent` structured-clones payloads, d
 
 Firing requests supply attacker, target, and group; no target-selection AI exists. All accepted intents are gathered from the same pre-commit state, with deterministic cumulative heat reservation, then committed by stable combatant/group/weapon ordering. Every physical weapon retains its own `readyTick`; a group may fire only its currently eligible members.
 
-The provisional diagnostic mapping is Medium Laser and Heavy Energy as instant attacks, Autocannon at 60 world units/second, SRM at 36, and LRM at 24. SRM launches six independently rolled missiles and LRM ten. Projectile travel uses `ceil(distance / speed * tickRate)` with a one-tick minimum. Outcomes are rolled at launch and never rerolled; resolution emits hit/miss and potential damage but does not mutate durability.
+The provisional diagnostic mapping is Medium Laser and Heavy Energy as instant attacks, Autocannon at 60 world units/second, SRM at 36, and LRM at 24. SRM launches six independently rolled missiles and LRM ten. Projectile travel uses `ceil(distance / speed * tickRate)` with a one-tick minimum. Outcomes are rolled at launch and never rerolled. Resolution emits hit/miss, removes armor then structure, and records destruction at zero structure.
 
 ## Fixed-timestep lifecycle
 
@@ -71,11 +71,11 @@ Implemented lifecycle:
 2. First step enters `DEPLOYMENT`.
 3. At the configured deployment duration, all eight combatants enter `ACTIVE` on the same tick in stable ID order.
 4. `ACTIVE` enters `ESCALATION` at the configured tick. The environmental-heat hook is active, but its provisional rates remain zero pending approved tuning.
-5. The current synthetic match reaches `FINISHED` at hard timeout. Winner/elimination completion is not implemented.
+5. A combat match reaches `FINISHED` after all due attacks leave one survivor or zero survivors; an otherwise unfinished synthetic match reaches `FINISHED` at hard timeout.
 
 ## Update ordering
 
-The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 5B the actual step performs:
+The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 5C the actual step performs:
 
 1. Increment tick and apply lifecycle transitions.
 2. Activate combatants when deployment completes.
@@ -85,10 +85,12 @@ The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Throug
 6. Apply fixed-tick cooling and environmental heat, update hysteretic heat state, and emit `HEAT_STATE_CHANGED` only on transition.
 7. Evaluate supplied scripted firing requests and gather immutable intents before mutation.
 8. Commit intents by combatant, group, and weapon ID; apply cooldown/heat and consume launch RNG.
-9. Advance projectiles and resolve due attacks from stored outcomes without damage.
-10. Apply hard-timeout finalization.
+9. Advance projectiles and resolve every due attack from stored outcomes, applying damage in stable attack order.
+10. Record destruction, final-blow KO credit, actual-damage contribution, simultaneous groups, and provisional unique placement.
+11. After all due attacks, determine combat victory or zero-survivor finish.
+12. Apply hard-timeout finalization only if combat did not already finish.
 
-Perception, tactical AI, damage, placement, and telemetry sampling remain unimplemented extension points.
+Perception, tactical AI, and full telemetry sampling remain unimplemented extension points.
 
 ## Spatial initialization and LOS
 
@@ -114,17 +116,16 @@ Navigation tracks objective, path, waypoint index, status, progress, retries, an
 
 ## Event and replay boundaries
 
-Implemented events include lifecycle, spawn/activation, movement/pathfinding, heat transitions, group firing, projectile launch, attack hit/miss, escalation, and match finish. Damage/destruction events remain reserved and are not emitted.
+Implemented events include lifecycle, spawn/activation, movement/pathfinding, heat transitions, group firing, projectile launch, attack hit/miss, armor/structure damage, destruction, escalation, and match finish.
 
 Replay manifests contain version identities, seed, tick rate, normalized combatants, complete arena content/hash, content/rules hashes, and optional expected event/final-state hashes and diagnostics. Presentation state is excluded. The rules hash includes authoritative movement, accuracy, and heat configuration; weapon range profiles are covered by the content hash.
 
 ## Future extension points
 
-The architecture preserves state/types and update slots for attacks/projectiles, heat, weapon instances/groups, AI target memory, simultaneous elimination metadata, placement, and telemetry. These are scaffolding only.
+The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:
 
-- Armor/structure damage and destruction
 - Balanced perception, targeting, commitment, threat override, and tactical positioning
 - Telemetry aggregation and outlier detection
 - Headless batch execution and reports

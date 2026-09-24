@@ -7,6 +7,7 @@ import { stepMovement } from "../arena/movement.js";
 import { stepThermal } from "../combat/thermal-update.js";
 import { gatherFiringIntents } from "../combat/firing.js";
 import { advanceAndResolveAttacks, commitFiringIntents } from "../combat/attacks.js";
+import { finalizeCombatOutcome } from "../combat/damage.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
   "state-transitions",
@@ -85,6 +86,9 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
   const intents = gatherFiringIntents(match, input.firingRequests ?? []);
   commitFiringIntents(match, intents);
   advanceAndResolveAttacks(match);
+  finalizeCombatOutcome(match);
+
+  if (match.finishedTick !== undefined) return;
 
   if (
     (match.phase === MatchPhase.ACTIVE || match.phase === MatchPhase.ESCALATION) &&

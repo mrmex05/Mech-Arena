@@ -7,7 +7,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Deterministic RNG | IMPLEMENTED | `xoshiro128**-v1`, SplitMix64 expansion, explicit draws/snapshots. |
 | Replay identity/manifests | IMPLEMENTED | Seed, versions, normalized combatants, arena and authoritative content/rules hashes. |
 | Match state machine | IMPLEMENTED | Initialization, deployment, simultaneous activation, escalation transition, hard-timeout finish. |
-| Same-tick elimination convention | PROVISIONAL | Domain/schema support only; destruction not implemented. |
+| Same-tick elimination convention | IMPLEMENTED / PROVISIONAL | Shared tick/group metadata; unique placement uses deterministic destruction-event order pending final design review. |
 | Solaris diagnostic arena | IMPLEMENTED / PROVISIONAL | Fixed 120x90 content, five rectangles; not final arena design. |
 | Eight perimeter spawns | IMPLEMENTED / PROVISIONAL | Validated fixed geometry; combatant assignment is seeded. |
 | Direct static-obstacle LOS | IMPLEMENTED | Center-to-center; tangency blocks; live mechs do not block. |
@@ -23,9 +23,9 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Weapon definitions/groups | IMPLEMENTED / PROVISIONAL | Five weapons and benchmark groups drive independent-member scripted firing. |
 | Weapon cooldown/firing | IMPLEMENTED / PROVISIONAL | Every physical weapon owns `readyTick`; groups coordinate eligible members through scripted requests. |
 | Missile partial volleys | IMPLEMENTED / PROVISIONAL | SRM uses 6 and LRM 10 launch-time rolls; deterministic partial masks are preserved. |
-| Attack/projectile state | IMPLEMENTED / PROVISIONAL | Deterministic IDs, launch snapshots, travel, and stored hit/miss resolution; no damage. |
-| Armor/structure damage | LOCKED-DESIGN / PLANNED | Data initialized; damage/overflow absent. |
-| Destruction, KO, placement | LOCKED-DESIGN / PLANNED | Schema/event slots exist; mechanics absent. |
+| Attack/projectile state | IMPLEMENTED / PROVISIONAL | Deterministic IDs, launch snapshots, travel, stored hit/miss, and due-attack damage resolution. |
+| Armor/structure damage | IMPLEMENTED | Armor first, exact overflow, fractional damage preserved, durability clamped at zero. |
+| Destruction, KO, placement | IMPLEMENTED / PROVISIONAL | Final blow earns KO; same-tick groups and deterministic unique placement are implemented; same-tick placement remains provisional. |
 | Balanced AI | LOCKED-DESIGN / PLANNED | Doctrine/state shapes only; no perception/targeting/tactical objectives. |
 | Target memory/threat override | LOCKED-DESIGN / PLANNED | Shapes only; behavior absent. |
 | FFA behavior | LOCKED-DESIGN / PLANNED | Eight active units exist; autonomous combat absent. |

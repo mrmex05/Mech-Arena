@@ -4,7 +4,7 @@ This repository contains the headless deterministic combat simulator used to ans
 
 ## Current milestone
 
-Stage 5B adds independent physical-weapon cooldowns, weapon-group firing evaluation, immutable gathered intents, launch-time hit rolls, deterministic attacks/projectiles, and partial missile hits. Resolved hits carry potential damage but do not alter armor or structure; damage, tactical AI, telemetry accumulation, and batches remain intentionally unimplemented.
+Stage 5C completes scripted mechanical combat: armor-to-structure damage, fractional missile damage, destruction, final-blow KO credit, same-tick elimination groups, deterministic placement, and combat victory or zero-survivor finishes. Tactical AI, telemetry aggregation, and batches remain intentionally unimplemented.
 
 The provisional arena is 120 by 90 centered world units with five axis-aligned rectangular blockers and eight validated perimeter spawns. Obstacle-edge or corner tangency blocks LOS within the centralized geometry tolerance. LOS considers static obstacles only; live mechs do not block it.
 

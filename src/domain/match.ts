@@ -6,6 +6,7 @@ import type { MatchId } from "./ids.js";
 import type { MatchTelemetryFoundation } from "./telemetry.js";
 import type { VersionIdentities } from "./versions.js";
 import type { ScriptedFiringRequest } from "./firing.js";
+import type { DamageContributionState } from "./damage.js";
 
 export enum MatchPhase {
   INITIALIZING = "INITIALIZING",
@@ -47,6 +48,7 @@ export interface MatchState {
   readonly combatants: CombatantState[];
   readonly attacks: AttackState[];
   readonly projectiles: ProjectileState[];
+  readonly damageContributions: DamageContributionState[];
   readonly events: GameEvent<unknown>[];
   readonly telemetry: MatchTelemetryFoundation;
   rngState: readonly [number, number, number, number];
@@ -65,6 +67,7 @@ export interface MatchSnapshot {
   readonly combatants: readonly CombatantState[];
   readonly attacks: readonly AttackState[];
   readonly projectiles: readonly ProjectileState[];
+  readonly damageContributions: readonly DamageContributionState[];
   readonly rngState: readonly [number, number, number, number];
   readonly rngDrawCount: number;
 }

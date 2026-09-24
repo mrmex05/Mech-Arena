@@ -73,7 +73,10 @@ export interface CombatantState {
   weaponGroups: WeaponGroupState[];
   ai: BalancedAiState;
   destructionTick?: number;
+  destructionEventSequence?: number;
+  destroyedById?: CombatantId;
   simultaneousEliminationGroupId?: string;
   placement?: number;
+  kos: number;
   navigation?: NavigationState;
 }

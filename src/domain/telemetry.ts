@@ -7,6 +7,7 @@ export interface CombatantTelemetryFoundation {
   destructionTick?: number;
   simultaneousEliminationGroupId?: string;
   placement?: number;
+  kos: number;
 }
 
 export interface MatchTelemetryFoundation {
@@ -17,5 +18,6 @@ export interface MatchTelemetryFoundation {
   escalationTriggered: boolean;
   hardTimeout: boolean;
   winnerId?: CombatantId;
+  finishReason?: "COMBAT_VICTORY" | "ZERO_SURVIVOR" | "HARD_TIMEOUT";
   readonly combatants: CombatantTelemetryFoundation[];
 }

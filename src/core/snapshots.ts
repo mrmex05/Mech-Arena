@@ -12,6 +12,9 @@ export function createMatchSnapshot(match: MatchState): MatchSnapshot {
   const projectiles = structuredClone(match.projectiles).sort((left, right) =>
     compareIds(left.id, right.id),
   );
+  const damageContributions = structuredClone(match.damageContributions).sort((left, right) =>
+    compareIds(left.attackerId, right.attackerId) || compareIds(left.targetId, right.targetId),
+  );
 
   return {
     id: match.id,
@@ -29,6 +32,7 @@ export function createMatchSnapshot(match: MatchState): MatchSnapshot {
     combatants,
     attacks,
     projectiles,
+    damageContributions,
     rngState: [...match.rngState],
     rngDrawCount: match.rngDrawCount,
   };

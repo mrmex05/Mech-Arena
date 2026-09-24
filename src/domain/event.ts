@@ -95,7 +95,39 @@ export interface AttackResolvedPayload {
   readonly finalHitChance: number;
 }
 
+export interface ArmorDamagedPayload {
+  readonly attackId: AttackId;
+  readonly attackerId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly weaponInstanceId: EquipmentInstanceId;
+  readonly amountApplied: number;
+  readonly armorBefore: number;
+  readonly armorAfter: number;
+  readonly overflowToStructure: number;
+}
+
+export interface StructureDamagedPayload {
+  readonly attackId: AttackId;
+  readonly attackerId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly weaponInstanceId: EquipmentInstanceId;
+  readonly amountApplied: number;
+  readonly structureBefore: number;
+  readonly structureAfter: number;
+  readonly overkill: number;
+}
+
+export interface MechDestroyedPayload {
+  readonly combatantId: CombatantId;
+  readonly creditedAttackerId: CombatantId;
+  readonly attackId: AttackId;
+  readonly destructionTick: number;
+  readonly destructionEventSequence: number;
+  readonly simultaneousEliminationGroupId: string;
+  readonly placement: number;
+}
+
 export interface MatchFinishedPayload {
-  readonly reason: "LAST_OPERATIONAL" | "HARD_TIMEOUT" | "NO_OPERATIONAL_SURVIVOR";
+  readonly reason: "COMBAT_VICTORY" | "ZERO_SURVIVOR" | "HARD_TIMEOUT";
   readonly winnerId?: CombatantId;
 }

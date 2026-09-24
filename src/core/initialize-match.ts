@@ -62,6 +62,7 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
           id: group.id,
           memberInstanceIds: [...group.memberInstanceIds],
         })),
+        kos: 0,
         ai: {
           doctrine: "BALANCED",
           nextDecisionTick: 0,
@@ -82,6 +83,7 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
     combatants,
     attacks: [],
     projectiles: [],
+    damageContributions: [],
     events: [],
     telemetry: {
       matchId,
@@ -92,6 +94,7 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
       combatants: combatants.map((combatant) => ({
         combatantId: combatant.id,
         spawnId: combatant.spawnId!,
+        kos: 0,
       })),
     },
     rngState: snapshot.state,

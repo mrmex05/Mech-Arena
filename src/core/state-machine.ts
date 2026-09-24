@@ -31,6 +31,7 @@ export function finishMatch(
   match.finishedTick = match.tick;
   match.telemetry.finishedTick = match.tick;
   match.telemetry.hardTimeout = payload.reason === "HARD_TIMEOUT";
+  match.telemetry.finishReason = payload.reason;
   if (payload.winnerId !== undefined) {
     match.telemetry.winnerId = payload.winnerId;
   }
