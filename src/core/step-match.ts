@@ -11,6 +11,7 @@ import { finalizeCombatOutcome } from "../combat/damage.js";
 import { stepBalancedTargeting } from "../ai/balanced-targeting.js";
 import { stepBalancedPositioning } from "../ai/balanced-positioning.js";
 import { gatherBalancedFiringIntents } from "../ai/balanced-fire-control.js";
+import { stepBalancedSearch } from "../ai/balanced-search.js";
 import { finalizeTelemetry, samplePostResolutionTelemetry } from "../telemetry/accumulator.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
@@ -87,7 +88,10 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
   const mode = input.fireControlMode ?? "SCRIPTED";
   const tacticalIds = new Set(match.combatants.filter((item) => item.lifecycle === "ACTIVE" && match.tick >= item.ai.nextDecisionTick).map((item) => item.id));
   stepBalancedTargeting(match);
-  if (mode === "BALANCED_AUTONOMOUS") stepBalancedPositioning(match, tacticalIds);
+  if (mode === "BALANCED_AUTONOMOUS") {
+    stepBalancedSearch(match, tacticalIds);
+    stepBalancedPositioning(match, tacticalIds);
+  }
   stepMovement(match);
   stepThermal(match);
   if (mode !== "SCRIPTED" && (input.firingRequests?.length ?? 0) > 0) throw new Error("Firing requests require SCRIPTED mode");

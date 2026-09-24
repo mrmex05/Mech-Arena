@@ -7,7 +7,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Autonomous group fire control | IMPLEMENTED / PROVISIONAL | Per-tick LOS/readiness/accuracy/heat decisions. |
 | Stage 7A telemetry accumulation | IMPLEMENTED | Event-derived facts, post-resolution samples, final metrics, outlier flags. |
 | Stage 7B batch/reporting | IMPLEMENTED | Sequential headless batches, aggregation, JSON/text output, replay seed evidence. |
-| Stage 8 remediation | PLANNED | No-target behavior and other outliers remain unchanged pending review. |
+| Stage 8A search/reacquisition | IMPLEMENTED / PROVISIONAL | Zero-RNG public-arena patrol prevents indefinite no-target paralysis without hidden enemy knowledge. |
+| Further Stage 8 remediation/tuning | PLANNED | Requires review of the controlled Stage 8A evidence. |
 
 | Feature | Status | Current boundary |
 |---|---|---|
@@ -35,12 +36,12 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Destruction, KO, placement | IMPLEMENTED / PROVISIONAL | Final blow earns KO; same-tick groups and deterministic unique placement are implemented; same-tick placement remains provisional. |
 | Balanced AI | IMPLEMENTED / PARTIAL | Generic perception and target choice implemented; positioning and autonomous firing remain Stage 6B. |
 | Target memory/threat override | IMPLEMENTED / PROVISIONAL | Two-second copied memory and conservative nearby recent-attacker override; no revenge table. |
-| FFA behavior | LOCKED-DESIGN / PLANNED | Eight active units exist; autonomous combat absent. |
+| FFA behavior | IMPLEMENTED / PROVISIONAL | Eight Balanced combatants autonomously target, position, search, fire, and finish matches. |
 | Escalation thermal pressure | IMPLEMENTED-HOOK / PROVISIONAL | Deterministic base-plus-linear-ramp hook; both current rates are zero pending testing. |
 | Telemetry foundation | IMPLEMENTED-SCAFFOLD | Match/spawn/activation basics only. |
-| Full telemetry/outliers | PLANNED | Combatant, weapon, heat, range, movement, targeting, spawn aggregation absent. |
-| Headless match stepping | IMPLEMENTED-PARTIAL | Synthetic lifecycle/movement runs without rendering; autonomous combat absent. |
-| Headless batches/reports | PLANNED | No batch runner or benchmark report. |
+| Full telemetry/outliers | IMPLEMENTED | Event-derived and sampled combat, heat, movement, targeting, search, spawn, and outlier metrics. |
+| Headless match stepping | IMPLEMENTED | Autonomous CPU-speed match execution without rendering or real-time waits. |
+| Headless batches/reports | IMPLEMENTED | Deterministic sequential batches, aggregate JSON/text reports, and replay evidence. |
 | Renderer/replay viewer | DEFERRED | Separate milestone after simulator freeze. |
 | Production art/animation/camera/sound | DEFERRED | No presentation implementation. |
 | Accounts and guest identity | DEFERRED | Must never influence combat. |

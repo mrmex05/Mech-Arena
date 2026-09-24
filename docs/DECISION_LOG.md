@@ -12,7 +12,7 @@ This log records durable approved decisions. It summarizes authority; it does no
 
 - Decision: telemetry configuration and accumulators do not participate in match/rules identity or authoritative final-state hashes.
 - Reason: telemetry observes gameplay and must not redefine replay equivalence.
-- Consequence: telemetry has a separate `telemetry-v1` schema and canonical hash; gameplay golden hashes remain unchanged.
+- Consequence: telemetry has a separate schema and canonical hash; its current Stage 8A identity is `telemetry-v3`.
 
 ## Stage 7B — deterministic benchmark evidence
 
@@ -45,3 +45,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 | Damage removes armor, then structure; actual durability removed drives contribution and the final structural blow earns the KO. | Matches the locked v0.1 durability and credit model without component mechanics. | Implemented | Overkill is diagnostic only; late impacts on destroyed targets cannot award damage or KO. |
 | All attacks due on a tick resolve before survivor/winner evaluation. | Preserves gathered same-tick fire and permits deterministic mutual destruction. | Implemented | Shooter death never cancels an already-launched attack; zero survivors finishes without inventing a winner. |
 | Freeze only at `MECH_SIM_V01_BASELINE` after definition of done. | Prevents premature expansion into renderer/product scope. | Locked | Do not create the tag during staged implementation. |
+
+## Stage 8A — public-arena deterministic search
+
+- **Decision:** No-target Balanced combatants patrol stable, radius-valid arena spawn points through existing navigation (`arena-spawns-v1`).
+- **Reason:** Stage 7B measured 30% hard timeouts and 576,931 final-opponent no-target ticks after LOS/memory loss.
+- **Status:** Implemented; policy remains provisional.
+- **Consequences:** Search has no hidden enemy input and zero RNG. Simulator/rules advance to Stage 8A, events to v5, and observational telemetry to v3. Stage 7B artifacts remain the pre-search control.

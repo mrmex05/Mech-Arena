@@ -39,6 +39,11 @@ export interface BalancedAiState {
   positioningMode?: "APPROACH" | "RETREAT" | "HOLD";
   lastPositioningTick?: number;
   fireControlDiagnostics?: FireControlDiagnostic[];
+  search?: {
+    readonly startedTick: number;
+    objectiveCursor: number;
+    objective?: Vector2;
+  };
 }
 
 export interface EngagementEnvelope {

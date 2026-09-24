@@ -4,7 +4,7 @@ This document records the implemented deterministic boundary and merge gate thro
 
 Engagement-envelope calculation, positioning, navigation, and fire/hold decisions consume zero RNG. Target ties retain the Stage 6A one-draw rule and launched attacks retain Stage 5 per-projectile draws. The standard autonomous seed `0123456789abcdef` is executed independently twice and must reproduce event bytes, final state, and RNG draw count.
 
-Stage 7B telemetry uses `telemetry-v2`, adding observational no-target duration split between final-opponent and multi-enemy states. For seed `0123456789abcdef`, its hash is `381bd3f36f0b820e9ca7b396aefcda0b2ff5fe37b491c71f262189d8d7eab6dc`. The authoritative Stage 6B event hash remains `a38f4ea3affa6914a3dcffeba6499f26afa44e0f234322170eff0fb4a72c6f2c` and final-state hash remains `d3fe150a871fded37188de28ccea7f0a40323567fe1165422d107b05c8e0fb7d`.
+Stage 7B telemetry used `telemetry-v2`; its committed reports remain the pre-search control. Stage 8A uses `telemetry-v3` for search episodes, ticks, objectives, failures, reacquisitions, duration, and unresolved searches. Search consumes zero RNG. For seed `0123456789abcdef`, Stage 8A produces event hash `cf07b9dc20bf51e667470dc664127610841364676b59e307296d84f8d9b3589d`, final-state hash `03af8df897dab91026c9de11fa6e5b46f9d57858527b4bf8f956d10520521229`, telemetry hash `d9064b66a6fc075f61cdb4afb20f49a2a92b5cf5fbaa41eaa09b5acf984bd702`, and 340 draws. The changed gameplay hashes are intentional consequences of legitimate post-search combat, not telemetry.
 
 Batch seed series `uint64-consecutive-v1` adds the zero-based match index to the normalized 64-bit seed modulo 2^64. Deterministic batch hashes cover ordered match evidence and aggregate data but exclude wall-clock performance.
 
@@ -56,7 +56,7 @@ SHA-256 hashes canonical arena content, event streams, and final snapshots. Matc
 
 Presentation state is never included.
 
-The rules hash covers movement/navigation, accuracy, heat, and Balanced targeting configuration. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator/rules identify Stage 6A, content remains Stage 5B, and events use `mech-events-v4`.
+The rules hash covers movement/navigation, accuracy, heat, Balanced targeting, and the `arena-spawns-v1` search policy. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator/rules identify Stage 8A, content remains Stage 5B, and events use `mech-events-v5`.
 
 ## Golden regression policy
 
@@ -113,7 +113,7 @@ The suite covers configuration/content validation, equipment generality, RNG vec
 
 Stage 5A covers range/accuracy/heat. Stage 5B adds readiness, independent cooldowns, rejection diagnostics, gather-before-commit exchanges, launch RNG accounting, travel timing, shooter-independence after launch, partial missile masks, and scripted-fire fixtures. Stage 5C adds armor overflow, fractional damage, overkill accounting, destruction/inertness, KO credit, same-tick groups, placement, mutual destruction, zero-survivor finish, timeout precedence, and a completed scripted eight-mech fixture. Stage 5C consumes no RNG beyond Stage 5B launch rolls.
 
-Stage 6A covers LOS snapshots, copied memory and its exclusive expiry boundary, accessibility/loadout/travel scoring, commitment and margin switching, invalidation, recent-attacker override/cooldown, unique-best zero draws, exact-tie one draw, knowledge-leak resistance, and chassis-label independence. Autonomous movement and firing remain outside this coverage.
+Stage 6A covers LOS snapshots, copied memory and its exclusive expiry boundary, accessibility/loadout/travel scoring, commitment and margin switching, invalidation, recent-attacker override/cooldown, unique-best zero draws, exact-tie one draw, knowledge-leak resistance, and chassis-label independence. Stage 6B covers autonomous positioning/fire control. Stage 8A adds search entry/exit, objective persistence/progression, unreachable recovery, no-event-spam behavior, hidden-state independence, and zero search RNG.
 
 The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
 

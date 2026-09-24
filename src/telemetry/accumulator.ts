@@ -27,8 +27,12 @@ export function accumulateTelemetryEvents(match: MatchState): void {
       if (p.reason === "IMMEDIATE_THREAT_OVERRIDE") t.threatOverrides++; }
     else if (event.type === "TARGET_LOST") { const t = metric(match, p.combatantId); t.targetLosses++; increment(t.targetLossReasons, p.reason);
       if (t.lastCommitmentStartTick !== undefined) { t.commitmentTicksTotal += event.tick - t.lastCommitmentStartTick; t.commitmentsCompleted++; delete t.lastCommitmentStartTick; } }
+    else if (event.type === "SEARCH_STARTED") { const t = metric(match, p.combatantId); t.searchEpisodes++; p.enemyCount === 1 ? t.finalOpponentSearchEpisodes++ : t.multiEnemySearchEpisodes++; }
+    else if (event.type === "SEARCH_OBJECTIVE_SELECTED") metric(match, p.combatantId).searchObjectivesSelected++;
+    else if (event.type === "SEARCH_OBJECTIVE_REACHED") metric(match, p.combatantId).searchObjectivesReached++;
+    else if (event.type === "SEARCH_ENDED") { const t = metric(match, p.combatantId); t.searchReacquisitions++; t.searchReacquisitionTicksTotal += p.durationTicks; t.searchReacquisitionDurations.push(p.durationTicks); }
     else if (event.type === "MOVEMENT_INTENT_CHANGED") { const t = metric(match, p.combatantId); t.movementIntentChanges++; if (p.path !== undefined) t.pathRequests++; }
-    else if (event.type === "PATHFINDING_FAILED") { const t = metric(match, p.combatantId); t.pathFailures++; t.pathRequests++; }
+    else if (event.type === "PATHFINDING_FAILED") { const t = metric(match, p.combatantId); t.pathFailures++; t.pathRequests++; if (match.combatants.find((x)=>x.id===p.combatantId)?.ai.search !== undefined)t.searchPathFailures++; }
   }
   match.telemetry.eventCursor = match.events.length;
 }
@@ -41,6 +45,7 @@ function sampleCombatant(match: MatchState, combatant: CombatantState): void {
   if (t.previousPosition !== undefined) t.distanceTraveled += distance(t.previousPosition, combatant.position); t.previousPosition = { ...combatant.position };
   const memory = combatant.ai.targetMemories.find((item) => item.targetId === combatant.ai.currentTargetId);
   if (combatant.ai.currentTargetId === undefined) { t.noTargetTicks++; const enemies=match.combatants.filter((x)=>x.lifecycle==="ACTIVE"&&x.id!==combatant.id).length; if(enemies===1)t.noTargetFinalOpponentTicks++;else if(enemies>1)t.noTargetMultiEnemyTicks++; }
+  if (combatant.ai.search !== undefined) t.searchTicks++;
   if (memory !== undefined) { const d = distance(combatant.position, memory.lastKnownPosition); t.targetDistanceIntegral += d; t.targetDistanceSamples++;
     const e = combatant.ai.engagementEnvelope; if (e !== undefined) d < e.preferredMinimum ? t.belowEnvelopeTicks++ : d > e.preferredMaximum ? t.aboveEnvelopeTicks++ : t.withinEnvelopeTicks++; }
   for (const diagnostic of combatant.ai.fireControlDiagnostics ?? []) if (diagnostic.tick === match.tick && diagnostic.decision === "HOLD") {
@@ -64,7 +69,9 @@ export function finalizeTelemetry(match: MatchState): FinalMatchTelemetry {
       averageHeat: t.heatSamples === 0 ? 0 : t.heatIntegral / t.heatSamples, averageSpeed: t.movementSamples === 0 ? 0 : t.speedIntegral / t.movementSamples,
       stationaryPercent: t.sampleTicks === 0 ? 0 : t.stationaryTicks / t.sampleTicks, nearMaximumSpeedPercent: t.sampleTicks === 0 ? 0 : t.nearMaximumSpeedTicks / t.sampleTicks,
       ...(t.targetDistanceSamples === 0 ? {} : { averageTargetDistance: t.targetDistanceIntegral / t.targetDistanceSamples }),
-      ...(t.commitmentsCompleted === 0 ? {} : { averageCommitmentTicks: t.commitmentTicksTotal / t.commitmentsCompleted }) }; });
+      ...(t.commitmentsCompleted === 0 ? {} : { averageCommitmentTicks: t.commitmentTicksTotal / t.commitmentsCompleted }),
+      ...(t.searchReacquisitions === 0 ? {} : { averageSearchReacquisitionTicks: t.searchReacquisitionTicksTotal / t.searchReacquisitions }),
+      unresolvedSearchAtFinish: match.combatants.find((combatant)=>combatant.id===t.combatantId)?.ai.search !== undefined }; });
   const flags: OutlierFlag[] = []; const seconds = durationTicks / tickRate;
   if (seconds < 30) flags.push({ category: "UNDER_30_SECOND_MATCH", measuredValue: seconds, threshold: 30, context: "Match duration" });
   if (seconds > 120) flags.push({ category: "OVER_120_SECOND_MATCH", measuredValue: seconds, threshold: 120, context: "Match duration" });
@@ -76,7 +83,7 @@ export function finalizeTelemetry(match: MatchState): FinalMatchTelemetry {
     if (t.pathFailures > 0) flags.push({ category: "PATHFINDING_FAILURE", combatantId: t.combatantId, measuredValue: t.pathFailures, threshold: 0, context: "Pathfinding failure events" });
     if (t.hits + t.misses >= 10 && (t.accuracy < TELEMETRY_CONFIG.lowAccuracyThreshold || t.accuracy > TELEMETRY_CONFIG.highAccuracyThreshold)) flags.push({ category: "ACCURACY_ANOMALY", combatantId: t.combatantId, measuredValue: t.accuracy, context: "Resolved attack accuracy" }); }
   match.telemetry.outliers = flags;
-  return Object.freeze({ schemaVersion: "telemetry-v2", matchId: match.id, seed: match.configuration.seedHex64, durationTicks, durationSeconds: seconds,
+  return Object.freeze({ schemaVersion: "telemetry-v3", matchId: match.id, seed: match.configuration.seedHex64, durationTicks, durationSeconds: seconds,
     escalationTriggered: match.telemetry.escalationTriggered, hardTimeout: match.telemetry.hardTimeout,
     ...(match.telemetry.finishReason === undefined ? {} : { finishReason: match.telemetry.finishReason }), ...(match.telemetry.winnerId === undefined ? {} : { winnerId: match.telemetry.winnerId }),
     combatants: Object.freeze(combatants), outliers: Object.freeze(flags) });

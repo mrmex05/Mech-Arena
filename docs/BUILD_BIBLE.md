@@ -8,6 +8,10 @@ Stage 7A implements deterministic observational telemetry and outlier flags. The
 
 Stage 7B implements single-match and sequential batch execution, deterministic consecutive seeds, build/spawn/weapon aggregation, JSON and text reports, diagnostic replay seed selection, and wall-clock throughput measurement outside deterministic identity. The official 100-match pre-tuning evidence is stored under `benchmarks/`.
 
+Stage 8A implements generic no-target search/reacquisition. Search uses only own state and public arena spawn geometry, persists an objective until arrival/failure/reacquisition, advances in stable combatant-relative order, delegates motion to existing navigation, and consumes zero RNG. It does not know hidden enemy locations. In the controlled 100-seed comparison, hard timeouts changed from 30 to 0; this is evidence for the isolated behavior change, not balance approval.
+
+The identical 100-seed Stage 8A cohort produced 96 combat victories, 4 zero-survivor finishes, no timeouts, mean duration 31.81 seconds, median 31.15, P90 42.33, and P95 55.45. It recorded 167 search episodes, 165 reacquisitions, 80,362 search ticks, and two unresolved searches at match finish. Stage 7B remains the normative historical control for comparison; neither report authorizes tuning.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -16,7 +20,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 
 ## Current status
 
-**IMPLEMENTED through Stage 6A:**
+**IMPLEMENTED through Stage 8A:**
 
 - TypeScript project and strict build/test workflow on Node.js 24.
 - Typed domain models and versioned diagnostic content.
@@ -31,9 +35,9 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** Stage 6B loadout-derived range control, autonomous movement objectives, and autonomous weapon-group firing.
+**PLANNED/NEXT:** review Stage 8A evidence and select the next bounded experiment.
 
-**NOT IMPLEMENTED:** autonomous combat positioning/firing, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
+**NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 
 ## Permanent repository and technology
 
@@ -140,4 +144,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 
 ## Deterministic configuration identity
 
-Simulator and rules identities identify Stage 6A; diagnostic content remains Stage 5B. The rules hash includes every authoritative Balanced targeting value. Events use `mech-events-v4` for reasoned target selection/loss facts.
+Simulator and rules identities identify Stage 8A; diagnostic content remains Stage 5B. The rules hash includes the authoritative `arena-spawns-v1` search policy. Events use `mech-events-v5` for search lifecycle facts.

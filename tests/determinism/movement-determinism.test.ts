@@ -36,8 +36,8 @@ test("movement path, state, events, and RNG consumption repeat exactly", () => {
   assert.equal(first.match.combatants[0]!.navigation?.status, "ARRIVED");
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
-  assert.equal(hashEventStream(first.match.events), "9a6c15edf19afe546f07f99de83e016c5a3956a2ff8e394887fcf7d8f08e2546");
-  assert.equal(hashFinalState(first.match), "5828bbf2b7441475ffb232b2b6f527c91e7b8a5a38468300a47a54af1b902bcc");
+  assert.equal(hashEventStream(first.match.events), "8656d29643feb2d6cd89e8a36ae5f003288b7a5fed4a3685f72d5336512b2d2a");
+  assert.equal(hashFinalState(first.match), "7c8cabf6296e319bc7abf1276ac21825e7f97bb6f672d8f50c598c83d71e5633");
   assert.equal(first.match.rngDrawCount, first.draws);
   assert.equal(second.match.rngDrawCount, second.draws);
 });

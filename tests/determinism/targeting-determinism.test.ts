@@ -28,6 +28,6 @@ test("tied Balanced target selection reproduces memory, target, event, state, an
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
   assert.equal(first.match.combatants[0]!.ai.currentTargetId, "combatant-02");
-  assert.equal(hashEventStream(first.match.events), "d9a8f5933e5d1e0d6c949e75d68fab15248b96cc08ec4223adb2b158f571366a");
-  assert.equal(hashFinalState(first.match), "bf763357a2c6956cdf1bbb687da0174dc0024b2d0280ae13f4d2696d4412f8b7");
+  assert.equal(hashEventStream(first.match.events), "246d00d3de51d7d526be4da85442c18f6b5de638b7df60ae9fd3d2807dd52f9a");
+  assert.equal(hashFinalState(first.match), "9888c71ff1ec881eab9f6a1ca22aa2fe33876eda84d8e53eb5df98ca68e7af8e");
 });

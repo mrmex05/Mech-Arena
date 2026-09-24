@@ -18,6 +18,7 @@ export interface BalancedAiConfiguration {
   readonly objectiveChangeToleranceWorldUnits: number;
   readonly hotMinimumFiringChance: number;
   readonly hotMaximumFiringChance: number;
+  readonly searchPointPolicyVersion: "arena-spawns-v1";
 }
 
 export const BALANCED_AI_CONFIG: BalancedAiConfiguration = Object.freeze({
@@ -40,4 +41,5 @@ export const BALANCED_AI_CONFIG: BalancedAiConfiguration = Object.freeze({
   objectiveChangeToleranceWorldUnits: 1,
   hotMinimumFiringChance: 0.35,
   hotMaximumFiringChance: 0.55,
+  searchPointPolicyVersion: "arena-spawns-v1",
 });

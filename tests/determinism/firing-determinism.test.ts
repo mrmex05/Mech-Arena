@@ -36,8 +36,8 @@ test("direct scripted firing fixture repeats event/state/RNG identity", () => {
   assert.equal(first.match.rngDrawCount, 8);
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
-  assert.equal(hashEventStream(first.match.events), "f3c3553cc6f4ccca0799cbb90b27536d4ac871ab96858e1eb162b217fe265daf");
-  assert.equal(hashFinalState(first.match), "c1288798e47547937a9a16f58ad7f0b135b33b49f1da8641080410a4d84a4872");
+  assert.equal(hashEventStream(first.match.events), "a9c782fe6377911b2080a557dab054f88fb8a9ff44caec6a12e97edec7661e8d");
+  assert.equal(hashFinalState(first.match), "3c91b05795f4e6239afe888b10133c9406f4e49384830ee9c1098a3e352cf5cf");
 });
 
 test("missile scripted firing fixture repeats attack IDs, masks, event/state/RNG identity", () => {
@@ -47,6 +47,6 @@ test("missile scripted firing fixture repeats attack IDs, masks, event/state/RNG
   assert.equal(first.match.rngDrawCount, 13);
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
-  assert.equal(hashEventStream(first.match.events), "55b94f8b1a13c82a41ce7900bd7c5978f6b18975b8cad385ef456f81e677bfe8");
-  assert.equal(hashFinalState(first.match), "de97b112822d791aa1d2b4fff7ad942099f91ed86715c52a603987ba0eca817f");
+  assert.equal(hashEventStream(first.match.events), "0b3770e635598d349aa002aead4d4e1110f0c48fff921947df813bc415971a10");
+  assert.equal(hashFinalState(first.match), "27bfd0d9584e8527218b85e16505f58bc4e865aaaa34d1f9b56197083de9469b");
 });

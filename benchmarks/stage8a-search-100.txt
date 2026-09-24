@@ -1,0 +1,34 @@
+Mech Simulator Batch 1b86aab93a17bc077b098fb6d1cb8440d23218ad8819188f187be1ca52bc22d9
+Seeds: 0000000000000000 + 100 (uint64-consecutive-v1)
+Outcomes: 96 victories, 4 zero-survivor, 0 timeouts
+Duration seconds: mean 31.81, median 31.15, P90 42.33, P95 55.45
+Performance: 311.82 matches/min (19242 ms)
+
+Builds:
+  assault-brawler: wins 66/200 (33.0%), avg place 2.38, KOs 381, damage 41422.6, stationary 42.9%
+  heavy-fire-support: wins 17/200 (8.5%), avg place 4.13, KOs 130, damage 20346.5, stationary 95.6%
+  light-skirmisher: wins 0/200 (0.0%), avg place 6.71, KOs 56, damage 12433.7, stationary 95.7%
+  medium-generalist: wins 13/200 (6.5%), avg place 4.79, KOs 137, damage 21242.9, stationary 87.1%
+
+Spawns:
+  spawn-01: wins 4/100, avg place 5.55, damage 9664.3, timeout survivors 0
+  spawn-02: wins 24/100, avg place 3.56, damage 13393.9, timeout survivors 0
+  spawn-03: wins 19/100, avg place 3.57, damage 14141.8, timeout survivors 0
+  spawn-04: wins 1/100, avg place 5.27, damage 11546.9, timeout survivors 0
+  spawn-05: wins 5/100, avg place 5.15, damage 10489.7, timeout survivors 0
+  spawn-06: wins 10/100, avg place 3.93, damage 13121.7, timeout survivors 0
+  spawn-07: wins 29/100, avg place 3.59, damage 13367.3, timeout survivors 0
+  spawn-08: wins 4/100, avg place 5.38, damage 9720.1, timeout survivors 0
+
+Weapons:
+  autocannon: physical shots 3986, attacks 3936, hit rate 69.0%, actual damage 28529.3
+  heavy-energy: physical shots 591, attacks 591, hit rate 59.4%, actual damage 6642.5
+  lrm-launcher: physical shots 1332, attacks 13120, hit rate 52.2%, actual damage 8032.6
+  medium-laser: physical shots 10779, attacks 10779, hit rate 73.8%, actual damage 45483.7
+  srm-launcher: physical shots 994, attacks 5952, hit rate 53.5%, actual damage 6757.7
+
+No-target stalls: 0/0 timeout survivors
+Outliers:
+  ACCURACY_ANOMALY: 23 occurrences across 21.0% of matches
+  EXCESSIVE_STATIONARY_TIME: 560 occurrences across 100.0% of matches
+  UNDER_30_SECOND_MATCH: 45 occurrences across 45.0% of matches

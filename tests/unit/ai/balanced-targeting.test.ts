@@ -80,7 +80,7 @@ test("Balanced targeting source contains no chassis or benchmark policy branches
     "accessibilityWeight", "commitmentSeconds", "decisionIntervalSeconds", "envelopeSampleStepWorldUnits",
     "hotMaximumFiringChance", "hotMinimumFiringChance", "incomingThreatBonus", "loadoutUtilityWeight",
     "objectiveChangeToleranceWorldUnits", "positioningAngularOffsetsRadians", "preferredEnvelopeUtilityFraction",
-    "recentAttackEvidenceSeconds", "scoreTieEpsilon", "targetMemorySeconds",
+    "recentAttackEvidenceSeconds", "scoreTieEpsilon", "searchPointPolicyVersion", "targetMemorySeconds",
     "targetSwitchMargin", "threatCooldownSeconds", "threatDistance", "threatUrgencyMargin",
     "travelEfficiencyWeight",
   ]);

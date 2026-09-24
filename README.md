@@ -6,11 +6,13 @@ Stage 7A established observational telemetry: authoritative events feed discrete
 
 Stage 7B provides `npm run benchmark -- <count> <start-seed> [output-prefix]` for CPU-speed sequential autonomous batches, deterministic seed series, JSON/text reports, aggregate comparisons, replay manifests, and separate performance metadata. The committed 100-match report is historical pre-tuning evidence, not design authority.
 
+Stage 8A adds the provisional deterministic `arena-spawns-v1` search policy. An operational Balanced combatant with no target, no usable memory, and living enemies patrols validated public arena spawn positions in stable order through existing navigation until ordinary LOS perception reacquires a scored target. Search consumes zero RNG and never reads hidden enemy state. The Stage 7B report remains the historical pre-search control; `benchmarks/stage8a-search-100.*` is the controlled post-change evidence.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
 
-Stage 6A adds the generic Balanced AI target brain: scheduled LOS perception, copied short-term memory, loadout/path-based scoring, commitment, deterministic tie resolution, and conservative incoming-threat override. Autonomous positioning and firing, telemetry aggregation, and batches remain intentionally unimplemented.
+The implemented simulator now includes the generic Balanced target brain, loadout-derived positioning, autonomous group fire control, deterministic search/reacquisition, observational telemetry, and headless batch reporting. General balance tuning and broader product/presentation systems remain outside the current milestone.
 
 The provisional arena is 120 by 90 centered world units with five axis-aligned rectangular blockers and eight validated perimeter spawns. Obstacle-edge or corner tangency blocks LOS within the centralized geometry tolerance. LOS considers static obstacles only; live mechs do not block it.
 

@@ -1,6 +1,10 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 6B.
+This document describes the implemented architecture through Stage 8A.
+
+## Balanced search/reacquisition
+
+After scheduled perception and targeting, an autonomous operational combatant with no selected target, no path-usable memory, and at least one living enemy enters search. `balanced-search.ts` selects validated arena spawn positions using stable spawn-ID order and a combatant-ID-derived starting cursor. It rejects the current position and invalid/unreachable points, retains a moving objective across ticks, advances only on arrival or unreachable state, and exits immediately after ordinary targeting legitimately reacquires. Search does not receive enemy positions and consumes no RNG. `MOVEMENT_INTENT_CHANGED` remains the movement command fact; sparse search lifecycle events support diagnostics.
 
 ## Balanced autonomous combat
 
@@ -10,7 +14,7 @@ Fire control runs every tick after movement and thermal processing. Groups are i
 
 ## Observational telemetry
 
-`telemetry/accumulator.ts` consumes immutable events through a monotonically advancing cursor, then samples read-only combatant state after attack, damage, destruction, and victory resolution. Events own discrete facts; samples own integrals and duration buckets. Telemetry never calls gameplay decision APIs or RNG. `createMatchSnapshot` deliberately excludes telemetry, while finalized telemetry has its own canonical SHA-256 hash and `telemetry-v1` schema identity.
+`telemetry/accumulator.ts` consumes immutable events through a monotonically advancing cursor, then samples read-only combatant state after attack, damage, destruction, and victory resolution. Events own discrete facts; samples own integrals and duration buckets. Telemetry never calls gameplay decision APIs or RNG. `createMatchSnapshot` deliberately excludes telemetry, while finalized telemetry has its own canonical SHA-256 hash and `telemetry-v3` schema identity. Search telemetry records episodes, ticks, objectives, failures, reacquisitions, duration, and unresolved finish state.
 
 ## Headless batches and reporting
 
@@ -99,18 +103,16 @@ Implemented lifecycle:
 
 ## Update ordering
 
-The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 6A the actual step performs:
+The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 8A the actual step performs:
 
 1. Increment tick and apply lifecycle transitions.
 2. Activate combatants when deployment completes.
 3. Apply escalation transition when due.
 4. On the 15-tick schedule, refresh pre-movement perception and reevaluate targets; newly received attack evidence may trigger an immediate conservative reevaluation.
-5. Build movement proposals from the common state.
+5. Update search or engagement positioning objectives from legitimate knowledge.
 6. Apply static constraints, local avoidance, symmetric separation, speed clamping, movement commit, and navigation progress/recovery.
 7. Apply fixed-tick cooling and environmental heat.
-8. Process scripted firing, attacks, damage, destruction, finish, then timeout as previously documented.
-
-Autonomous range control, movement-objective generation, firing decisions, and full telemetry sampling remain unimplemented extension points.
+8. Process scripted or autonomous firing, attacks, damage, destruction, finish, telemetry sampling, then timeout as documented.
 
 ## Spatial initialization and LOS
 

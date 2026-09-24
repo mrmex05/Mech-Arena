@@ -27,6 +27,7 @@ export function normalizeBalancedAiConfiguration(input: BalancedAiConfiguration)
     objectiveChangeToleranceWorldUnits: input.objectiveChangeToleranceWorldUnits,
     hotMinimumFiringChance: input.hotMinimumFiringChance,
     hotMaximumFiringChance: input.hotMaximumFiringChance,
+    searchPointPolicyVersion: input.searchPointPolicyVersion,
   };
 }
 

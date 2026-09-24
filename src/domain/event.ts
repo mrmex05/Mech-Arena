@@ -9,6 +9,10 @@ export type GameEventType =
   | "COMBATANT_ACTIVATED"
   | "TARGET_SELECTED"
   | "TARGET_LOST"
+  | "SEARCH_STARTED"
+  | "SEARCH_OBJECTIVE_SELECTED"
+  | "SEARCH_OBJECTIVE_REACHED"
+  | "SEARCH_ENDED"
   | "MOVEMENT_INTENT_CHANGED"
   | "PATHFINDING_FAILED"
   | "WEAPON_GROUP_FIRED"
@@ -66,6 +70,10 @@ export interface TargetLostPayload {
   readonly targetId: CombatantId;
   readonly reason: "DESTROYED" | "UNREACHABLE" | "MEMORY_EXPIRED";
 }
+
+export interface SearchStartedPayload { readonly combatantId: CombatantId; readonly enemyCount: number; }
+export interface SearchObjectivePayload { readonly combatantId: CombatantId; readonly objective: Vector2; readonly objectiveCursor: number; }
+export interface SearchEndedPayload { readonly combatantId: CombatantId; readonly reason: "TARGET_REACQUIRED"; readonly durationTicks: number; }
 
 export interface HeatStateChangedPayload {
   readonly combatantId: CombatantId;
