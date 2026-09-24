@@ -89,7 +89,7 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
     damageContributions: [],
     events: [],
     telemetry: {
-      schemaVersion: "telemetry-v1",
+      schemaVersion: "telemetry-v2",
       matchId,
       seed: configuration.seedHex64,
       startedTick: 0,
@@ -112,7 +112,7 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
         targetAcquisitions: 0, targetSelections: 0, targetSwitches: 0, targetLosses: 0, targetLossReasons: {},
         commitmentTicksTotal: 0, commitmentsCompleted: 0, threatOverrides: 0,
         movementIntentChanges: 0, pathRequests: 0, blockedTicks: 0, longestBlockedInterval: 0, replans: 0, pathFailures: 0, recoveryAttempts: 0,
-        dogpileTicks: { zero: 0, one: 0, two: 0, threePlus: 0 }, sampleTicks: 0, currentBlockedInterval: 0,
+        dogpileTicks: { zero: 0, one: 0, two: 0, threePlus: 0 }, sampleTicks: 0, noTargetTicks: 0, noTargetFinalOpponentTicks: 0, noTargetMultiEnemyTicks: 0, currentBlockedInterval: 0,
         previousPosition: { ...combatant.position! },
       })),
     },

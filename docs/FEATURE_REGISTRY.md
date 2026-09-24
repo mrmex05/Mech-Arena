@@ -6,7 +6,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Autonomous positioning | IMPLEMENTED / PROVISIONAL | Generic approach, retreat, and hold using target memory. |
 | Autonomous group fire control | IMPLEMENTED / PROVISIONAL | Per-tick LOS/readiness/accuracy/heat decisions. |
 | Stage 7A telemetry accumulation | IMPLEMENTED | Event-derived facts, post-resolution samples, final metrics, outlier flags. |
-| Stage 7B batch/reporting | PLANNED | Multi-match execution and presentation remain unimplemented. |
+| Stage 7B batch/reporting | IMPLEMENTED | Sequential headless batches, aggregation, JSON/text output, replay seed evidence. |
+| Stage 8 remediation | PLANNED | No-target behavior and other outliers remain unchanged pending review. |
 
 | Feature | Status | Current boundary |
 |---|---|---|

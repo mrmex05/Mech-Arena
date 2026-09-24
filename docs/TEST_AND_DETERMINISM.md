@@ -4,7 +4,9 @@ This document records the implemented deterministic boundary and merge gate thro
 
 Engagement-envelope calculation, positioning, navigation, and fire/hold decisions consume zero RNG. Target ties retain the Stage 6A one-draw rule and launched attacks retain Stage 5 per-projectile draws. The standard autonomous seed `0123456789abcdef` is executed independently twice and must reproduce event bytes, final state, and RNG draw count.
 
-Stage 7A telemetry is independently repeatable and hashed separately. For seed `0123456789abcdef`, the telemetry hash is `b0e29d5e2c3173ca30efbd81760526b146a002edd3a8ef132c84ef4706bc7cbe`. The authoritative Stage 6B event hash remains `a38f4ea3affa6914a3dcffeba6499f26afa44e0f234322170eff0fb4a72c6f2c` and final-state hash remains `d3fe150a871fded37188de28ccea7f0a40323567fe1165422d107b05c8e0fb7d`.
+Stage 7B telemetry uses `telemetry-v2`, adding observational no-target duration split between final-opponent and multi-enemy states. For seed `0123456789abcdef`, its hash is `381bd3f36f0b820e9ca7b396aefcda0b2ff5fe37b491c71f262189d8d7eab6dc`. The authoritative Stage 6B event hash remains `a38f4ea3affa6914a3dcffeba6499f26afa44e0f234322170eff0fb4a72c6f2c` and final-state hash remains `d3fe150a871fded37188de28ccea7f0a40323567fe1165422d107b05c8e0fb7d`.
+
+Batch seed series `uint64-consecutive-v1` adds the zero-based match index to the normalized 64-bit seed modulo 2^64. Deterministic batch hashes cover ordered match evidence and aggregate data but exclude wall-clock performance.
 
 ## Compatibility contract
 

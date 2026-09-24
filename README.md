@@ -2,7 +2,9 @@
 
 Stage 6B connects the generic Balanced target brain to deterministic loadout-derived positioning and autonomous per-group fire control. Scripted, autonomous, and no-fire input modes remain explicit.
 
-Stage 7A adds observational `telemetry-v1`: authoritative events feed discrete facts and one post-resolution sample per tick feeds heat, motion, range, and dogpile exposure. Telemetry is excluded from the authoritative gameplay snapshot and match identity. Stage 7B batch tooling and report formatting remain planned.
+Stage 7A established observational telemetry: authoritative events feed discrete facts and one post-resolution sample per tick feeds heat, motion, range, and dogpile exposure. Stage 7B advances that observational contract to `telemetry-v2` with no-target duration metrics and adds headless batch/reporting tools. Telemetry remains excluded from the authoritative gameplay snapshot and match identity.
+
+Stage 7B provides `npm run benchmark -- <count> <start-seed> [output-prefix]` for CPU-speed sequential autonomous batches, deterministic seed series, JSON/text reports, aggregate comparisons, replay manifests, and separate performance metadata. The committed 100-match report is historical pre-tuning evidence, not design authority.
 
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 

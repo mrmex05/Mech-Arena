@@ -14,6 +14,12 @@ This log records durable approved decisions. It summarizes authority; it does no
 - Reason: telemetry observes gameplay and must not redefine replay equivalence.
 - Consequence: telemetry has a separate `telemetry-v1` schema and canonical hash; gameplay golden hashes remain unchanged.
 
+## Stage 7B — deterministic benchmark evidence
+
+- Decision: use sequential CPU-speed execution and `uint64-consecutive-v1` seeds before considering parallelism.
+- Decision: wall-clock throughput is report metadata and excluded from deterministic batch hashing.
+- Decision: committed benchmark output is historical evidence, not normative tuning or design authority.
+
 | Decision | Reason | Status | Consequences |
 |---|---|---|---|
 | Use TypeScript on Node.js 24 with strict compilation and `node:test`. | Matches the available environment, supports structured data/web integration, and stays easy for future workers to inspect. | Approved and implemented | Node major 24 is part of the determinism compatibility contract; runtime dependencies remain zero. |

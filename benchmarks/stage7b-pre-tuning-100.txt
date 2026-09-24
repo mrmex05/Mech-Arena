@@ -1,0 +1,36 @@
+Mech Simulator Batch a47bb189c96636a6cb5bae54a0a18c813625bac36f1608ab025b7d0350185225
+Seeds: 0000000000000000 + 100 (uint64-consecutive-v1)
+Outcomes: 66 victories, 4 zero-survivor, 30 timeouts
+Duration seconds: mean 73.31, median 31.21, P90 180.00, P95 180.00
+Performance: 295.13 matches/min (20330 ms)
+
+Builds:
+  assault-brawler: wins 47/200 (23.5%), avg place 2.58, KOs 362, damage 39547.2, stationary 52.6%
+  heavy-fire-support: wins 12/200 (6.0%), avg place 4.27, KOs 124, damage 19994.7, stationary 97.7%
+  light-skirmisher: wins 0/200 (0.0%), avg place 6.73, KOs 56, damage 12457.7, stationary 95.6%
+  medium-generalist: wins 7/200 (3.5%), avg place 5.02, KOs 131, damage 20871.7, stationary 90.0%
+
+Spawns:
+  spawn-01: wins 2/100, avg place 5.72, damage 9513.9, timeout survivors 4
+  spawn-02: wins 15/100, avg place 3.93, damage 12814.9, timeout survivors 15
+  spawn-03: wins 11/100, avg place 3.91, damage 13625.1, timeout survivors 13
+  spawn-04: wins 1/100, avg place 5.38, damage 11348.9, timeout survivors 3
+  spawn-05: wins 4/100, avg place 5.32, damage 10317.6, timeout survivors 5
+  spawn-06: wins 6/100, avg place 4.14, damage 12702.9, timeout survivors 8
+  spawn-07: wins 24/100, avg place 3.77, damage 13015.1, timeout survivors 8
+  spawn-08: wins 3/100, avg place 5.57, damage 9532.9, timeout survivors 5
+
+Weapons:
+  autocannon: physical shots 3746, attacks 3712, hit rate 69.6%, actual damage 26965.9
+  heavy-energy: physical shots 576, attacks 576, hit rate 59.5%, actual damage 6488.7
+  lrm-launcher: physical shots 1296, attacks 12840, hit rate 51.9%, actual damage 7882.3
+  medium-laser: physical shots 10469, attacks 10469, hit rate 74.6%, actual damage 44725.5
+  srm-launcher: physical shots 1006, attacks 5988, hit rate 53.5%, actual damage 6808.9
+
+No-target stalls: 93/127 timeout survivors
+Outliers:
+  ACCURACY_ANOMALY: 23 occurrences across 21.0% of matches
+  EXCESSIVE_STATIONARY_TIME: 611 occurrences across 100.0% of matches
+  HARD_TIMEOUT: 30 occurrences across 30.0% of matches
+  OVER_120_SECOND_MATCH: 30 occurrences across 30.0% of matches
+  UNDER_30_SECOND_MATCH: 45 occurrences across 45.0% of matches

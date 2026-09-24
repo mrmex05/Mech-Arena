@@ -12,6 +12,10 @@ Fire control runs every tick after movement and thermal processing. Groups are i
 
 `telemetry/accumulator.ts` consumes immutable events through a monotonically advancing cursor, then samples read-only combatant state after attack, damage, destruction, and victory resolution. Events own discrete facts; samples own integrals and duration buckets. Telemetry never calls gameplay decision APIs or RNG. `createMatchSnapshot` deliberately excludes telemetry, while finalized telemetry has its own canonical SHA-256 hash and `telemetry-v1` schema identity.
 
+## Headless batches and reporting
+
+`headless/single-match.ts` invokes the authoritative match loop without waiting. `batch-runner.ts` executes ordered seeds sequentially; no result affects a later match. Reporting consumes completed immutable evidence and never imports mutation-capable combat functions. Deterministic batch identity excludes `performance.now()` measurements. Telemetry v2 adds no-target ticks solely for stall analysis.
+
 ## Dependency direction
 
 The intended dependency flow is:

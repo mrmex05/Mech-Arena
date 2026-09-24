@@ -6,6 +6,8 @@ Stage 6B implements the single Balanced doctrine's collective weapon engagement 
 
 Stage 7A implements deterministic observational telemetry and outlier flags. The known timeout was diagnosed as final-pair LOS loss followed by target-memory expiration: both survivors have no valid target/search behavior for most of the remaining match. This is an observed behavior for later review, not a Stage 7A gameplay change.
 
+Stage 7B implements single-match and sequential batch execution, deterministic consecutive seeds, build/spawn/weapon aggregation, JSON and text reports, diagnostic replay seed selection, and wall-clock throughput measurement outside deterministic identity. The official 100-match pre-tuning evidence is stored under `benchmarks/`.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

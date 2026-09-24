@@ -20,7 +20,7 @@ test("observational telemetry repeats without changing the Stage 6B gameplay ide
   assert.equal(first.eventHash, "a38f4ea3affa6914a3dcffeba6499f26afa44e0f234322170eff0fb4a72c6f2c");
   assert.equal(first.stateHash, "d3fe150a871fded37188de28ccea7f0a40323567fe1165422d107b05c8e0fb7d");
   assert.equal(first.match.rngDrawCount, 314); assert.equal(first.match.tick, 10861);
-  assert.equal(first.telemetryHash, "b0e29d5e2c3173ca30efbd81760526b146a002edd3a8ef132c84ef4706bc7cbe");
+  assert.equal(first.telemetryHash, "381bd3f36f0b820e9ca7b396aefcda0b2ff5fe37b491c71f262189d8d7eab6dc");
   assert.deepEqual(first.telemetry, second.telemetry); assert.equal(first.telemetryHash, second.telemetryHash);
   assert.ok(first.telemetry.outliers.some((item) => item.category === "HARD_TIMEOUT"));
   assert.ok(first.telemetry.outliers.some((item) => item.category === "OVER_120_SECOND_MATCH"));

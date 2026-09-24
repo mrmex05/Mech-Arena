@@ -22,13 +22,13 @@ export interface CombatantTelemetryFoundation {
   targetAcquisitions: number; targetSelections: number; targetSwitches: number; targetLosses: number; targetLossReasons: Record<string, number>;
   commitmentTicksTotal: number; commitmentsCompleted: number; threatOverrides: number;
   movementIntentChanges: number; pathRequests: number; blockedTicks: number; longestBlockedInterval: number; replans: number; pathFailures: number; recoveryAttempts: number;
-  dogpileTicks: { zero: number; one: number; two: number; threePlus: number }; sampleTicks: number;
+  dogpileTicks: { zero: number; one: number; two: number; threePlus: number }; sampleTicks: number; noTargetTicks: number; noTargetFinalOpponentTicks: number; noTargetMultiEnemyTicks: number;
   previousPosition?: Vector2; currentBlockedInterval: number; lastCommitmentStartTick?: number;
   lastNavigationDiagnostics?: { blockedTicks: number; replans: number; pathFailures: number; recoveryAttempts: number };
 }
 
 export interface MatchTelemetryFoundation {
-  readonly schemaVersion: "telemetry-v1";
+  readonly schemaVersion: "telemetry-v2";
   readonly matchId: MatchId;
   readonly seed: string;
   startedTick: number;
@@ -47,6 +47,6 @@ export interface FinalCombatantTelemetry extends Omit<CombatantTelemetryFoundati
   readonly averageSpeed: number; readonly stationaryPercent: number; readonly nearMaximumSpeedPercent: number;
   readonly averageTargetDistance?: number; readonly averageCommitmentTicks?: number;
 }
-export interface FinalMatchTelemetry { readonly schemaVersion: "telemetry-v1"; readonly matchId: MatchId; readonly seed: string;
+export interface FinalMatchTelemetry { readonly schemaVersion: "telemetry-v2"; readonly matchId: MatchId; readonly seed: string;
   readonly durationTicks: number; readonly durationSeconds: number; readonly escalationTriggered: boolean; readonly hardTimeout: boolean;
   readonly finishReason?: string; readonly winnerId?: CombatantId; readonly combatants: readonly FinalCombatantTelemetry[]; readonly outliers: readonly OutlierFlag[]; }

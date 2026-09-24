@@ -1,0 +1,2 @@
+export function mean(values: readonly number[]): number { return values.length === 0 ? 0 : values.reduce((a,b)=>a+b,0)/values.length; }
+export function percentile(values: readonly number[], fraction: number): number { if (values.length === 0) return 0; if (fraction < 0 || fraction > 1) throw new Error("Percentile fraction must be within [0,1]"); const sorted=[...values].sort((a,b)=>a-b); const position=(sorted.length-1)*fraction; const low=Math.floor(position), high=Math.ceil(position); return sorted[low]!+(sorted[high]!-sorted[low]!)*(position-low); }

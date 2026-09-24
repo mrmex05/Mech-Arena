@@ -40,6 +40,7 @@ function sampleCombatant(match: MatchState, combatant: CombatantState): void {
   if (speed < TELEMETRY_CONFIG.stationarySpeedThreshold) t.stationaryTicks++; if (speed >= maximumSpeed(combatant) * TELEMETRY_CONFIG.nearMaximumSpeedFraction) t.nearMaximumSpeedTicks++;
   if (t.previousPosition !== undefined) t.distanceTraveled += distance(t.previousPosition, combatant.position); t.previousPosition = { ...combatant.position };
   const memory = combatant.ai.targetMemories.find((item) => item.targetId === combatant.ai.currentTargetId);
+  if (combatant.ai.currentTargetId === undefined) { t.noTargetTicks++; const enemies=match.combatants.filter((x)=>x.lifecycle==="ACTIVE"&&x.id!==combatant.id).length; if(enemies===1)t.noTargetFinalOpponentTicks++;else if(enemies>1)t.noTargetMultiEnemyTicks++; }
   if (memory !== undefined) { const d = distance(combatant.position, memory.lastKnownPosition); t.targetDistanceIntegral += d; t.targetDistanceSamples++;
     const e = combatant.ai.engagementEnvelope; if (e !== undefined) d < e.preferredMinimum ? t.belowEnvelopeTicks++ : d > e.preferredMaximum ? t.aboveEnvelopeTicks++ : t.withinEnvelopeTicks++; }
   for (const diagnostic of combatant.ai.fireControlDiagnostics ?? []) if (diagnostic.tick === match.tick && diagnostic.decision === "HOLD") {
@@ -75,7 +76,7 @@ export function finalizeTelemetry(match: MatchState): FinalMatchTelemetry {
     if (t.pathFailures > 0) flags.push({ category: "PATHFINDING_FAILURE", combatantId: t.combatantId, measuredValue: t.pathFailures, threshold: 0, context: "Pathfinding failure events" });
     if (t.hits + t.misses >= 10 && (t.accuracy < TELEMETRY_CONFIG.lowAccuracyThreshold || t.accuracy > TELEMETRY_CONFIG.highAccuracyThreshold)) flags.push({ category: "ACCURACY_ANOMALY", combatantId: t.combatantId, measuredValue: t.accuracy, context: "Resolved attack accuracy" }); }
   match.telemetry.outliers = flags;
-  return Object.freeze({ schemaVersion: "telemetry-v1", matchId: match.id, seed: match.configuration.seedHex64, durationTicks, durationSeconds: seconds,
+  return Object.freeze({ schemaVersion: "telemetry-v2", matchId: match.id, seed: match.configuration.seedHex64, durationTicks, durationSeconds: seconds,
     escalationTriggered: match.telemetry.escalationTriggered, hardTimeout: match.telemetry.hardTimeout,
     ...(match.telemetry.finishReason === undefined ? {} : { finishReason: match.telemetry.finishReason }), ...(match.telemetry.winnerId === undefined ? {} : { winnerId: match.telemetry.winnerId }),
     combatants: Object.freeze(combatants), outliers: Object.freeze(flags) });
