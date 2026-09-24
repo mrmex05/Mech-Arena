@@ -8,6 +8,8 @@ Stage 8C likewise adds no gameplay architecture. `stage8c-investigation.ts` obse
 
 Stage 8D corrects the mismatch inside the existing movement executor. Both proposal stopping and waypoint-index advancement consult the same radius-clear segment predicate from the actual position to the next waypoint. A blocked following segment retains the current non-final waypoint and drives closer to its exact clearance location; a clear following segment retains ordinary early advancement. No search-, arena-, or chassis-specific branch was added, and final objective arrival is unchanged.
 
+Stage 8E remains outside gameplay architecture. `stage8e-movement.ts` copies pre/post-tick state and derives intervals, attribution, route identity, nearby-unit evidence, commanded exposure, displacement, and post-replan progress. It never registers with movement or AI, and its `stage8e-movement-diagnostic-v1` hash is separate from gameplay events, state, telemetry, replay, and match identity.
+
 ## Balanced search/reacquisition
 
 After scheduled perception and targeting, an autonomous operational combatant with no selected target, no path-usable memory, and at least one living enemy enters search. `balanced-search.ts` selects validated arena spawn positions using stable spawn-ID order and a combatant-ID-derived starting cursor. It rejects the current position and invalid/unreachable points, retains a moving objective across ticks, advances only on arrival or unreachable state, and exits immediately after ordinary targeting legitimately reacquires. Search does not receive enemy positions and consumes no RNG. `MOVEMENT_INTENT_CHANGED` remains the movement command fact; sparse search lifecycle events support diagnostics.
@@ -141,6 +143,8 @@ Every proposed segment and endpoint is checked against radius-expanded static ge
 All active placed combatants participate in a common proposal pass sorted by stable ID. Nearby movers receive bounded deterministic left-side avoidance. Overlapping proposed circles receive accumulated symmetric pair corrections; the result is statically revalidated and speed-clamped. Exact co-location uses a stable fallback direction. Contact has no damage.
 
 Navigation tracks objective, path, waypoint index, status, progress, retries, and diagnostics. Insufficient progress is counted in ticks. At the provisional 45-tick threshold, the unit replans deterministically. Failed routes hold safely and retry after the configured interval. There is no teleporting or random escape direction.
+
+The diagnostic term “blocked tick” is therefore broader than physical collision rejection: it is a tick where distance to the active waypoint improves by less than the configured progress epsilon while movement remains requested. Stage 8E preserves that existing definition and separately attributes physical, waypoint, objective-change, nearby-unit, and turning evidence.
 
 ## Event and replay boundaries
 

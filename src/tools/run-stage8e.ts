@@ -1,0 +1,21 @@
+import { writeFileSync } from "node:fs";
+import { performance } from "node:perf_hooks";
+import { canonicalJson } from "../core/canonical-json.js";
+import { aggregateStage8EDiagnostics, runStage8EDiagnosticMatch } from "../diagnostics/stage8e-movement.js";
+import { deterministicBatchIdentity } from "../headless/batch-runner.js";
+import { generateSeedSeries } from "../headless/seed-series.js";
+import { canonicalSha256 } from "../core/hashes.js";
+
+const EXPECTED_STAGE8D_BATCH="d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e";
+const output=process.argv[2]??"benchmarks/stage8e-movement-diagnostic-1000";
+const seeds=generateSeedSeries("0000000000000000",1000),started=performance.now();
+const matches=seeds.map(runStage8EDiagnosticMatch),elapsedMilliseconds=performance.now()-started;
+const gameplayHash=canonicalSha256(deterministicBatchIdentity({count:1000,startSeed:"0000000000000000"},matches.map(m=>m.gameplay)));
+if(gameplayHash!==EXPECTED_STAGE8D_BATCH)throw new Error(`Stage 8D gameplay mismatch: ${gameplayHash}`);
+const analysis=aggregateStage8EDiagnostics(matches),d=analysis.deterministic;
+const performanceData={elapsedMilliseconds,matchesPerMinute:1000/elapsedMilliseconds*60000};
+const report={schemaVersion:"stage8e-report-v1",cohort:{startSeed:seeds[0],endSeed:seeds.at(-1),count:seeds.length,seedSeriesVersion:"uint64-consecutive-v1"},stage8dGameplayBatchHash:gameplayHash,diagnosticHash:analysis.diagnosticHash,performance:performanceData,analysis:d};
+writeFileSync(`${output}.json`,canonicalJson(report));
+const lines=["Stage 8E Residual Movement Diagnostic",`Gameplay batch hash: ${gameplayHash}`,`Diagnostic hash: ${analysis.diagnosticHash}`,`Performance: ${performanceData.matchesPerMinute.toFixed(2)} matches/min (${(elapsedMilliseconds/1000).toFixed(2)} sec)`,"",`Blocked: ${d.overall.blockedTicks} ticks in ${d.overall.intervals} intervals; ${d.overall.blockedPer1000CommandedTicks.toFixed(2)}/1,000 commanded ticks`,`Replans: ${d.replans.total}; same-route ${d.replans.sameRoute}; changed-route ${d.replans.changedRoute}; later useful displacement ${d.replans.usefulSubsequentDisplacement}; unresolved at finish ${d.replans.unresolvedAtFinish}`,`Causes: ${JSON.stringify(d.overall.causeTicks)}`,`Secondary evidence: ${JSON.stringify(d.overall.secondaryTicks)}`,`Modes commanded: ${JSON.stringify(d.overall.modeTicks)}`,`Modes blocked: ${JSON.stringify(d.overall.modeBlocked)}`,`Interval duration: mean ${d.overall.intervalDuration.mean.toFixed(2)}, median ${d.overall.intervalDuration.median.toFixed(2)}, P90 ${d.overall.intervalDuration.p90.toFixed(2)}, P95 ${d.overall.intervalDuration.p95.toFixed(2)}, P99 ${d.overall.intervalDuration.p99.toFixed(2)}, max ${d.overall.intervalDuration.maximum}`,"","Builds:",...d.builds.map((b:any)=>`  ${b.id}: live ${b.liveTicks}, commanded ${b.movementCommandedTicks}, blocked ${b.blockedTicks}; ${b.blockedPer1000LiveTicks.toFixed(2)}/1k live, ${b.blockedPer1000CommandedTicks.toFixed(2)}/1k commanded; intervals ${b.intervals}; replans ${b.replans}; displacement ratio ${b.usefulDisplacementRatio.toFixed(3)}; causes ${JSON.stringify(b.causeTicks)}; secondary ${JSON.stringify(b.secondaryTicks)}; modes ${JSON.stringify(b.modeBlocked)}`),"","Collision radii:",...d.collisionRadii.map((b:any)=>`  ${b.id}: blocked ${b.blockedTicks}, ${b.blockedPer1000CommandedTicks.toFixed(2)}/1k commanded, replans ${b.replans}`),"","Outlier seeds:",...Object.entries(d.outlierSeeds).map(([k,v])=>`  ${k}: ${v===null?"none":JSON.stringify(v)}`)];
+writeFileSync(`${output}.txt`,lines.join("\n"));
+console.log(JSON.stringify({gameplayHash,diagnosticHash:analysis.diagnosticHash,performance:performanceData,blocked:d.overall.blockedTicks,replans:d.replans.total}));

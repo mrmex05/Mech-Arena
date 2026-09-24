@@ -73,3 +73,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 8C proved that tolerance-only advancement can cut a radius-expanded corner and create an endless identical-route replan loop.
 - **Status:** IMPLEMENTED; the convention is generic movement/navigation behavior.
 - **Consequences:** Global waypoint tolerance, pathfinding geometry, final arrival, movement tuning, and RNG remain unchanged. Simulator/rules version labels advance to Stage 8D for the authoritative algorithm change; normalized rules configuration data does not change.
+
+## Stage 8E — normalize blockage evidence before another correction
+
+- **Decision:** Keep Stage 8D gameplay frozen and classify blocked intervals in a separate `stage8e-movement-diagnostic-v1` observer.
+- **Reason:** Raw build totals confound movement exposure, survival, turn behavior, collision radius, and physical blockage.
+- **Status:** IMPLEMENTED as diagnostic evidence only.
+- **Consequences:** Gameplay versions/hashes remain unchanged. Evidence shows turning-in-place dominates the current blocked counter; Assault's raw dominance is primarily exposure-related, while radius and build remain confounded by content.

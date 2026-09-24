@@ -18,6 +18,8 @@ Stage 8C reproduces that timeout and attributes it to a movement/path-execution 
 
 Stage 8D applies the approved narrow correction at the shared movement/navigation boundary. For a non-final waypoint inside ordinary tolerance, navigation advances only if the segment from the actual current position to the next waypoint is radius-clear for that combatant. If not, the mech continues toward the current clearance waypoint; final-destination arrival is unchanged. The 1,000-seed validation produced 968 combat victories, 32 zero-survivor finishes, no timeouts, 101,668 blocked ticks, 616 replans, and zero pathfinding failures. This is validation evidence, not permission for balance tuning.
 
+Stage 8E observes the unchanged Stage 8D cohort. Of 101,668 blocked-counter ticks, 91,089 carry turning-in-place evidence, 5,075 static-geometry attribution, 866 deliberate Stage 8D clearance-gate evidence, 4,349 objective/route-change attribution, and only 8 nearby-live-combatant ticks. Assault produces 80.10% of raw blocked ticks but also 78.77% of movement-commanded exposure; its 43.16 blocked ticks per 1,000 commanded ticks is below Heavy's 52.39. These measurements are diagnostic, not approved tuning conclusions.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -41,7 +43,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review the Stage 8D evidence and select one bounded follow-up; no additional remediation or balance work is implied.
+**PLANNED/NEXT:** review Stage 8E's finding that the generic blocked counter mostly measures turning-related insufficient waypoint progress, then approve at most one bounded diagnostic or semantic investigation. No remediation or balance work is implied.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

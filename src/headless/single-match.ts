@@ -4,13 +4,11 @@ import { createReplayManifest } from "../core/replay-manifest.js";
 import { hashFinalState } from "../core/snapshots.js";
 import { stepMatch } from "../core/step-match.js";
 import type { HeadlessMatchResult, WeaponMatchMetrics } from "../domain/batch.js";
-import { MatchPhase, type MatchConfiguration } from "../domain/match.js";
+import { MatchPhase, type MatchConfiguration, type MatchState } from "../domain/match.js";
 import { hashEventStream } from "../events/event-serialization.js";
 import { finalizeTelemetry, hashFinalTelemetry } from "../telemetry/accumulator.js";
 
-export function runHeadlessMatch(seed: string, configuration?: MatchConfiguration): HeadlessMatchResult {
-  const match = initializeMatch(configuration ?? createStandardMatchConfiguration(seed));
-  while (match.phase !== MatchPhase.FINISHED) stepMatch(match, { fireControlMode: "BALANCED_AUTONOMOUS" });
+export function finalizeHeadlessMatchResult(match: MatchState): HeadlessMatchResult {
   const telemetry = finalizeTelemetry(match); const weaponMap = new Map<string, WeaponMatchMetrics>();
   const get = (id: string) => { let value = weaponMap.get(id); if (value === undefined) { value = { weaponId: id, equippedInstances: 0, physicalShots: 0, resolvedAttacks: 0, hits: 0, misses: 0, potentialDamage: 0, actualDamage: 0, armorDamage: 0, structureDamage: 0, heatGenerated: 0, missileAttacks: 0, missileHits: 0, missileMisses: 0 }; weaponMap.set(id, value); } return value; };
   for (const c of match.combatants) for (const e of c.configuration.equipment) if (e.definition.kind === "weapon") get(e.definitionId).equippedInstances++;
@@ -24,4 +22,10 @@ export function runHeadlessMatch(seed: string, configuration?: MatchConfiguratio
     ? match.combatants.filter((c) => c.lifecycle === "ACTIVE").map((c) => { const t = telemetry.combatants.find((x) => x.combatantId === c.id)!; return { combatantId: c.id, buildId: c.configuration.buildDefinitionId, spawnId: c.spawnId!, noTargetTicks: t.noTargetTicks, emptyMemory: c.ai.targetMemories.length === 0 }; })
     : [];
   return Object.freeze({ seed: match.configuration.seedHex64, finishReason: match.telemetry.finishReason!, durationTicks: telemetry.durationTicks, durationSeconds: telemetry.durationSeconds, ...(match.telemetry.winnerId === undefined ? {} : { winnerId: match.telemetry.winnerId }), survivorCount: match.combatants.filter((c) => c.lifecycle === "ACTIVE").length, placements: Object.freeze(placements), eventHash: hashEventStream(match.events), finalStateHash: hashFinalState(match), telemetryHash: hashFinalTelemetry(telemetry), rngDrawCount: match.rngDrawCount, telemetry, replayManifest: createReplayManifest(match), outliers: telemetry.outliers, weapons: Object.freeze([...weaponMap.values()].sort((a,b)=>a.weaponId.localeCompare(b.weaponId))), timeoutSurvivors: Object.freeze(timeoutSurvivors) });
+}
+
+export function runHeadlessMatch(seed: string, configuration?: MatchConfiguration): HeadlessMatchResult {
+  const match = initializeMatch(configuration ?? createStandardMatchConfiguration(seed));
+  while (match.phase !== MatchPhase.FINISHED) stepMatch(match, { fireControlMode: "BALANCED_AUTONOMOUS" });
+  return finalizeHeadlessMatchResult(match);
 }

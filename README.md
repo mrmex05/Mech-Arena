@@ -14,6 +14,8 @@ Stage 8C diagnoses the single Stage 8B timeout without changing gameplay. Read-o
 
 Stage 8D corrects that path-execution mismatch without changing waypoint tolerance or path geometry. A non-final waypoint may be accepted within ordinary tolerance only when the segment from the mech's actual position to the following waypoint is radius-clear; otherwise it continues toward the clearance waypoint. The former timeout seed now finishes in combat, and the committed `benchmarks/stage8d-corner-correction-1000.*` validation contains no timeout across the same 1,000 seeds.
 
+Stage 8E adds a separate read-only movement diagnostic over that exact cohort. It attributes blocked intervals, normalizes them by live and movement-commanded exposure, and preserves the Stage 8D gameplay batch hash. The evidence is stored in `benchmarks/stage8e-movement-diagnostic-1000.*`; it does not change gameplay versions or tuning.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
