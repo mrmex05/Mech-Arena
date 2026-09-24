@@ -1,8 +1,10 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 8B.
+This document describes the implemented architecture through Stage 8C.
 
 Stage 8B adds no gameplay architecture. `large-cohort.ts` is a reporting-only consumer of completed headless results. It creates a separate `stage8b-analysis-v1` canonical analysis hash, excluding wall-clock performance and leaving gameplay, telemetry, replay, and match identities unchanged.
+
+Stage 8C likewise adds no gameplay architecture. `stage8c-investigation.ts` observes ordinary match state before/after production ticks and classifies rejected progress without feeding results back into simulation. Its trace identified a mismatch between visibility-graph corner routes and early waypoint-tolerance advancement; diagnostic data remains outside authoritative state and hashes.
 
 ## Balanced search/reacquisition
 

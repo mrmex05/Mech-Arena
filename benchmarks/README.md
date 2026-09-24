@@ -7,3 +7,5 @@ Files in this directory are historical measurement artifacts, not design authori
 `stage8a-search-100` reruns the identical seeds and configuration after only the approved deterministic search/reacquisition behavior. It is the post-search side of the controlled A/B comparison and does not replace or reinterpret the Stage 7B artifact.
 
 `stage8b-validation-1000` is the separate large-cohort validation evidence for seeds `0000000000000000` through `00000000000003e7`. Its first 100 matches reproduce the Stage 8A hash exactly. The JSON contains canonical deterministic cohort analysis and per-seed replay evidence; performance metadata is explicitly excluded from its batch and analysis hashes. This empirical artifact is not design authority or a balance target.
+
+`stage8c-timeout-diagnostic` is read-only trace evidence for the isolated Stage 8B timeout seed plus three successful controls. It attributes the failure to early waypoint-tolerance advancement near radius-expanded obstacle corners and identical-route replanning. It is diagnostic evidence, not an approved correction.

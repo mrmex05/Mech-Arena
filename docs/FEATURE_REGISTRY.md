@@ -9,7 +9,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 7B batch/reporting | IMPLEMENTED | Sequential headless batches, aggregation, JSON/text output, replay seed evidence. |
 | Stage 8A search/reacquisition | IMPLEMENTED / PROVISIONAL | Zero-RNG public-arena patrol prevents indefinite no-target paralysis without hidden enemy knowledge. |
 | Stage 8B large-cohort validation | IMPLEMENTED | Reporting-only 1,000-seed evidence, including build×spawn and search/outlier analysis. |
-| Further Stage 8 remediation/tuning | PLANNED | Requires review of the isolated Stage 8B timeout and other measured evidence. |
+| Stage 8C timeout diagnosis | IMPLEMENTED | Read-only blockage attribution and one-combatant reproduction; no gameplay correction. |
+| Further Stage 8 remediation/tuning | PLANNED | Requires approval of a bounded correction based on Stage 8C evidence. |
 
 | Feature | Status | Current boundary |
 |---|---|---|

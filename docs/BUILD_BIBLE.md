@@ -14,6 +14,8 @@ The identical 100-seed Stage 8A cohort produced 96 combat victories, 4 zero-surv
 
 Stage 8B is observational validation of the unchanged Stage 8A simulator over 1,000 consecutive seeds. It produced 965 combat victories, 34 zero-survivor finishes, and one hard timeout; mean/median duration were 31.39/29.98 seconds. Search reacquired in 1,691 of 1,761 episodes (96.02%), with 70 searches unresolved only because their matches finished. The single timeout seed `00000000000001b5` is the primary next diagnostic case. These results are empirical evidence, not locked targets or authority to tune builds/spawns.
 
+Stage 8C reproduces that timeout and attributes it to a movement/path-execution boundary: waypoint tolerance advances at 0.15 units, while the survivors stop 0.130 and 0.107 units short of radius-expanded obstacle corners. The next segment then fails static clearance, and deterministic replanning returns the same path. The survivors remain far apart and never enter avoidance/separation proximity. A one-combatant production-component fixture reproduces the loop. No correction is approved by this evidence alone.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -37,7 +39,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** inspect the isolated Stage 8B timeout/search outlier as one bounded, evidence-led investigation.
+**PLANNED/NEXT:** review a narrowly scoped correction to the waypoint/path-execution mismatch demonstrated by Stage 8C.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

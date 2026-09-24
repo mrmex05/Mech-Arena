@@ -1,0 +1,9 @@
+import { writeFileSync } from "node:fs";
+import { canonicalJson } from "../core/canonical-json.js";
+import { investigateSeed, investigationText } from "../diagnostics/stage8c-investigation.js";
+const primary=investigateSeed("00000000000001b5",["combatant-07","combatant-08"]);
+const controls=[investigateSeed("0000000000000000"),investigateSeed("0123456789abcdef"),investigateSeed("00000000000002f7")];
+const report={schemaVersion:"stage8c-diagnostic-v1",finding:{classification:"STATIC_CORNER_CLEARANCE_EXECUTION_MISMATCH",summary:"Waypoint tolerance advances before the radius-expanded obstacle corner is physically reached; the next segment is path-valid only from the exact corner, so movement rejects every step and replanning regenerates the identical route.",liveCombatantInteraction:false,searchObjectiveCycling:false,pathfindingFailure:false,minimalReproduction:"One assault-radius combatant at combatant-07's stalled position reproduces the same no-motion, successful-replan loop with all other combatants destroyed."},primary,controls:controls.map(x=>({seed:x.seed,finishReason:x.finishReason,durationTicks:x.durationTicks,rngDrawCount:x.rngDrawCount,eventHash:x.eventHash,finalStateHash:x.finalStateHash,telemetryHash:x.telemetryHash,searchers:x.combatants.map((c:any)=>({combatantId:c.combatantId,searchEpisodes:c.searchEpisodes.length,actualDistance:c.actualDistance,netSearchDisplacement:c.netSearchDisplacement,blockedBy:c.blockedBy,replans:c.replans.length,repeatedSameRouteReplans:c.repeatedSameRouteReplans,minimumEnemyDistance:c.minimumEnemyDistance}))}))};
+writeFileSync("benchmarks/stage8c-timeout-diagnostic.json",canonicalJson(report));
+writeFileSync("benchmarks/stage8c-timeout-diagnostic.txt",investigationText(primary));
+console.log(JSON.stringify({finishReason:primary.finishReason,eventHash:primary.eventHash,finalStateHash:primary.finalStateHash,telemetryHash:primary.telemetryHash,rngDrawCount:primary.rngDrawCount}));

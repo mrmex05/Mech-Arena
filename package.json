@@ -14,7 +14,8 @@
     "test:determinism": "npm run build && node --test dist/tests/determinism/*.test.js",
     "test:math-random": "npm run build && node --test dist/tests/unit/core/math-random-guard.test.js",
     "benchmark": "npm run build && node dist/src/tools/run-batch.js",
-    "benchmark:stage8b": "npm run build && node dist/src/tools/run-stage8b.js"
+    "benchmark:stage8b": "npm run build && node dist/src/tools/run-stage8b.js",
+    "diagnose:stage8c": "npm run build && node dist/src/tools/run-stage8c.js"
   },
   "devDependencies": {
     "@types/node": "24.5.2",

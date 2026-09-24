@@ -1,0 +1,35 @@
+Stage 8C diagnostic: 00000000000001b5
+Result: HARD_TIMEOUT at tick 10800; RNG 349
+Hashes: event 43fa5cf6a6c9f526fa45f064c219b793001dced5b5be2315653235f05c32cf65; final 9f1646c8a106a8682c5cf0a6840e486b4b65e45e94a1c75c8270f8e52a9b9031; telemetry 2d96ac43a82c5abe5fa0c4a44d5f462ff00cb73b490b89ee8e9447902a0d182e
+
+Focused combatants:
+  combatant-07 (spawn-02): commanded 507.80, actual 3.55, net-search 2.43, min-enemy 59.92, blocked {"INSUFFICIENT_PROGRESS":305,"STATIC_GEOMETRY":9780}, replans 222 (222 same-route)
+    search 706, objective 706 (-34,-38), selected at (-33.082,24.831), path [{"x":-33.41,"y":22.41},{"x":-34,"y":-38}]
+    replan range 904-10849; final position {"x":-33.28014689372639,"y":22.408579107719586}; final path [{"x":-33.41,"y":22.41},{"x":-34,"y":-38}]
+  combatant-08 (spawn-06): commanded 451.55, actual 0.00, net-search 0.00, min-enemy 80.29, blocked {"STATIC_GEOMETRY":8830,"INSUFFICIENT_PROGRESS":200}, replans 200 (200 same-route)
+    search 1831, objective 1831 (-52,-25), selected at (33.410,-22.303), path [{"x":33.41,"y":-22.41},{"x":-52,"y":-25}]
+    replan range 1875-10830; final position {"x":33.40950987905591,"y":-22.30286928855574}; final path [{"x":33.41,"y":-22.41},{"x":-52,"y":-25}]
+
+Timeline:
+  202: MECH_DESTROYED {"combatantId":"combatant-01","creditedAttackerId":"combatant-06","attackId":"attack:00000076:combatant-06:equipment:01:08","destructionTick":202,"destructionEventSequence":291,"simultaneousEliminationGroupId":"simultaneous-elimination:00000202","placement":8}
+  203: TARGET_LOST {"combatantId":"combatant-04","targetId":"combatant-01","reason":"DESTROYED"}
+  203: TARGET_LOST {"combatantId":"combatant-06","targetId":"combatant-01","reason":"DESTROYED"}
+  354: MECH_DESTROYED {"combatantId":"combatant-03","creditedAttackerId":"combatant-07","attackId":"attack:00000316:combatant-07:equipment:02:03","destructionTick":354,"destructionEventSequence":404,"simultaneousEliminationGroupId":"simultaneous-elimination:00000354","placement":7}
+  355: TARGET_LOST {"combatantId":"combatant-07","targetId":"combatant-03","reason":"DESTROYED"}
+  436: MECH_DESTROYED {"combatantId":"combatant-02","creditedAttackerId":"combatant-05","attackId":"attack:00000436:combatant-05:equipment:03:01","destructionTick":436,"destructionEventSequence":559,"simultaneousEliminationGroupId":"simultaneous-elimination:00000436","placement":6}
+  437: TARGET_LOST {"combatantId":"combatant-05","targetId":"combatant-02","reason":"DESTROYED"}
+  437: TARGET_LOST {"combatantId":"combatant-07","targetId":"combatant-02","reason":"DESTROYED"}
+  556: MECH_DESTROYED {"combatantId":"combatant-06","creditedAttackerId":"combatant-08","attackId":"attack:00000556:combatant-08:equipment:05:01","destructionTick":556,"destructionEventSequence":609,"simultaneousEliminationGroupId":"simultaneous-elimination:00000556","placement":5}
+  557: TARGET_LOST {"combatantId":"combatant-04","targetId":"combatant-06","reason":"DESTROYED"}
+  557: TARGET_LOST {"combatantId":"combatant-08","targetId":"combatant-06","reason":"DESTROYED"}
+  616: TARGET_LOST {"combatantId":"combatant-07","targetId":"combatant-05","reason":"MEMORY_EXPIRED"}
+  706: TARGET_LOST {"combatantId":"combatant-07","targetId":"combatant-04","reason":"MEMORY_EXPIRED"}
+  706: SEARCH_STARTED {"combatantId":"combatant-07","enemyCount":3}
+  706: SEARCH_OBJECTIVE_SELECTED {"combatantId":"combatant-07","objective":{"x":-34,"y":-38},"objectiveCursor":6}
+  1068: MECH_DESTROYED {"combatantId":"combatant-04","creditedAttackerId":"combatant-08","attackId":"attack:00001036:combatant-08:equipment:03:01","destructionTick":1068,"destructionEventSequence":791,"simultaneousEliminationGroupId":"simultaneous-elimination:00001068","placement":4}
+  1069: TARGET_LOST {"combatantId":"combatant-08","targetId":"combatant-04","reason":"DESTROYED"}
+  1816: MECH_DESTROYED {"combatantId":"combatant-05","creditedAttackerId":"combatant-08","attackId":"attack:00001756:combatant-08:equipment:04:01","destructionTick":1816,"destructionEventSequence":971,"simultaneousEliminationGroupId":"simultaneous-elimination:00001816","placement":3}
+  1817: TARGET_LOST {"combatantId":"combatant-08","targetId":"combatant-05","reason":"DESTROYED"}
+  1831: SEARCH_STARTED {"combatantId":"combatant-08","enemyCount":1}
+  1831: SEARCH_OBJECTIVE_SELECTED {"combatantId":"combatant-08","objective":{"x":-52,"y":-25},"objectiveCursor":7}
+  10861: MATCH_FINISHED {"reason":"HARD_TIMEOUT"}

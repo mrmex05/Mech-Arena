@@ -10,6 +10,8 @@ Stage 8A adds the provisional deterministic `arena-spawns-v1` search policy. An 
 
 Stage 8B validates the unchanged Stage 8A simulator across 1,000 consecutive seeds. The committed `benchmarks/stage8b-validation-1000.*` evidence reproduces the Stage 8A 100-seed prefix and a full independent rerun, while adding reporting-only build×spawn, detailed search, duration, heat, targeting, weapon, movement, and outlier analysis. It does not change gameplay identity or tuning.
 
+Stage 8C diagnoses the single Stage 8B timeout without changing gameplay. Read-only traces show both survivors stop just inside the configured waypoint tolerance before radius-expanded obstacle corners; the following segment is valid only from the exact corner, physical movement rejects it, and each replan regenerates the same route. Evidence and successful controls are preserved under `benchmarks/stage8c-timeout-diagnostic.*`.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone

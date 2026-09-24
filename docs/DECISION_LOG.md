@@ -59,3 +59,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** A 100-match controlled correction is encouraging but too small to characterize rare timeout/search and spawn×build interactions.
 - **Status:** Implemented reporting evidence; no gameplay change.
 - **Consequences:** The 100-seed prefix must reproduce before interpretation; performance is excluded from deterministic hashes; empirical rates remain investigation inputs, not balance requirements.
+
+## Stage 8C — diagnose before correcting
+
+- **Decision:** Attribute the isolated timeout with external read-only traces and a production-component reproduction; do not alter movement/search.
+- **Reason:** Valid pathfinding plus zero reported failures did not explain the extreme blocked/replan counts.
+- **Status:** Diagnostic evidence complete; correction unapproved.
+- **Consequences:** Evidence identifies early waypoint advancement before obstacle-corner clearance and identical-route replanning. Authoritative versions and hashes remain unchanged.

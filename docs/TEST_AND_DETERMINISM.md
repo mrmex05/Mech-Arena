@@ -10,6 +10,8 @@ Batch seed series `uint64-consecutive-v1` adds the zero-based match index to the
 
 Stage 8B runs seeds `0000000000000000` through `00000000000003e7`. Its first 100 matches reproduce Stage 8A batch hash `1b86aab93a17bc077b098fb6d1cb8440d23218ad8819188f187be1ca52bc22d9`. The 1,000-match batch hash is `05c19418df94dd51c949f64caf631cd85709ad680e5b037fa37150cd4d665baa`; the separate reporting-analysis hash is `89a6563aa6bc904157a242be600ac634af9a6427f7342e4d926a5e0c5d3282df`. An independent full rerun reproduced both exactly. Neither hash contains performance metadata.
 
+Stage 8C diagnostic observation leaves seed `00000000000001b5` unchanged: event `43fa5cf6a6c9f526fa45f064c219b793001dced5b5be2315653235f05c32cf65`, final state `9f1646c8a106a8682c5cf0a6840e486b4b65e45e94a1c75c8270f8e52a9b9031`, telemetry `2d96ac43a82c5abe5fa0c4a44d5f462ff00cb73b490b89ee8e9447902a0d182e`, and 349 draws. A one-combatant fixture reproduces static corner blockage with zero new RNG and successful identical-route replanning.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.
