@@ -61,6 +61,27 @@ export function validateDefinitions(
       } catch (error) {
         problems.push(`${weapon.id} has invalid range profile: ${(error as Error).message}`);
       }
+      if (!Number.isFinite(weapon.cooldownSeconds) || weapon.cooldownSeconds < 0) {
+        problems.push(`${weapon.id} cooldown must be finite and non-negative`);
+      }
+      if (!Number.isFinite(weapon.heat) || weapon.heat < 0) {
+        problems.push(`${weapon.id} heat must be finite and non-negative`);
+      }
+      if (!Number.isFinite(weapon.damage) || weapon.damage < 0) {
+        problems.push(`${weapon.id} damage must be finite and non-negative`);
+      }
+      if (weapon.attackMode === "PROJECTILE" && (!Number.isFinite(weapon.projectileSpeed) || weapon.projectileSpeed! <= 0)) {
+        problems.push(`${weapon.id} projectile speed must be finite and positive`);
+      }
+      if (weapon.attackMode === "INSTANT" && weapon.projectileSpeed !== undefined) {
+        problems.push(`${weapon.id} instant attack must not define projectile speed`);
+      }
+      if (weapon.resolutionKind === "partial-volley" && (!Number.isInteger(weapon.missileCount) || weapon.missileCount! <= 0)) {
+        problems.push(`${weapon.id} missile count must be a positive integer`);
+      }
+      if (weapon.resolutionKind === "single" && weapon.missileCount !== undefined) {
+        problems.push(`${weapon.id} single attack must not define missile count`);
+      }
     }
   }
 

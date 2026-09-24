@@ -1,6 +1,6 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 5A. Planned firing, damage, and AI systems are identified explicitly and are not presented as existing behavior.
+This document describes the implemented architecture through Stage 5B. Planned damage and AI systems are identified explicitly and are not presented as existing behavior.
 
 ## Dependency direction
 
@@ -55,7 +55,11 @@ Events are not mutable views of state. `emitEvent` structured-clones payloads, d
 
 ### Combat
 
-`src/combat` owns validated interpolation, range effectiveness, movement penalties, hit-chance calculation, cooling, heat-state hysteresis, projected heat, thermal firing legality, environmental heat, and the authoritative thermal tick. These calculations consume no RNG and do not fire weapons.
+`src/combat` owns range/accuracy/heat calculations plus firing evaluation, intent gathering, commit, attack creation, projectile advancement, and hit/miss resolution. Evaluation consumes no RNG; committed attacks consume launch rolls.
+
+Firing requests supply attacker, target, and group; no target-selection AI exists. All accepted intents are gathered from the same pre-commit state, with deterministic cumulative heat reservation, then committed by stable combatant/group/weapon ordering. Every physical weapon retains its own `readyTick`; a group may fire only its currently eligible members.
+
+The provisional diagnostic mapping is Medium Laser and Heavy Energy as instant attacks, Autocannon at 60 world units/second, SRM at 36, and LRM at 24. SRM launches six independently rolled missiles and LRM ten. Projectile travel uses `ceil(distance / speed * tickRate)` with a one-tick minimum. Outcomes are rolled at launch and never rerolled; resolution emits hit/miss and potential damage but does not mutate durability.
 
 ## Fixed-timestep lifecycle
 
@@ -71,7 +75,7 @@ Implemented lifecycle:
 
 ## Update ordering
 
-The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 5A the actual step performs:
+The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 5B the actual step performs:
 
 1. Increment tick and apply lifecycle transitions.
 2. Activate combatants when deployment completes.
@@ -79,9 +83,12 @@ The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Throug
 4. Build movement proposals from the common state.
 5. Apply static constraints, local avoidance, symmetric separation, speed clamping, movement commit, and navigation progress/recovery.
 6. Apply fixed-tick cooling and environmental heat, update hysteretic heat state, and emit `HEAT_STATE_CHANGED` only on transition.
-7. Apply hard-timeout finalization.
+7. Evaluate supplied scripted firing requests and gather immutable intents before mutation.
+8. Commit intents by combatant, group, and weapon ID; apply cooldown/heat and consume launch RNG.
+9. Advance projectiles and resolve due attacks from stored outcomes without damage.
+10. Apply hard-timeout finalization.
 
-Perception, tactical AI, cooldowns, firing, attacks, damage, placement, and telemetry sampling remain unimplemented extension points.
+Perception, tactical AI, damage, placement, and telemetry sampling remain unimplemented extension points.
 
 ## Spatial initialization and LOS
 
@@ -107,7 +114,7 @@ Navigation tracks objective, path, waypoint index, status, progress, retries, an
 
 ## Event and replay boundaries
 
-Implemented events include match start/state changes, spawn assignment, activation, movement intent/arrival, pathfinding failure, heat-state changes, escalation, and match finish. The event type union reserves future firing/damage event names, which are not emitted.
+Implemented events include lifecycle, spawn/activation, movement/pathfinding, heat transitions, group firing, projectile launch, attack hit/miss, escalation, and match finish. Damage/destruction events remain reserved and are not emitted.
 
 Replay manifests contain version identities, seed, tick rate, normalized combatants, complete arena content/hash, content/rules hashes, and optional expected event/final-state hashes and diagnostics. Presentation state is excluded. The rules hash includes authoritative movement, accuracy, and heat configuration; weapon range profiles are covered by the content hash.
 
@@ -117,8 +124,6 @@ The architecture preserves state/types and update slots for attacks/projectiles,
 
 Not implemented:
 
-- Weapon readiness, firing, volleys, or missiles
-- Attacks/projectile advancement or hit resolution
 - Armor/structure damage and destruction
 - Balanced perception, targeting, commitment, threat override, and tactical positioning
 - Telemetry aggregation and outlier detection

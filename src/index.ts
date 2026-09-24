@@ -63,3 +63,5 @@ export * from "./combat/accuracy.js";
 export * from "./combat/heat.js";
 export * from "./combat/range.js";
 export { stepThermal } from "./combat/thermal-update.js";
+export * from "./combat/firing.js";
+export * from "./combat/attacks.js";

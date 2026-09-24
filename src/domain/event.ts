@@ -1,5 +1,6 @@
 import type { CombatantId, MatchId, SpawnId } from "./ids.js";
 import type { Vector2 } from "./vector.js";
+import type { AttackId, EquipmentInstanceId, ProjectileId, WeaponGroupId } from "./ids.js";
 
 export type GameEventType =
   | "MATCH_STARTED"
@@ -58,6 +59,40 @@ export interface HeatStateChangedPayload {
   readonly to: "NORMAL" | "HOT" | "CRITICAL";
   readonly currentHeat: number;
   readonly heatCapacity: number;
+}
+
+export interface WeaponGroupFiredPayload {
+  readonly attackerId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly weaponGroupId: WeaponGroupId;
+  readonly weaponInstanceIds: readonly EquipmentInstanceId[];
+  readonly heatGenerated: number;
+  readonly attackCount: number;
+}
+
+export interface ProjectileLaunchedPayload {
+  readonly projectileId: ProjectileId;
+  readonly attackId: AttackId;
+  readonly attackerId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly weaponInstanceId: EquipmentInstanceId;
+  readonly launchTick: number;
+  readonly resolutionTick: number;
+  readonly origin: Vector2;
+  readonly targetPositionAtLaunch: Vector2;
+}
+
+export interface AttackResolvedPayload {
+  readonly attackId: AttackId;
+  readonly attackerId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly weaponInstanceId: EquipmentInstanceId;
+  readonly weaponGroupId: WeaponGroupId;
+  readonly missileOrdinal?: number;
+  readonly missileCount?: number;
+  readonly potentialDamage: number;
+  readonly hitRoll: number;
+  readonly finalHitChance: number;
 }
 
 export interface MatchFinishedPayload {

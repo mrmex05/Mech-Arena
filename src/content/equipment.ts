@@ -18,6 +18,7 @@ export const WEAPON_DEFINITIONS: readonly WeaponDefinition[] = Object.freeze([
     equipmentCapacity: 1,
     role: "medium-general",
     resolutionKind: "single",
+    attackMode: "INSTANT",
   },
   {
     id: asId<"EquipmentDefinitionId">("autocannon"),
@@ -35,6 +36,8 @@ export const WEAPON_DEFINITIONS: readonly WeaponDefinition[] = Object.freeze([
     equipmentCapacity: 2,
     role: "medium-long-low-heat",
     resolutionKind: "single",
+    attackMode: "PROJECTILE",
+    projectileSpeed: 60,
   },
   {
     id: asId<"EquipmentDefinitionId">("srm-launcher"),
@@ -52,6 +55,9 @@ export const WEAPON_DEFINITIONS: readonly WeaponDefinition[] = Object.freeze([
     equipmentCapacity: 2,
     role: "short-burst",
     resolutionKind: "partial-volley",
+    attackMode: "PROJECTILE",
+    projectileSpeed: 36,
+    missileCount: 6,
   },
   {
     id: asId<"EquipmentDefinitionId">("lrm-launcher"),
@@ -69,6 +75,9 @@ export const WEAPON_DEFINITIONS: readonly WeaponDefinition[] = Object.freeze([
     equipmentCapacity: 2,
     role: "long-pressure",
     resolutionKind: "partial-volley",
+    attackMode: "PROJECTILE",
+    projectileSpeed: 24,
+    missileCount: 10,
   },
   {
     id: asId<"EquipmentDefinitionId">("heavy-energy"),
@@ -86,5 +95,6 @@ export const WEAPON_DEFINITIONS: readonly WeaponDefinition[] = Object.freeze([
     equipmentCapacity: 3,
     role: "medium-long-high-heat",
     resolutionKind: "single",
+    attackMode: "INSTANT",
   },
 ]);

@@ -1,10 +1,12 @@
 import type { CombatantActivatedPayload } from "../domain/event.js";
-import { MatchPhase, type MatchState } from "../domain/match.js";
+import { MatchPhase, type MatchState, type MatchStepInput } from "../domain/match.js";
 import { emitEvent } from "../events/event-emitter.js";
 import { compareIds } from "../domain/ids.js";
 import { finishMatch, transitionMatch } from "./state-machine.js";
 import { stepMovement } from "../arena/movement.js";
 import { stepThermal } from "../combat/thermal-update.js";
+import { gatherFiringIntents } from "../combat/firing.js";
+import { advanceAndResolveAttacks, commitFiringIntents } from "../combat/attacks.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
   "state-transitions",
@@ -44,7 +46,7 @@ function activateAllCombatants(match: MatchState): void {
   }
 }
 
-export function stepMatch(match: MatchState): void {
+export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
   if (match.phase === MatchPhase.FINISHED) {
     throw new Error("Cannot step a finished match");
   }
@@ -80,6 +82,9 @@ export function stepMatch(match: MatchState): void {
   // objectives remain external inputs until Balanced AI is implemented.
   stepMovement(match);
   stepThermal(match);
+  const intents = gatherFiringIntents(match, input.firingRequests ?? []);
+  commitFiringIntents(match, intents);
+  advanceAndResolveAttacks(match);
 
   if (
     (match.phase === MatchPhase.ACTIVE || match.phase === MatchPhase.ESCALATION) &&

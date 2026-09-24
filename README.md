@@ -4,7 +4,7 @@ This repository contains the headless deterministic combat simulator used to ans
 
 ## Current milestone
 
-Stage 5A adds deterministic range effectiveness, movement-based accuracy penalties, hit-chance calculation, cooling, heat-state hysteresis, projected heat, and pure thermal firing eligibility to the established spatial/movement foundation. Weapons still do not fire; damage, tactical AI, telemetry accumulation, and batches remain intentionally unimplemented.
+Stage 5B adds independent physical-weapon cooldowns, weapon-group firing evaluation, immutable gathered intents, launch-time hit rolls, deterministic attacks/projectiles, and partial missile hits. Resolved hits carry potential damage but do not alter armor or structure; damage, tactical AI, telemetry accumulation, and batches remain intentionally unimplemented.
 
 The provisional arena is 120 by 90 centered world units with five axis-aligned rectangular blockers and eight validated perimeter spawns. Obstacle-edge or corner tangency blocks LOS within the centralized geometry tolerance. LOS considers static obstacles only; live mechs do not block it.
 

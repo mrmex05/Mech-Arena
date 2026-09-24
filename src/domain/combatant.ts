@@ -15,6 +15,7 @@ import type {
 import type { MutableVector2 } from "./vector.js";
 import type { NavigationState } from "./navigation.js";
 import type { WeaponGroupState } from "./weapon-group.js";
+import type { WeaponInstance } from "./weapon.js";
 
 export interface BuildEquipmentSlot {
   readonly slotId: string;
@@ -68,7 +69,7 @@ export interface CombatantState {
   armor: number;
   structure: number;
   heat: CombatantHeatState;
-  equipment: EquipmentInstance[];
+  equipment: (EquipmentInstance | WeaponInstance)[];
   weaponGroups: WeaponGroupState[];
   ai: BalancedAiState;
   destructionTick?: number;

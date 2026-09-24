@@ -11,6 +11,7 @@ export type WeaponRole =
   | "medium-long-high-heat";
 
 export type WeaponResolutionKind = "single" | "partial-volley";
+export type AttackMode = "INSTANT" | "PROJECTILE";
 
 export interface RangeProfilePoint {
   readonly distance: number;
@@ -32,6 +33,9 @@ export interface WeaponDefinition extends EquipmentDefinitionBase {
   readonly heat: number;
   readonly role: WeaponRole;
   readonly resolutionKind: WeaponResolutionKind;
+  readonly attackMode: AttackMode;
+  readonly projectileSpeed?: number;
+  readonly missileCount?: number;
 }
 
 export interface WeaponInstance extends EquipmentInstance {

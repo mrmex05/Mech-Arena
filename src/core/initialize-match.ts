@@ -46,11 +46,18 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
           coolingPerSecond: combatant.chassis.coolingPerSecond,
           state: "NORMAL",
         },
-        equipment: combatant.equipment.map((item) => ({
-          id: item.instanceId,
-          definitionId: item.definitionId,
-          operational: true,
-        })),
+        equipment: combatant.equipment.map((item) => item.definition.kind === "weapon"
+          ? {
+              id: item.instanceId,
+              definitionId: item.definitionId,
+              operational: true,
+              readyTick: 0,
+            }
+          : {
+              id: item.instanceId,
+              definitionId: item.definitionId,
+              operational: true,
+            }),
         weaponGroups: combatant.weaponGroups.map((group) => ({
           id: group.id,
           memberInstanceIds: [...group.memberInstanceIds],

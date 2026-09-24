@@ -1,16 +1,16 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 5A. It does not replace the authoritative design specification.
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 5B. It does not replace the authoritative design specification.
 
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
 
-The current repository proves deterministic configuration, deployment, arena geometry, line of sight, continuous movement/navigation, and pure range, accuracy, movement-penalty, and heat calculations. It does **not** yet fire weapons or produce damage.
+The current repository proves deterministic configuration, deployment, arena geometry, movement/navigation, range/accuracy/heat, and scripted deterministic weapon firing through hit/miss resolution. Hits do **not** yet apply damage.
 
 ## Current status
 
-**IMPLEMENTED through Stage 5A:**
+**IMPLEMENTED through Stage 5B:**
 
 - TypeScript project and strict build/test workflow on Node.js 24.
 - Typed domain models and versioned diagnostic content.
@@ -21,8 +21,9 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Immutable copied events for implemented state changes and telemetry/replay foundation types.
 - Automated tests, deterministic golden fixtures, and a `Math.random()` source guard.
 - Versioned piecewise-linear weapon ranges, world-speed accuracy penalties, clamped probability calculations, fixed-tick cooling, hysteretic heat states, projected heat/thermal legality, and an escalation-heat hook.
+- Independent physical cooldowns, partial-ready weapon groups, gathered immutable firing intents, stable commit order, launch-time RNG, deterministic travel, and partial missile hits.
 
-**PLANNED/NEXT:** Stage 5B weapon readiness/firing and deterministic attack/projectile foundations. Stage 5C damage/destruction remains later.
+**PLANNED/NEXT:** Stage 5C armor/structure damage, destruction, KO credit, simultaneous elimination, and placement.
 
 **NOT IMPLEMENTED:** Balanced tactical AI, target selection, combat positioning, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 
@@ -69,7 +70,9 @@ Light, Medium, Heavy, and Assault are exaggerated diagnostic templates. Their ar
 
 The repository defines five provisional test weapons: Medium Laser, Autocannon, SRM Launcher, LRM Launcher, and Heavy Energy. It also defines Light Skirmisher, Medium Generalist, Heavy Fire Support, and Assault Brawler benchmark builds, with two copies of each in the normalized eight-combatant configuration.
 
-Definitions, groups, and range profiles are validated. Probability and heat calculations exist, but weapon firing is not implemented. Equipment is the general base model; a weapon is one specialization. Equipment itself does not imply firing, damage, range, accuracy, heat, or cooldown.
+Definitions, groups, range profiles, cooldowns, attack modes, projectile speeds, and missile counts are validated. Scripted requests use the production firing pipeline; autonomous firing is not implemented. Equipment remains the general base model and does not imply weapon-only behavior.
+
+The provisional diagnostic launch mapping uses instant Medium Laser/Heavy Energy attacks, projectile Autocannon/SRM/LRM attacks, six missiles per SRM volley, and ten per LRM volley. Every missile is rolled independently at launch. These values exist to exercise both timing paths and are not production effects specifications.
 
 ## Deterministic architecture
 
@@ -115,6 +118,7 @@ Future telemetry observes events/snapshots without changing simulation state. Fu
 - **Stage 4B:** continuous movement/turning, deterministic visibility-graph navigation, collision/separation, blockage recovery.
 - **Stage 4B.1:** movement/navigation tuning added to replay identity and version labels reconciled.
 - **Stage 5A:** deterministic range effectiveness, accuracy penalties, hit chance, cooling, heat hysteresis, projected heat, and thermal firing eligibility.
+- **Stage 5B:** independent weapon readiness, gathered firing intents, attacks/projectiles, launch-time rolls, and partial missile success without damage.
 
 ## Definition of done philosophy
 
@@ -126,4 +130,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 
 ## Deterministic configuration identity
 
-Simulator, rules, and diagnostic-content identities now identify Stage 5A. The rules hash covers movement/navigation plus accuracy and heat rules; the content hash covers weapon-specific range profiles. These hashes feed replay and match identity without duplicating their source values.
+Simulator and diagnostic-content identities identify Stage 5B; rules remain at Stage 5A because no global rule configuration changed. Content identity covers weapon-specific range, cooldown, heat, damage, attack mode, projectile speed, and missile count.

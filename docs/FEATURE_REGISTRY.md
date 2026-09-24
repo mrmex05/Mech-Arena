@@ -5,7 +5,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Feature | Status | Current boundary |
 |---|---|---|
 | Deterministic RNG | IMPLEMENTED | `xoshiro128**-v1`, SplitMix64 expansion, explicit draws/snapshots. |
-| Replay identity/manifests | IMPLEMENTED | Seed, versions, normalized combatants, arena and hashes, including authoritative movement rules. |
+| Replay identity/manifests | IMPLEMENTED | Seed, versions, normalized combatants, arena and authoritative content/rules hashes. |
 | Match state machine | IMPLEMENTED | Initialization, deployment, simultaneous activation, escalation transition, hard-timeout finish. |
 | Same-tick elimination convention | PROVISIONAL | Domain/schema support only; destruction not implemented. |
 | Solaris diagnostic arena | IMPLEMENTED / PROVISIONAL | Fixed 120x90 content, five rectangles; not final arena design. |
@@ -19,11 +19,11 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Blocked recovery | IMPLEMENTED / PROVISIONAL | Tick-based detection, deterministic replan, safe retry. |
 | Range effectiveness | IMPLEMENTED / PROVISIONAL | Five validated piecewise-linear world-unit profiles; range changes hit probability, not damage. |
 | Accuracy and movement penalties | IMPLEMENTED / PROVISIONAL | Actual world speed drives target/shooter curves; pure result clamps to 95%; no chassis modifier or RNG roll. |
-| Heat foundation | IMPLEMENTED / PROVISIONAL | Fixed-tick cooling, capacity hysteresis, projected heat, and pure thermal legality; no firing, shutdown, or damage. |
-| Weapon definitions/groups | IMPLEMENTED-DATA | Five weapons and four grouped builds validate; no firing behavior. |
-| Weapon cooldown/firing | PLANNED | Stage 5. |
-| Missile partial volleys | LOCKED-DESIGN / PLANNED | Stage 5 deterministic resolution. |
-| Attack/projectile state | IMPLEMENTED-SCAFFOLD | Types/arrays only; no launch/advance/resolution. |
+| Heat foundation | IMPLEMENTED / PROVISIONAL | Cooling, hysteresis, projection, thermal legality, and committed weapon heat; no shutdown or damage. |
+| Weapon definitions/groups | IMPLEMENTED / PROVISIONAL | Five weapons and benchmark groups drive independent-member scripted firing. |
+| Weapon cooldown/firing | IMPLEMENTED / PROVISIONAL | Every physical weapon owns `readyTick`; groups coordinate eligible members through scripted requests. |
+| Missile partial volleys | IMPLEMENTED / PROVISIONAL | SRM uses 6 and LRM 10 launch-time rolls; deterministic partial masks are preserved. |
+| Attack/projectile state | IMPLEMENTED / PROVISIONAL | Deterministic IDs, launch snapshots, travel, and stored hit/miss resolution; no damage. |
 | Armor/structure damage | LOCKED-DESIGN / PLANNED | Data initialized; damage/overflow absent. |
 | Destruction, KO, placement | LOCKED-DESIGN / PLANNED | Schema/event slots exist; mechanics absent. |
 | Balanced AI | LOCKED-DESIGN / PLANNED | Doctrine/state shapes only; no perception/targeting/tactical objectives. |

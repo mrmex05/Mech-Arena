@@ -123,3 +123,16 @@ test("weapon range profiles participate in deterministic content identity", () =
     : weapon);
   assert.notEqual(canonicalSha256(changed), baseline);
 });
+
+test("Stage 5B weapon launch fields participate in deterministic content identity", () => {
+  const baseline = canonicalSha256(WEAPON_DEFINITIONS);
+  const variants = [
+    WEAPON_DEFINITIONS.map((weapon, index) => index === 0 ? { ...weapon, cooldownSeconds: weapon.cooldownSeconds + 0.1 } : weapon),
+    WEAPON_DEFINITIONS.map((weapon, index) => index === 1 ? { ...weapon, projectileSpeed: weapon.projectileSpeed! + 1 } : weapon),
+    WEAPON_DEFINITIONS.map((weapon, index) => index === 2 ? { ...weapon, missileCount: weapon.missileCount! + 1 } : weapon),
+    WEAPON_DEFINITIONS.map((weapon, index) => index === 0 ? { ...weapon, heat: weapon.heat + 1 } : weapon),
+    WEAPON_DEFINITIONS.map((weapon, index) => index === 0 ? { ...weapon, damage: weapon.damage + 1 } : weapon),
+    WEAPON_DEFINITIONS.map((weapon, index) => index === 0 ? { ...weapon, attackMode: "PROJECTILE", projectileSpeed: 100 } : weapon),
+  ];
+  for (const variant of variants) assert.notEqual(canonicalSha256(variant), baseline);
+});

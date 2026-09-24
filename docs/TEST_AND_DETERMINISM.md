@@ -1,6 +1,6 @@
 # Test and Determinism Contract
 
-This document records the implemented deterministic boundary and merge gate through Stage 5A.
+This document records the implemented deterministic boundary and merge gate through Stage 5B.
 
 ## Compatibility contract
 
@@ -18,6 +18,7 @@ The current contract targets Node.js major 24 and IEEE-754 number behavior withi
 - Every draw receives a diagnostic purpose string.
 - Authoritative source must not call `Math.random()`.
 - Movement, pathfinding, avoidance, separation, and blocked recovery consume zero RNG.
+- Firing evaluation, cooldown/LOS/range/heat checks, travel, and resolution consume zero RNG. Each committed direct shot consumes one launch roll; each missile consumes one in weapon-instance then ordinal order, including 0%/100% chances.
 
 Spawn assignment is currently the only normal match RNG consumer. Shuffling eight spawns consumes seven draws.
 
@@ -49,7 +50,7 @@ SHA-256 hashes canonical arena content, event streams, and final snapshots. Matc
 
 Presentation state is never included.
 
-The rules configuration hash covers authoritative movement/navigation, accuracy, and heat rules. Weapon range profiles participate in the content hash. Simulator, rules, and diagnostic-content versions identify Stage 5A.
+The rules hash covers movement/navigation, accuracy, and heat. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator/content identify Stage 5B; events use `mech-events-v2`.
 
 ## Golden regression policy
 
@@ -64,22 +65,27 @@ Never regenerate hashes solely because a test fails.
 
 ## Current known fixtures
 
-### Stage 5A no-combat synthetic match
+### Stage 5B no-combat synthetic match
 
 - Seed: `0123456789abcdef`
 - Spawn assignment by combatant order: `spawn-02`, `spawn-07`, `spawn-01`, `spawn-05`, `spawn-04`, `spawn-08`, `spawn-03`, `spawn-06`
 - RNG draw count: `7`
-- Event stream SHA-256: `414ec7668abf901034b2d18a07b64b27d6370d0b7e1fce32840c73076d008146`
-- Final state SHA-256: `d29e796825d0cb41cd88cf10e48dd9d6f6a165eb866407ee511b3262ba7810d3`
+- Event stream SHA-256: `f221f3c77241956dbd74bd4ef86e2d83ac1fc05c6333d2ec3da9e0d1281e47a1`
+- Final state SHA-256: `d5b4df42bdb0c4d8b9b47c614bf9f224cf385a437a9bcf46f75930147ab2d4ac`
 
-### Stage 5A obstacle-detour movement regression
+### Stage 5B obstacle-detour movement regression
 
 - Seed: `0123456789abcdef`
 - Objective: isolated first combatant moves from `(-15, 0)` to `(15, 0)` for 600 ticks after activation.
 - Deterministic path: `(-9.51, 7.51)`, `(9.51, 7.51)`, `(15, 0)`
 - RNG draw count before/after movement: `7` / `7`
-- Event stream SHA-256: `098610a8f3991e4203b4dc02197bee3eaf5b3328b065a7a41911a88bdcbbad75`
-- Final state SHA-256: `3fc9410efa97d978ce21287d01ce687626c85605f40280701d83bfd214d71736`
+- Event stream SHA-256: `ad42b4000e57de4ce78d5da10dc629cb09f293385fffcbfbe4865900503eb6fd`
+- Final state SHA-256: `5e60340098e6c5e5678c2d75e24e3285ddaeaec4328023e3d2af2d45ad16e96a`
+
+### Stage 5B scripted firing fixtures
+
+- Direct seed `0123456789abcdef`: draws `7` to `8`; event `727637bc46e1f177d9703780c3ab5b13bc8efb483c695ec134c7f2a00141a72c`; final `1d26ec17f23eef7b3521d48ff7f48350b0ed8c53e1985d4dc217f5373771a8e9`.
+- SRM partial seed `0000000000000003`: draws `7` to `13`; event `fcae9ed970e40dc20edcc2d375bc8932f80a81d7a5e87d5b4af04414a991bd1a`; final `ae0ce59586c998c746551512834fbb2d3bea2f65920aecc5178e82f2da2825df`.
 
 ## Required merge gate
 
@@ -99,4 +105,4 @@ Before merge, also verify the working diff, dependency files, expected RNG draw 
 
 The suite covers configuration/content validation, equipment generality, RNG vectors and draw accounting, canonical JSON, fixed-tick conversion, state transitions and simultaneous activation, immutable events, arena/obstacle/spawn validation, LOS edge behavior, seeded spatial initialization, geometry, turning, direct and obstructed paths, radius-dependent clearance, continuous movement, boundary/static constraints, two- and multi-mech separation, head-on progress, invalid objectives, tick-based blocked recovery, repeated movement hashes, and the source-level `Math.random()` prohibition.
 
-Stage 5A adds coverage for all five range profiles, movement-penalty interpolation, structured accuracy/clamping, minimum-fire threshold, cooling, heat hysteresis, projected heat, thermal legality, environmental heat, and configuration identity. Cooldown, firing through LOS, missile resolution, armor overflow, destruction, in-flight attacks, placement, and winner validity remain future tests.
+Stage 5A covers range/accuracy/heat. Stage 5B adds readiness, independent cooldowns, rejection diagnostics, gather-before-commit exchanges, launch RNG accounting, travel timing, shooter-independence after launch, partial missile masks, no-damage boundaries, and scripted-fire golden fixtures. Armor overflow, destruction, placement, and winner validity remain future tests.
