@@ -1,10 +1,12 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 8C.
+This document describes the implemented architecture through Stage 8D.
 
 Stage 8B adds no gameplay architecture. `large-cohort.ts` is a reporting-only consumer of completed headless results. It creates a separate `stage8b-analysis-v1` canonical analysis hash, excluding wall-clock performance and leaving gameplay, telemetry, replay, and match identities unchanged.
 
 Stage 8C likewise adds no gameplay architecture. `stage8c-investigation.ts` observes ordinary match state before/after production ticks and classifies rejected progress without feeding results back into simulation. Its trace identified a mismatch between visibility-graph corner routes and early waypoint-tolerance advancement; diagnostic data remains outside authoritative state and hashes.
+
+Stage 8D corrects the mismatch inside the existing movement executor. Both proposal stopping and waypoint-index advancement consult the same radius-clear segment predicate from the actual position to the next waypoint. A blocked following segment retains the current non-final waypoint and drives closer to its exact clearance location; a clear following segment retains ordinary early advancement. No search-, arena-, or chassis-specific branch was added, and final objective arrival is unchanged.
 
 ## Balanced search/reacquisition
 
@@ -107,7 +109,7 @@ Implemented lifecycle:
 
 ## Update ordering
 
-The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 8A the actual step performs:
+The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 8D the actual step performs:
 
 1. Increment tick and apply lifecycle transitions.
 2. Activate combatants when deployment completes.

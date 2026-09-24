@@ -30,14 +30,14 @@ test("movement path, state, events, and RNG consumption repeat exactly", () => {
   ]);
   assert.deepEqual(first.match.combatants[0]!.position, second.match.combatants[0]!.position);
   assert.deepEqual(first.match.combatants[0]!.position, {
-    x: 14.999999999999988,
-    y: -7.521760991835436e-15,
+    x: 14.974763768858526,
+    y: 0.04254649737758742,
   });
   assert.equal(first.match.combatants[0]!.navigation?.status, "ARRIVED");
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
-  assert.equal(hashEventStream(first.match.events), "8656d29643feb2d6cd89e8a36ae5f003288b7a5fed4a3685f72d5336512b2d2a");
-  assert.equal(hashFinalState(first.match), "7c8cabf6296e319bc7abf1276ac21825e7f97bb6f672d8f50c598c83d71e5633");
+  assert.equal(hashEventStream(first.match.events), "613cf7558feaf505b34ded93ff0220c56ae9b5c62989627b093e5a01ed8066a0");
+  assert.equal(hashFinalState(first.match), "77459ee303740beb1b1ac77f1a9e2fc8b300062bce7f85c68ab9f4c3119dfe31");
   assert.equal(first.match.rngDrawCount, first.draws);
   assert.equal(second.match.rngDrawCount, second.draws);
 });

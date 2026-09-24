@@ -10,7 +10,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 8A search/reacquisition | IMPLEMENTED / PROVISIONAL | Zero-RNG public-arena patrol prevents indefinite no-target paralysis without hidden enemy knowledge. |
 | Stage 8B large-cohort validation | IMPLEMENTED | Reporting-only 1,000-seed evidence, including build×spawn and search/outlier analysis. |
 | Stage 8C timeout diagnosis | IMPLEMENTED | Read-only blockage attribution and one-combatant reproduction; no gameplay correction. |
-| Further Stage 8 remediation/tuning | PLANNED | Requires approval of a bounded correction based on Stage 8C evidence. |
+| Stage 8D corner-waypoint execution | IMPLEMENTED | Non-final early advancement requires actual-position radius clearance to the following waypoint; tolerance and path geometry are unchanged. |
+| Further Stage 8 remediation/tuning | PLANNED | Requires review of Stage 8D evidence and separate approval. |
 
 | Feature | Status | Current boundary |
 |---|---|---|

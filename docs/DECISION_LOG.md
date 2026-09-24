@@ -66,3 +66,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Valid pathfinding plus zero reported failures did not explain the extreme blocked/replan counts.
 - **Status:** Diagnostic evidence complete; correction unapproved.
 - **Consequences:** Evidence identifies early waypoint advancement before obstacle-corner clearance and identical-route replanning. Authoritative versions and hashes remain unchanged.
+
+## Stage 8D — gate non-final waypoint advancement by executable clearance
+
+- **Decision:** Within ordinary tolerance, accept a non-final waypoint only when the segment from the actual position to the next waypoint is radius-clear.
+- **Reason:** Stage 8C proved that tolerance-only advancement can cut a radius-expanded corner and create an endless identical-route replan loop.
+- **Status:** IMPLEMENTED; the convention is generic movement/navigation behavior.
+- **Consequences:** Global waypoint tolerance, pathfinding geometry, final arrival, movement tuning, and RNG remain unchanged. Simulator/rules version labels advance to Stage 8D for the authoritative algorithm change; normalized rules configuration data does not change.

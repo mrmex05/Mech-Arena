@@ -1,0 +1,86 @@
+Stage 8D Corner-Waypoint Correction Validation
+Prefix batch hash: c2082d7a8e31e4993ea1f6d22781f807e455d9afb905ec7c9f4b778b9730cb37
+Prefix analysis hash: 6fa150afa0e9504a3b46312dc3208d8bb535773c59f1c2d1a2bd769aa6b6ed34
+
+Stage 8D 1,000-Match Validation
+Batch hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Analysis hash: 94d5e25915a4189e210269148205f742a5d1a93b0938cb37669287e3725595dd
+Matches: 1000
+Outcomes: 968 combat victories, 32 zero-survivor, 0 hard timeouts
+Duration seconds: min 13.20, mean 30.78, median 29.50, P75 35.03, P90 41.72, P95 48.79, P99 56.54, max 86.23
+Duration buckets: <15 3, 15-30 517, 30-45 413, 45-60 59, 60-90 8, 90-120 0, 120-180 0, timeout 0
+Search: 1764 episodes, 1694 reacquisitions (96.03%), 70 unresolved, 0 path failures
+Reacquisition ticks: mean 422.95, median 300.00, P90 925.50, P95 1445.25, P99 1860.00, max 2370
+No-target: 616681 final-opponent ticks, 236533 multi-enemy ticks, 1294 combatants >=120 ticks
+Performance: 315.23 matches/min (190.34 sec)
+
+Builds:
+  assault-brawler: 702/2000 wins (35.10%), avg/median place 2.27/2.00, KOs 3960, damage 421085.1, stationary 33.51%, searches 1232/1199
+  heavy-fire-support: 168/2000 wins (8.40%), avg/median place 4.08/4.00, KOs 1365, damage 200222.8, stationary 89.17%, searches 255/234
+  light-skirmisher: 8/2000 wins (0.40%), avg/median place 6.79/7.00, KOs 383, damage 121511.6, stationary 89.36%, searches 48/42
+  medium-generalist: 90/2000 wins (4.50%), avg/median place 4.86/5.00, KOs 1324, damage 206086.4, stationary 77.52%, searches 229/219
+
+Spawns:
+  spawn-01: 62/1000 wins (6.20%), avg/median place 5.16/5.00, damage 105451.5, searches 157/150
+  spawn-02: 197/1000 wins (19.70%), avg/median place 3.77/3.00, damage 132495.1, searches 319/308
+  spawn-03: 170/1000 wins (17.00%), avg/median place 3.78/3.00, damage 134018.4, searches 292/277
+  spawn-04: 52/1000 wins (5.20%), avg/median place 5.24/5.00, damage 104041.5, searches 136/134
+  spawn-05: 66/1000 wins (6.60%), avg/median place 5.18/5.00, damage 104920.5, searches 132/127
+  spawn-06: 191/1000 wins (19.10%), avg/median place 3.78/3.00, damage 134351.1, searches 319/306
+  spawn-07: 183/1000 wins (18.30%), avg/median place 3.84/3.00, damage 129850.8, searches 286/276
+  spawn-08: 47/1000 wins (4.70%), avg/median place 5.24/5.00, damage 103777.0, searches 123/116
+
+Build x spawn:
+  assault-brawler@spawn-01: 53/247 wins (21.46%), avg place 2.79, KOs/appearance 1.761, damage/appearance 201.2, survival 24.17s
+  assault-brawler@spawn-02: 132/266 wins (49.62%), avg place 1.78, KOs/appearance 2.222, damage/appearance 217.6, survival 29.81s
+  assault-brawler@spawn-03: 119/254 wins (46.85%), avg place 1.85, KOs/appearance 2.126, damage/appearance 220.3, survival 29.04s
+  assault-brawler@spawn-04: 48/243 wins (19.75%), avg place 2.87, KOs/appearance 1.745, damage/appearance 198.6, survival 23.07s
+  assault-brawler@spawn-05: 60/235 wins (25.53%), avg place 2.67, KOs/appearance 1.855, damage/appearance 201.6, survival 24.26s
+  assault-brawler@spawn-06: 121/260 wins (46.54%), avg place 1.78, KOs/appearance 2.173, damage/appearance 226.7, survival 29.76s
+  assault-brawler@spawn-07: 124/254 wins (48.82%), avg place 1.80, KOs/appearance 2.169, damage/appearance 213.7, survival 30.99s
+  assault-brawler@spawn-08: 45/241 wins (18.67%), avg place 2.79, KOs/appearance 1.734, damage/appearance 202.1, survival 24.11s
+  heavy-fire-support@spawn-01: 5/253 wins (1.98%), avg place 4.82, KOs/appearance 0.466, damage/appearance 87.2, survival 11.29s
+  heavy-fire-support@spawn-02: 45/233 wins (19.31%), avg place 3.25, KOs/appearance 0.970, damage/appearance 114.7, survival 18.63s
+  heavy-fire-support@spawn-03: 37/269 wins (13.75%), avg place 3.31, KOs/appearance 0.885, damage/appearance 117.2, survival 18.42s
+  heavy-fire-support@spawn-04: 3/261 wins (1.15%), avg place 4.90, KOs/appearance 0.467, damage/appearance 84.6, survival 11.10s
+  heavy-fire-support@spawn-05: 3/254 wins (1.18%), avg place 4.84, KOs/appearance 0.476, damage/appearance 86.2, survival 11.00s
+  heavy-fire-support@spawn-06: 46/240 wins (19.17%), avg place 3.25, KOs/appearance 0.917, damage/appearance 111.8, survival 18.57s
+  heavy-fire-support@spawn-07: 28/244 wins (11.48%), avg place 3.29, KOs/appearance 0.865, damage/appearance 115.6, survival 18.84s
+  heavy-fire-support@spawn-08: 1/246 wins (0.41%), avg place 4.89, KOs/appearance 0.443, damage/appearance 85.0, survival 10.89s
+  light-skirmisher@spawn-01: 0/255 wins (0.00%), avg place 7.41, KOs/appearance 0.102, damage/appearance 50.0, survival 3.83s
+  light-skirmisher@spawn-02: 0/264 wins (0.00%), avg place 6.08, KOs/appearance 0.303, damage/appearance 72.9, survival 8.01s
+  light-skirmisher@spawn-03: 2/217 wins (0.92%), avg place 6.25, KOs/appearance 0.309, damage/appearance 72.8, survival 7.90s
+  light-skirmisher@spawn-04: 0/250 wins (0.00%), avg place 7.39, KOs/appearance 0.088, damage/appearance 50.0, survival 3.81s
+  light-skirmisher@spawn-05: 0/246 wins (0.00%), avg place 7.46, KOs/appearance 0.093, damage/appearance 48.2, survival 3.63s
+  light-skirmisher@spawn-06: 4/257 wins (1.56%), avg place 6.08, KOs/appearance 0.315, damage/appearance 72.7, survival 8.08s
+  light-skirmisher@spawn-07: 2/253 wins (0.79%), avg place 6.20, KOs/appearance 0.273, damage/appearance 70.8, survival 7.53s
+  light-skirmisher@spawn-08: 0/258 wins (0.00%), avg place 7.41, KOs/appearance 0.058, damage/appearance 49.5, survival 3.69s
+  medium-generalist@spawn-01: 4/245 wins (1.63%), avg place 5.57, KOs/appearance 0.449, damage/appearance 85.5, survival 8.80s
+  medium-generalist@spawn-02: 20/237 wins (8.44%), avg place 3.96, KOs/appearance 0.865, damage/appearance 120.9, survival 15.56s
+  medium-generalist@spawn-03: 12/260 wins (4.62%), avg place 4.10, KOs/appearance 0.804, damage/appearance 118.3, survival 15.32s
+  medium-generalist@spawn-04: 1/246 wins (0.41%), avg place 5.77, KOs/appearance 0.398, damage/appearance 86.3, survival 8.49s
+  medium-generalist@spawn-05: 3/265 wins (1.13%), avg place 5.62, KOs/appearance 0.487, damage/appearance 89.8, survival 8.94s
+  medium-generalist@spawn-06: 20/243 wins (8.23%), avg place 4.01, KOs/appearance 0.926, damage/appearance 123.0, survival 16.44s
+  medium-generalist@spawn-07: 29/249 wins (11.65%), avg place 4.05, KOs/appearance 0.908, damage/appearance 118.3, survival 14.64s
+  medium-generalist@spawn-08: 1/255 wins (0.39%), avg place 5.69, KOs/appearance 0.478, damage/appearance 83.9, survival 8.21s
+
+Weapons:
+  autocannon: 39710 physical launches, 39174 attacks, 69.00% hit rate, 279913.5 damage, 536 unresolved
+  heavy-energy: 5885 physical launches, 5885 attacks, 61.00% hit rate, 67189.9 damage, 0 unresolved
+  lrm-launcher: 13112 physical launches, 128900 attacks, 52.19% hit rate, 77677.6 damage, 2220 unresolved
+  medium-laser: 106878 physical launches, 106878 attacks, 74.06% hit rate, 455190.9 damage, 0 unresolved
+  srm-launcher: 10064 physical launches, 60144 attacks, 53.47% hit rate, 68934.1 damage, 240 unresolved
+
+Outliers:
+  ACCURACY_ANOMALY: 177 occurrences in 170 matches (17.00%)
+  EXCESSIVE_STATIONARY_TIME: 5565 occurrences in 1000 matches (100.00%)
+  UNDER_30_SECOND_MATCH: 520 occurrences in 520 matches (52.00%)
+  ZERO_DAMAGE: 1 occurrences in 1 matches (0.10%)
+
+Diagnostic replay seeds:
+  0000000000000347: shortest match; COMBAT_VICTORY, 13.20s, [UNDER_30_SECOND_MATCH, EXCESSIVE_STATIONARY_TIME]
+  0000000000000091: longest match; COMBAT_VICTORY, 86.23s, [EXCESSIVE_STATIONARY_TIME]
+  0000000000000091: longest successful non-timeout match; COMBAT_VICTORY, 86.23s, [EXCESSIVE_STATIONARY_TIME]
+  000000000000007e: representative median-duration match; COMBAT_VICTORY, 29.50s, [UNDER_30_SECOND_MATCH, EXCESSIVE_STATIONARY_TIME, ACCURACY_ANOMALY]
+  0000000000000013: zero-survivor match; ZERO_SURVIVOR, 42.25s, [EXCESSIVE_STATIONARY_TIME]
+  0000000000000005: accuracy anomaly; COMBAT_VICTORY, 34.43s, [EXCESSIVE_STATIONARY_TIME, ACCURACY_ANOMALY]

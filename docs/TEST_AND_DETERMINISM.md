@@ -12,6 +12,10 @@ Stage 8B runs seeds `0000000000000000` through `00000000000003e7`. Its first 100
 
 Stage 8C diagnostic observation leaves seed `00000000000001b5` unchanged: event `43fa5cf6a6c9f526fa45f064c219b793001dced5b5be2315653235f05c32cf65`, final state `9f1646c8a106a8682c5cf0a6840e486b4b65e45e94a1c75c8270f8e52a9b9031`, telemetry `2d96ac43a82c5abe5fa0c4a44d5f462ff00cb73b490b89ee8e9447902a0d182e`, and 349 draws. A one-combatant fixture reproduces static corner blockage with zero new RNG and successful identical-route replanning.
 
+Stage 8D converts that reproduction into a positive regression: while the next segment is blocked the waypoint index remains unchanged, motion continues toward the clearance corner without snapping, then navigation advances when the segment becomes executable. Seed `00000000000001b5` now ends in combat victory at active tick 1,801 with winner `combatant-07`, 376 draws, event hash `7203f4d03f930313556eeeece9863ecc1a37809ba0449f069ea72e5d36e688d6`, final-state hash `ac32e758ffed97092c35e8e604be2bc27fb8f28b52d14b1f892c6f53bdba415d`, and telemetry hash `adc3f21eb84dfe36b87018c3255b5303055c6a815545f1f47d78268e9ff42cf8`.
+
+The Stage 8D 100-seed prefix hash is `c2082d7a8e31e4993ea1f6d22781f807e455d9afb905ec7c9f4b778b9730cb37`. The full 1,000-seed hash is `d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e`, with analysis hash `94d5e25915a4189e210269148205f742a5d1a93b0938cb37669287e3725595dd`; a complete independent rerun reproduced all three. It produced 968 victories, 32 zero-survivor finishes, no timeouts, 101,668 blocked ticks, 616 replans, and zero pathfinding failures.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.
@@ -60,7 +64,7 @@ SHA-256 hashes canonical arena content, event streams, and final snapshots. Matc
 
 Presentation state is never included.
 
-The rules hash covers movement/navigation, accuracy, heat, Balanced targeting, and the `arena-spawns-v1` search policy. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator/rules identify Stage 8A, content remains Stage 5B, and events use `mech-events-v5`.
+The rules hash covers movement/navigation, accuracy, heat, Balanced targeting, and the `arena-spawns-v1` search policy. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator/rules version labels identify Stage 8D; normalized rules hash remains unchanged because Stage 8D changes an algorithm rather than data. Content remains Stage 5B and events remain `mech-events-v5`.
 
 ## Golden regression policy
 

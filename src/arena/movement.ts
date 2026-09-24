@@ -2,6 +2,7 @@ import { MOVEMENT_CONFIG } from "../content/movement.js";
 import type { CombatantState } from "../domain/combatant.js";
 import type { MatchState } from "../domain/match.js";
 import type { MutableVector2, Vector2 } from "../domain/vector.js";
+import type { ArenaDefinition } from "../domain/arena.js";
 import { compareIds, type CombatantId } from "../domain/ids.js";
 import { MatchPhase } from "../domain/match.js";
 import { emitEvent } from "../events/event-emitter.js";
@@ -30,6 +31,16 @@ export function turnToward(from: number, to: number, maximumDelta: number): numb
   const difference = shortestSignedAngleDifference(from, to);
   const delta = Math.max(-maximumDelta, Math.min(maximumDelta, difference));
   return normalizeAngleRadians(from + delta);
+}
+
+/** A non-final waypoint may be accepted early only when its following segment is executable from the actual position. */
+export function canAdvanceToNextWaypoint(
+  arena: ArenaDefinition,
+  actualPosition: Vector2,
+  nextWaypoint: Vector2,
+  radius: number,
+): boolean {
+  return segmentClearForRadius(arena, actualPosition, nextWaypoint, radius);
 }
 
 function freshDiagnostics() {
@@ -88,9 +99,13 @@ function propose(match: MatchState, combatant: CombatantState): Proposal {
   const deltaX = waypoint.x - start.x;
   const deltaY = waypoint.y - start.y;
   const waypointDistance = Math.hypot(deltaX, deltaY);
-  const stopTolerance = navigation.waypointIndex === navigation.path.length - 1
-    ? MOVEMENT_CONFIG.arrivalTolerance
-    : MOVEMENT_CONFIG.waypointTolerance;
+  const isFinalWaypoint = navigation.waypointIndex === navigation.path.length - 1;
+  const nextWaypoint = navigation.path[navigation.waypointIndex + 1];
+  const mayAdvanceEarly = !isFinalWaypoint && nextWaypoint !== undefined &&
+    canAdvanceToNextWaypoint(match.configuration.arena, start, nextWaypoint,
+      combatant.configuration.chassis.collisionRadius);
+  const stopTolerance = isFinalWaypoint ? MOVEMENT_CONFIG.arrivalTolerance :
+    mayAdvanceEarly ? MOVEMENT_CONFIG.waypointTolerance : GEOMETRY_EPSILON;
   if (waypointDistance <= stopTolerance) return { combatant, start, position: { ...start }, facing };
   const desired = Math.atan2(deltaY, deltaX);
   facing = turnToward(facing, desired, turnRate(combatant) / match.configuration.rules.tickRate);
@@ -234,7 +249,9 @@ function updateNavigation(match: MatchState, proposal: Proposal): void {
   if (navigation.status !== "MOVING") return;
   let waypoint = navigation.path[navigation.waypointIndex];
   while (waypoint !== undefined && navigation.waypointIndex < navigation.path.length - 1 &&
-         distance(combatant.position!, waypoint) <= MOVEMENT_CONFIG.waypointTolerance) {
+         distance(combatant.position!, waypoint) <= MOVEMENT_CONFIG.waypointTolerance &&
+         canAdvanceToNextWaypoint(match.configuration.arena, combatant.position!,
+           navigation.path[navigation.waypointIndex + 1]!, combatant.configuration.chassis.collisionRadius)) {
     navigation.waypointIndex += 1;
     waypoint = navigation.path[navigation.waypointIndex];
   }

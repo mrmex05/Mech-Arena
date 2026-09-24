@@ -1,6 +1,6 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 8B. It does not replace the authoritative design specification.
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 8D. It does not replace the authoritative design specification.
 
 Stage 6B implements the single Balanced doctrine's collective weapon engagement envelope, deterministic approach/retreat/hold objectives, and autonomous per-group fire control through the existing combat pipeline. The first standard seed is reproducible but reaches hard timeout with two survivors; this remains a Stage 7 diagnostic finding rather than a tuning change.
 
@@ -16,6 +16,8 @@ Stage 8B is observational validation of the unchanged Stage 8A simulator over 1,
 
 Stage 8C reproduces that timeout and attributes it to a movement/path-execution boundary: waypoint tolerance advances at 0.15 units, while the survivors stop 0.130 and 0.107 units short of radius-expanded obstacle corners. The next segment then fails static clearance, and deterministic replanning returns the same path. The survivors remain far apart and never enter avoidance/separation proximity. A one-combatant production-component fixture reproduces the loop. No correction is approved by this evidence alone.
 
+Stage 8D applies the approved narrow correction at the shared movement/navigation boundary. For a non-final waypoint inside ordinary tolerance, navigation advances only if the segment from the actual current position to the next waypoint is radius-clear for that combatant. If not, the mech continues toward the current clearance waypoint; final-destination arrival is unchanged. The 1,000-seed validation produced 968 combat victories, 32 zero-survivor finishes, no timeouts, 101,668 blocked ticks, 616 replans, and zero pathfinding failures. This is validation evidence, not permission for balance tuning.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -24,7 +26,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 
 ## Current status
 
-**IMPLEMENTED through Stage 8A:**
+**IMPLEMENTED through Stage 8D:**
 
 - TypeScript project and strict build/test workflow on Node.js 24.
 - Typed domain models and versioned diagnostic content.
@@ -39,7 +41,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review a narrowly scoped correction to the waypoint/path-execution mismatch demonstrated by Stage 8C.
+**PLANNED/NEXT:** review the Stage 8D evidence and select one bounded follow-up; no additional remediation or balance work is implied.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 
@@ -100,7 +102,7 @@ Canonical JSON sorts object keys, preserves array order, rejects unsupported/non
 
 The simulation uses continuous 2D positions and continuous internal facing. Direct LOS is center-to-center against static rectangles; live mechs do not block LOS. Obstacle contact/tangency blocks under the documented geometry tolerance.
 
-Navigation answers only how to reach a supplied objective. It does not choose tactical objectives. A direct radius-clear path is preferred; otherwise deterministic A* uses a visibility graph built from radius-expanded obstacle corners. Turning is rate-limited, translation follows current facing, and motion is independently validated against boundaries and static geometry. Live units use snapshot-based local avoidance and accumulated symmetric separation rather than rigid-body physics or sequential pushing. Blockage is measured in ticks and triggers deterministic replanning.
+Navigation answers only how to reach a supplied objective. It does not choose tactical objectives. A direct radius-clear path is preferred; otherwise deterministic A* uses a visibility graph built from radius-expanded obstacle corners. A non-final waypoint is accepted early only when the following segment is radius-clear from the actual position; this preserves the 0.15 ordinary tolerance without cutting an expanded corner. Turning is rate-limited, translation follows current facing, and motion is independently validated against boundaries and static geometry. Live units use snapshot-based local avoidance and accumulated symmetric separation rather than rigid-body physics or sequential pushing. Blockage is measured in ticks and triggers deterministic replanning.
 
 ## Module boundaries
 
@@ -148,4 +150,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 
 ## Deterministic configuration identity
 
-Simulator and rules identities identify Stage 8A; diagnostic content remains Stage 5B. The rules hash includes the authoritative `arena-spawns-v1` search policy. Events use `mech-events-v5` for search lifecycle facts.
+Simulator and rules version labels identify Stage 8D; diagnostic content remains Stage 5B. The normalized rules configuration hash remains `e9d3b74d3dd26db166c0539cf47d09625c0ea3a73605a2653427e6cfede07574` because no tuning/configuration value changed. Events remain `mech-events-v5`.

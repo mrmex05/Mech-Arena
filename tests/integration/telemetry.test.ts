@@ -15,12 +15,12 @@ function run() {
   return { match, telemetry, telemetryHash: hashFinalTelemetry(telemetry), eventHash: hashEventStream(match.events), stateHash: hashFinalState(match) };
 }
 
-test("Stage 8A search gameplay and observational telemetry repeat", () => {
+test("Stage 8D search gameplay and observational telemetry repeat", () => {
   const first = run(); const second = run();
-  assert.equal(first.eventHash, "cf07b9dc20bf51e667470dc664127610841364676b59e307296d84f8d9b3589d");
-  assert.equal(first.stateHash, "03af8df897dab91026c9de11fa6e5b46f9d57858527b4bf8f956d10520521229");
-  assert.equal(first.match.rngDrawCount, 340); assert.equal(first.match.tick, 2325);
-  assert.equal(first.telemetryHash, "d9064b66a6fc075f61cdb4afb20f49a2a92b5cf5fbaa41eaa09b5acf984bd702");
+  assert.equal(first.eventHash, "5879d19434f6268be7dead0ed9abe93670b8faae24da56ef08d85e877a61f912");
+  assert.equal(first.stateHash, "659fbbcc040d8f564b2956fc9cb9671661953f0fa164926a2550731a48f8655e");
+  assert.equal(first.match.rngDrawCount, 340); assert.equal(first.match.tick, 2396);
+  assert.equal(first.telemetryHash, "3cb6c206bcd9202070d2a343ece03dcf10e8254db0fee1514a905370b0ac83a5");
   assert.deepEqual(first.telemetry, second.telemetry); assert.equal(first.telemetryHash, second.telemetryHash);
   assert.equal(first.telemetry.finishReason, "COMBAT_VICTORY");
   assert.ok(first.telemetry.combatants.some((item) => item.searchReacquisitions > 0));
@@ -28,7 +28,7 @@ test("Stage 8A search gameplay and observational telemetry repeat", () => {
 
 test("telemetry completes combat, heat, movement, targeting, navigation, dogpile, and elimination metrics", () => {
   const { telemetry } = run();
-  assert.equal(telemetry.combatants.length, 8); assert.equal(telemetry.hardTimeout, false); assert.equal(telemetry.durationTicks, 2264);
+  assert.equal(telemetry.combatants.length, 8); assert.equal(telemetry.hardTimeout, false); assert.equal(telemetry.durationTicks, 2335);
   assert.ok(telemetry.combatants.some((item) => item.missileLaunches > 0 && item.missileHits > 0 && item.missileMisses > 0));
   assert.ok(telemetry.combatants.some((item) => item.damageDealt > 0 && item.armorDamageDealt > 0 && item.structureDamageDealt > 0));
   assert.ok(telemetry.combatants.some((item) => item.kos > 0 && item.placement !== undefined));
