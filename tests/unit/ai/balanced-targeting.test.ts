@@ -77,8 +77,10 @@ test("Balanced targeting source contains no chassis or benchmark policy branches
     assert.equal(source.includes(forbidden), false, forbidden);
   }
   assert.deepEqual(Object.keys(BALANCED_AI_CONFIG).sort(), [
-    "accessibilityWeight", "commitmentSeconds", "decisionIntervalSeconds", "incomingThreatBonus",
-    "loadoutUtilityWeight", "recentAttackEvidenceSeconds", "scoreTieEpsilon", "targetMemorySeconds",
+    "accessibilityWeight", "commitmentSeconds", "decisionIntervalSeconds", "envelopeSampleStepWorldUnits",
+    "hotMaximumFiringChance", "hotMinimumFiringChance", "incomingThreatBonus", "loadoutUtilityWeight",
+    "objectiveChangeToleranceWorldUnits", "positioningAngularOffsetsRadians", "preferredEnvelopeUtilityFraction",
+    "recentAttackEvidenceSeconds", "scoreTieEpsilon", "targetMemorySeconds",
     "targetSwitchMargin", "threatCooldownSeconds", "threatDistance", "threatUrgencyMargin",
     "travelEfficiencyWeight",
   ]);

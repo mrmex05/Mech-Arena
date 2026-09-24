@@ -93,7 +93,8 @@ test("Stage 5A accuracy and heat families affect rules identity", () => {
 test("every authoritative Balanced AI field changes rules identity", () => {
   const baseline = hashRulesConfiguration(BASE_RULES_SECONDS, ticks, MOVEMENT_CONFIG, ACCURACY_RULES, HEAT_RULES, BALANCED_AI_CONFIG);
   for (const key of Object.keys(BALANCED_AI_CONFIG) as (keyof typeof BALANCED_AI_CONFIG)[]) {
-    const changed = { ...BALANCED_AI_CONFIG, [key]: BALANCED_AI_CONFIG[key] + 0.01 };
+    const value = BALANCED_AI_CONFIG[key];
+    const changed = { ...BALANCED_AI_CONFIG, [key]: typeof value === "number" ? value + 0.01 : [...value, 0.123] };
     assert.notEqual(hashRulesConfiguration(BASE_RULES_SECONDS, ticks, MOVEMENT_CONFIG, ACCURACY_RULES, HEAT_RULES, changed), baseline, key);
   }
 });

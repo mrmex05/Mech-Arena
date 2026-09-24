@@ -1,6 +1,8 @@
 # Test and Determinism Contract
 
-This document records the implemented deterministic boundary and merge gate through Stage 6A.
+This document records the implemented deterministic boundary and merge gate through Stage 6B.
+
+Engagement-envelope calculation, positioning, navigation, and fire/hold decisions consume zero RNG. Target ties retain the Stage 6A one-draw rule and launched attacks retain Stage 5 per-projectile draws. The standard autonomous seed `0123456789abcdef` is executed independently twice and must reproduce event bytes, final state, and RNG draw count.
 
 ## Compatibility contract
 

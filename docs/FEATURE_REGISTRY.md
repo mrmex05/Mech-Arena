@@ -2,6 +2,11 @@
 
 This registry prevents planned or historical ideas from being mistaken for implementation authority.
 
+| Balanced engagement envelope | IMPLEMENTED / PROVISIONAL | Collective expected-DPS curve and 80% preferred band. |
+| Autonomous positioning | IMPLEMENTED / PROVISIONAL | Generic approach, retreat, and hold using target memory. |
+| Autonomous group fire control | IMPLEMENTED / PROVISIONAL | Per-tick LOS/readiness/accuracy/heat decisions. |
+| Stage 7 telemetry/reporting | PLANNED | Current decision diagnostics are foundation-only. |
+
 | Feature | Status | Current boundary |
 |---|---|---|
 | Deterministic RNG | IMPLEMENTED | `xoshiro128**-v1`, SplitMix64 expansion, explicit draws/snapshots. |

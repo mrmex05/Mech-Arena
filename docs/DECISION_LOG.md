@@ -2,6 +2,12 @@
 
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
+## Stage 6B — loadout-derived autonomy (PROVISIONAL)
+
+- Sample collective expected DPS every 1 world unit and use the contiguous 80%-of-peak band around the earliest peak.
+- Position and fire using generic capability/loadout inputs only; no chassis or benchmark policy branches.
+- Positioning and holding consume no RNG. Existing target ties and launched attacks retain their established draw contracts.
+
 | Decision | Reason | Status | Consequences |
 |---|---|---|---|
 | Use TypeScript on Node.js 24 with strict compilation and `node:test`. | Matches the available environment, supports structured data/web integration, and stays easy for future workers to inspect. | Approved and implemented | Node major 24 is part of the determinism compatibility contract; runtime dependencies remain zero. |

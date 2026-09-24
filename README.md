@@ -1,5 +1,7 @@
 # Garage Gaming Live Mech Combat Simulator v0.1
 
+Stage 6B connects the generic Balanced target brain to deterministic loadout-derived positioning and autonomous per-group fire control. Scripted, autonomous, and no-fire input modes remain explicit; Stage 7 telemetry/reporting is not yet implemented.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone

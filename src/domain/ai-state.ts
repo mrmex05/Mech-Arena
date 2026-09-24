@@ -35,4 +35,25 @@ export interface BalancedAiState {
   lastProcessedThreatEventSequence: number;
   threatOverrideCooldownUntilTick: number;
   lastDecisionReason?: TargetDecisionReason;
+  engagementEnvelope?: EngagementEnvelope;
+  positioningMode?: "APPROACH" | "RETREAT" | "HOLD";
+  lastPositioningTick?: number;
+  fireControlDiagnostics?: FireControlDiagnostic[];
+}
+
+export interface EngagementEnvelope {
+  readonly bestDistance: number;
+  readonly preferredMinimum: number;
+  readonly preferredMaximum: number;
+  readonly peakUtility: number;
+}
+
+export interface FireControlDiagnostic {
+  readonly tick: number;
+  readonly weaponGroupId: string;
+  readonly decision: "FIRE" | "HOLD";
+  readonly reason: string;
+  readonly finalHitChance?: number;
+  readonly projectedHeat?: number;
+  readonly withheldDueToHeat: boolean;
 }

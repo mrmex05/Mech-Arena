@@ -74,4 +74,5 @@ export interface MatchSnapshot {
 
 export interface MatchStepInput {
   readonly firingRequests?: readonly ScriptedFiringRequest[];
+  readonly fireControlMode?: "SCRIPTED" | "BALANCED_AUTONOMOUS" | "NONE";
 }

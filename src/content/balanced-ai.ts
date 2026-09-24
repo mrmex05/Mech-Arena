@@ -12,6 +12,12 @@ export interface BalancedAiConfiguration {
   readonly threatUrgencyMargin: number;
   readonly threatCooldownSeconds: number;
   readonly recentAttackEvidenceSeconds: number;
+  readonly preferredEnvelopeUtilityFraction: number;
+  readonly envelopeSampleStepWorldUnits: number;
+  readonly positioningAngularOffsetsRadians: readonly number[];
+  readonly objectiveChangeToleranceWorldUnits: number;
+  readonly hotMinimumFiringChance: number;
+  readonly hotMaximumFiringChance: number;
 }
 
 export const BALANCED_AI_CONFIG: BalancedAiConfiguration = Object.freeze({
@@ -28,4 +34,10 @@ export const BALANCED_AI_CONFIG: BalancedAiConfiguration = Object.freeze({
   threatUrgencyMargin: 0.35,
   threatCooldownSeconds: 1,
   recentAttackEvidenceSeconds: 1,
+  preferredEnvelopeUtilityFraction: 0.8,
+  envelopeSampleStepWorldUnits: 1,
+  positioningAngularOffsetsRadians: Object.freeze([0, Math.PI / 4, -Math.PI / 4, Math.PI / 2, -Math.PI / 2, Math.PI]),
+  objectiveChangeToleranceWorldUnits: 1,
+  hotMinimumFiringChance: 0.35,
+  hotMaximumFiringChance: 0.55,
 });

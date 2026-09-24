@@ -1,6 +1,12 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 6A. Planned autonomous positioning/firing is identified explicitly and is not presented as existing behavior.
+This document describes the implemented architecture through Stage 6B.
+
+## Balanced autonomous combat
+
+On scheduled 15-tick decisions, targeting runs against the pre-movement perception snapshot, then positioning uses only the target memory's copied last-known position. The engagement envelope samples collective expected weapon DPS at one-world-unit intervals and selects the contiguous band around the earliest peak at or above 80% of peak utility. Generic APPROACH, RETREAT, and HOLD decisions delegate valid objectives to existing navigation.
+
+Fire control runs every tick after movement and thermal processing. Groups are inspected in stable ID order, reserve heat cumulatively, and submit immutable intents through the Stage 5 pipeline. NORMAL uses 0.30; HOT interpolates 0.35 to 0.55; CRITICAL withholds heat-generating fire. Input mode is SCRIPTED, BALANCED_AUTONOMOUS, or NONE.
 
 ## Dependency direction
 

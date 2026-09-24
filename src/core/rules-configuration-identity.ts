@@ -21,6 +21,12 @@ export function normalizeBalancedAiConfiguration(input: BalancedAiConfiguration)
     threatUrgencyMargin: input.threatUrgencyMargin,
     threatCooldownSeconds: input.threatCooldownSeconds,
     recentAttackEvidenceSeconds: input.recentAttackEvidenceSeconds,
+    preferredEnvelopeUtilityFraction: input.preferredEnvelopeUtilityFraction,
+    envelopeSampleStepWorldUnits: input.envelopeSampleStepWorldUnits,
+    positioningAngularOffsetsRadians: [...input.positioningAngularOffsetsRadians],
+    objectiveChangeToleranceWorldUnits: input.objectiveChangeToleranceWorldUnits,
+    hotMinimumFiringChance: input.hotMinimumFiringChance,
+    hotMaximumFiringChance: input.hotMaximumFiringChance,
   };
 }
 

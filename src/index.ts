@@ -69,3 +69,6 @@ export * from "./combat/firing.js";
 export * from "./combat/attacks.js";
 export * from "./combat/damage.js";
 export * from "./ai/balanced-targeting.js";
+export * from "./ai/engagement-envelope.js";
+export * from "./ai/balanced-positioning.js";
+export * from "./ai/balanced-fire-control.js";
