@@ -27,3 +27,7 @@ export function groupId(combatant: CombatantState, suffix: string): WeaponGroupI
   if (group === undefined) throw new Error(`Missing group ${suffix}`);
   return group.id;
 }
+
+export function suspendTargeting(match: MatchState): void {
+  for (const combatant of match.combatants) combatant.ai.nextDecisionTick = Number.MAX_SAFE_INTEGER;
+}

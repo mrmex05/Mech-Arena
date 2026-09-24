@@ -6,6 +6,7 @@ import { deterministicMatchId, initializeMatch } from "../../src/core/initialize
 import { MOVEMENT_CONFIG } from "../../src/content/movement.js";
 import { BASE_RULES_SECONDS } from "../../src/content/rules.js";
 import { ACCURACY_RULES, HEAT_RULES } from "../../src/content/combat-rules.js";
+import { BALANCED_AI_CONFIG } from "../../src/content/balanced-ai.js";
 import { hashRulesConfiguration } from "../../src/core/rules-configuration-identity.js";
 import {
   createReplayManifest,
@@ -47,11 +48,11 @@ test("identical synthetic inputs produce identical canonical events and state", 
   assert.equal(hashFinalState(first), hashFinalState(second));
   assert.equal(
     hashEventStream(first.events),
-    "0c58d447544f45314bf1361f118312bfbceebc01c4676108e50c80775fa06adb",
+    "184c1e9e065c89b39e13a64c1d445af5ff6e787aae27c983d0c21feb283c956e",
   );
   assert.equal(
     hashFinalState(first),
-    "69593495be87aa94a001f5c706c28b4a72635208b1f955c635cf0fc9b9c64e15",
+    "6c8fcfc8dc3683ab279493c84fca79ae03d82e5c69441c7843374353277fe9da",
   );
   assert.equal(first.rngDrawCount, 7);
   assert.equal(second.rngDrawCount, 7);
@@ -79,6 +80,7 @@ test("authoritative movement configuration changes rules and match identity", ()
     { ...MOVEMENT_CONFIG, waypointTolerance: MOVEMENT_CONFIG.waypointTolerance + 0.01 },
     ACCURACY_RULES,
     HEAT_RULES,
+    BALANCED_AI_CONFIG,
   );
   assert.notEqual(changedRulesHash, configuration.rulesConfigurationHashSha256);
   assert.notEqual(
@@ -95,6 +97,7 @@ test("authoritative Stage 5A rules change rules and match identity", () => {
     MOVEMENT_CONFIG,
     { ...ACCURACY_RULES, maximumAccuracy: 0.94 },
     HEAT_RULES,
+    BALANCED_AI_CONFIG,
   );
   assert.notEqual(changedRulesHash, configuration.rulesConfigurationHashSha256);
   assert.notEqual(

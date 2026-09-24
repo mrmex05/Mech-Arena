@@ -26,8 +26,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Attack/projectile state | IMPLEMENTED / PROVISIONAL | Deterministic IDs, launch snapshots, travel, stored hit/miss, and due-attack damage resolution. |
 | Armor/structure damage | IMPLEMENTED | Armor first, exact overflow, fractional damage preserved, durability clamped at zero. |
 | Destruction, KO, placement | IMPLEMENTED / PROVISIONAL | Final blow earns KO; same-tick groups and deterministic unique placement are implemented; same-tick placement remains provisional. |
-| Balanced AI | LOCKED-DESIGN / PLANNED | Doctrine/state shapes only; no perception/targeting/tactical objectives. |
-| Target memory/threat override | LOCKED-DESIGN / PLANNED | Shapes only; behavior absent. |
+| Balanced AI | IMPLEMENTED / PARTIAL | Generic perception and target choice implemented; positioning and autonomous firing remain Stage 6B. |
+| Target memory/threat override | IMPLEMENTED / PROVISIONAL | Two-second copied memory and conservative nearby recent-attacker override; no revenge table. |
 | FFA behavior | LOCKED-DESIGN / PLANNED | Eight active units exist; autonomous combat absent. |
 | Escalation thermal pressure | IMPLEMENTED-HOOK / PROVISIONAL | Deterministic base-plus-linear-ramp hook; both current rates are zero pending testing. |
 | Telemetry foundation | IMPLEMENTED-SCAFFOLD | Match/spawn/activation basics only. |

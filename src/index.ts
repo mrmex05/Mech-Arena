@@ -2,6 +2,7 @@ export { BUILD_DEFINITIONS } from "./content/builds.js";
 export { CHASSIS_DEFINITIONS } from "./content/chassis.js";
 export { WEAPON_DEFINITIONS } from "./content/equipment.js";
 export { ACCURACY_RULES, HEAT_RULES } from "./content/combat-rules.js";
+export { BALANCED_AI_CONFIG } from "./content/balanced-ai.js";
 export { createStandardMatchConfiguration } from "./content/standard-match.js";
 export {
   createStandardBenchmarkCombatants,
@@ -51,6 +52,7 @@ export {
   normalizeAccuracyRulesConfiguration,
   normalizeAuthoritativeMovementConfiguration,
   normalizeHeatRulesConfiguration,
+  normalizeBalancedAiConfiguration,
   rulesConfigurationIdentity,
 } from "./core/rules-configuration-identity.js";
 export { validateDefinitions, validateStandardCombatants } from "./core/validation.js";
@@ -66,3 +68,4 @@ export { stepThermal } from "./combat/thermal-update.js";
 export * from "./combat/firing.js";
 export * from "./combat/attacks.js";
 export * from "./combat/damage.js";
+export * from "./ai/balanced-targeting.js";

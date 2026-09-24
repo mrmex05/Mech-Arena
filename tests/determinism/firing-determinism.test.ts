@@ -4,10 +4,11 @@ import { stepMatch } from "../../src/core/step-match.js";
 import { hashFinalState } from "../../src/core/snapshots.js";
 import { hashEventStream } from "../../src/events/event-serialization.js";
 import type { WeaponInstance } from "../../src/domain/weapon.js";
-import { activeMatch, groupId, placePair } from "../helpers/combat.js";
+import { activeMatch, groupId, placePair, suspendTargeting } from "../helpers/combat.js";
 
 function directFixture() {
   const match = activeMatch("0123456789abcdef");
+  suspendTargeting(match);
   const attacker = match.combatants[4]!; const target = match.combatants[0]!;
   placePair(attacker, target, 20);
   const initialDraws = match.rngDrawCount;
@@ -17,6 +18,7 @@ function directFixture() {
 
 function missileFixture() {
   const match = activeMatch("0000000000000003");
+  suspendTargeting(match);
   const attacker = match.combatants[6]!; const target = match.combatants[0]!;
   placePair(attacker, target, 8);
   const group = attacker.weaponGroups.find((item) => item.id === groupId(attacker, "srms"))!;
@@ -34,8 +36,8 @@ test("direct scripted firing fixture repeats event/state/RNG identity", () => {
   assert.equal(first.match.rngDrawCount, 8);
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
-  assert.equal(hashEventStream(first.match.events), "e16fed532fc8b113522c475e9004bd8455869139b40d0379f55cd37357b5550e");
-  assert.equal(hashFinalState(first.match), "62b22206b30d2feb9da62d858c1039824e4be2b28ac5fb113fe51d68c4b5d64d");
+  assert.equal(hashEventStream(first.match.events), "57c13d922a1d052792a7c9ce9bf849776e9a9b686708dcae572a39cadb47c8e2");
+  assert.equal(hashFinalState(first.match), "4636aed2ca329ec7260d61bbbb9caf156a06bf7a067a9cc9bf249cce1999bb21");
 });
 
 test("missile scripted firing fixture repeats attack IDs, masks, event/state/RNG identity", () => {
@@ -45,6 +47,6 @@ test("missile scripted firing fixture repeats attack IDs, masks, event/state/RNG
   assert.equal(first.match.rngDrawCount, 13);
   assert.equal(hashEventStream(first.match.events), hashEventStream(second.match.events));
   assert.equal(hashFinalState(first.match), hashFinalState(second.match));
-  assert.equal(hashEventStream(first.match.events), "9b80f0c0c5e58952844b6fa5c769d78f26b4ca09c664721f1b0f700b66329627");
-  assert.equal(hashFinalState(first.match), "ad6b65a165fd334f69f6f1ff573686754fc55d17c53bb3b890de11c0fc65126b");
+  assert.equal(hashEventStream(first.match.events), "64256374483a0bc96826171be33b7b317a616521334035422604ca525fa03584");
+  assert.equal(hashFinalState(first.match), "a914b5e0d6296aa9adba13ba67523f884d173d2fa0dd7c3c7818caf47a05ab61");
 });

@@ -53,6 +53,20 @@ export interface CombatantActivatedPayload {
   readonly activationTick: number;
 }
 
+export interface TargetSelectedPayload {
+  readonly combatantId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly previousTargetId?: CombatantId;
+  readonly reason: "INITIAL_ACQUISITION" | "ORDINARY_REPLACEMENT" | "CURRENT_TARGET_INVALID" | "IMMEDIATE_THREAT_OVERRIDE";
+  readonly commitmentStartedTick: number;
+}
+
+export interface TargetLostPayload {
+  readonly combatantId: CombatantId;
+  readonly targetId: CombatantId;
+  readonly reason: "DESTROYED" | "UNREACHABLE" | "MEMORY_EXPIRED";
+}
+
 export interface HeatStateChangedPayload {
   readonly combatantId: CombatantId;
   readonly from: "NORMAL" | "HOT" | "CRITICAL";

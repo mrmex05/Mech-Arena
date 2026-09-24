@@ -1,6 +1,6 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 5C. It does not replace the authoritative design specification.
+This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 6A. It does not replace the authoritative design specification.
 
 ## Purpose
 
@@ -10,7 +10,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 
 ## Current status
 
-**IMPLEMENTED through Stage 5C:**
+**IMPLEMENTED through Stage 6A:**
 
 - TypeScript project and strict build/test workflow on Node.js 24.
 - Typed domain models and versioned diagnostic content.
@@ -23,10 +23,11 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Versioned piecewise-linear weapon ranges, world-speed accuracy penalties, clamped probability calculations, fixed-tick cooling, hysteretic heat states, projected heat/thermal legality, and an escalation-heat hook.
 - Independent physical cooldowns, partial-ready weapon groups, gathered immutable firing intents, stable commit order, launch-time RNG, deterministic travel, and partial missile hits.
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
+- One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** Stage 6 generic Balanced AI perception, targeting, positioning, and firing decisions.
+**PLANNED/NEXT:** Stage 6B loadout-derived range control, autonomous movement objectives, and autonomous weapon-group firing.
 
-**NOT IMPLEMENTED:** Balanced tactical AI, target selection, combat positioning, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
+**NOT IMPLEMENTED:** autonomous combat positioning/firing, telemetry aggregation, batch execution/reporting, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 
 ## Permanent repository and technology
 
@@ -121,6 +122,7 @@ Future telemetry observes events/snapshots without changing simulation state. Fu
 - **Stage 5A:** deterministic range effectiveness, accuracy penalties, hit chance, cooling, heat hysteresis, projected heat, and thermal firing eligibility.
 - **Stage 5B:** independent weapon readiness, gathered firing intents, attacks/projectiles, launch-time rolls, and partial missile success without damage.
 - **Stage 5C:** armor/structure damage, destruction, KO and contribution accounting, simultaneous elimination, placement, and combat finish.
+- **Stage 6A:** fair-knowledge perception, target memory/scoring/commitment, tie RNG, and conservative threat override without autonomous movement or fire.
 
 ## Definition of done philosophy
 
@@ -132,4 +134,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 
 ## Deterministic configuration identity
 
-Simulator identity identifies Stage 5C. Rules remain at Stage 5A and diagnostic content at Stage 5B because Stage 5C adds structural algorithms without new tuning or content. Events use `mech-events-v3` for damage, destruction, and explicit combat-finish payloads.
+Simulator and rules identities identify Stage 6A; diagnostic content remains Stage 5B. The rules hash includes every authoritative Balanced targeting value. Events use `mech-events-v4` for reasoned target selection/loss facts.

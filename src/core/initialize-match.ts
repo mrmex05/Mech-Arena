@@ -67,6 +67,9 @@ export function initializeMatch(input: MatchConfiguration): MatchState {
           doctrine: "BALANCED",
           nextDecisionTick: 0,
           targetMemories: [],
+          incomingThreats: [],
+          lastProcessedThreatEventSequence: 0,
+          threatOverrideCooldownUntilTick: 0,
         },
       };
     },

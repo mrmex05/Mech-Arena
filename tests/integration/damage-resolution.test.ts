@@ -6,7 +6,7 @@ import { hashEventStream } from "../../src/events/event-serialization.js";
 import { asId } from "../../src/domain/ids.js";
 import type { AttackState } from "../../src/domain/attack.js";
 import { MatchPhase, type MatchState } from "../../src/domain/match.js";
-import { activeMatch, groupId, placePair } from "../helpers/combat.js";
+import { activeMatch, groupId, placePair, suspendTargeting } from "../helpers/combat.js";
 
 function queuedHit(match: MatchState, attackerIndex: number, targetIndex: number, damage: number, suffix: string, resolveAfter = 1, result: "HIT" | "MISS" = "HIT"): AttackState {
   const attacker = match.combatants[attackerIndex]!;
@@ -193,6 +193,7 @@ test("more than one survivor continues and combat victory beats same-tick hard t
 test("scripted eight-combatant production firing reaches deterministic combat victory", () => {
   const run = () => {
     const match = activeMatch("0000000000000008");
+    suspendTargeting(match);
     const winner = match.combatants[7]!;
     let targetIndex = 0;
     let guard = 0;
@@ -218,6 +219,6 @@ test("scripted eight-combatant production firing reaches deterministic combat vi
   assert.equal(first.finalHash, second.finalHash);
   assert.equal(first.match.tick, 1520);
   assert.equal(first.match.rngDrawCount, 21);
-  assert.equal(first.eventHash, "22d244ecea30e52c93677cbaa85dc2734a4918e4e67bf01952073951a57573d9");
-  assert.equal(first.finalHash, "beb3e0824322cddac4d3de57fbdcb6dac62ec1868797972107ddb5567087d3dd");
+  assert.equal(first.eventHash, "721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4");
+  assert.equal(first.finalHash, "b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7");
 });

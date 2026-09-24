@@ -8,6 +8,7 @@ import { stepThermal } from "../combat/thermal-update.js";
 import { gatherFiringIntents } from "../combat/firing.js";
 import { advanceAndResolveAttacks, commitFiringIntents } from "../combat/attacks.js";
 import { finalizeCombatOutcome } from "../combat/damage.js";
+import { stepBalancedTargeting } from "../ai/balanced-targeting.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
   "state-transitions",
@@ -34,6 +35,7 @@ function activateAllCombatants(match: MatchState): void {
   for (const combatant of ordered) {
     combatant.lifecycle = "ACTIVE";
     combatant.activationTick = match.tick;
+    combatant.ai.nextDecisionTick = match.tick + match.configuration.rules.aiDecisionIntervalTicks;
     const telemetry = match.telemetry.combatants.find(
       (item) => item.combatantId === combatant.id,
     );
@@ -79,8 +81,8 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
     emitEvent(match, "MATCH_ESCALATED", { escalationTick: match.tick });
   }
 
-  // Stage 4B implements the two approved movement phases. Tactical movement
-  // objectives remain external inputs until Balanced AI is implemented.
+  stepBalancedTargeting(match);
+  // Stage 6A chooses targets only. Movement objectives remain external inputs.
   stepMovement(match);
   stepThermal(match);
   const intents = gatherFiringIntents(match, input.firingRequests ?? []);

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { stepMatch } from "../../src/core/step-match.js";
 import type { WeaponInstance } from "../../src/domain/weapon.js";
-import { activeMatch, groupId, placePair } from "../helpers/combat.js";
+import { activeMatch, groupId, placePair, suspendTargeting } from "../helpers/combat.js";
 
 test("committed physical weapons receive independent cooldowns and heat", () => {
   const match = activeMatch(); const attacker = match.combatants[0]!; const target = match.combatants[1]!;
@@ -43,6 +43,7 @@ test("two opposing requests gather before stable commit and both launch before d
 
 test("instant attacks resolve on launch while projectile attacks resolve exactly when due", () => {
   const match = activeMatch(); const heavy = match.combatants[4]!; const target = match.combatants[0]!;
+  suspendTargeting(match);
   placePair(heavy, target, 20);
   stepMatch(match, { firingRequests: [{ attackerId: heavy.id, targetId: target.id, weaponGroupId: groupId(heavy, "heavy-energy") }] });
   const instant = match.attacks.at(-1)!;

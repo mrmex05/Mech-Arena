@@ -13,6 +13,7 @@ import { createStandardBenchmarkCombatants } from "./standard-benchmark.js";
 import { VERSION_IDENTITIES } from "./versions.js";
 import { MOVEMENT_CONFIG } from "./movement.js";
 import { ACCURACY_RULES, HEAT_RULES } from "./combat-rules.js";
+import { BALANCED_AI_CONFIG } from "./balanced-ai.js";
 
 export function createStandardMatchConfiguration(
   seedHex64: string,
@@ -38,6 +39,7 @@ export function createStandardMatchConfiguration(
       MOVEMENT_CONFIG,
       ACCURACY_RULES,
       HEAT_RULES,
+      BALANCED_AI_CONFIG,
     ),
   };
 }

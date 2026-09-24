@@ -1,9 +1,9 @@
 import type { MatchRulesConfiguration } from "../domain/match.js";
+import { BALANCED_AI_CONFIG } from "./balanced-ai.js";
 
 export interface SecondsBasedRulesConfiguration {
   readonly tickRate: number;
   readonly deploymentDurationSeconds: number;
-  readonly aiDecisionIntervalSeconds: number;
   readonly escalationAfterActiveSeconds: number;
   readonly hardTimeoutAfterActiveSeconds: number;
 }
@@ -11,7 +11,6 @@ export interface SecondsBasedRulesConfiguration {
 export const BASE_RULES_SECONDS: SecondsBasedRulesConfiguration = Object.freeze({
   tickRate: 60,
   deploymentDurationSeconds: 1,
-  aiDecisionIntervalSeconds: 0.25,
   escalationAfterActiveSeconds: 120,
   hardTimeoutAfterActiveSeconds: 180,
 });
@@ -27,7 +26,7 @@ export function createTickRules(
       tickRate,
     ),
     aiDecisionIntervalTicks: secondsToTicks(
-      BASE_RULES_SECONDS.aiDecisionIntervalSeconds,
+      BALANCED_AI_CONFIG.decisionIntervalSeconds,
       tickRate,
     ),
     escalationAfterActiveTicks: secondsToTicks(

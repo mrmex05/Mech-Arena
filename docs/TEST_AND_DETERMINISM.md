@@ -1,6 +1,6 @@
 # Test and Determinism Contract
 
-This document records the implemented deterministic boundary and merge gate through Stage 5C.
+This document records the implemented deterministic boundary and merge gate through Stage 6A.
 
 ## Compatibility contract
 
@@ -50,7 +50,7 @@ SHA-256 hashes canonical arena content, event streams, and final snapshots. Matc
 
 Presentation state is never included.
 
-The rules hash covers movement/navigation, accuracy, and heat. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator identity is Stage 5C, content remains Stage 5B, and events use `mech-events-v3`.
+The rules hash covers movement/navigation, accuracy, heat, and Balanced targeting configuration. Weapon range, cooldown, heat, damage, attack mode, projectile speed, and missile count participate in content identity. Simulator/rules identify Stage 6A, content remains Stage 5B, and events use `mech-events-v4`.
 
 ## Golden regression policy
 
@@ -65,27 +65,27 @@ Never regenerate hashes solely because a test fails.
 
 ## Current known fixtures
 
-### Stage 5C no-combat synthetic match
+### Stage 6A no-combat synthetic match
 
 - Seed: `0123456789abcdef`
 - Spawn assignment by combatant order: `spawn-02`, `spawn-07`, `spawn-01`, `spawn-05`, `spawn-04`, `spawn-08`, `spawn-03`, `spawn-06`
 - RNG draw count: `7`
-- Event stream SHA-256: `0c58d447544f45314bf1361f118312bfbceebc01c4676108e50c80775fa06adb`
-- Final state SHA-256: `69593495be87aa94a001f5c706c28b4a72635208b1f955c635cf0fc9b9c64e15`
+- Event stream SHA-256: `184c1e9e065c89b39e13a64c1d445af5ff6e787aae27c983d0c21feb283c956e`
+- Final state SHA-256: `6c8fcfc8dc3683ab279493c84fca79ae03d82e5c69441c7843374353277fe9da`
 
-### Stage 5C obstacle-detour movement regression
+### Stage 6A obstacle-detour movement regression
 
 - Seed: `0123456789abcdef`
 - Objective: isolated first combatant moves from `(-15, 0)` to `(15, 0)` for 600 ticks after activation.
 - Deterministic path: `(-9.51, 7.51)`, `(9.51, 7.51)`, `(15, 0)`
 - RNG draw count before/after movement: `7` / `7`
-- Event stream SHA-256: `d3f47f93cdc3d742e3d09a4f8cd4461f457a21333340ffba6f3503a5cb62add3`
-- Final state SHA-256: `b5f15159cd67c63f450249c3a9a873a5decd72befea01f5612b892914e68aebd`
+- Event stream SHA-256: `879caf1fc0efb1a9ac1bb8ce93ccde31846aa0d0441230a2659150b5a40b8665`
+- Final state SHA-256: `ccb497a293a42aa8be3ae2b16f41aafdcfd2d0bd82a0ba3c85908f6e7eccb2c1`
 
 ### Stage 5C scripted firing fixtures
 
-- Direct seed `0123456789abcdef`: draws `7` to `8`; event `e16fed532fc8b113522c475e9004bd8455869139b40d0379f55cd37357b5550e`; final `62b22206b30d2feb9da62d858c1039824e4be2b28ac5fb113fe51d68c4b5d64d`.
-- SRM partial seed `0000000000000003`: draws `7` to `13`; event `9b80f0c0c5e58952844b6fa5c769d78f26b4ca09c664721f1b0f700b66329627`; final `ad6b65a165fd334f69f6f1ff573686754fc55d17c53bb3b890de11c0fc65126b`.
+- Direct seed `0123456789abcdef`: draws `7` to `8`; event `57c13d922a1d052792a7c9ce9bf849776e9a9b686708dcae572a39cadb47c8e2`; final `4636aed2ca329ec7260d61bbbb9caf156a06bf7a067a9cc9bf249cce1999bb21`.
+- SRM partial seed `0000000000000003`: draws `7` to `13`; event `64256374483a0bc96826171be33b7b317a616521334035422604ca525fa03584`; final `a914b5e0d6296aa9adba13ba67523f884d173d2fa0dd7c3c7818caf47a05ab61`.
 
 ## Required merge gate
 
@@ -107,4 +107,8 @@ The suite covers configuration/content validation, equipment generality, RNG vec
 
 Stage 5A covers range/accuracy/heat. Stage 5B adds readiness, independent cooldowns, rejection diagnostics, gather-before-commit exchanges, launch RNG accounting, travel timing, shooter-independence after launch, partial missile masks, and scripted-fire fixtures. Stage 5C adds armor overflow, fractional damage, overkill accounting, destruction/inertness, KO credit, same-tick groups, placement, mutual destruction, zero-survivor finish, timeout precedence, and a completed scripted eight-mech fixture. Stage 5C consumes no RNG beyond Stage 5B launch rolls.
 
-The Stage 5C scripted eight-mech fixture uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, consumes 21 total RNG draws (seven spawn plus fourteen launch rolls), and verifies event hash `22d244ecea30e52c93677cbaa85dc2734a4918e4e67bf01952073951a57573d9` and final-state hash `beb3e0824322cddac4d3de57fbdcb6dac62ec1868797972107ddb5567087d3dd`.
+Stage 6A covers LOS snapshots, copied memory and its exclusive expiry boundary, accessibility/loadout/travel scoring, commitment and margin switching, invalidation, recent-attacker override/cooldown, unique-best zero draws, exact-tie one draw, knowledge-leak resistance, and chassis-label independence. Autonomous movement and firing remain outside this coverage.
+
+The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
+
+The tied-target fixture uses seed `0123456789abcdef`, consumes exactly one target tie draw (`7` to `8`), selects `combatant-02`, and verifies event hash `3b83891a8006e0f0d4afebdd9bdf9c4576230d344c206eccc4e3f322bde9a957` and final-state hash `5057cc9e636e042c53dfd76131b683fcdff42bc8b53fa0508715cb3cf0956763`.

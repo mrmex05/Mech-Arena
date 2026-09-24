@@ -4,6 +4,25 @@ import type { MatchRulesConfiguration } from "../domain/match.js";
 import type { AccuracyRulesConfiguration } from "../domain/combat-rules.js";
 import type { HeatRulesConfiguration } from "../domain/heat.js";
 import { canonicalSha256 } from "./hashes.js";
+import type { BalancedAiConfiguration } from "../content/balanced-ai.js";
+
+export function normalizeBalancedAiConfiguration(input: BalancedAiConfiguration): BalancedAiConfiguration {
+  return {
+    decisionIntervalSeconds: input.decisionIntervalSeconds,
+    targetMemorySeconds: input.targetMemorySeconds,
+    accessibilityWeight: input.accessibilityWeight,
+    loadoutUtilityWeight: input.loadoutUtilityWeight,
+    travelEfficiencyWeight: input.travelEfficiencyWeight,
+    scoreTieEpsilon: input.scoreTieEpsilon,
+    commitmentSeconds: input.commitmentSeconds,
+    targetSwitchMargin: input.targetSwitchMargin,
+    incomingThreatBonus: input.incomingThreatBonus,
+    threatDistance: input.threatDistance,
+    threatUrgencyMargin: input.threatUrgencyMargin,
+    threatCooldownSeconds: input.threatCooldownSeconds,
+    recentAttackEvidenceSeconds: input.recentAttackEvidenceSeconds,
+  };
+}
 
 export function normalizeAuthoritativeMovementConfiguration(
   input: AuthoritativeMovementConfiguration,
@@ -59,6 +78,7 @@ export function rulesConfigurationIdentity(
   movement: AuthoritativeMovementConfiguration,
   accuracy: AccuracyRulesConfiguration,
   heat: HeatRulesConfiguration,
+  balancedAi: BalancedAiConfiguration,
 ): Readonly<Record<string, unknown>> {
   return {
     seconds: structuredClone(seconds),
@@ -66,6 +86,7 @@ export function rulesConfigurationIdentity(
     movement: normalizeAuthoritativeMovementConfiguration(movement),
     accuracy: normalizeAccuracyRulesConfiguration(accuracy),
     heat: normalizeHeatRulesConfiguration(heat),
+    balancedAi: normalizeBalancedAiConfiguration(balancedAi),
   };
 }
 
@@ -75,6 +96,7 @@ export function hashRulesConfiguration(
   movement: AuthoritativeMovementConfiguration,
   accuracy: AccuracyRulesConfiguration,
   heat: HeatRulesConfiguration,
+  balancedAi: BalancedAiConfiguration,
 ): string {
-  return canonicalSha256(rulesConfigurationIdentity(seconds, ticks, movement, accuracy, heat));
+  return canonicalSha256(rulesConfigurationIdentity(seconds, ticks, movement, accuracy, heat, balancedAi));
 }

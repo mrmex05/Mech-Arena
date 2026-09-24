@@ -4,7 +4,7 @@ This repository contains the headless deterministic combat simulator used to ans
 
 ## Current milestone
 
-Stage 5C completes scripted mechanical combat: armor-to-structure damage, fractional missile damage, destruction, final-blow KO credit, same-tick elimination groups, deterministic placement, and combat victory or zero-survivor finishes. Tactical AI, telemetry aggregation, and batches remain intentionally unimplemented.
+Stage 6A adds the generic Balanced AI target brain: scheduled LOS perception, copied short-term memory, loadout/path-based scoring, commitment, deterministic tie resolution, and conservative incoming-threat override. Autonomous positioning and firing, telemetry aggregation, and batches remain intentionally unimplemented.
 
 The provisional arena is 120 by 90 centered world units with five axis-aligned rectangular blockers and eight validated perimeter spawns. Obstacle-edge or corner tangency blocks LOS within the centralized geometry tolerance. LOS considers static obstacles only; live mechs do not block it.
 

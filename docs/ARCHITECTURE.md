@@ -1,6 +1,6 @@
 # Architecture
 
-This document describes the implemented architecture through Stage 5C. Planned AI systems are identified explicitly and are not presented as existing behavior.
+This document describes the implemented architecture through Stage 6A. Planned autonomous positioning/firing is identified explicitly and is not presented as existing behavior.
 
 ## Dependency direction
 
@@ -57,9 +57,19 @@ Events are not mutable views of state. `emitEvent` structured-clones payloads, d
 
 `src/combat` owns range/accuracy/heat calculations plus firing evaluation, intent gathering, commit, attack creation, projectile advancement, and hit/miss resolution. Evaluation consumes no RNG; committed attacks consume launch rolls.
 
+`src/ai` owns the single Balanced target policy. On scheduled pre-movement snapshots it refreshes direct LOS, copies visible position/velocity into memory, expires memory at the first tick `tick >= expiresTick`, scores reachable remembered candidates, and maintains commitment. It never mutates navigation or issues firing requests.
+
 Firing requests supply attacker, target, and group; no target-selection AI exists. All accepted intents are gathered from the same pre-commit state, with deterministic cumulative heat reservation, then committed by stable combatant/group/weapon ordering. Every physical weapon retains its own `readyTick`; a group may fire only its currently eligible members.
 
 The provisional diagnostic mapping is Medium Laser and Heavy Energy as instant attacks, Autocannon at 60 world units/second, SRM at 36, and LRM at 24. SRM launches six independently rolled missiles and LRM ten. Projectile travel uses `ceil(distance / speed * tickRate)` with a one-tick minimum. Outcomes are rolled at launch and never rerolled. Resolution emits hit/miss, removes armor then structure, and records destruction at zero structure.
+
+### Balanced target selection
+
+Perception observes operational enemies through authoritative center-to-center LOS on the scheduled pre-movement snapshot. Memory copies enemy ID, position, velocity, observation tick, and expiry tick; it never retains a live enemy reference. Memory lasts 120 ticks and `expiresTick` is the first invalid tick.
+
+Candidate score is `accessibility × 0.45 + loadoutUtility × 0.35 + travelEfficiency × 0.20 + conditionalThreatBonus`. Accessibility is one for a radius-valid deterministic route and zero otherwise. Travel efficiency is `clamp(1 - routeLength / arenaDiagonal, 0, 1)`. Loadout utility is the ratio of current expected DPS to the installed weapons' ideal expected DPS: `sum(damage / cooldown × baseAccuracy × rangeEffectiveness) / sum(damage / cooldown × baseAccuracy)`. Missile expectation uses full-volley mathematical expectation and no RNG. Health, heat, chassis/build names, other AI targets, and dogpile state are excluded.
+
+Commitment lasts 120 ticks. Afterwards an ordinary replacement must exceed the current score by 0.25. Stable ID-sorted top scores tied within `1e-9` consume one `target-score-tie` draw; a unique best consumes none. A directly perceived attacker within 20 units whose firing evidence is under 60 ticks old receives +0.35 and may override by a 0.35 urgency margin, followed by a 60-tick override cooldown. This evidence expires; it is not revenge aggro.
 
 ## Fixed-timestep lifecycle
 
@@ -75,22 +85,18 @@ Implemented lifecycle:
 
 ## Update ordering
 
-The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 5C the actual step performs:
+The approved complete order is retained in `APPROVED_FUTURE_TICK_PHASES`. Through Stage 6A the actual step performs:
 
 1. Increment tick and apply lifecycle transitions.
 2. Activate combatants when deployment completes.
 3. Apply escalation transition when due.
-4. Build movement proposals from the common state.
-5. Apply static constraints, local avoidance, symmetric separation, speed clamping, movement commit, and navigation progress/recovery.
-6. Apply fixed-tick cooling and environmental heat, update hysteretic heat state, and emit `HEAT_STATE_CHANGED` only on transition.
-7. Evaluate supplied scripted firing requests and gather immutable intents before mutation.
-8. Commit intents by combatant, group, and weapon ID; apply cooldown/heat and consume launch RNG.
-9. Advance projectiles and resolve every due attack from stored outcomes, applying damage in stable attack order.
-10. Record destruction, final-blow KO credit, actual-damage contribution, simultaneous groups, and provisional unique placement.
-11. After all due attacks, determine combat victory or zero-survivor finish.
-12. Apply hard-timeout finalization only if combat did not already finish.
+4. On the 15-tick schedule, refresh pre-movement perception and reevaluate targets; newly received attack evidence may trigger an immediate conservative reevaluation.
+5. Build movement proposals from the common state.
+6. Apply static constraints, local avoidance, symmetric separation, speed clamping, movement commit, and navigation progress/recovery.
+7. Apply fixed-tick cooling and environmental heat.
+8. Process scripted firing, attacks, damage, destruction, finish, then timeout as previously documented.
 
-Perception, tactical AI, and full telemetry sampling remain unimplemented extension points.
+Autonomous range control, movement-objective generation, firing decisions, and full telemetry sampling remain unimplemented extension points.
 
 ## Spatial initialization and LOS
 
@@ -126,7 +132,7 @@ The architecture preserves extension points for AI target memory and full teleme
 
 Not implemented:
 
-- Balanced perception, targeting, commitment, threat override, and tactical positioning
+- Balanced range control, movement-objective generation, and autonomous group firing
 - Telemetry aggregation and outlier detection
 - Headless batch execution and reports
 - Renderer and replay viewer

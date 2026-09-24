@@ -11,6 +11,19 @@ export interface TargetMemory {
   expiresTick: number;
 }
 
+export interface IncomingThreatEvidence {
+  readonly attackerId: CombatantId;
+  lastAttackTick: number;
+  expiresTick: number;
+}
+
+export type TargetDecisionReason =
+  | "INITIAL_ACQUISITION"
+  | "ORDINARY_REPLACEMENT"
+  | "CURRENT_TARGET_INVALID"
+  | "IMMEDIATE_THREAT_OVERRIDE"
+  | "NO_VALID_TARGET";
+
 export interface BalancedAiState {
   readonly doctrine: "BALANCED";
   currentTargetId?: CombatantId;
@@ -18,4 +31,8 @@ export interface BalancedAiState {
   nextDecisionTick: number;
   movementObjective?: Vector2;
   targetMemories: TargetMemory[];
+  incomingThreats: IncomingThreatEvidence[];
+  lastProcessedThreatEventSequence: number;
+  threatOverrideCooldownUntilTick: number;
+  lastDecisionReason?: TargetDecisionReason;
 }
