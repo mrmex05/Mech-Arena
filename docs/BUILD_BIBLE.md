@@ -4,6 +4,8 @@ This is the durable entry point for developers working on the headless Mech Comb
 
 Stage 6B implements the single Balanced doctrine's collective weapon engagement envelope, deterministic approach/retreat/hold objectives, and autonomous per-group fire control through the existing combat pipeline. The first standard seed is reproducible but reaches hard timeout with two survivors; this remains a Stage 7 diagnostic finding rather than a tuning change.
 
+Stage 7A implements deterministic observational telemetry and outlier flags. The known timeout was diagnosed as final-pair LOS loss followed by target-memory expiration: both survivors have no valid target/search behavior for most of the remaining match. This is an observed behavior for later review, not a Stage 7A gameplay change.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

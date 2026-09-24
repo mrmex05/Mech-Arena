@@ -72,3 +72,5 @@ export * from "./ai/balanced-targeting.js";
 export * from "./ai/engagement-envelope.js";
 export * from "./ai/balanced-positioning.js";
 export * from "./ai/balanced-fire-control.js";
+export { TELEMETRY_CONFIG } from "./content/telemetry.js";
+export * from "./telemetry/accumulator.js";

@@ -8,6 +8,10 @@ On scheduled 15-tick decisions, targeting runs against the pre-movement percepti
 
 Fire control runs every tick after movement and thermal processing. Groups are inspected in stable ID order, reserve heat cumulatively, and submit immutable intents through the Stage 5 pipeline. NORMAL uses 0.30; HOT interpolates 0.35 to 0.55; CRITICAL withholds heat-generating fire. Input mode is SCRIPTED, BALANCED_AUTONOMOUS, or NONE.
 
+## Observational telemetry
+
+`telemetry/accumulator.ts` consumes immutable events through a monotonically advancing cursor, then samples read-only combatant state after attack, damage, destruction, and victory resolution. Events own discrete facts; samples own integrals and duration buckets. Telemetry never calls gameplay decision APIs or RNG. `createMatchSnapshot` deliberately excludes telemetry, while finalized telemetry has its own canonical SHA-256 hash and `telemetry-v1` schema identity.
+
 ## Dependency direction
 
 The intended dependency flow is:

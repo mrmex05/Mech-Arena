@@ -11,6 +11,7 @@ import { finalizeCombatOutcome } from "../combat/damage.js";
 import { stepBalancedTargeting } from "../ai/balanced-targeting.js";
 import { stepBalancedPositioning } from "../ai/balanced-positioning.js";
 import { gatherBalancedFiringIntents } from "../ai/balanced-fire-control.js";
+import { finalizeTelemetry, samplePostResolutionTelemetry } from "../telemetry/accumulator.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
   "state-transitions",
@@ -95,8 +96,9 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
   commitFiringIntents(match, intents);
   advanceAndResolveAttacks(match);
   finalizeCombatOutcome(match);
+  samplePostResolutionTelemetry(match);
 
-  if (match.finishedTick !== undefined) return;
+  if (match.finishedTick !== undefined) { finalizeTelemetry(match); return; }
 
   if (
     (match.phase === MatchPhase.ACTIVE || match.phase === MatchPhase.ESCALATION) &&
@@ -105,5 +107,6 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
       match.activeStartTick + match.configuration.rules.hardTimeoutAfterActiveTicks
   ) {
     finishMatch(match, { reason: "HARD_TIMEOUT" });
+    finalizeTelemetry(match);
   }
 }
