@@ -36,6 +36,8 @@ Stage 10A extends the simplified Alpha-Strike-inspired durability model to four 
 
 Stage 10B preserves that control hash and adds non-production capability experiments. The controller selects defender-relative positions, but movement, pathfinding, firing, heat, RNG, damage, and facing remain production systems. Meaningful flank means 30 consecutive side/rear ticks plus a committed-fire opportunity. The 432-run experiment demonstrates sustained side/rear firing while also showing that ordinary closing movement naturally rotates defenders and strongly suppresses rear access. No facing-aware policy is implemented or approved.
 
+Stage 10C holds the Light-like attacker and Stage 10B controller constant while varying defender objective and turn rate. Closing presents front armor because production movement rotates the chassis toward its destination; retreating instead presents rear armor because translation is forward-only along body facing. Lateral movement predictably presents side armor. This is locomotion evidence only and does not approve reverse movement or facing-aware AI.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

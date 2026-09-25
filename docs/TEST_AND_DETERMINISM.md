@@ -34,6 +34,8 @@ Stage 10A intentionally changes authoritative gameplay, snapshots, events, rules
 
 Stage 10B reproduces that batch hash unchanged. Its 432 diagnostic runs produce analysis hash `33c0d804ad7e7f4f893f171fa97ab84143da9d93e24a76b95db01c6c58b2cdcc` and representative repeat hash `6b737a7d959bdfe37bf8faf6ab4d96b750068911fe045e0b2a2c39b29d2afb70`. Controller decisions and observations consume no RNG; only production spawn and attack draws remain. Diagnostic configuration is not a production gameplay golden.
 
+Stage 10C again reproduces production batch hash `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. Its 144 diagnostic runs produce analysis hash `92932a73fc7c2a17f67f3e231a9f2575568f9295e791f796df70e4b75f736e6f` and representative repeat hash `5126bed41cb62a56d7d4900ae3a9a81de3ccae245ef6d690877ad94252f261df`. Defender objective selection and all orientation measurements consume zero RNG.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

@@ -1,0 +1,3768 @@
+{
+  "analysisHash": "92932a73fc7c2a17f67f3e231a9f2575568f9295e791f796df70e4b75f736e6f",
+  "deterministic": {
+    "schemaVersion": "stage10c-defender-orientation-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 144,
+      "attacker": "fixed Light-like speed/turn, Light loadout, Stage 10B controller",
+      "defenderSpeed": "Assault-like",
+      "turnRates": [
+        "assault",
+        "medium",
+        "light"
+      ],
+      "policies": [
+        "STATIONARY",
+        "CLOSING",
+        "LATERAL_LEFT",
+        "LATERAL_RIGHT",
+        "RETREATING",
+        "FIXED_WORLD"
+      ],
+      "orientations": [
+        "FORWARD",
+        "REVERSED"
+      ],
+      "seedsPerCell": 4,
+      "durationTicks": 1800,
+      "meaningfulFlank": "unchanged Stage 10B definition: 30 consecutive side/rear ticks plus committed flank fire"
+    },
+    "overall": {
+      "runs": 144,
+      "meaningfulFlanks": 128,
+      "meaningfulFlankRate": 0.8888888888888888,
+      "sectorTicks": {
+        "FRONT": 71568,
+        "RIGHT": 46677,
+        "REAR": 68419,
+        "LEFT": 72536
+      },
+      "longestSide": {
+        "mean": 644.9375,
+        "median": 560.5,
+        "p90": 1491.7000000000003,
+        "maximum": 1800
+      },
+      "longestRear": {
+        "mean": 447.625,
+        "median": 216.5,
+        "p90": 1713,
+        "maximum": 1786
+      },
+      "timeToSide": {
+        "mean": 261.468085106383,
+        "median": 14,
+        "p90": 911,
+        "maximum": 1322
+      },
+      "timeToRear": {
+        "mean": 932.7477477477478,
+        "median": 1295,
+        "p90": 1417,
+        "maximum": 1612
+      },
+      "frontAngleError": {
+        "mean": 1.587961127406175,
+        "median": 1.5709008363285193,
+        "p90": 3.1411129537885465,
+        "maximum": 3.141592653589793
+      },
+      "frontSectorPercent": 0.2761111111111111,
+      "accumulatedRotation": {
+        "mean": 7.832994058672202,
+        "median": 4.174626167031761,
+        "p90": 23.363913766395427,
+        "maximum": 32.48831742702252
+      },
+      "angularVelocity": {
+        "mean": 0.2610998019557402,
+        "median": 0.13915420556772534,
+        "p90": 0.7787971255465141,
+        "maximum": 1.0829439142340842
+      },
+      "movementFacingError": {
+        "mean": 0.24957780878001246,
+        "median": 0,
+        "p90": 0.9223662074883819,
+        "maximum": 3.140646082558746
+      },
+      "movementAttackerError": {
+        "mean": 1.2616457961138805,
+        "median": 1.4800290717657152,
+        "p90": 2.5972648340050646,
+        "maximum": 3.141592653589793
+      },
+      "distanceGain": {
+        "mean": -42.21654549260093,
+        "median": -40.8388390409157,
+        "p90": -20.01459358238193,
+        "maximum": -7.001320958104735
+      },
+      "attacks": {
+        "FRONT": 1624,
+        "RIGHT": 1204,
+        "REAR": 1424,
+        "LEFT": 1640
+      },
+      "hits": {
+        "FRONT": 1102,
+        "RIGHT": 831,
+        "REAR": 1134,
+        "LEFT": 1207
+      },
+      "armorDamage": {
+        "FRONT": 6612,
+        "RIGHT": 3636,
+        "REAR": 5612,
+        "LEFT": 5772
+      },
+      "rngDraws": 12772
+    },
+    "policies": [
+      {
+        "policy": "STATIONARY",
+        "summary": {
+          "runs": 24,
+          "meaningfulFlanks": 24,
+          "meaningfulFlankRate": 1,
+          "sectorTicks": {
+            "FRONT": 15429,
+            "RIGHT": 2603,
+            "REAR": 11710,
+            "LEFT": 13458
+          },
+          "longestSide": {
+            "mean": 627.9166666666666,
+            "median": 593.5,
+            "p90": 1302,
+            "maximum": 1304
+          },
+          "longestRear": {
+            "mean": 484.5416666666667,
+            "median": 490.5,
+            "p90": 497,
+            "maximum": 498
+          },
+          "timeToSide": {
+            "mean": 629.5416666666666,
+            "median": 717.5,
+            "p90": 1106.6,
+            "maximum": 1190
+          },
+          "timeToRear": {
+            "mean": 1296.7916666666667,
+            "median": 1308,
+            "p90": 1330,
+            "maximum": 1343
+          },
+          "frontAngleError": {
+            "mean": 1.4801129180656332,
+            "median": 1.4536929495269568,
+            "p90": 3.141592653589778,
+            "maximum": 3.1415926535897896
+          },
+          "frontSectorPercent": 0.35715277777777776,
+          "accumulatedRotation": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "angularVelocity": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "movementFacingError": {
+            "mean": 2.743902076411206,
+            "median": 2.7360878206770956,
+            "p90": 3.077705870120208,
+            "maximum": 3.1327347208014764
+          },
+          "movementAttackerError": {
+            "mean": 3.141592653589709,
+            "median": 3.1415926535897514,
+            "p90": 3.1415926535897842,
+            "maximum": 3.1415926535897913
+          },
+          "distanceGain": {
+            "mean": -40.00818304003356,
+            "median": -38.43097361460971,
+            "p90": -20.025551698012897,
+            "maximum": -19.999999999999684
+          },
+          "attacks": {
+            "FRONT": 204,
+            "RIGHT": 84,
+            "REAR": 276,
+            "LEFT": 340
+          },
+          "hits": {
+            "FRONT": 152,
+            "RIGHT": 57,
+            "REAR": 234,
+            "LEFT": 245
+          },
+          "armorDamage": {
+            "FRONT": 912,
+            "RIGHT": 304,
+            "REAR": 1404,
+            "LEFT": 1388
+          },
+          "rngDraws": 1968
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 4779,
+                "RIGHT": 1745,
+                "REAR": 3983,
+                "LEFT": 3893
+              },
+              "longestSide": {
+                "mean": 619.875,
+                "median": 560.5,
+                "p90": 1011.4999999999999,
+                "maximum": 1302
+              },
+              "longestRear": {
+                "mean": 487.75,
+                "median": 493.5,
+                "p90": 497.3,
+                "maximum": 498
+              },
+              "timeToSide": {
+                "mean": 577.375,
+                "median": 743.5,
+                "p90": 1083.4,
+                "maximum": 1124
+              },
+              "timeToRear": {
+                "mean": 1256.25,
+                "median": 1304.5,
+                "p90": 1316.7,
+                "maximum": 1330
+              },
+              "frontAngleError": {
+                "mean": 1.5560388068716968,
+                "median": 1.417772790680587,
+                "p90": 3.1415926535897762,
+                "maximum": 3.141592653589788
+              },
+              "frontSectorPercent": 0.331875,
+              "accumulatedRotation": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angularVelocity": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "movementFacingError": {
+                "mean": 2.7795343669852834,
+                "median": 2.794101515296454,
+                "p90": 3.0876656237658624,
+                "maximum": 3.1327347208014764
+              },
+              "movementAttackerError": {
+                "mean": 3.1415926535897203,
+                "median": 3.1415926535897487,
+                "p90": 3.1415926535897833,
+                "maximum": 3.1415926535897896
+              },
+              "distanceGain": {
+                "mean": -35.41695323231589,
+                "median": -38.43097361460971,
+                "p90": -19.999999999999805,
+                "maximum": -19.999999999999684
+              },
+              "attacks": {
+                "FRONT": 56,
+                "RIGHT": 56,
+                "REAR": 96,
+                "LEFT": 100
+              },
+              "hits": {
+                "FRONT": 48,
+                "RIGHT": 41,
+                "REAR": 78,
+                "LEFT": 77
+              },
+              "armorDamage": {
+                "FRONT": 288,
+                "RIGHT": 208,
+                "REAR": 468,
+                "LEFT": 436
+              },
+              "rngDraws": 672
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 6062,
+                "RIGHT": 0,
+                "REAR": 3853,
+                "LEFT": 4485
+              },
+              "longestSide": {
+                "mean": 560.625,
+                "median": 574,
+                "p90": 820.9999999999999,
+                "maximum": 1304
+              },
+              "longestRear": {
+                "mean": 481.625,
+                "median": 481,
+                "p90": 495.3,
+                "maximum": 496
+              },
+              "timeToSide": {
+                "mean": 757.75,
+                "median": 738,
+                "p90": 1103.2,
+                "maximum": 1190
+              },
+              "timeToRear": {
+                "mean": 1318.375,
+                "median": 1319,
+                "p90": 1333.9,
+                "maximum": 1343
+              },
+              "frontAngleError": {
+                "mean": 1.4431289656166257,
+                "median": 1.5687344854030352,
+                "p90": 3.141592653589778,
+                "maximum": 3.1415926535897896
+              },
+              "frontSectorPercent": 0.42097222222222225,
+              "accumulatedRotation": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angularVelocity": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "movementFacingError": {
+                "mean": 2.6236430957235415,
+                "median": 2.627463741348154,
+                "p90": 2.8186632153993942,
+                "maximum": 2.8637295162871865
+              },
+              "movementAttackerError": {
+                "mean": 3.1415926535896275,
+                "median": 3.141592653589722,
+                "p90": 3.14159265358978,
+                "maximum": 3.1415926535897913
+              },
+              "distanceGain": {
+                "mean": -46.21840549138683,
+                "median": -51.40063693621549,
+                "p90": -20.039278104113805,
+                "maximum": -20.015256893437215
+              },
+              "attacks": {
+                "FRONT": 92,
+                "RIGHT": 0,
+                "REAR": 92,
+                "LEFT": 116
+              },
+              "hits": {
+                "FRONT": 68,
+                "RIGHT": 0,
+                "REAR": 75,
+                "LEFT": 81
+              },
+              "armorDamage": {
+                "FRONT": 408,
+                "RIGHT": 0,
+                "REAR": 450,
+                "LEFT": 430
+              },
+              "rngDraws": 652
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 4588,
+                "RIGHT": 858,
+                "REAR": 3874,
+                "LEFT": 5080
+              },
+              "longestSide": {
+                "mean": 703.25,
+                "median": 611,
+                "p90": 1302.3,
+                "maximum": 1303
+              },
+              "longestRear": {
+                "mean": 484.25,
+                "median": 488,
+                "p90": 497.3,
+                "maximum": 498
+              },
+              "timeToSide": {
+                "mean": 553.5,
+                "median": 708,
+                "p90": 994.6999999999999,
+                "maximum": 1190
+              },
+              "timeToRear": {
+                "mean": 1315.75,
+                "median": 1312,
+                "p90": 1333.9,
+                "maximum": 1343
+              },
+              "frontAngleError": {
+                "mean": 1.4411709817084888,
+                "median": 1.179322989224791,
+                "p90": 3.141592653589786,
+                "maximum": 3.1415926535897896
+              },
+              "frontSectorPercent": 0.3186111111111111,
+              "accumulatedRotation": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angularVelocity": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "movementFacingError": {
+                "mean": 2.779534366985376,
+                "median": 2.794101515296574,
+                "p90": 3.0876656237659046,
+                "maximum": 3.1327347208014507
+              },
+              "movementAttackerError": {
+                "mean": 3.141592653589744,
+                "median": 3.1415926535897594,
+                "p90": 3.141592653589785,
+                "maximum": 3.1415926535897905
+              },
+              "distanceGain": {
+                "mean": -38.38919039639795,
+                "median": -32.00000000000014,
+                "p90": -27.533740546975316,
+                "maximum": -27.486261662176453
+              },
+              "attacks": {
+                "FRONT": 56,
+                "RIGHT": 28,
+                "REAR": 88,
+                "LEFT": 124
+              },
+              "hits": {
+                "FRONT": 36,
+                "RIGHT": 16,
+                "REAR": 81,
+                "LEFT": 87
+              },
+              "armorDamage": {
+                "FRONT": 216,
+                "RIGHT": 96,
+                "REAR": 486,
+                "LEFT": 522
+              },
+              "rngDraws": 644
+            }
+          }
+        ],
+        "orientations": [
+          {
+            "orientation": "FORWARD",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 6296,
+                "RIGHT": 887,
+                "REAR": 5932,
+                "LEFT": 8485
+              },
+              "longestSide": {
+                "mean": 750.4166666666666,
+                "median": 607.5,
+                "p90": 1302.9,
+                "maximum": 1304
+              },
+              "longestRear": {
+                "mean": 487.5833333333333,
+                "median": 495,
+                "p90": 497.9,
+                "maximum": 498
+              },
+              "timeToSide": {
+                "mean": 524.6666666666666,
+                "median": 711.5,
+                "p90": 1053.6000000000001,
+                "maximum": 1190
+              },
+              "timeToRear": {
+                "mean": 1275.0833333333333,
+                "median": 1304.5,
+                "p90": 1319,
+                "maximum": 1343
+              },
+              "frontAngleError": {
+                "mean": 1.5474106190381938,
+                "median": 1.5690958516543443,
+                "p90": 3.141592653589778,
+                "maximum": 3.1415926535897896
+              },
+              "frontSectorPercent": 0.2914814814814815,
+              "accumulatedRotation": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angularVelocity": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "movementFacingError": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "movementAttackerError": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distanceGain": {
+                "mean": -40.01736956950071,
+                "median": -38.43097361460971,
+                "p90": -20.769140068139546,
+                "maximum": -19.999999999999858
+              },
+              "attacks": {
+                "FRONT": 56,
+                "RIGHT": 28,
+                "REAR": 140,
+                "LEFT": 220
+              },
+              "hits": {
+                "FRONT": 41,
+                "RIGHT": 25,
+                "REAR": 119,
+                "LEFT": 155
+              },
+              "armorDamage": {
+                "FRONT": 246,
+                "RIGHT": 112,
+                "REAR": 714,
+                "LEFT": 848
+              },
+              "rngDraws": 968
+            }
+          },
+          {
+            "orientation": "REVERSED",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 9133,
+                "RIGHT": 1716,
+                "REAR": 5778,
+                "LEFT": 4973
+              },
+              "longestSide": {
+                "mean": 505.4166666666667,
+                "median": 560.5,
+                "p90": 833.6000000000001,
+                "maximum": 858
+              },
+              "longestRear": {
+                "mean": 481.5,
+                "median": 481,
+                "p90": 495,
+                "maximum": 497
+              },
+              "timeToSide": {
+                "mean": 734.4166666666666,
+                "median": 743.5,
+                "p90": 1118.2,
+                "maximum": 1190
+              },
+              "timeToRear": {
+                "mean": 1318.5,
+                "median": 1319,
+                "p90": 1330,
+                "maximum": 1343
+              },
+              "frontAngleError": {
+                "mean": 1.4128152170928316,
+                "median": 0.9888912086550121,
+                "p90": 3.1415926535897842,
+                "maximum": 3.1415926535897896
+              },
+              "frontSectorPercent": 0.4228240740740741,
+              "accumulatedRotation": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angularVelocity": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "movementFacingError": {
+                "mean": 2.743902076411206,
+                "median": 2.7360878206770956,
+                "p90": 3.077705870120208,
+                "maximum": 3.1327347208014764
+              },
+              "movementAttackerError": {
+                "mean": 3.141592653589709,
+                "median": 3.1415926535897514,
+                "p90": 3.1415926535897842,
+                "maximum": 3.1415926535897913
+              },
+              "distanceGain": {
+                "mean": -39.99899651056639,
+                "median": -38.40063693621531,
+                "p90": -20.79324178403818,
+                "maximum": -19.999999999999684
+              },
+              "attacks": {
+                "FRONT": 148,
+                "RIGHT": 56,
+                "REAR": 136,
+                "LEFT": 120
+              },
+              "hits": {
+                "FRONT": 111,
+                "RIGHT": 32,
+                "REAR": 115,
+                "LEFT": 90
+              },
+              "armorDamage": {
+                "FRONT": 666,
+                "RIGHT": 192,
+                "REAR": 690,
+                "LEFT": 540
+              },
+              "rngDraws": 1000
+            }
+          }
+        ]
+      },
+      {
+        "policy": "CLOSING",
+        "summary": {
+          "runs": 24,
+          "meaningfulFlanks": 10,
+          "meaningfulFlankRate": 0.4166666666666667,
+          "sectorTicks": {
+            "FRONT": 37802,
+            "RIGHT": 2714,
+            "REAR": 32,
+            "LEFT": 2652
+          },
+          "longestSide": {
+            "mean": 99.66666666666667,
+            "median": 73.5,
+            "p90": 215,
+            "maximum": 272
+          },
+          "longestRear": {
+            "mean": 1.3333333333333333,
+            "median": 0,
+            "p90": 0,
+            "maximum": 32
+          },
+          "timeToSide": {
+            "mean": 453.23809523809524,
+            "median": 0,
+            "p90": 1181,
+            "maximum": 1322
+          },
+          "timeToRear": {
+            "mean": 1509,
+            "median": 1509,
+            "p90": 1509,
+            "maximum": 1509
+          },
+          "frontAngleError": {
+            "mean": 0.27775294822607444,
+            "median": 0.0417182271183858,
+            "p90": 0.9178335586657344,
+            "maximum": 3.1378338851683036
+          },
+          "frontSectorPercent": 0.8750462962962963,
+          "accumulatedRotation": {
+            "mean": 24.260943011733087,
+            "median": 25.010787925304967,
+            "p90": 30.396404419681797,
+            "maximum": 32.48831742702252
+          },
+          "angularVelocity": {
+            "mean": 0.808698100391103,
+            "median": 0.833692930843499,
+            "p90": 1.01321348065606,
+            "maximum": 1.0829439142340842
+          },
+          "movementFacingError": {
+            "mean": 0.48606925854880795,
+            "median": 0.643501108793231,
+            "p90": 0.9840705943655348,
+            "maximum": 3.129446701596053
+          },
+          "movementAttackerError": {
+            "mean": 0.6536791173143738,
+            "median": 0.5242113528817836,
+            "p90": 1.5449313350960978,
+            "maximum": 3.1415926535895062
+          },
+          "distanceGain": {
+            "mean": -46.486544654323325,
+            "median": -42.8246689765484,
+            "p90": -21.399014007429134,
+            "maximum": -9.653834100670446
+          },
+          "attacks": {
+            "FRONT": 952,
+            "RIGHT": 68,
+            "REAR": 0,
+            "LEFT": 64
+          },
+          "hits": {
+            "FRONT": 624,
+            "RIGHT": 46,
+            "REAR": 0,
+            "LEFT": 36
+          },
+          "armorDamage": {
+            "FRONT": 3744,
+            "RIGHT": 276,
+            "REAR": 0,
+            "LEFT": 216
+          },
+          "rngDraws": 2336
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 10373,
+                "RIGHT": 2427,
+                "REAR": 0,
+                "LEFT": 1600
+              },
+              "longestSide": {
+                "mean": 193.25,
+                "median": 201.5,
+                "p90": 272,
+                "maximum": 272
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToSide": {
+                "mean": 513.5,
+                "median": 353,
+                "p90": 1288.4,
+                "maximum": 1322
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "frontAngleError": {
+                "mean": 0.4233348994008966,
+                "median": 0.20085502908926056,
+                "p90": 1.1495439758442298,
+                "maximum": 1.817591360987274
+              },
+              "frontSectorPercent": 0.7203472222222222,
+              "accumulatedRotation": {
+                "mean": 21.448663635521715,
+                "median": 22.10835741503594,
+                "p90": 25.687565806881487,
+                "maximum": 25.687565806881487
+              },
+              "angularVelocity": {
+                "mean": 0.7149554545173905,
+                "median": 0.7369452471678647,
+                "p90": 0.8562521935627163,
+                "maximum": 0.8562521935627163
+              },
+              "movementFacingError": {
+                "mean": 0.46034833163221617,
+                "median": 0.6435011087932345,
+                "p90": 0.9839320272906171,
+                "maximum": 2.917586728411899
+              },
+              "movementAttackerError": {
+                "mean": 0.6785839397043628,
+                "median": 0.4242603188506422,
+                "p90": 1.7080470538697181,
+                "maximum": 2.9994416099061105
+              },
+              "distanceGain": {
+                "mean": -53.94446077995269,
+                "median": -50.97959381678923,
+                "p90": -43.763852315890446,
+                "maximum": -43.763852315890446
+              },
+              "attacks": {
+                "FRONT": 264,
+                "RIGHT": 60,
+                "REAR": 0,
+                "LEFT": 40
+              },
+              "hits": {
+                "FRONT": 170,
+                "RIGHT": 39,
+                "REAR": 0,
+                "LEFT": 22
+              },
+              "armorDamage": {
+                "FRONT": 1020,
+                "RIGHT": 234,
+                "REAR": 0,
+                "LEFT": 132
+              },
+              "rngDraws": 784
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 14106,
+                "RIGHT": 17,
+                "REAR": 0,
+                "LEFT": 277
+              },
+              "longestSide": {
+                "mean": 35.5,
+                "median": 22.5,
+                "p90": 74.1,
+                "maximum": 79
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToSide": {
+                "mean": 349.1666666666667,
+                "median": 0,
+                "p90": 1047.5,
+                "maximum": 1060
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "frontAngleError": {
+                "mean": 0.1759902552660522,
+                "median": 0.013524828254871224,
+                "p90": 0.5472243849876739,
+                "maximum": 1.5728777204120563
+              },
+              "frontSectorPercent": 0.9795833333333334,
+              "accumulatedRotation": {
+                "mean": 26.285651842166313,
+                "median": 27.496026887353334,
+                "p90": 31.122722854818328,
+                "maximum": 32.48831742702252
+              },
+              "angularVelocity": {
+                "mean": 0.8761883947388772,
+                "median": 0.9165342295784444,
+                "p90": 1.037424095160611,
+                "maximum": 1.0829439142340842
+              },
+              "movementFacingError": {
+                "mean": 0.5201761138580506,
+                "median": 0.6435011087932736,
+                "p90": 0.9840961206960905,
+                "maximum": 3.129446701596053
+              },
+              "movementAttackerError": {
+                "mean": 0.641303538951191,
+                "median": 0.6408470485470836,
+                "p90": 1.4140358694664426,
+                "maximum": 3.1415926535895062
+              },
+              "distanceGain": {
+                "mean": -43.52167879291016,
+                "median": -38.14213083108832,
+                "p90": -21.399032684001313,
+                "maximum": -21.398999999999997
+              },
+              "attacks": {
+                "FRONT": 356,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 233,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 6
+              },
+              "armorDamage": {
+                "FRONT": 1398,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 36
+              },
+              "rngDraws": 792
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 2,
+              "meaningfulFlankRate": 0.25,
+              "sectorTicks": {
+                "FRONT": 13323,
+                "RIGHT": 270,
+                "REAR": 32,
+                "LEFT": 775
+              },
+              "longestSide": {
+                "mean": 70.25,
+                "median": 63,
+                "p90": 134.79999999999998,
+                "maximum": 174
+              },
+              "longestRear": {
+                "mean": 4,
+                "median": 0,
+                "p90": 9.599999999999994,
+                "maximum": 32
+              },
+              "timeToSide": {
+                "mean": 473.57142857142856,
+                "median": 0,
+                "p90": 1131.8,
+                "maximum": 1181
+              },
+              "timeToRear": {
+                "mean": 1509,
+                "median": 1509,
+                "p90": 1509,
+                "maximum": 1509
+              },
+              "frontAngleError": {
+                "mean": 0.2339336900112621,
+                "median": 0.02134651514953312,
+                "p90": 0.5319993814139954,
+                "maximum": 3.1378338851683036
+              },
+              "frontSectorPercent": 0.9252083333333333,
+              "accumulatedRotation": {
+                "mean": 25.048513557511235,
+                "median": 25.892030866208614,
+                "p90": 29.035829155804844,
+                "maximum": 30.951446303558512
+              },
+              "angularVelocity": {
+                "mean": 0.8349504519170412,
+                "median": 0.8630676955402871,
+                "p90": 0.9678609718601615,
+                "maximum": 1.0317148767852837
+              },
+              "movementFacingError": {
+                "mean": 0.47607286934498466,
+                "median": 0,
+                "p90": 1.0292717806454121,
+                "maximum": 3.1137479651360493
+              },
+              "movementAttackerError": {
+                "mean": 0.6425639011863832,
+                "median": 0.5948658153359219,
+                "p90": 1.4783877455339862,
+                "maximum": 3.125076649454984
+              },
+              "distanceGain": {
+                "mean": -41.993494390107145,
+                "median": -38.14217480648154,
+                "p90": -17.875450230201135,
+                "maximum": -9.653834100670446
+              },
+              "attacks": {
+                "FRONT": 332,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "hits": {
+                "FRONT": 221,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "armorDamage": {
+                "FRONT": 1326,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 48
+              },
+              "rngDraws": 760
+            }
+          }
+        ],
+        "orientations": [
+          {
+            "orientation": "FORWARD",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 4,
+              "meaningfulFlankRate": 0.3333333333333333,
+              "sectorTicks": {
+                "FRONT": 19081,
+                "RIGHT": 1189,
+                "REAR": 0,
+                "LEFT": 1330
+              },
+              "longestSide": {
+                "mean": 94.91666666666667,
+                "median": 70,
+                "p90": 212.3,
+                "maximum": 272
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToSide": {
+                "mean": 478.8,
+                "median": 353,
+                "p90": 1072.1,
+                "maximum": 1181
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "frontAngleError": {
+                "mean": 0.2643750082964682,
+                "median": 0.0392924489043347,
+                "p90": 0.8798936976325317,
+                "maximum": 1.817591360987274
+              },
+              "frontSectorPercent": 0.8833796296296297,
+              "accumulatedRotation": {
+                "mean": 24.912617770823903,
+                "median": 25.010787925304967,
+                "p90": 28.053863521012495,
+                "maximum": 32.48831742702252
+              },
+              "angularVelocity": {
+                "mean": 0.830420592360797,
+                "median": 0.833692930843499,
+                "p90": 0.9351287840337498,
+                "maximum": 1.0829439142340842
+              },
+              "movementFacingError": {
+                "mean": 0.5107539491190355,
+                "median": 0.6435011087932576,
+                "p90": 0.9928912458761259,
+                "maximum": 3.129446701596053
+              },
+              "movementAttackerError": {
+                "mean": 0.6494089171434708,
+                "median": 0.4792087065841706,
+                "p90": 1.5538410569142855,
+                "maximum": 3.1415926535895062
+              },
+              "distanceGain": {
+                "mean": -47.12513393639637,
+                "median": -42.8246689765484,
+                "p90": -22.698672353391743,
+                "maximum": -21.399
+              },
+              "attacks": {
+                "FRONT": 488,
+                "RIGHT": 28,
+                "REAR": 0,
+                "LEFT": 32
+              },
+              "hits": {
+                "FRONT": 312,
+                "RIGHT": 19,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "armorDamage": {
+                "FRONT": 1872,
+                "RIGHT": 114,
+                "REAR": 0,
+                "LEFT": 96
+              },
+              "rngDraws": 1180
+            }
+          },
+          {
+            "orientation": "REVERSED",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 6,
+              "meaningfulFlankRate": 0.5,
+              "sectorTicks": {
+                "FRONT": 18721,
+                "RIGHT": 1525,
+                "REAR": 32,
+                "LEFT": 1322
+              },
+              "longestSide": {
+                "mean": 104.41666666666667,
+                "median": 83,
+                "p90": 210.9,
+                "maximum": 272
+              },
+              "longestRear": {
+                "mean": 2.6666666666666665,
+                "median": 0,
+                "p90": 0,
+                "maximum": 32
+              },
+              "timeToSide": {
+                "mean": 430,
+                "median": 0,
+                "p90": 1274,
+                "maximum": 1322
+              },
+              "timeToRear": {
+                "mean": 1509,
+                "median": 1509,
+                "p90": 1509,
+                "maximum": 1509
+              },
+              "frontAngleError": {
+                "mean": 0.2911308881556808,
+                "median": 0.0432296882012162,
+                "p90": 0.9574020076341196,
+                "maximum": 3.1378338851683036
+              },
+              "frontSectorPercent": 0.866712962962963,
+              "accumulatedRotation": {
+                "mean": 23.60926825264227,
+                "median": 24.15881470044061,
+                "p90": 30.49044683200019,
+                "maximum": 30.951446303558512
+              },
+              "angularVelocity": {
+                "mean": 0.7869756084214089,
+                "median": 0.8052938233480205,
+                "p90": 1.0163482277333398,
+                "maximum": 1.0317148767852837
+              },
+              "movementFacingError": {
+                "mean": 0.46131034425268724,
+                "median": 0,
+                "p90": 0.9840429543205393,
+                "maximum": 2.917586728411899
+              },
+              "movementAttackerError": {
+                "mean": 0.6579621574342853,
+                "median": 0.5789625364064035,
+                "p90": 1.5366144238548898,
+                "maximum": 3.0166728850870514
+              },
+              "distanceGain": {
+                "mean": -45.84795537225029,
+                "median": -42.824564085693595,
+                "p90": -22.69899999999999,
+                "maximum": -9.653834100670446
+              },
+              "attacks": {
+                "FRONT": 464,
+                "RIGHT": 40,
+                "REAR": 0,
+                "LEFT": 32
+              },
+              "hits": {
+                "FRONT": 312,
+                "RIGHT": 27,
+                "REAR": 0,
+                "LEFT": 20
+              },
+              "armorDamage": {
+                "FRONT": 1872,
+                "RIGHT": 162,
+                "REAR": 0,
+                "LEFT": 120
+              },
+              "rngDraws": 1156
+            }
+          }
+        ]
+      },
+      {
+        "policy": "LATERAL_LEFT",
+        "summary": {
+          "runs": 24,
+          "meaningfulFlanks": 24,
+          "meaningfulFlankRate": 1,
+          "sectorTicks": {
+            "FRONT": 2346,
+            "RIGHT": 38558,
+            "REAR": 2233,
+            "LEFT": 63
+          },
+          "longestSide": {
+            "mean": 1020.2083333333334,
+            "median": 1000,
+            "p90": 1656.3999999999996,
+            "maximum": 1796
+          },
+          "longestRear": {
+            "mean": 64.70833333333333,
+            "median": 49,
+            "p90": 103,
+            "maximum": 234
+          },
+          "timeToSide": {
+            "mean": 35.875,
+            "median": 2,
+            "p90": 47.099999999999994,
+            "maximum": 428
+          },
+          "timeToRear": {
+            "mean": 997,
+            "median": 1080.5,
+            "p90": 1369.9,
+            "maximum": 1490
+          },
+          "frontAngleError": {
+            "mean": 1.6281550042635797,
+            "median": 1.62000680101937,
+            "p90": 2.018590415462764,
+            "maximum": 3.1403856861878765
+          },
+          "frontSectorPercent": 0.05430555555555556,
+          "accumulatedRotation": {
+            "mean": 10.746908527610882,
+            "median": 11.56247086851101,
+            "p90": 14.713339213697793,
+            "maximum": 20.35056681568222
+          },
+          "angularVelocity": {
+            "mean": 0.358230284253696,
+            "median": 0.38541569561703365,
+            "p90": 0.4904446404565931,
+            "maximum": 0.6783522271894074
+          },
+          "movementFacingError": {
+            "mean": 0.20823921416470365,
+            "median": 0,
+            "p90": 0.6435011087933056,
+            "maximum": 3.140646082558746
+          },
+          "movementAttackerError": {
+            "mean": 1.8746187157811227,
+            "median": 1.6607882864903818,
+            "p90": 2.499748187095639,
+            "maximum": 3.141592653589793
+          },
+          "distanceGain": {
+            "mean": -39.323049929863714,
+            "median": -36.62553204473969,
+            "p90": -15.053377416447795,
+            "maximum": -14.381285221598016
+          },
+          "attacks": {
+            "FRONT": 60,
+            "RIGHT": 960,
+            "REAR": 40,
+            "LEFT": 24
+          },
+          "hits": {
+            "FRONT": 47,
+            "RIGHT": 662,
+            "REAR": 23,
+            "LEFT": 10
+          },
+          "armorDamage": {
+            "FRONT": 282,
+            "RIGHT": 2660,
+            "REAR": 138,
+            "LEFT": 60
+          },
+          "rngDraws": 2332
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 1887,
+                "RIGHT": 11253,
+                "REAR": 1242,
+                "LEFT": 18
+              },
+              "longestSide": {
+                "mean": 779.625,
+                "median": 732,
+                "p90": 1285,
+                "maximum": 1369
+              },
+              "longestRear": {
+                "mean": 108.75,
+                "median": 89.5,
+                "p90": 212.29999999999998,
+                "maximum": 234
+              },
+              "timeToSide": {
+                "mean": 95.75,
+                "median": 34,
+                "p90": 283.79999999999995,
+                "maximum": 428
+              },
+              "timeToRear": {
+                "mean": 986.5,
+                "median": 829,
+                "p90": 1405.3,
+                "maximum": 1490
+              },
+              "frontAngleError": {
+                "mean": 1.557449502730498,
+                "median": 1.6332567560363067,
+                "p90": 2.2857093341584647,
+                "maximum": 3.1403856861878765
+              },
+              "frontSectorPercent": 0.13104166666666667,
+              "accumulatedRotation": {
+                "mean": 10.465622338148444,
+                "median": 10.987176024609315,
+                "p90": 14.22352631502328,
+                "maximum": 14.713960698968886
+              },
+              "angularVelocity": {
+                "mean": 0.3488540779382815,
+                "median": 0.3662392008203105,
+                "p90": 0.4741175438341093,
+                "maximum": 0.4904653566322962
+              },
+              "movementFacingError": {
+                "mean": 0.16270961745220436,
+                "median": 0,
+                "p90": 0.6435011087932967,
+                "maximum": 2.3567175143076184
+              },
+              "movementAttackerError": {
+                "mean": 1.8806888433987299,
+                "median": 1.6724972682469548,
+                "p90": 2.549423068401713,
+                "maximum": 3.1415926535897896
+              },
+              "distanceGain": {
+                "mean": -46.17087613803743,
+                "median": -49.234042864427686,
+                "p90": -14.956893384177766,
+                "maximum": -14.57192111162584
+              },
+              "attacks": {
+                "FRONT": 40,
+                "RIGHT": 288,
+                "REAR": 16,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 29,
+                "RIGHT": 188,
+                "REAR": 8,
+                "LEFT": 3
+              },
+              "armorDamage": {
+                "FRONT": 174,
+                "RIGHT": 868,
+                "REAR": 48,
+                "LEFT": 18
+              },
+              "rngDraws": 748
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 377,
+                "RIGHT": 13314,
+                "REAR": 682,
+                "LEFT": 27
+              },
+              "longestSide": {
+                "mean": 959.25,
+                "median": 881.5,
+                "p90": 1319.6999999999998,
+                "maximum": 1795
+              },
+              "longestRear": {
+                "mean": 59.75,
+                "median": 59.5,
+                "p90": 103,
+                "maximum": 103
+              },
+              "timeToSide": {
+                "mean": 4.875,
+                "median": 0,
+                "p90": 17,
+                "maximum": 17
+              },
+              "timeToRear": {
+                "mean": 989.5714285714286,
+                "median": 1154,
+                "p90": 1294,
+                "maximum": 1294
+              },
+              "frontAngleError": {
+                "mean": 1.6624865849995356,
+                "median": 1.6044715010742459,
+                "p90": 1.9664246744949532,
+                "maximum": 3.138857118074583
+              },
+              "frontSectorPercent": 0.026180555555555554,
+              "accumulatedRotation": {
+                "mean": 11.761499617512408,
+                "median": 11.56247086851101,
+                "p90": 20.3505668156822,
+                "maximum": 20.35056681568222
+              },
+              "angularVelocity": {
+                "mean": 0.39204998725041357,
+                "median": 0.38541569561703365,
+                "p90": 0.6783522271894067,
+                "maximum": 0.6783522271894074
+              },
+              "movementFacingError": {
+                "mean": 0.28629896175968594,
+                "median": 0,
+                "p90": 0.6435011087933322,
+                "maximum": 3.140646082558746
+              },
+              "movementAttackerError": {
+                "mean": 1.9134548087435637,
+                "median": 1.674903418285787,
+                "p90": 2.601666070018148,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -36.5423404473657,
+                "median": -38.756925797679614,
+                "p90": -29.055806540184474,
+                "maximum": -28.38131186010968
+              },
+              "attacks": {
+                "FRONT": 12,
+                "RIGHT": 340,
+                "REAR": 8,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 10,
+                "RIGHT": 235,
+                "REAR": 4,
+                "LEFT": 2
+              },
+              "armorDamage": {
+                "FRONT": 60,
+                "RIGHT": 896,
+                "REAR": 24,
+                "LEFT": 12
+              },
+              "rngDraws": 800
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 82,
+                "RIGHT": 13991,
+                "REAR": 309,
+                "LEFT": 18
+              },
+              "longestSide": {
+                "mean": 1321.75,
+                "median": 1327.5,
+                "p90": 1770.1,
+                "maximum": 1796
+              },
+              "longestRear": {
+                "mean": 25.625,
+                "median": 27,
+                "p90": 42,
+                "maximum": 49
+              },
+              "timeToSide": {
+                "mean": 7,
+                "median": 2,
+                "p90": 20.5,
+                "maximum": 24
+              },
+              "timeToRear": {
+                "mean": 1016.4285714285714,
+                "median": 1250,
+                "p90": 1388.8,
+                "maximum": 1417
+              },
+              "frontAngleError": {
+                "mean": 1.6645289250615423,
+                "median": 1.6278599393146207,
+                "p90": 1.8440152560365313,
+                "maximum": 3.135230739368593
+              },
+              "frontSectorPercent": 0.005694444444444445,
+              "accumulatedRotation": {
+                "mean": 10.013603627171792,
+                "median": 11.353457039775494,
+                "p90": 13.188830235736475,
+                "maximum": 14.711889081398576
+              },
+              "angularVelocity": {
+                "mean": 0.3337867875723931,
+                "median": 0.37844856799251647,
+                "p90": 0.4396276745245492,
+                "maximum": 0.4903963027132859
+              },
+              "movementFacingError": {
+                "mean": 0.16368305514554526,
+                "median": 0,
+                "p90": 0.6435011087932931,
+                "maximum": 0.6435011087934228
+              },
+              "movementAttackerError": {
+                "mean": 1.823747911507354,
+                "median": 1.646518152211506,
+                "p90": 2.3866706638735784,
+                "maximum": 3.1369674386129915
+              },
+              "distanceGain": {
+                "mean": -35.25593320418802,
+                "median": -28.358038828025606,
+                "p90": -14.831198532631479,
+                "maximum": -14.381285221598016
+              },
+              "attacks": {
+                "FRONT": 8,
+                "RIGHT": 332,
+                "REAR": 16,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 8,
+                "RIGHT": 239,
+                "REAR": 11,
+                "LEFT": 5
+              },
+              "armorDamage": {
+                "FRONT": 48,
+                "RIGHT": 896,
+                "REAR": 66,
+                "LEFT": 30
+              },
+              "rngDraws": 784
+            }
+          }
+        ],
+        "orientations": [
+          {
+            "orientation": "FORWARD",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 1415,
+                "RIGHT": 19196,
+                "REAR": 961,
+                "LEFT": 28
+              },
+              "longestSide": {
+                "mean": 1052.6666666666667,
+                "median": 1116,
+                "p90": 1752.5000000000002,
+                "maximum": 1796
+              },
+              "longestRear": {
+                "mean": 45,
+                "median": 47.5,
+                "p90": 71.8,
+                "maximum": 90
+              },
+              "timeToSide": {
+                "mean": 12.666666666666666,
+                "median": 4.5,
+                "p90": 42.900000000000006,
+                "maximum": 48
+              },
+              "timeToRear": {
+                "mean": 1109.8,
+                "median": 1154,
+                "p90": 1382,
+                "maximum": 1490
+              },
+              "frontAngleError": {
+                "mean": 1.587790671562459,
+                "median": 1.6231157500235565,
+                "p90": 1.9688392094391025,
+                "maximum": 3.077277701653654
+              },
+              "frontSectorPercent": 0.06550925925925925,
+              "accumulatedRotation": {
+                "mean": 9.970773324767539,
+                "median": 10.312055274043527,
+                "p90": 14.49617370211727,
+                "maximum": 20.35056681568222
+              },
+              "angularVelocity": {
+                "mean": 0.3323591108255846,
+                "median": 0.3437351758014509,
+                "p90": 0.4832057900705756,
+                "maximum": 0.6783522271894074
+              },
+              "movementFacingError": {
+                "mean": 0.20538624069351094,
+                "median": 0,
+                "p90": 0.6435011087933056,
+                "maximum": 3.140646082558746
+              },
+              "movementAttackerError": {
+                "mean": 1.8723500723652864,
+                "median": 1.6458211809035213,
+                "p90": 2.5355601709221185,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -39.241627143118784,
+                "median": -37.05087121001605,
+                "p90": -15.751045096762967,
+                "maximum": -14.381285221598016
+              },
+              "attacks": {
+                "FRONT": 40,
+                "RIGHT": 468,
+                "REAR": 16,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 35,
+                "RIGHT": 322,
+                "REAR": 10,
+                "LEFT": 4
+              },
+              "armorDamage": {
+                "FRONT": 210,
+                "RIGHT": 1316,
+                "REAR": 60,
+                "LEFT": 24
+              },
+              "rngDraws": 1156
+            }
+          },
+          {
+            "orientation": "REVERSED",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 931,
+                "RIGHT": 19362,
+                "REAR": 1272,
+                "LEFT": 35
+              },
+              "longestSide": {
+                "mean": 987.75,
+                "median": 935.5,
+                "p90": 1412.2,
+                "maximum": 1759
+              },
+              "longestRear": {
+                "mean": 84.41666666666667,
+                "median": 79.5,
+                "p90": 193.00000000000003,
+                "maximum": 234
+              },
+              "timeToSide": {
+                "mean": 59.083333333333336,
+                "median": 0,
+                "p90": 202.10000000000008,
+                "maximum": 428
+              },
+              "timeToRear": {
+                "mean": 903,
+                "median": 998,
+                "p90": 1362.5,
+                "maximum": 1417
+              },
+              "frontAngleError": {
+                "mean": 1.668519336965083,
+                "median": 1.617662392220934,
+                "p90": 2.056617856910192,
+                "maximum": 3.1403856861878765
+              },
+              "frontSectorPercent": 0.04310185185185185,
+              "accumulatedRotation": {
+                "mean": 11.523043730454226,
+                "median": 12.408190263277596,
+                "p90": 14.642034188306235,
+                "maximum": 20.350566815682193
+              },
+              "angularVelocity": {
+                "mean": 0.38410145768180753,
+                "median": 0.4136063421092532,
+                "p90": 0.4880678062768745,
+                "maximum": 0.6783522271894064
+              },
+              "movementFacingError": {
+                "mean": 0.21083818637386514,
+                "median": 0,
+                "p90": 0.6435011087933056,
+                "maximum": 3.14064608255869
+              },
+              "movementAttackerError": {
+                "mean": 1.876685381051525,
+                "median": 1.6764411475537422,
+                "p90": 2.471458001774945,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -39.40447271660866,
+                "median": -36.62553204473969,
+                "p90": -16.428103136036057,
+                "maximum": -15.024018523074393
+              },
+              "attacks": {
+                "FRONT": 20,
+                "RIGHT": 492,
+                "REAR": 24,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 12,
+                "RIGHT": 340,
+                "REAR": 13,
+                "LEFT": 6
+              },
+              "armorDamage": {
+                "FRONT": 72,
+                "RIGHT": 1344,
+                "REAR": 78,
+                "LEFT": 36
+              },
+              "rngDraws": 1176
+            }
+          }
+        ]
+      },
+      {
+        "policy": "LATERAL_RIGHT",
+        "summary": {
+          "runs": 24,
+          "meaningfulFlanks": 24,
+          "meaningfulFlankRate": 1,
+          "sectorTicks": {
+            "FRONT": 839,
+            "RIGHT": 21,
+            "REAR": 1755,
+            "LEFT": 40585
+          },
+          "longestSide": {
+            "mean": 1493.1666666666667,
+            "median": 1487.5,
+            "p90": 1798.5,
+            "maximum": 1800
+          },
+          "longestRear": {
+            "mean": 63.791666666666664,
+            "median": 42,
+            "p90": 185.29999999999995,
+            "maximum": 230
+          },
+          "timeToSide": {
+            "mean": 28.375,
+            "median": 19,
+            "p90": 58.499999999999986,
+            "maximum": 205
+          },
+          "timeToRear": {
+            "mean": 1341.2941176470588,
+            "median": 1500,
+            "p90": 1592,
+            "maximum": 1612
+          },
+          "frontAngleError": {
+            "mean": 1.6266864742619005,
+            "median": 1.5707984420438628,
+            "p90": 1.8077860125167042,
+            "maximum": 3.1415502486030524
+          },
+          "frontSectorPercent": 0.019421296296296298,
+          "accumulatedRotation": {
+            "mean": 6.417381659283563,
+            "median": 6.218639744080174,
+            "p90": 8.148980688937346,
+            "maximum": 10.771939743639011
+          },
+          "angularVelocity": {
+            "mean": 0.2139127219761188,
+            "median": 0.20728799146933913,
+            "p90": 0.2716326896312449,
+            "maximum": 0.3590646581213004
+          },
+          "movementFacingError": {
+            "mean": 0.04071169305203517,
+            "median": 0,
+            "p90": 0,
+            "maximum": 1.6170026489130969
+          },
+          "movementAttackerError": {
+            "mean": 1.6570484117154016,
+            "median": 1.5860192178108958,
+            "p90": 1.9437231960933403,
+            "maximum": 3.141592653589793
+          },
+          "distanceGain": {
+            "mean": -42.98915117872766,
+            "median": -38.736203370963494,
+            "p90": -27.604849784721253,
+            "maximum": -20.06327322031173
+          },
+          "attacks": {
+            "FRONT": 24,
+            "RIGHT": 4,
+            "REAR": 68,
+            "LEFT": 848
+          },
+          "hits": {
+            "FRONT": 16,
+            "RIGHT": 3,
+            "REAR": 58,
+            "LEFT": 632
+          },
+          "armorDamage": {
+            "FRONT": 96,
+            "RIGHT": 18,
+            "REAR": 348,
+            "LEFT": 2426
+          },
+          "rngDraws": 2056
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 306,
+                "RIGHT": 0,
+                "REAR": 1016,
+                "LEFT": 13078
+              },
+              "longestSide": {
+                "mean": 1452.25,
+                "median": 1473.5,
+                "p90": 1573,
+                "maximum": 1573
+              },
+              "longestRear": {
+                "mean": 120.25,
+                "median": 92.5,
+                "p90": 230,
+                "maximum": 230
+              },
+              "timeToSide": {
+                "mean": 38.25,
+                "median": 35.5,
+                "p90": 63,
+                "maximum": 63
+              },
+              "timeToRear": {
+                "mean": 1490.5,
+                "median": 1516.5,
+                "p90": 1592,
+                "maximum": 1592
+              },
+              "frontAngleError": {
+                "mean": 1.668928996191656,
+                "median": 1.5743724251386295,
+                "p90": 2.0900451397643063,
+                "maximum": 3.1415502486030524
+              },
+              "frontSectorPercent": 0.02125,
+              "accumulatedRotation": {
+                "mean": 6.334763146737212,
+                "median": 6.207368413743852,
+                "p90": 6.752814003452782,
+                "maximum": 6.752814003452782
+              },
+              "angularVelocity": {
+                "mean": 0.2111587715579071,
+                "median": 0.20691228045812843,
+                "p90": 0.22509380011509272,
+                "maximum": 0.22509380011509272
+              },
+              "movementFacingError": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "movementAttackerError": {
+                "mean": 1.6915048366618428,
+                "median": 1.5892437678792963,
+                "p90": 2.067909622252193,
+                "maximum": 3.141550248603023
+              },
+              "distanceGain": {
+                "mean": -56.87099339471103,
+                "median": -56.1171278713708,
+                "p90": -49.048223924404304,
+                "maximum": -49.0482239244043
+              },
+              "attacks": {
+                "FRONT": 0,
+                "RIGHT": 0,
+                "REAR": 40,
+                "LEFT": 232
+              },
+              "hits": {
+                "FRONT": 0,
+                "RIGHT": 0,
+                "REAR": 28,
+                "LEFT": 164
+              },
+              "armorDamage": {
+                "FRONT": 0,
+                "RIGHT": 0,
+                "REAR": 168,
+                "LEFT": 790
+              },
+              "rngDraws": 600
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 149,
+                "RIGHT": 17,
+                "REAR": 326,
+                "LEFT": 13908
+              },
+              "longestSide": {
+                "mean": 1619.125,
+                "median": 1763,
+                "p90": 1800,
+                "maximum": 1800
+              },
+              "longestRear": {
+                "mean": 29.375,
+                "median": 0,
+                "p90": 74.69999999999999,
+                "maximum": 151
+              },
+              "timeToSide": {
+                "mean": 11.25,
+                "median": 4,
+                "p90": 29,
+                "maximum": 29
+              },
+              "timeToRear": {
+                "mean": 1405.6666666666667,
+                "median": 1358,
+                "p90": 1472.4,
+                "maximum": 1501
+              },
+              "frontAngleError": {
+                "mean": 1.6093846527608306,
+                "median": 1.5707383430997375,
+                "p90": 1.736931476567758,
+                "maximum": 3.140076060413648
+              },
+              "frontSectorPercent": 0.010347222222222223,
+              "accumulatedRotation": {
+                "mean": 5.792652910633044,
+                "median": 5.552339029646382,
+                "p90": 8.92335408713808,
+                "maximum": 10.771939743639011
+              },
+              "angularVelocity": {
+                "mean": 0.1930884303544348,
+                "median": 0.18507796765487938,
+                "p90": 0.29744513623793595,
+                "maximum": 0.3590646581213004
+              },
+              "movementFacingError": {
+                "mean": 0.06603397730049036,
+                "median": 0,
+                "p90": 0.6435011087931828,
+                "maximum": 0.6435011087933731
+              },
+              "movementAttackerError": {
+                "mean": 1.6605362302095874,
+                "median": 1.5901557676175155,
+                "p90": 1.953623376816878,
+                "maximum": 3.140076060413671
+              },
+              "distanceGain": {
+                "mean": -33.29042558728399,
+                "median": -30.69726565207107,
+                "p90": -25.47243717768102,
+                "maximum": -20.06327322031173
+              },
+              "attacks": {
+                "FRONT": 12,
+                "RIGHT": 4,
+                "REAR": 16,
+                "LEFT": 328
+              },
+              "hits": {
+                "FRONT": 6,
+                "RIGHT": 3,
+                "REAR": 17,
+                "LEFT": 257
+              },
+              "armorDamage": {
+                "FRONT": 36,
+                "RIGHT": 18,
+                "REAR": 102,
+                "LEFT": 868
+              },
+              "rngDraws": 776
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 384,
+                "RIGHT": 4,
+                "REAR": 413,
+                "LEFT": 13599
+              },
+              "longestSide": {
+                "mean": 1408.125,
+                "median": 1433,
+                "p90": 1656.5,
+                "maximum": 1800
+              },
+              "longestRear": {
+                "mean": 41.75,
+                "median": 19,
+                "p90": 95.69999999999997,
+                "maximum": 200
+              },
+              "timeToSide": {
+                "mean": 35.625,
+                "median": 14,
+                "p90": 78.29999999999997,
+                "maximum": 205
+              },
+              "timeToRear": {
+                "mean": 1110.1666666666667,
+                "median": 1340.5,
+                "p90": 1568,
+                "maximum": 1612
+              },
+              "frontAngleError": {
+                "mean": 1.6017457738327614,
+                "median": 1.5707984420438637,
+                "p90": 1.7696219596909661,
+                "maximum": 3.140767545585417
+              },
+              "frontSectorPercent": 0.02666666666666667,
+              "accumulatedRotation": {
+                "mean": 7.1247289204804325,
+                "median": 6.968100392762968,
+                "p90": 8.647985314751134,
+                "maximum": 9.812329441649966
+              },
+              "angularVelocity": {
+                "mean": 0.23749096401601436,
+                "median": 0.2322700130920989,
+                "p90": 0.28826617715837116,
+                "maximum": 0.3270776480549989
+              },
+              "movementFacingError": {
+                "mean": 0.07943168291380343,
+                "median": 0,
+                "p90": 0.6435011087932274,
+                "maximum": 1.6170026489130969
+              },
+              "movementAttackerError": {
+                "mean": 1.6087235030296652,
+                "median": 1.5817232267559778,
+                "p90": 1.7847770481594405,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -38.80603455418795,
+                "median": -32.00000039694284,
+                "p90": -26.70094989151569,
+                "maximum": -24.777650658249314
+              },
+              "attacks": {
+                "FRONT": 12,
+                "RIGHT": 0,
+                "REAR": 12,
+                "LEFT": 288
+              },
+              "hits": {
+                "FRONT": 10,
+                "RIGHT": 0,
+                "REAR": 13,
+                "LEFT": 211
+              },
+              "armorDamage": {
+                "FRONT": 60,
+                "RIGHT": 0,
+                "REAR": 78,
+                "LEFT": 768
+              },
+              "rngDraws": 680
+            }
+          }
+        ],
+        "orientations": [
+          {
+            "orientation": "FORWARD",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 334,
+                "RIGHT": 4,
+                "REAR": 882,
+                "LEFT": 20380
+              },
+              "longestSide": {
+                "mean": 1496.8333333333333,
+                "median": 1496,
+                "p90": 1793.1,
+                "maximum": 1800
+              },
+              "longestRear": {
+                "mean": 66.91666666666667,
+                "median": 46.5,
+                "p90": 191.3,
+                "maximum": 230
+              },
+              "timeToSide": {
+                "mean": 21.5,
+                "median": 21,
+                "p90": 46.10000000000001,
+                "maximum": 63
+              },
+              "timeToRear": {
+                "mean": 1361.4444444444443,
+                "median": 1500,
+                "p90": 1596,
+                "maximum": 1612
+              },
+              "frontAngleError": {
+                "mean": 1.627388581469176,
+                "median": 1.5707963267948966,
+                "p90": 1.7661964839826876,
+                "maximum": 3.1415502486030524
+              },
+              "frontSectorPercent": 0.015462962962962963,
+              "accumulatedRotation": {
+                "mean": 6.152973808334354,
+                "median": 6.218639744080172,
+                "p90": 8.147192929193098,
+                "maximum": 9.812329441649966
+              },
+              "angularVelocity": {
+                "mean": 0.2050991269444785,
+                "median": 0.20728799146933907,
+                "p90": 0.2715730976397699,
+                "maximum": 0.3270776480549989
+              },
+              "movementFacingError": {
+                "mean": 0.034018079715209246,
+                "median": 0,
+                "p90": 0,
+                "maximum": 1.6170026489130933
+              },
+              "movementAttackerError": {
+                "mean": 1.6566102953661832,
+                "median": 1.5855266406603876,
+                "p90": 1.8682148558509688,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -42.7598975516208,
+                "median": -41.36656371435201,
+                "p90": -25.078950622651167,
+                "maximum": -20.06327322031173
+              },
+              "attacks": {
+                "FRONT": 12,
+                "RIGHT": 0,
+                "REAR": 36,
+                "LEFT": 408
+              },
+              "hits": {
+                "FRONT": 7,
+                "RIGHT": 0,
+                "REAR": 29,
+                "LEFT": 301
+              },
+              "armorDamage": {
+                "FRONT": 42,
+                "RIGHT": 0,
+                "REAR": 174,
+                "LEFT": 1160
+              },
+              "rngDraws": 996
+            }
+          },
+          {
+            "orientation": "REVERSED",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 505,
+                "RIGHT": 17,
+                "REAR": 873,
+                "LEFT": 20205
+              },
+              "longestSide": {
+                "mean": 1489.5,
+                "median": 1487.5,
+                "p90": 1795,
+                "maximum": 1800
+              },
+              "longestRear": {
+                "mean": 60.666666666666664,
+                "median": 38.5,
+                "p90": 147.20000000000002,
+                "maximum": 230
+              },
+              "timeToSide": {
+                "mean": 35.25,
+                "median": 19,
+                "p90": 61.50000000000001,
+                "maximum": 205
+              },
+              "timeToRear": {
+                "mean": 1318.625,
+                "median": 1429,
+                "p90": 1550.7,
+                "maximum": 1592
+              },
+              "frontAngleError": {
+                "mean": 1.6259843670540555,
+                "median": 1.5709008363285193,
+                "p90": 1.8509360916994484,
+                "maximum": 3.1415502486030524
+              },
+              "frontSectorPercent": 0.02337962962962963,
+              "accumulatedRotation": {
+                "mean": 6.681789510232771,
+                "median": 6.484898427201909,
+                "p90": 8.14719292919309,
+                "maximum": 10.771939743639011
+              },
+              "angularVelocity": {
+                "mean": 0.22272631700775905,
+                "median": 0.21616328090673032,
+                "p90": 0.27157309763976967,
+                "maximum": 0.3590646581213004
+              },
+              "movementFacingError": {
+                "mean": 0.047118619269422,
+                "median": 0,
+                "p90": 0,
+                "maximum": 1.6170026489130969
+              },
+              "movementAttackerError": {
+                "mean": 1.6574677635636117,
+                "median": 1.5868572939653278,
+                "p90": 2.000438106027243,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -43.21840480583452,
+                "median": -38.649548649045414,
+                "p90": -27.79987899640893,
+                "maximum": -27.525220991486997
+              },
+              "attacks": {
+                "FRONT": 12,
+                "RIGHT": 4,
+                "REAR": 32,
+                "LEFT": 440
+              },
+              "hits": {
+                "FRONT": 9,
+                "RIGHT": 3,
+                "REAR": 29,
+                "LEFT": 331
+              },
+              "armorDamage": {
+                "FRONT": 54,
+                "RIGHT": 18,
+                "REAR": 174,
+                "LEFT": 1266
+              },
+              "rngDraws": 1060
+            }
+          }
+        ]
+      },
+      {
+        "policy": "RETREATING",
+        "summary": {
+          "runs": 24,
+          "meaningfulFlanks": 22,
+          "meaningfulFlankRate": 0.9166666666666666,
+          "sectorTicks": {
+            "FRONT": 236,
+            "RIGHT": 532,
+            "REAR": 41330,
+            "LEFT": 1102
+          },
+          "longestSide": {
+            "mean": 57.583333333333336,
+            "median": 40.5,
+            "p90": 99.89999999999999,
+            "maximum": 160
+          },
+          "longestRear": {
+            "mean": 1607.4166666666667,
+            "median": 1738,
+            "p90": 1767.1,
+            "maximum": 1786
+          },
+          "timeToSide": {
+            "mean": 9.833333333333334,
+            "median": 9,
+            "p90": 20,
+            "maximum": 35
+          },
+          "timeToRear": {
+            "mean": 52.333333333333336,
+            "median": 44.5,
+            "p90": 87,
+            "maximum": 123
+          },
+          "frontAngleError": {
+            "mean": 3.021571082171952,
+            "median": 3.1387183249014354,
+            "p90": 3.141592653589788,
+            "maximum": 3.141592653589793
+          },
+          "frontSectorPercent": 0.005462962962962963,
+          "accumulatedRotation": {
+            "mean": 3.9173353246406886,
+            "median": 3.4537477042254867,
+            "p90": 4.892839289708686,
+            "maximum": 9.182291181219897
+          },
+          "angularVelocity": {
+            "mean": 0.13057784415468962,
+            "median": 0.11512492347418289,
+            "p90": 0.16309464299028956,
+            "maximum": 0.3060763727073299
+          },
+          "movementFacingError": {
+            "mean": 0.06293210841608204,
+            "median": 0,
+            "p90": 0.2961552136719785,
+            "maximum": 1.0795172720732964
+          },
+          "movementAttackerError": {
+            "mean": 3.003100775050968,
+            "median": 3.136769066408991,
+            "p90": 3.141592653589777,
+            "maximum": 3.141592653589793
+          },
+          "distanceGain": {
+            "mean": -39.40728518110482,
+            "median": -38.41059608766852,
+            "p90": -19.95835656808703,
+            "maximum": -7.001320958104735
+          },
+          "attacks": {
+            "FRONT": 8,
+            "RIGHT": 20,
+            "REAR": 792,
+            "LEFT": 28
+          },
+          "hits": {
+            "FRONT": 5,
+            "RIGHT": 14,
+            "REAR": 607,
+            "LEFT": 21
+          },
+          "armorDamage": {
+            "FRONT": 30,
+            "RIGHT": 84,
+            "REAR": 2450,
+            "LEFT": 126
+          },
+          "rngDraws": 1856
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 6,
+              "meaningfulFlankRate": 0.75,
+              "sectorTicks": {
+                "FRONT": 122,
+                "RIGHT": 352,
+                "REAR": 13396,
+                "LEFT": 530
+              },
+              "longestSide": {
+                "mean": 95.25,
+                "median": 77.5,
+                "p90": 160,
+                "maximum": 160
+              },
+              "longestRear": {
+                "mean": 1660.75,
+                "median": 1695,
+                "p90": 1728,
+                "maximum": 1728
+              },
+              "timeToSide": {
+                "mean": 15.25,
+                "median": 13,
+                "p90": 35,
+                "maximum": 35
+              },
+              "timeToRear": {
+                "mean": 85.5,
+                "median": 79.5,
+                "p90": 123,
+                "maximum": 123
+              },
+              "frontAngleError": {
+                "mean": 2.970645758859259,
+                "median": 3.135537256480557,
+                "p90": 3.1415926535897913,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.008472222222222223,
+              "accumulatedRotation": {
+                "mean": 3.226157160450096,
+                "median": 3.127757447214294,
+                "p90": 4.074492396423041,
+                "maximum": 4.074492396423041
+              },
+              "angularVelocity": {
+                "mean": 0.10753857201500322,
+                "median": 0.1042585815738098,
+                "p90": 0.13581641321410137,
+                "maximum": 0.13581641321410137
+              },
+              "movementFacingError": {
+                "mean": 0.015815155595684412,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0.6435011087934264
+              },
+              "movementAttackerError": {
+                "mean": 2.9875519205485266,
+                "median": 3.1364050124584324,
+                "p90": 3.141592653589788,
+                "maximum": 3.1415926535897913
+              },
+              "distanceGain": {
+                "mean": -33.261280722606024,
+                "median": -32.07082969494539,
+                "p90": -24.215349491091736,
+                "maximum": -24.215349491091715
+              },
+              "attacks": {
+                "FRONT": 0,
+                "RIGHT": 12,
+                "REAR": 240,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 0,
+                "RIGHT": 8,
+                "REAR": 181,
+                "LEFT": 9
+              },
+              "armorDamage": {
+                "FRONT": 0,
+                "RIGHT": 48,
+                "REAR": 672,
+                "LEFT": 54
+              },
+              "rngDraws": 584
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 70,
+                "RIGHT": 85,
+                "REAR": 13909,
+                "LEFT": 336
+              },
+              "longestSide": {
+                "mean": 46.125,
+                "median": 35,
+                "p90": 65.1,
+                "maximum": 105
+              },
+              "longestRear": {
+                "mean": 1601.5,
+                "median": 1751,
+                "p90": 1758.1,
+                "maximum": 1763
+              },
+              "timeToSide": {
+                "mean": 8.75,
+                "median": 10.5,
+                "p90": 17,
+                "maximum": 17
+              },
+              "timeToRear": {
+                "mean": 42.25,
+                "median": 44.5,
+                "p90": 52,
+                "maximum": 52
+              },
+              "frontAngleError": {
+                "mean": 3.0222677160689813,
+                "median": 3.135590456284934,
+                "p90": 3.141592652710189,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.004861111111111111,
+              "accumulatedRotation": {
+                "mean": 4.136981376224004,
+                "median": 3.3969949909517254,
+                "p90": 5.861034518254557,
+                "maximum": 9.182291181219897
+              },
+              "angularVelocity": {
+                "mean": 0.13789937920746678,
+                "median": 0.11323316636505751,
+                "p90": 0.19536781727515187,
+                "maximum": 0.3060763727073299
+              },
+              "movementFacingError": {
+                "mean": 0.08599935208155271,
+                "median": 0,
+                "p90": 0.6435011087931859,
+                "maximum": 1.0785024172332704
+              },
+              "movementAttackerError": {
+                "mean": 2.980855264875755,
+                "median": 3.1350210255742335,
+                "p90": 3.141592653589777,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -43.984066454426554,
+                "median": -53.335870339899515,
+                "p90": -7.054075708441438,
+                "maximum": -7.001320958104735
+              },
+              "attacks": {
+                "FRONT": 0,
+                "RIGHT": 4,
+                "REAR": 276,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 0,
+                "RIGHT": 2,
+                "REAR": 210,
+                "LEFT": 4
+              },
+              "armorDamage": {
+                "FRONT": 0,
+                "RIGHT": 12,
+                "REAR": 886,
+                "LEFT": 24
+              },
+              "rngDraws": 628
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 44,
+                "RIGHT": 95,
+                "REAR": 14025,
+                "LEFT": 236
+              },
+              "longestSide": {
+                "mean": 31.375,
+                "median": 27,
+                "p90": 42.099999999999994,
+                "maximum": 75
+              },
+              "longestRear": {
+                "mean": 1560,
+                "median": 1764.5,
+                "p90": 1773.4,
+                "maximum": 1786
+              },
+              "timeToSide": {
+                "mean": 5.5,
+                "median": 6.5,
+                "p90": 9,
+                "maximum": 9
+              },
+              "timeToRear": {
+                "mean": 29.25,
+                "median": 33.5,
+                "p90": 36,
+                "maximum": 36
+              },
+              "frontAngleError": {
+                "mean": 3.071799771588746,
+                "median": 3.140544450536994,
+                "p90": 3.1415926535897922,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.0030555555555555557,
+              "accumulatedRotation": {
+                "mean": 4.3888674372479635,
+                "median": 3.8865488346623227,
+                "p90": 5.742014814349179,
+                "maximum": 7.2905288602244
+              },
+              "angularVelocity": {
+                "mean": 0.14629558124159878,
+                "median": 0.1295516278220774,
+                "p90": 0.19140049381163932,
+                "maximum": 0.2430176286741467
+              },
+              "movementFacingError": {
+                "mean": 0.07080267698089862,
+                "median": 0,
+                "p90": 0.33742926160523096,
+                "maximum": 1.0795172720732964
+              },
+              "movementAttackerError": {
+                "mean": 3.0258221524558238,
+                "median": 3.1385436312871433,
+                "p90": 3.14159265358955,
+                "maximum": 3.1415926535897896
+              },
+              "distanceGain": {
+                "mean": -40.976508366281855,
+                "median": -41.00536301232766,
+                "p90": -19.974349707249708,
+                "maximum": -19.946361713715024
+              },
+              "attacks": {
+                "FRONT": 8,
+                "RIGHT": 4,
+                "REAR": 276,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 5,
+                "RIGHT": 4,
+                "REAR": 216,
+                "LEFT": 8
+              },
+              "armorDamage": {
+                "FRONT": 30,
+                "RIGHT": 24,
+                "REAR": 892,
+                "LEFT": 48
+              },
+              "rngDraws": 644
+            }
+          }
+        ],
+        "orientations": [
+          {
+            "orientation": "FORWARD",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 97,
+                "RIGHT": 164,
+                "REAR": 20673,
+                "LEFT": 666
+              },
+              "longestSide": {
+                "mean": 56,
+                "median": 41.5,
+                "p90": 86.7,
+                "maximum": 160
+              },
+              "longestRear": {
+                "mean": 1560.4166666666667,
+                "median": 1728,
+                "p90": 1763.9,
+                "maximum": 1786
+              },
+              "timeToSide": {
+                "mean": 8.083333333333334,
+                "median": 6,
+                "p90": 16.5,
+                "maximum": 35
+              },
+              "timeToRear": {
+                "mean": 48.166666666666664,
+                "median": 41,
+                "p90": 72,
+                "maximum": 123
+              },
+              "frontAngleError": {
+                "mean": 3.02636138991644,
+                "median": 3.1403413204521695,
+                "p90": 3.141592653589786,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.0044907407407407405,
+              "accumulatedRotation": {
+                "mean": 4.267842690415296,
+                "median": 3.4337117986047474,
+                "p90": 7.069312567956512,
+                "maximum": 9.182291181219897
+              },
+              "angularVelocity": {
+                "mean": 0.14226142301384323,
+                "median": 0.11445705995349158,
+                "p90": 0.2356437522652171,
+                "maximum": 0.3060763727073299
+              },
+              "movementFacingError": {
+                "mean": 0.10018838573024097,
+                "median": 0,
+                "p90": 0.6435011087932594,
+                "maximum": 1.0795172720732964
+              },
+              "movementAttackerError": {
+                "mean": 2.9736457737596074,
+                "median": 3.1386011156926745,
+                "p90": 3.1415926535897736,
+                "maximum": 3.141592653589793
+              },
+              "distanceGain": {
+                "mean": -41.12329050625828,
+                "median": -44.74745383264886,
+                "p90": -19.95315647296506,
+                "maximum": -7.0766848871571675
+              },
+              "attacks": {
+                "FRONT": 0,
+                "RIGHT": 8,
+                "REAR": 444,
+                "LEFT": 20
+              },
+              "hits": {
+                "FRONT": 0,
+                "RIGHT": 6,
+                "REAR": 338,
+                "LEFT": 17
+              },
+              "armorDamage": {
+                "FRONT": 0,
+                "RIGHT": 36,
+                "REAR": 1330,
+                "LEFT": 102
+              },
+              "rngDraws": 1028
+            }
+          },
+          {
+            "orientation": "REVERSED",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 10,
+              "meaningfulFlankRate": 0.8333333333333334,
+              "sectorTicks": {
+                "FRONT": 139,
+                "RIGHT": 368,
+                "REAR": 20657,
+                "LEFT": 436
+              },
+              "longestSide": {
+                "mean": 59.166666666666664,
+                "median": 40.5,
+                "p90": 103.30000000000001,
+                "maximum": 160
+              },
+              "longestRear": {
+                "mean": 1654.4166666666667,
+                "median": 1751,
+                "p90": 1767.7,
+                "maximum": 1768
+              },
+              "timeToSide": {
+                "mean": 11.583333333333334,
+                "median": 9.5,
+                "p90": 20,
+                "maximum": 35
+              },
+              "timeToRear": {
+                "mean": 56.5,
+                "median": 45,
+                "p90": 87,
+                "maximum": 123
+              },
+              "frontAngleError": {
+                "mean": 3.0167807744280397,
+                "median": 3.135272826011448,
+                "p90": 3.1415926535897896,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.006435185185185185,
+              "accumulatedRotation": {
+                "mean": 3.5668279588660794,
+                "median": 3.531191022027804,
+                "p90": 4.123406307919467,
+                "maximum": 4.437638805555126
+              },
+              "angularVelocity": {
+                "mean": 0.11889426529553594,
+                "median": 0.11770636740092683,
+                "p90": 0.1374468769306489,
+                "maximum": 0.1479212935185042
+              },
+              "movementFacingError": {
+                "mean": 0.000430867833139121,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0.643501108793302
+              },
+              "movementAttackerError": {
+                "mean": 3.052514571994939,
+                "median": 3.1345766422627026,
+                "p90": 3.141592653589786,
+                "maximum": 3.1415926535897922
+              },
+              "distanceGain": {
+                "mean": -37.69127985595135,
+                "median": -32.00845519935723,
+                "p90": -19.99719182511699,
+                "maximum": -7.001320958104735
+              },
+              "attacks": {
+                "FRONT": 8,
+                "RIGHT": 12,
+                "REAR": 348,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 5,
+                "RIGHT": 8,
+                "REAR": 269,
+                "LEFT": 4
+              },
+              "armorDamage": {
+                "FRONT": 30,
+                "RIGHT": 48,
+                "REAR": 1120,
+                "LEFT": 24
+              },
+              "rngDraws": 828
+            }
+          }
+        ]
+      },
+      {
+        "policy": "FIXED_WORLD",
+        "summary": {
+          "runs": 24,
+          "meaningfulFlanks": 24,
+          "meaningfulFlankRate": 1,
+          "sectorTicks": {
+            "FRONT": 14916,
+            "RIGHT": 2249,
+            "REAR": 11359,
+            "LEFT": 14676
+          },
+          "longestSide": {
+            "mean": 571.0833333333334,
+            "median": 629.5,
+            "p90": 787.8999999999999,
+            "maximum": 1082
+          },
+          "longestRear": {
+            "mean": 463.9583333333333,
+            "median": 474,
+            "p90": 801.1,
+            "maximum": 854
+          },
+          "timeToSide": {
+            "mean": 435.9166666666667,
+            "median": 696,
+            "p90": 817.8,
+            "maximum": 842
+          },
+          "timeToRear": {
+            "mean": 1083.0869565217392,
+            "median": 1295,
+            "p90": 1326.8,
+            "maximum": 1327
+          },
+          "frontAngleError": {
+            "mean": 1.4934883374496932,
+            "median": 1.5707963267948966,
+            "p90": 3.139978534662033,
+            "maximum": 3.141592653589793
+          },
+          "frontSectorPercent": 0.3452777777777778,
+          "accumulatedRotation": {
+            "mean": 1.6553958287649702,
+            "median": 1.4505465058375755,
+            "p90": 2.8324382791529814,
+            "maximum": 3.828998935626055
+          },
+          "angularVelocity": {
+            "mean": 0.055179860958832344,
+            "median": 0.048351550194585854,
+            "p90": 0.09441460930509939,
+            "maximum": 0.12763329785420185
+          },
+          "movementFacingError": {
+            "mean": 0.09378273705774592,
+            "median": 0,
+            "p90": 0.6435011087932665,
+            "maximum": 2.6327478843426206
+          },
+          "movementAttackerError": {
+            "mean": 0.9518993524417556,
+            "median": 0.6795837102000561,
+            "p90": 2.476260048866075,
+            "maximum": 3.1412532418729278
+          },
+          "distanceGain": {
+            "mean": -45.085058971552634,
+            "median": -44.80127387243034,
+            "p90": -21.425444030118307,
+            "maximum": -7.02179465945683
+          },
+          "attacks": {
+            "FRONT": 376,
+            "RIGHT": 68,
+            "REAR": 248,
+            "LEFT": 336
+          },
+          "hits": {
+            "FRONT": 258,
+            "RIGHT": 49,
+            "REAR": 212,
+            "LEFT": 263
+          },
+          "armorDamage": {
+            "FRONT": 1548,
+            "RIGHT": 294,
+            "REAR": 1272,
+            "LEFT": 1556
+          },
+          "rngDraws": 2224
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 5377,
+                "RIGHT": 238,
+                "REAR": 4580,
+                "LEFT": 4205
+              },
+              "longestSide": {
+                "mean": 463.875,
+                "median": 421.5,
+                "p90": 706.1999999999999,
+                "maximum": 856
+              },
+              "longestRear": {
+                "mean": 568.125,
+                "median": 652,
+                "p90": 817.6,
+                "maximum": 854
+              },
+              "timeToSide": {
+                "mean": 574.75,
+                "median": 702,
+                "p90": 830.1,
+                "maximum": 842
+              },
+              "timeToRear": {
+                "mean": 973,
+                "median": 999.5,
+                "p90": 1295,
+                "maximum": 1295
+              },
+              "frontAngleError": {
+                "mean": 1.5452277606818445,
+                "median": 1.571165925806696,
+                "p90": 3.1391113331313605,
+                "maximum": 3.139978534662033
+              },
+              "frontSectorPercent": 0.37340277777777775,
+              "accumulatedRotation": {
+                "mean": 2.1593467661552244,
+                "median": 2.0295415191983626,
+                "p90": 3.138762949880911,
+                "maximum": 3.828998935626055
+              },
+              "angularVelocity": {
+                "mean": 0.07197822553850748,
+                "median": 0.06765138397327876,
+                "p90": 0.10462543166269704,
+                "maximum": 0.12763329785420185
+              },
+              "movementFacingError": {
+                "mean": 0.08427084920503745,
+                "median": 0,
+                "p90": 0.6435011087932612,
+                "maximum": 2.6327478843426206
+              },
+              "movementAttackerError": {
+                "mean": 1.1078176580398686,
+                "median": 0.7202278994705082,
+                "p90": 2.6165885455791518,
+                "maximum": 3.1402534952800822
+              },
+              "distanceGain": {
+                "mean": -55.60683134946853,
+                "median": -61.2987668965268,
+                "p90": -30.038995915341676,
+                "maximum": -27.49526695092844
+              },
+              "attacks": {
+                "FRONT": 132,
+                "RIGHT": 8,
+                "REAR": 92,
+                "LEFT": 96
+              },
+              "hits": {
+                "FRONT": 92,
+                "RIGHT": 7,
+                "REAR": 75,
+                "LEFT": 79
+              },
+              "armorDamage": {
+                "FRONT": 552,
+                "RIGHT": 42,
+                "REAR": 450,
+                "LEFT": 474
+              },
+              "rngDraws": 712
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 4202,
+                "RIGHT": 1400,
+                "REAR": 3339,
+                "LEFT": 5459
+              },
+              "longestSide": {
+                "mean": 623.375,
+                "median": 629.5,
+                "p90": 705.0999999999999,
+                "maximum": 850
+              },
+              "longestRear": {
+                "mean": 393.75,
+                "median": 474,
+                "p90": 498,
+                "maximum": 505
+              },
+              "timeToSide": {
+                "mean": 271.375,
+                "median": 7.5,
+                "p90": 716.4,
+                "maximum": 764
+              },
+              "timeToRear": {
+                "mean": 1076.25,
+                "median": 1300,
+                "p90": 1326,
+                "maximum": 1326
+              },
+              "frontAngleError": {
+                "mean": 1.5055998660512366,
+                "median": 1.5707963267948948,
+                "p90": 3.1415670330002126,
+                "maximum": 3.141592653589788
+              },
+              "frontSectorPercent": 0.29180555555555554,
+              "accumulatedRotation": {
+                "mean": 1.301466822119999,
+                "median": 1.1038338664736216,
+                "p90": 2.401651806025069,
+                "maximum": 2.7742987094253078
+              },
+              "angularVelocity": {
+                "mean": 0.04338222740399997,
+                "median": 0.03679446221578739,
+                "p90": 0.08005506020083565,
+                "maximum": 0.09247662364751026
+              },
+              "movementFacingError": {
+                "mean": 0.12223518001213035,
+                "median": 0,
+                "p90": 0.6435011087932772,
+                "maximum": 2.456453935290316
+              },
+              "movementAttackerError": {
+                "mean": 0.8809631981407059,
+                "median": 0.692887051821149,
+                "p90": 2.238537434039957,
+                "maximum": 3.1412532418729278
+              },
+              "distanceGain": {
+                "mean": -33.04922234649348,
+                "median": -34.77637698641246,
+                "p90": -7.055573195369951,
+                "maximum": -7.02179465945683
+              },
+              "attacks": {
+                "FRONT": 104,
+                "RIGHT": 36,
+                "REAR": 80,
+                "LEFT": 128
+              },
+              "hits": {
+                "FRONT": 65,
+                "RIGHT": 27,
+                "REAR": 68,
+                "LEFT": 95
+              },
+              "armorDamage": {
+                "FRONT": 390,
+                "RIGHT": 162,
+                "REAR": 408,
+                "LEFT": 562
+              },
+              "rngDraws": 752
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 8,
+              "meaningfulFlanks": 8,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 5337,
+                "RIGHT": 611,
+                "REAR": 3440,
+                "LEFT": 5012
+              },
+              "longestSide": {
+                "mean": 626,
+                "median": 631,
+                "p90": 774.6999999999999,
+                "maximum": 1082
+              },
+              "longestRear": {
+                "mean": 430,
+                "median": 473,
+                "p90": 595.9,
+                "maximum": 808
+              },
+              "timeToSide": {
+                "mean": 461.625,
+                "median": 695,
+                "p90": 727.5,
+                "maximum": 801
+              },
+              "timeToRear": {
+                "mean": 1216.7142857142858,
+                "median": 1326,
+                "p90": 1327,
+                "maximum": 1327
+              },
+              "frontAngleError": {
+                "mean": 1.4296373856159295,
+                "median": 1.5707963267948966,
+                "p90": 3.141592653589786,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.370625,
+              "accumulatedRotation": {
+                "mean": 1.505373898019688,
+                "median": 1.2361530535361265,
+                "p90": 2.516214692362894,
+                "maximum": 2.807916699866304
+              },
+              "angularVelocity": {
+                "mean": 0.0501791299339896,
+                "median": 0.04120510178453755,
+                "p90": 0.08387382307876312,
+                "maximum": 0.0935972233288768
+              },
+              "movementFacingError": {
+                "mean": 0.08283486332228727,
+                "median": 0,
+                "p90": 0,
+                "maximum": 2.4970522766930614
+              },
+              "movementAttackerError": {
+                "mean": 0.8273185386716099,
+                "median": 0.41043508360119674,
+                "p90": 2.134335103953458,
+                "maximum": 3.1403985219009396
+              },
+              "distanceGain": {
+                "mean": -46.59912321869591,
+                "median": -47.35652724471345,
+                "p90": -32,
+                "maximum": -31.999999999999996
+              },
+              "attacks": {
+                "FRONT": 140,
+                "RIGHT": 24,
+                "REAR": 76,
+                "LEFT": 112
+              },
+              "hits": {
+                "FRONT": 101,
+                "RIGHT": 15,
+                "REAR": 69,
+                "LEFT": 89
+              },
+              "armorDamage": {
+                "FRONT": 606,
+                "RIGHT": 90,
+                "REAR": 414,
+                "LEFT": 520
+              },
+              "rngDraws": 760
+            }
+          }
+        ],
+        "orientations": [
+          {
+            "orientation": "FORWARD",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 7878,
+                "RIGHT": 963,
+                "REAR": 5112,
+                "LEFT": 7647
+              },
+              "longestSide": {
+                "mean": 602.6666666666666,
+                "median": 585,
+                "p90": 855.4,
+                "maximum": 1082
+              },
+              "longestRear": {
+                "mean": 426,
+                "median": 485,
+                "p90": 769.6000000000001,
+                "maximum": 802
+              },
+              "timeToSide": {
+                "mean": 502.5,
+                "median": 696,
+                "p90": 818.9,
+                "maximum": 842
+              },
+              "timeToRear": {
+                "mean": 1180.1818181818182,
+                "median": 1295,
+                "p90": 1327,
+                "maximum": 1327
+              },
+              "frontAngleError": {
+                "mean": 1.429625398116393,
+                "median": 1.5707963267948966,
+                "p90": 3.1391113331313605,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.3647222222222222,
+              "accumulatedRotation": {
+                "mean": 1.6104223184982176,
+                "median": 1.4505465058375755,
+                "p90": 2.8045549008222044,
+                "maximum": 2.8429475274187004
+              },
+              "angularVelocity": {
+                "mean": 0.05368074394994058,
+                "median": 0.048351550194585854,
+                "p90": 0.09348516336074014,
+                "maximum": 0.09476491758062336
+              },
+              "movementFacingError": {
+                "mean": 0.09125153811973379,
+                "median": 0,
+                "p90": 0.6435011087932452,
+                "maximum": 2.4970522766930614
+              },
+              "movementAttackerError": {
+                "mean": 0.8998091516622073,
+                "median": 0.6830929362422404,
+                "p90": 2.1659829154135095,
+                "maximum": 3.139078017110508
+              },
+              "distanceGain": {
+                "mean": -44.3371123172671,
+                "median": -44.76981254966026,
+                "p90": -20.749526695092708,
+                "maximum": -7.070049710761289
+              },
+              "attacks": {
+                "FRONT": 196,
+                "RIGHT": 24,
+                "REAR": 112,
+                "LEFT": 176
+              },
+              "hits": {
+                "FRONT": 133,
+                "RIGHT": 16,
+                "REAR": 101,
+                "LEFT": 135
+              },
+              "armorDamage": {
+                "FRONT": 798,
+                "RIGHT": 96,
+                "REAR": 606,
+                "LEFT": 788
+              },
+              "rngDraws": 1100
+            }
+          },
+          {
+            "orientation": "REVERSED",
+            "summary": {
+              "runs": 12,
+              "meaningfulFlanks": 12,
+              "meaningfulFlankRate": 1,
+              "sectorTicks": {
+                "FRONT": 7038,
+                "RIGHT": 1286,
+                "REAR": 6247,
+                "LEFT": 7029
+              },
+              "longestSide": {
+                "mean": 539.5,
+                "median": 630,
+                "p90": 642.9,
+                "maximum": 643
+              },
+              "longestRear": {
+                "mean": 501.9166666666667,
+                "median": 474,
+                "p90": 807.1,
+                "maximum": 854
+              },
+              "timeToSide": {
+                "mean": 369.3333333333333,
+                "median": 353,
+                "p90": 791.1,
+                "maximum": 825
+              },
+              "timeToRear": {
+                "mean": 994.0833333333334,
+                "median": 996.5,
+                "p90": 1326,
+                "maximum": 1327
+              },
+              "frontAngleError": {
+                "mean": 1.5573512767829407,
+                "median": 1.5707963267948966,
+                "p90": 3.14026802837229,
+                "maximum": 3.141592653589793
+              },
+              "frontSectorPercent": 0.3258333333333333,
+              "accumulatedRotation": {
+                "mean": 1.7003693390317232,
+                "median": 1.6244545909809611,
+                "p90": 2.786776374327114,
+                "maximum": 3.828998935626055
+              },
+              "angularVelocity": {
+                "mean": 0.056678977967724115,
+                "median": 0.054148486366032034,
+                "p90": 0.0928925458109038,
+                "maximum": 0.12763329785420185
+              },
+              "movementFacingError": {
+                "mean": 0.09628543284998603,
+                "median": 0,
+                "p90": 0.6435011087932718,
+                "maximum": 2.6327478843426206
+              },
+              "movementAttackerError": {
+                "mean": 1.0034029795767858,
+                "median": 0.6789492937606489,
+                "p90": 2.6661548691574084,
+                "maximum": 3.1412532418729278
+              },
+              "distanceGain": {
+                "mean": -45.83300562583818,
+                "median": -47.22733194714441,
+                "p90": -25.389248637507094,
+                "maximum": -7.02179465945683
+              },
+              "attacks": {
+                "FRONT": 180,
+                "RIGHT": 44,
+                "REAR": 136,
+                "LEFT": 160
+              },
+              "hits": {
+                "FRONT": 125,
+                "RIGHT": 33,
+                "REAR": 111,
+                "LEFT": 128
+              },
+              "armorDamage": {
+                "FRONT": 750,
+                "RIGHT": 198,
+                "REAR": 666,
+                "LEFT": 768
+              },
+              "rngDraws": 1124
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "specs": [
+        {
+          "seed": "0000000010c00000",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010c01000",
+          "policy": "STATIONARY",
+          "defenderTurnId": "medium",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010c10000",
+          "policy": "CLOSING",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010c11000",
+          "policy": "CLOSING",
+          "defenderTurnId": "medium",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010c20000",
+          "policy": "LATERAL_LEFT",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010c21000",
+          "policy": "LATERAL_LEFT",
+          "defenderTurnId": "medium",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010c30000",
+          "policy": "LATERAL_RIGHT",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010c31000",
+          "policy": "LATERAL_RIGHT",
+          "defenderTurnId": "medium",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010c40000",
+          "policy": "RETREATING",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010c41000",
+          "policy": "RETREATING",
+          "defenderTurnId": "medium",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010c50000",
+          "policy": "FIXED_WORLD",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010c51000",
+          "policy": "FIXED_WORLD",
+          "defenderTurnId": "medium",
+          "orientation": "REVERSED"
+        }
+      ],
+      "hash": "5126bed41cb62a56d7d4900ae3a9a81de3ccae245ef6d690877ad94252f261df"
+    },
+    "representative": [
+      {
+        "spec": {
+          "seed": "0000000010c00000",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "13ea0a3858065eff3ec354a7b4c2d00a9a4a6302862253065b4de62adce91727",
+        "stateHash": "2bd5fdf61b7cf730c9a85d6c44be4c23949efdb58f82c89572600c39f96046fa",
+        "frontPercent": 0.5233333333333333,
+        "longestRear": 496,
+        "distanceGain": -44.83532845756486
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00010",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "aa719f2692402cef2361d8097fe5a8009b5387886a25cf4a0eb58b74aaf8c074",
+        "stateHash": "9e9e78bd202f1c991012ba2a89455bf69922eae5dd7220a125fae559bb7c7a99",
+        "frontPercent": 0,
+        "longestRear": 465,
+        "distanceGain": -19.999999999999858
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00020",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "9beffb0e68f027885b6602d422a1bc7257ecf6ea7c144bd159bbf343d811c692",
+        "stateHash": "f9ff20bc5cde3a7465d5bf3aa283c60dfd79adbbbed58e62e3a2fc01f6aec97b",
+        "frontPercent": 0.5922222222222222,
+        "longestRear": 492,
+        "distanceGain": -44.80127387243063
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00030",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "44203a8ea417d09bc3ce87649787bb809c5997e6bbfac28468769c92457fb065",
+        "stateHash": "d420b55544cc5297e56e52a7e016fd2cad8e1f410b3b4e8d702002f054b5c9a0",
+        "frontPercent": 0,
+        "longestRear": 498,
+        "distanceGain": -32.060673356789195
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00000",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "81bce62cf933848d3c424ab73353205fa53d3c24a48f87d20e38b942582d0023",
+        "stateHash": "a5c5b708e0fd0d8b47556f83e58238762c4de48bd480fb5f8ae4b7d0d480e812",
+        "frontPercent": 0.6244444444444445,
+        "longestRear": 489,
+        "distanceGain": -44.83707629931228
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00010",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "58a75149906dae6a8f30b522ac4ad1d526c89d19f9be778bda1bd190168290de",
+        "stateHash": "3ebea2b93ed1b28f6ac2734e8cd0c3e380f805ffcaee009152363f112a748432",
+        "frontPercent": 0.40166666666666667,
+        "longestRear": 497,
+        "distanceGain": -19.999999999999684
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00020",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "aeac715492bf974229d52bd5caa3e10ab787dbaad656894e4aa60cf94fbfa6d9",
+        "stateHash": "4dd2a39dc784479203bd575bd85575d5cd29ddf8874dbeb54cda3a2029f62c81",
+        "frontPercent": 0.42444444444444446,
+        "longestRear": 495,
+        "distanceGain": -44.80127387243022
+      },
+      {
+        "spec": {
+          "seed": "0000000010c00030",
+          "policy": "STATIONARY",
+          "defenderTurnId": "assault",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "50156b8dac7a01c7bd1f34dc92c500072733a08a741cd2a9bfd07886bde7afc7",
+        "stateHash": "2f7abef2be3c067654426b69fc0faf622a79a41d870620c9d6253b4aeadf439b",
+        "frontPercent": 0.08888888888888889,
+        "longestRear": 470,
+        "distanceGain": -32.000000000000384
+      },
+      {
+        "spec": {
+          "seed": "0000000010c01000",
+          "policy": "STATIONARY",
+          "defenderTurnId": "medium",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "45f37a09d8577e909ab38df6b9f32aa1f6585a471a138e113d2ee067aa6666ca",
+        "stateHash": "33240dbee7d31677e14e5291daa4fc87798deeec864ad6a57610f63a086f927f",
+        "frontPercent": 0.39555555555555555,
+        "longestRear": 481,
+        "distanceGain": -58.067366872349744
+      },
+      {
+        "spec": {
+          "seed": "0000000010c01010",
+          "policy": "STATIONARY",
+          "defenderTurnId": "medium",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "a5b8bdf0a3c4a47fd2c7f738788f1c324e8d436c164592e9a29b2f546b4a9c7e",
+        "stateHash": "72006fe25f3ed0082a0b61232ff554958ff17736d7c14d48f377963412c9dcf4",
+        "frontPercent": 0.395,
+        "longestRear": 481,
+        "distanceGain": -62.00624975587856
+      },
+      {
+        "spec": {
+          "seed": "0000000010c01020",
+          "policy": "STATIONARY",
+          "defenderTurnId": "medium",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "24b87dd7971bab69eb72897c578f3f6a794a13a949b25d56c1577e9c3e9f07cc",
+        "stateHash": "ecc72b3fc7f1b8d1e23781d0fc5ff0d775e26c88b06930d29b33f6a01a86242a",
+        "frontPercent": 0,
+        "longestRear": 496,
+        "distanceGain": -20.015256893437215
+      },
+      {
+        "spec": {
+          "seed": "0000000010c01030",
+          "policy": "STATIONARY",
+          "defenderTurnId": "medium",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "ca2fe53c133be083e67a8bb0a29856753bc2edb656d0492400c3f4867c4faf5b",
+        "stateHash": "8bba0aaf321023bd191ff6a4618a7618f67f9ccd60ce161e666041acf8ddfb04",
+        "frontPercent": 0.42444444444444446,
+        "longestRear": 495,
+        "distanceGain": -44.80127387243023
+      }
+    ]
+  }
+}

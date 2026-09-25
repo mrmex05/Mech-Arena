@@ -32,6 +32,8 @@ Stage 10A replaces the single runtime armor pool with deterministic FRONT/LEFT/R
 
 Stage 10B is diagnostic only. A non-production controller drives defender-relative front/side/rear objectives through production navigation and combat. Across 432 controlled runs, meaningful flank positions occurred in 54.6%; static defenders permitted 91.7%, while a non-facing-aware closing objective reduced this to 17.6% and eliminated observed rear entry. This is capability evidence, not an approved AI or balance change.
 
+Stage 10C isolates defender orientation without changing production behavior. Closing aligns movement and body heading toward the attacker and holds median front-angle error to 0.042 radians; lateral objectives present side armor, while retreat rotates the body almost exactly away from the attacker and exposes the rear. Current locomotion cannot translate away while maintaining front presentation because velocity is tied to facing.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -71,6 +73,7 @@ npm run analyze:stage9e
 npm run analyze:stage9f
 npm run analyze:stage10a
 npm run analyze:stage10b
+npm run analyze:stage10c
 ```
 
 ## Deterministic replay contract

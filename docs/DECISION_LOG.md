@@ -8,6 +8,13 @@
 - Compare static and non-facing-aware closing responses; closing is ordinary movement toward the attacker, not rear-defense logic.
 - Treat `stage10b-flanking-analysis-v1` as experimental evidence only.
 
+## Stage 10C — isolate movement objective from turn rate
+
+- Hold the Stage 10B Light-like attacker/controller fixed.
+- Compare stationary, closing, left/right lateral, retreating, and fixed-world objectives at three turn rates.
+- Preserve forward-only production locomotion: retreat rotates the chassis toward the retreat destination and therefore presents rear armor.
+- Do not infer approval for backpedaling, torso rotation, or facing-aware policy.
+
 ## Stage 9A — controlled evidence precedes tuning
 
 - **Decision:** Treat the Stage 8D 1,000-match FFA as control; add same-build mirror FFAs and full-arena, spawn-filtered, side-swapped 1v1s through the authoritative simulator.

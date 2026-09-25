@@ -1,0 +1,14 @@
+Stage 10C — Defender Orientation / Rear-Denial Analysis
+Analysis hash: 92932a73fc7c2a17f67f3e231a9f2575568f9295e791f796df70e4b75f736e6f
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 144
+
+STATIONARY: meaningful 100.0%; front 35.7%; median front error 1.454 rad; rear ticks 11710; rear attacks 276; mean distance gain -40.01
+CLOSING: meaningful 41.7%; front 87.5%; median front error 0.042 rad; rear ticks 32; rear attacks 0; mean distance gain -46.49
+LATERAL_LEFT: meaningful 100.0%; front 5.4%; median front error 1.620 rad; rear ticks 2233; rear attacks 40; mean distance gain -39.32
+LATERAL_RIGHT: meaningful 100.0%; front 1.9%; median front error 1.571 rad; rear ticks 1755; rear attacks 68; mean distance gain -42.99
+RETREATING: meaningful 91.7%; front 0.5%; median front error 3.139 rad; rear ticks 41330; rear attacks 792; mean distance gain -39.41
+FIXED_WORLD: meaningful 100.0%; front 34.5%; median front error 1.571 rad; rear ticks 11359; rear attacks 248; mean distance gain -45.09
+
+Repeat hash: 5126bed41cb62a56d7d4900ae3a9a81de3ccae245ef6d690877ad94252f261df
+Diagnostic evidence only; no facing-aware AI, reverse movement, or tuning is authorized.
