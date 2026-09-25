@@ -1,0 +1,23 @@
+Stage 9F — Mobility × Durability Interaction
+Analysis hash: 19b8eb3a55698f0ee300bccf275d45de48a9f3f334388331fc9318e2b6c051f2
+Control hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Duels: 2304
+Runtime: 315.73 sec; 637.00 matches/min
+
+Matrix:
+  total 50, light speed: win 14.6%, survival 11.79s, enemy hit 49.2%, incoming damage/s 4.07, damage/s 4.56, within envelope 65.8%
+  total 50, assault speed: win 12.5%, survival 13.78s, enemy hit 56.2%, incoming damage/s 3.52, damage/s 3.59, within envelope 42.2%
+  total 100, light speed: win 42.4%, survival 17.97s, enemy hit 50.0%, incoming damage/s 4.64, damage/s 4.94, within envelope 77.6%
+  total 100, assault speed: win 33.0%, survival 18.14s, enemy hit 60.0%, incoming damage/s 4.75, damage/s 4.46, within envelope 59.2%
+  total 150, light speed: win 64.9%, survival 21.00s, enemy hit 51.3%, incoming damage/s 5.08, damage/s 5.18, within envelope 82.2%
+  total 150, assault speed: win 54.2%, survival 21.37s, enemy hit 60.5%, incoming damage/s 5.30, damage/s 4.82, within envelope 66.8%
+  total 200, light speed: win 84.7%, survival 22.92s, enemy hit 50.2%, incoming damage/s 5.25, damage/s 5.30, within envelope 83.8%
+  total 200, assault speed: win 77.1%, survival 23.41s, enemy hit 60.7%, incoming damage/s 5.45, damage/s 5.03, within envelope 70.3%
+
+Light-speed minus Assault-speed effects:
+  total 50: win 2.1pp, survival -1.98s, enemy hit -7.0pp, damage/s 0.96, within envelope 23.6pp
+  total 100: win 9.4pp, survival -0.17s, enemy hit -10.0pp, damage/s 0.49, within envelope 18.4pp
+  total 150: win 10.8pp, survival -0.38s, enemy hit -9.2pp, damage/s 0.36, within envelope 15.4pp
+  total 200: win 7.6pp, survival -0.49s, enemy hit -10.5pp, damage/s 0.28, within envelope 13.6pp
+
+Diagnostic evidence only; no production tuning or defensive mobility mechanic is approved. See JSON for all cells, loadout/spawn interactions, marginal durability, heat, search, and navigation metrics.

@@ -30,6 +30,8 @@ Stage 9D separates durability layers at fixed totals. Across 6,144 controlled du
 
 Stage 9E isolates relative speed and turn rate on a fixed Medium body package across all four loadouts. Speed levels 10/8/6/4 map to 7.5/6.0/4.5/3.0 world-units per second; turn levels map to 3.5/2.8/2.1/1.4 radians per second. Higher speed improves preferred-envelope occupancy and reduces enemy hit rate, but mean survival remains nearly flat. Turn rate produces little independent main effect. This evidence describes the existing abstraction and does not approve added evasion or mobility tuning.
 
+Stage 9F holds Medium turn/radius/thermal properties fixed while crossing Light versus Assault speed with 50/100/150/200 durability at native 70/30. Fast movement reduces enemy hit rate and improves envelope occupancy at every total, but at 50 durability it shortens survival by about two seconds and adds only 2.1 win-rate points. Speed's outcome value peaks at intermediate durability and varies strongly by loadout/spawn. It does not substitute for an additional 50 durability in the tested duels.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -53,7 +55,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review Stage 9E mobility evidence and approve one bounded follow-up investigation. No tuning is implied by the diagnostic results.
+**PLANNED/NEXT:** review Stage 9F interaction evidence and approve one bounded follow-up investigation. No tuning is implied by the diagnostic results.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

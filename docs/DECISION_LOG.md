@@ -35,6 +35,13 @@
 - **Status:** IMPLEMENTED / DIAGNOSTIC.
 - **Consequences:** Three accepted seeds per relationship and orientation against four native controls produce 72 duels per cell and 4,608 total. Speed has measurable positioning and hit-avoidance value; turn rate has little independent main effect. Schema is `stage9e-mobility-analysis-v1`; no production identity changes.
 
+## Stage 9F — mobility × durability interaction
+
+- **Decision:** Cross Light/Assault speed with 50/100/150/200 durability, fixed Medium turn/radius/thermal properties, native 70/30, and all four loadouts.
+- **Reason:** Stage 9E did not establish whether speed becomes disproportionately valuable to fragile combatants.
+- **Status:** IMPLEMENTED / DIAGNOSTIC.
+- **Consequences:** Thirty-two cells with 72 duels each produce 2,304 matches. Speed improves positioning and hit avoidance at every total but does not extend low-durability survival; interactions vary by loadout and spawn. Schema is `stage9f-mobility-durability-analysis-v1`; no production identity changes.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)

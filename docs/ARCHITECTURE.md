@@ -166,6 +166,8 @@ Stage 9D uses the same boundary to set exact integer armor/structure pairs while
 
 Stage 9E clones the Medium chassis snapshot and changes only `relativeSpeed` and `relativeTurnRate`; armor, structure, radius, heat, cooling, capacity, loadout, arena, and AI remain independently controlled. A read-only counter samples ticks with an active navigation objective. Defensive analysis uses finalized incoming actual damage and opponent hit telemetry without changing gameplay state or event contracts.
 
+Stage 9F reuses that controlled body with Medium turn fixed, varies only Light/Assault speed and native-ratio total durability, and retains the same read-only movement exposure sampling. Interaction contrasts and marginal durability calculations are reporting-only and excluded from gameplay identity.
+
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:

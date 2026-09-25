@@ -26,6 +26,8 @@ Stage 9D holds total durability fixed at 50, 100, 150, or 200 while testing 30/7
 
 Stage 9E holds Medium durability, thermal properties, capacity, and radius fixed while independently crossing the four production speed and turn levels with every loadout. Its 4,608-duel evidence finds speed materially improves envelope control, enemy hit avoidance, and outcomes, while turn rate has little independent effect under the current abstraction. No mobility or accuracy tuning is approved.
 
+Stage 9F crosses Light versus Assault speed with 50/100/150/200 native-ratio durability on the same controlled Medium body and all four loadouts. Its 2,304-duel evidence finds speed's positioning and hit-avoidance benefits persist, but do not disproportionately extend low-durability survival; durability remains dominant and speed interactions are loadout/spawn dependent.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -62,6 +64,7 @@ npm run analyze:stage9b
 npm run analyze:stage9c
 npm run analyze:stage9d
 npm run analyze:stage9e
+npm run analyze:stage9f
 ```
 
 ## Deterministic replay contract
