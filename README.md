@@ -24,6 +24,8 @@ Stage 9C adds a non-production durability intervention across all four bodies, a
 
 Stage 9D holds total durability fixed at 50, 100, 150, or 200 while testing 30/70, 50/50, production 70/30, and 90/10 armor/structure distributions across every body and loadout. Its 256-cell, 6,144-duel evidence finds ratio effects far smaller than Stage 9C's total-durability effect. The experiment does not approve a production ratio.
 
+Stage 9E holds Medium durability, thermal properties, capacity, and radius fixed while independently crossing the four production speed and turn levels with every loadout. Its 4,608-duel evidence finds speed materially improves envelope control, enemy hit avoidance, and outcomes, while turn rate has little independent effect under the current abstraction. No mobility or accuracy tuning is approved.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -59,6 +61,7 @@ npm run analyze:stage9a
 npm run analyze:stage9b
 npm run analyze:stage9c
 npm run analyze:stage9d
+npm run analyze:stage9e
 ```
 
 ## Deterministic replay contract

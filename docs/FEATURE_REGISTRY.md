@@ -16,6 +16,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 9B body × loadout factorial | IMPLEMENTED / DIAGNOSTIC | Sixteen opt-in specimens, balanced control opponents/spawn sides, main-effect and interaction contrasts; no production hybrids or tuning. |
 | Stage 9C durability isolation | IMPLEMENTED / DIAGNOSTIC | Sixty-four body × durability × loadout cells; armor/structure-only substitutions, controlled spawn/orientation evidence, no production tuning. |
 | Stage 9D armor/structure isolation | IMPLEMENTED / DIAGNOSTIC | 256 fixed-total body × loadout × total × ratio cells; immutable layer evidence, no production ratio or tuning change. |
+| Stage 9E mobility isolation | IMPLEMENTED / DIAGNOSTIC | Fixed Medium body, 4×4 speed/turn matrix across four loadouts; read-only defense/positioning evidence, no gameplay change. |
 | Further Stage 8 remediation/tuning | PLANNED | Requires review of Stage 8D evidence and separate approval. |
 
 | Feature | Status | Current boundary |

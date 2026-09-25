@@ -8,6 +8,8 @@
 
 `stage9d-armor-structure-analysis.json` and `.txt` are non-authoritative fixed-total layer-distribution evidence. They compare four experimental ratios at each production total across every body and loadout. No ratio is approved for production.
 
+`stage9e-mobility-analysis.json` and `.txt` are non-authoritative speed/turn isolation evidence using a fixed Medium non-mobility body package. They measure the current model and do not approve mobility, accuracy, AI, or defense changes.
+
 Files in this directory are historical measurement artifacts, not design authority and not locked balance targets.
 
 `stage7b-pre-tuning-100` uses 100 standard autonomous matches, seed series `uint64-consecutive-v1`, starting at `0000000000000000`. The JSON contains machine-readable aggregate and replay evidence; the text file is a concise human summary.

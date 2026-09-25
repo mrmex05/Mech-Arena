@@ -1,0 +1,19 @@
+Stage 9E — Mobility and Turn-Rate Causal Isolation
+Analysis hash: 7e78f8a80c531012cae0fd9e8706859811ff33791eacaced1d8c15c4fb86155a
+Control hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Duels: 4608
+Runtime: 457.77 sec; 741.33 matches/min
+
+Speed main effect:
+  light: win 43.0%, survival 17.93s, incoming damage/s 4.66, enemy hit 50.2%, within envelope 78.5%
+  medium: win 39.2%, survival 18.41s, incoming damage/s 4.59, enemy hit 53.5%, within envelope 73.3%
+  heavy: win 35.0%, survival 18.08s, incoming damage/s 4.79, enemy hit 56.7%, within envelope 68.4%
+  assault: win 35.1%, survival 18.27s, incoming damage/s 4.72, enemy hit 59.2%, within envelope 59.3%
+
+Turn main effect:
+  light: win 39.0%, survival 18.37s, incoming damage/s 4.65, actual speed 4.12, within envelope 70.4%
+  medium: win 37.0%, survival 17.87s, incoming damage/s 4.80, actual speed 4.12, within envelope 69.9%
+  heavy: win 38.5%, survival 18.18s, incoming damage/s 4.65, actual speed 4.14, within envelope 69.4%
+  assault: win 37.8%, survival 18.28s, incoming damage/s 4.68, actual speed 4.12, within envelope 69.8%
+
+Diagnostic evidence only; no production mobility or combat change is approved. See JSON for all 64 cells, interactions, loadouts, spawn strata, movement, defense, positioning, heat, and search metrics.

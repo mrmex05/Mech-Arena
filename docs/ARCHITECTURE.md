@@ -164,6 +164,8 @@ Stage 9C reuses that explicit diagnostic boundary and clones only `chassis.armor
 
 Stage 9D uses the same boundary to set exact integer armor/structure pairs while preserving total durability. It reconstructs layer exhaustion, lethal overflow, damaging-hit counts, overkill, and remaining layers from immutable events and final state after simulation. These values are analysis-only and do not add events, telemetry fields, RNG draws, or authoritative identity.
 
+Stage 9E clones the Medium chassis snapshot and changes only `relativeSpeed` and `relativeTurnRate`; armor, structure, radius, heat, cooling, capacity, loadout, arena, and AI remain independently controlled. A read-only counter samples ticks with an active navigation objective. Defensive analysis uses finalized incoming actual damage and opponent hit telemetry without changing gameplay state or event contracts.
+
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:

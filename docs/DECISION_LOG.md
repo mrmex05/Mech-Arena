@@ -28,6 +28,13 @@
 - **Status:** IMPLEMENTED / DIAGNOSTIC.
 - **Consequences:** One accepted seed per established spawn relationship and both orientations against four native controls produces 24 duels per cell and 6,144 total. Ratio effects are contextual and substantially smaller than total-durability effects. Schema is `stage9d-armor-structure-analysis-v1`; no production identity changes.
 
+## Stage 9E — speed and turn-rate isolation
+
+- **Decision:** Hold the Medium non-mobility body package fixed and independently cross production relative speed and turn levels 10/8/6/4 with all four loadouts.
+- **Reason:** Durability explains most body effects and layer ratio explains little, leaving mobility as the next bundled causal variable.
+- **Status:** IMPLEMENTED / DIAGNOSTIC.
+- **Consequences:** Three accepted seeds per relationship and orientation against four native controls produce 72 duels per cell and 4,608 total. Speed has measurable positioning and hit-avoidance value; turn rate has little independent main effect. Schema is `stage9e-mobility-analysis-v1`; no production identity changes.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)
