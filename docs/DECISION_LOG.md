@@ -21,6 +21,13 @@
 - **Status:** IMPLEMENTED / DIAGNOSTIC.
 - **Consequences:** Only armor and structure are substituted. Three accepted seeds per established spawn relationship and both orientations against four native controls produce 72 duels per cell and 4,608 total. Schema is `stage9c-durability-analysis-v1`; production content and gameplay identity remain unchanged.
 
+## Stage 9D — fixed-total armor/structure isolation
+
+- **Decision:** Cross four bodies, four loadouts, totals 50/100/150/200, and armor/structure ratios 30/70, 50/50, 70/30, and 90/10.
+- **Reason:** Stage 9C established combined durability as the dominant body factor but all native packages share 70/30, leaving layer distribution unresolved.
+- **Status:** IMPLEMENTED / DIAGNOSTIC.
+- **Consequences:** One accepted seed per established spawn relationship and both orientations against four native controls produces 24 duels per cell and 6,144 total. Ratio effects are contextual and substantially smaller than total-durability effects. Schema is `stage9d-armor-structure-analysis-v1`; no production identity changes.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)

@@ -162,6 +162,8 @@ Stage 9B extends only this opt-in boundary. A specimen copies one authoritative 
 
 Stage 9C reuses that explicit diagnostic boundary and clones only `chassis.armor` and `chassis.structure` from another production chassis. The configuration receives a separate diagnostic content identity and never mutates source content. Final armor, structure, and overkill are read after authoritative resolution solely for analysis and remain outside gameplay snapshots and telemetry schemas.
 
+Stage 9D uses the same boundary to set exact integer armor/structure pairs while preserving total durability. It reconstructs layer exhaustion, lethal overflow, damaging-hit counts, overkill, and remaining layers from immutable events and final state after simulation. These values are analysis-only and do not add events, telemetry fields, RNG draws, or authoritative identity.
+
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:

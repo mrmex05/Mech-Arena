@@ -24,6 +24,8 @@ Stage 9B again reproduces control hash `d57738663c056791fefc9fa0b99698977b6b8d63
 
 Stage 9C preserves that control hash and runs 4,608 durability-isolation duels: 64 body × durability × loadout cells, 72 matches per cell, three accepted seeds for each established spawn relationship and orientation, against four native controls. Its analysis hash is `ae97be2aeb499b4144c01d28c39bc3958a4ade75f47025b483c7858556bc18c0`. The representative 24-match Light-body × Assault-durability × Assault-loadout repeat hash is `15dc24c221f20f7ee8f29811a814fd4a01f5458acb8bef91eec2f28ba7c15526` on both runs. Durability substitution and analysis consume no additional gameplay RNG.
 
+Stage 9D again preserves control hash `d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e`. Its 6,144 duels cover 256 body × loadout × total × ratio cells with 24 matches each. Analysis hash is `fc2dd3804754ceb1ee823d10749fbb23d4fd537a2aec67df8dcdc527a3e75440`; the repeated Light-body × Assault-loadout × 100-total × 90/10 cell hash is `39d2779b1b60f661999c8948d271c4c3aaf89c012de880a8c6ed54ee7df70be0` on both runs. Native 70/30 cases reproduce Stage 9C on identical inputs and ratio analysis adds no RNG.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

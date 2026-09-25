@@ -1,0 +1,31 @@
+Stage 9D — Armor vs Structure at Fixed Total Durability
+Analysis hash: fc2dd3804754ceb1ee823d10749fbb23d4fd537a2aec67df8dcdc527a3e75440
+Control hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Duels: 6144
+Runtime: 540.97 sec; 797.67 matches/min
+
+Overall ratio aggregates:
+  STRUCTURE_HEAVY: win 48.4%, survival 18.94s, damage/s 4.74, KO/min 1.46, zero-survivor 8
+  BALANCED: win 47.2%, survival 19.13s, damage/s 4.67, KO/min 1.43, zero-survivor 20
+  NATIVE: win 48.0%, survival 19.04s, damage/s 4.66, KO/min 1.46, zero-survivor 22
+  ARMOR_HEAVY: win 46.4%, survival 18.94s, damage/s 4.65, KO/min 1.41, zero-survivor 24
+
+By total:
+  total 50, STRUCTURE_HEAVY: win 12.2%, survival 13.19s, zero-survivor 2, lethal overflow 0.00
+  total 50, BALANCED: win 12.2%, survival 13.03s, zero-survivor 7, lethal overflow 0.00
+  total 50, NATIVE: win 11.7%, survival 12.90s, zero-survivor 6, lethal overflow 0.75
+  total 50, ARMOR_HEAVY: win 10.9%, survival 12.86s, zero-survivor 5, lethal overflow 1.81
+  total 100, STRUCTURE_HEAVY: win 39.8%, survival 17.83s, zero-survivor 4, lethal overflow 0.00
+  total 100, BALANCED: win 38.3%, survival 18.31s, zero-survivor 4, lethal overflow 0.00
+  total 100, NATIVE: win 36.7%, survival 18.39s, zero-survivor 6, lethal overflow 0.00
+  total 100, ARMOR_HEAVY: win 35.7%, survival 18.24s, zero-survivor 8, lethal overflow 0.67
+  total 150, STRUCTURE_HEAVY: win 61.2%, survival 21.65s, zero-survivor 2, lethal overflow 0.00
+  total 150, BALANCED: win 59.4%, survival 21.66s, zero-survivor 7, lethal overflow 0.00
+  total 150, NATIVE: win 63.5%, survival 21.50s, zero-survivor 8, lethal overflow 0.00
+  total 150, ARMOR_HEAVY: win 60.9%, survival 21.41s, zero-survivor 4, lethal overflow 0.23
+  total 200, STRUCTURE_HEAVY: win 80.2%, survival 23.08s, zero-survivor 0, lethal overflow 0.00
+  total 200, BALANCED: win 78.9%, survival 23.50s, zero-survivor 2, lethal overflow 0.00
+  total 200, NATIVE: win 79.9%, survival 23.36s, zero-survivor 2, lethal overflow 0.00
+  total 200, ARMOR_HEAVY: win 77.9%, survival 23.25s, zero-survivor 7, lethal overflow 0.00
+
+Diagnostic evidence only; no ratio is approved for production. See JSON for all 256 cells, body/loadout/spawn interactions, and layer metrics.
