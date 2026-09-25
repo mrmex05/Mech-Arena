@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { stepBalancedSearch } from "../../../src/ai/balanced-search.js";
-import { activeMatch } from "../../helpers/combat.js";
+import { activeMatch, setArmor } from "../../helpers/combat.js";
 
 function isolateSearchActor() {
   const match = activeMatch();
@@ -26,7 +26,7 @@ test("no-target combatant enters deterministic zero-RNG search without hidden en
   for (const enemy of second.match.combatants.slice(1)) {
     enemy.position = { x: enemy.position!.x * -0.37, y: enemy.position!.y * 0.19 };
     enemy.velocity = { x: 123, y: -456 };
-    enemy.armor = 1;
+    setArmor(enemy, 1);
     enemy.structure = 1;
   }
   stepBalancedSearch(second.match, new Set([second.actor.id]));

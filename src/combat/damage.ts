@@ -10,6 +10,8 @@ import { compareIds } from "../domain/ids.js";
 import { MatchPhase, type MatchState } from "../domain/match.js";
 import { emitEvent } from "../events/event-emitter.js";
 import { finishMatch } from "../core/state-machine.js";
+import type { ArmorFacing } from "../domain/armor.js";
+import { classifyAttackFacing } from "./directional-armor.js";
 
 function assertDurabilityValue(value: number, label: string): void {
   if (!Number.isFinite(value) || value < 0) {
@@ -67,7 +69,7 @@ function contributionFor(
   return contribution;
 }
 
-function eliminate(match: MatchState, target: CombatantState, attack: AttackState): void {
+function eliminate(match: MatchState, target: CombatantState, attack: AttackState, lethalFacing: ArmorFacing): void {
   if (target.lifecycle === "DESTROYED") return;
   const destroyedBefore = match.combatants.filter((item) => item.lifecycle === "DESTROYED").length;
   const placement = match.combatants.length - destroyedBefore;
@@ -103,6 +105,7 @@ function eliminate(match: MatchState, target: CombatantState, attack: AttackStat
     destructionEventSequence,
     simultaneousEliminationGroupId: groupId,
     placement,
+    lethalFacing,
   });
 }
 
@@ -112,8 +115,10 @@ export function applyResolvedHitDamage(match: MatchState, attack: AttackState): 
   if (target === undefined) throw new Error(`Missing damage target ${attack.targetId}`);
   if (target.lifecycle === "DESTROYED") return undefined;
 
-  const result = calculateDamageApplication(target.armor, target.structure, attack.potentialDamage);
-  target.armor = result.armorAfter;
+  if (target.position === undefined || target.facingRadians === undefined) throw new Error(`Damage target ${target.id} lacks spatial state`);
+  const facing = classifyAttackFacing(target.position, target.facingRadians, attack.origin, attack.targetPositionAtLaunch);
+  const result = calculateDamageApplication(target.armorSections[facing], target.structure, attack.potentialDamage);
+  target.armorSections[facing] = result.armorAfter;
   target.structure = result.structureAfter;
 
   if (result.actualDamage > 0) {
@@ -130,6 +135,7 @@ export function applyResolvedHitDamage(match: MatchState, attack: AttackState): 
       targetId: attack.targetId,
       weaponInstanceId: attack.weaponInstanceId,
       amountApplied: result.armorDamage,
+      facing,
       armorBefore: result.armorBefore,
       armorAfter: result.armorAfter,
       overflowToStructure: result.armorOverflow,
@@ -142,12 +148,13 @@ export function applyResolvedHitDamage(match: MatchState, attack: AttackState): 
       targetId: attack.targetId,
       weaponInstanceId: attack.weaponInstanceId,
       amountApplied: result.structureDamage,
+      facing,
       structureBefore: result.structureBefore,
       structureAfter: result.structureAfter,
       overkill: result.overkill,
     });
   }
-  if (result.destroyed) eliminate(match, target, attack);
+  if (result.destroyed) eliminate(match, target, attack, facing);
   return result;
 }
 

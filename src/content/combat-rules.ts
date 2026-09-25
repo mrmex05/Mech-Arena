@@ -1,4 +1,4 @@
-import type { AccuracyRulesConfiguration } from "../domain/combat-rules.js";
+import type { AccuracyRulesConfiguration, DirectionalArmorRulesConfiguration } from "../domain/combat-rules.js";
 import type { HeatRulesConfiguration } from "../domain/heat.js";
 
 export const ACCURACY_RULES: AccuracyRulesConfiguration = Object.freeze({
@@ -34,4 +34,8 @@ export const HEAT_RULES: HeatRulesConfiguration = Object.freeze({
     baseHeatPerSecond: 0,
     linearRampHeatPerSecondPerSecond: 0,
   }),
+});
+
+export const DIRECTIONAL_ARMOR_RULES: DirectionalArmorRulesConfiguration = Object.freeze({
+  distribution: Object.freeze({ FRONT: 0.4, RIGHT: 0.2, REAR: 0.2, LEFT: 0.2 }),
 });

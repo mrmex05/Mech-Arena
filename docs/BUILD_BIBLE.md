@@ -32,6 +32,8 @@ Stage 9E isolates relative speed and turn rate on a fixed Medium body package ac
 
 Stage 9F holds Medium turn/radius/thermal properties fixed while crossing Light versus Assault speed with 50/100/150/200 durability at native 70/30. Fast movement reduces enemy hit rate and improves envelope occupancy at every total, but at 50 durability it shortens survival by about two seconds and adds only 2.1 win-rate points. Speed's outcome value peaks at intermediate durability and varies strongly by loadout/spawn. It does not substitute for an additional 50 durability in the tested duels.
 
+Stage 10A extends the simplified Alpha-Strike-inspired durability model to four directional armor pools and shared structure; it does not implement classic hit locations or components. Every chassis uses the provisional FRONT 40%, LEFT 20%, RIGHT 20%, REAR 20% distribution while preserving total armor. Delayed attacks classify facing at impact using the defender's current pose and the stored launch origin. AI has no facing knowledge. The 100-seed control produced 93 combat victories, 7 zero-survivor finishes, no timeouts, and natural hits on all four facings.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -55,7 +57,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review Stage 9F interaction evidence and approve one bounded follow-up investigation. No tuning is implied by the diagnostic results.
+**PLANNED/NEXT:** Stage 10B may measure directional armor effects before any facing-aware tactics are considered. No tuning is implied by Stage 10A.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

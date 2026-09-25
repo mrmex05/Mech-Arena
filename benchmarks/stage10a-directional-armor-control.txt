@@ -1,0 +1,15 @@
+Stage 10A — Directional Armor Control
+Batch hash: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67
+Analysis hash: 1c1c093e0a767955093819697d806852ccaea9ef1b3653c2502347864cfd085e
+Matches: 100
+Outcomes: 93 combat victories, 7 zero-survivor, 0 hard timeouts
+Duration seconds: min 6.25, mean 23.20, median 21.25, p90 37.69, p95 42.75, max 50.53
+Hits: FRONT 4447.00, RIGHT 4415.00, REAR 22.00, LEFT 4330.00
+Armor damage: FRONT 12864.00, RIGHT 8020.20, REAR 69.00, LEFT 8410.80
+Structure damage: FRONT 8762.67, RIGHT 9240.80, REAR 4.00, LEFT 9315.20
+Lethal facings: FRONT 211.00, RIGHT 249.00, REAR 1.00, LEFT 246.00
+Rear armor depletions: 1
+RNG draws: min 154, average 222.51, max 304
+Search path failures: 0
+Runtime: 12.42 sec; 483.02 matches/min
+Mechanical control evidence only; no Stage 10B balance conclusion is authorized.

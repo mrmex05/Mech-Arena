@@ -13,6 +13,8 @@ import { emitEvent } from "../events/event-emitter.js";
 import { canonicalSha256 } from "./hashes.js";
 import { normalizeMatchConfiguration } from "./configuration.js";
 import { DeterministicRng } from "./prng.js";
+import { distributeArmor } from "../combat/directional-armor.js";
+import { DIRECTIONAL_ARMOR_RULES } from "../content/combat-rules.js";
 
 export function deterministicMatchId(configuration: MatchConfiguration): string {
   return `match-${canonicalSha256(configuration).slice(0, 20)}`;
@@ -48,7 +50,7 @@ export function initializeMatch(
         position: { ...spawn.position },
         facingRadians: spawn.facingRadians,
         lifecycle: "DEPLOYED",
-        armor: combatant.chassis.armor,
+        armorSections: distributeArmor(combatant.chassis.armor, DIRECTIONAL_ARMOR_RULES.distribution),
         structure: combatant.chassis.structure,
         heat: {
           current: 0,
@@ -99,7 +101,7 @@ export function initializeMatch(
     damageContributions: [],
     events: [],
     telemetry: {
-      schemaVersion: "telemetry-v3",
+      schemaVersion: "telemetry-v4",
       matchId,
       seed: configuration.seedHex64,
       startedTick: 0,
@@ -127,6 +129,12 @@ export function initializeMatch(
         searchObjectivesSelected: 0, searchObjectivesReached: 0, searchPathFailures: 0,
         searchReacquisitions: 0, searchReacquisitionTicksTotal: 0,
         searchReacquisitionDurations: [],
+        incomingHitsByFacing: { FRONT: 0, RIGHT: 0, REAR: 0, LEFT: 0 },
+        outgoingHitsByFacing: { FRONT: 0, RIGHT: 0, REAR: 0, LEFT: 0 },
+        armorDamageByFacing: { FRONT: 0, RIGHT: 0, REAR: 0, LEFT: 0 },
+        structureDamageByFacing: { FRONT: 0, RIGHT: 0, REAR: 0, LEFT: 0 },
+        depletedArmorHitsByFacing: { FRONT: 0, RIGHT: 0, REAR: 0, LEFT: 0 },
+        rearArmorDepletions: 0,
         previousPosition: { ...combatant.position! },
       })),
     },

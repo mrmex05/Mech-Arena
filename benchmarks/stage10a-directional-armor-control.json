@@ -1,0 +1,71 @@
+{
+  "analysisHash": "1c1c093e0a767955093819697d806852ccaea9ef1b3653c2502347864cfd085e",
+  "deterministic": {
+    "schemaVersion": "stage10a-directional-armor-control-v1",
+    "seedSeries": {
+      "version": "uint64-consecutive-v1",
+      "start": "0000000000000000",
+      "count": 100
+    },
+    "batchHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "outcomes": {
+      "combatVictory": 93,
+      "zeroSurvivor": 7,
+      "hardTimeout": 0
+    },
+    "durations": {
+      "minimum": 6.25,
+      "maximum": 50.53333333333333,
+      "mean": 23.202833333333334,
+      "median": 21.25,
+      "p25": 17.491666666666667,
+      "p75": 26.0875,
+      "p90": 37.693333333333364,
+      "p95": 42.74666666666667,
+      "buckets": {
+        "under30": 80,
+        "from30To60": 20,
+        "from60To90": 0,
+        "from90To120": 0,
+        "over120": 0
+      }
+    },
+    "rng": {
+      "minimum": 154,
+      "maximum": 304,
+      "average": 222.51
+    },
+    "facing": {
+      "hits": {
+        "FRONT": 4447,
+        "RIGHT": 4415,
+        "REAR": 22,
+        "LEFT": 4330
+      },
+      "armorDamage": {
+        "FRONT": 12864,
+        "RIGHT": 8020.2,
+        "REAR": 69,
+        "LEFT": 8410.8
+      },
+      "structureDamage": {
+        "FRONT": 8762.66666666667,
+        "RIGHT": 9240.8,
+        "REAR": 4,
+        "LEFT": 9315.199999999999
+      },
+      "lethal": {
+        "FRONT": 211,
+        "RIGHT": 249,
+        "REAR": 1,
+        "LEFT": 246
+      },
+      "rearArmorDepletions": 1
+    },
+    "searchPathFailures": 0
+  },
+  "performance": {
+    "elapsedMilliseconds": 12421.9704,
+    "matchesPerMinute": 483.01515836811205
+  }
+}

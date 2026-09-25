@@ -12,6 +12,8 @@
 
 `stage9f-mobility-durability-analysis.json` and `.txt` are non-authoritative Light/Assault-speed × durability interaction evidence. They retain native 70/30 durability and fixed Medium turn/radius/thermal controls; no production change is approved.
 
+`stage10a-directional-armor-control.json` and `.txt` are the bounded 100-seed mechanical control after directional armor. They prove all four facings occur without facing-aware AI and are not Stage 10B balance evidence. All Stage 9 artifacts above are historical pre-facing baselines.
+
 Files in this directory are historical measurement artifacts, not design authority and not locked balance targets.
 
 `stage7b-pre-tuning-100` uses 100 standard autonomous matches, seed series `uint64-consecutive-v1`, starting at `0000000000000000`. The JSON contains machine-readable aggregate and replay evidence; the text file is a concise human summary.

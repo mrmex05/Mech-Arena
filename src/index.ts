@@ -55,6 +55,9 @@ export {
   normalizeBalancedAiConfiguration,
   rulesConfigurationIdentity,
 } from "./core/rules-configuration-identity.js";
+export { ARMOR_FACINGS } from "./domain/armor.js";
+export type { ArmorFacing, DirectionalArmor, DirectionalArmorDistribution } from "./domain/armor.js";
+export { classifyAttackFacing, distributeArmor, totalArmor } from "./combat/directional-armor.js";
 export { validateDefinitions, validateStandardCombatants } from "./core/validation.js";
 export { MatchPhase } from "./domain/match.js";
 export { hashEventStream, serializeEventStream } from "./events/event-serialization.js";

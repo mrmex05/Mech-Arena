@@ -22,7 +22,7 @@ Fire control runs every tick after movement and thermal processing. Groups are i
 
 ## Observational telemetry
 
-`telemetry/accumulator.ts` consumes immutable events through a monotonically advancing cursor, then samples read-only combatant state after attack, damage, destruction, and victory resolution. Events own discrete facts; samples own integrals and duration buckets. Telemetry never calls gameplay decision APIs or RNG. `createMatchSnapshot` deliberately excludes telemetry, while finalized telemetry has its own canonical SHA-256 hash and `telemetry-v3` schema identity. Search telemetry records episodes, ticks, objectives, failures, reacquisitions, duration, and unresolved finish state.
+`telemetry/accumulator.ts` consumes immutable events through a monotonically advancing cursor, then samples read-only combatant state after attack, damage, destruction, and victory resolution. Events own discrete facts; samples own integrals and duration buckets. Telemetry never calls gameplay decision APIs or RNG. `createMatchSnapshot` deliberately excludes telemetry, while finalized telemetry has its own canonical SHA-256 hash and `telemetry-v4` schema identity. Search telemetry records episodes, ticks, objectives, failures, reacquisitions, duration, and unresolved finish state; Stage 10A adds facing hit, damage, depletion, and lethal-facing evidence.
 
 ## Headless batches and reporting
 
@@ -167,6 +167,8 @@ Stage 9D uses the same boundary to set exact integer armor/structure pairs while
 Stage 9E clones the Medium chassis snapshot and changes only `relativeSpeed` and `relativeTurnRate`; armor, structure, radius, heat, cooling, capacity, loadout, arena, and AI remain independently controlled. A read-only counter samples ticks with an active navigation objective. Defensive analysis uses finalized incoming actual damage and opponent hit telemetry without changing gameplay state or event contracts.
 
 Stage 9F reuses that controlled body with Medium turn fixed, varies only Light/Assault speed and native-ratio total durability, and retains the same read-only movement exposure sampling. Interaction contrasts and marginal durability calculations are reporting-only and excluded from gameplay identity.
+
+Stage 10A stores `armorSections` as four authoritative pools (`FRONT`, `RIGHT`, `REAR`, `LEFT`) on each combatant. Chassis definitions retain one total-armor content value; initialization distributes it through the authoritative 40/20/20/20 rules configuration. A pure classifier uses the vector from defender impact position to immutable attack origin, transformed by impact-time defender facing. Half-open sectors are FRONT [-45°,45°), LEFT [45°,135°), REAR [135°,180°) plus [-180°,-135°), and RIGHT [-135°,-45°). Positive world angles are counter-clockwise. Damage consumes only the selected pool, then shared structure. Snapshots clone all sections; event and telemetry consumers receive copied facing values. AI modules neither import nor inspect facing armor.
 
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 

@@ -1,6 +1,7 @@
 import type { CombatantId, MatchId, SpawnId } from "./ids.js";
 import type { Vector2 } from "./vector.js";
 import type { AttackId, EquipmentInstanceId, ProjectileId, WeaponGroupId } from "./ids.js";
+import type { ArmorFacing } from "./armor.js";
 
 export type GameEventType =
   | "MATCH_STARTED"
@@ -115,6 +116,7 @@ export interface AttackResolvedPayload {
   readonly potentialDamage: number;
   readonly hitRoll: number;
   readonly finalHitChance: number;
+  readonly facing?: ArmorFacing;
 }
 
 export interface ArmorDamagedPayload {
@@ -123,6 +125,7 @@ export interface ArmorDamagedPayload {
   readonly targetId: CombatantId;
   readonly weaponInstanceId: EquipmentInstanceId;
   readonly amountApplied: number;
+  readonly facing: ArmorFacing;
   readonly armorBefore: number;
   readonly armorAfter: number;
   readonly overflowToStructure: number;
@@ -134,6 +137,7 @@ export interface StructureDamagedPayload {
   readonly targetId: CombatantId;
   readonly weaponInstanceId: EquipmentInstanceId;
   readonly amountApplied: number;
+  readonly facing: ArmorFacing;
   readonly structureBefore: number;
   readonly structureAfter: number;
   readonly overkill: number;
@@ -147,6 +151,7 @@ export interface MechDestroyedPayload {
   readonly destructionEventSequence: number;
   readonly simultaneousEliminationGroupId: string;
   readonly placement: number;
+  readonly lethalFacing: ArmorFacing;
 }
 
 export interface MatchFinishedPayload {

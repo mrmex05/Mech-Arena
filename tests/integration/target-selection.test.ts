@@ -3,7 +3,7 @@ import test from "node:test";
 import { scoreKnownTarget, stepBalancedTargeting } from "../../src/ai/balanced-targeting.js";
 import { emitEvent } from "../../src/events/event-emitter.js";
 import type { WeaponGroupFiredPayload } from "../../src/domain/event.js";
-import { activeMatch } from "../helpers/combat.js";
+import { activeMatch, setArmor } from "../helpers/combat.js";
 
 function controlled(count: number) {
   const match = activeMatch("0123456789abcdef");
@@ -28,7 +28,7 @@ test("LOS loss retains copied memory until the first invalid expiry tick", () =>
   match.tick += 1;
   const beforeHiddenMutation = scoreKnownTarget(match, observer, observer.ai.targetMemories[0]!);
   enemy.position = { x: 25, y: 0 }; enemy.velocity = { x: 99, y: 99 };
-  enemy.armor = 1; enemy.structure = 1; enemy.ai.currentTargetId = match.combatants[7]!.id;
+  setArmor(enemy, 1); enemy.structure = 1; enemy.ai.currentTargetId = match.combatants[7]!.id;
   match.tick += 118; observer.ai.nextDecisionTick = match.tick;
   stepBalancedTargeting(match);
   const hiddenScore = scoreKnownTarget(match, observer, observer.ai.targetMemories[0]!);

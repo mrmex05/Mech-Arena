@@ -13,6 +13,7 @@ import { DeterministicRng } from "../core/prng.js";
 import { HEAT_RULES } from "../content/combat-rules.js";
 import { determineHeatState } from "./heat.js";
 import { applyResolvedHitDamage } from "./damage.js";
+import { classifyAttackFacing } from "./directional-armor.js";
 
 function attackId(tick: number, weaponId: string, ordinal: number): string {
   return `attack:${String(tick).padStart(8, "0")}:${weaponId}:${String(ordinal).padStart(2, "0")}`;
@@ -135,6 +136,10 @@ export function advanceAndResolveAttacks(match: MatchState): void {
     .sort((left, right) => left.resolutionTick - right.resolutionTick || compareIds(left.id, right.id) || (left.missileOrdinal ?? 0) - (right.missileOrdinal ?? 0));
   for (const attack of due) {
     attack.status = "RESOLVED";
+    const target = match.combatants.find((item) => item.id === attack.targetId);
+    const facing = target?.position === undefined || target.facingRadians === undefined
+      ? undefined
+      : classifyAttackFacing(target.position, target.facingRadians, attack.origin, attack.targetPositionAtLaunch);
     const payload: AttackResolvedPayload = {
       attackId: attack.id,
       attackerId: attack.attackerId,
@@ -145,6 +150,7 @@ export function advanceAndResolveAttacks(match: MatchState): void {
       potentialDamage: attack.potentialDamage,
       hitRoll: attack.hitRoll,
       finalHitChance: attack.finalHitChance,
+      ...(facing === undefined ? {} : { facing }),
     };
     emitEvent(match, attack.result === "HIT" ? "ATTACK_HIT" : "ATTACK_MISSED", payload);
     if (attack.result === "HIT") applyResolvedHitDamage(match, attack);

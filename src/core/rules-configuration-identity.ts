@@ -2,6 +2,8 @@ import type { AuthoritativeMovementConfiguration } from "../content/movement.js"
 import type { SecondsBasedRulesConfiguration } from "../content/rules.js";
 import type { MatchRulesConfiguration } from "../domain/match.js";
 import type { AccuracyRulesConfiguration } from "../domain/combat-rules.js";
+import type { DirectionalArmorRulesConfiguration } from "../domain/combat-rules.js";
+import { DIRECTIONAL_ARMOR_RULES } from "../content/combat-rules.js";
 import type { HeatRulesConfiguration } from "../domain/heat.js";
 import { canonicalSha256 } from "./hashes.js";
 import type { BalancedAiConfiguration } from "../content/balanced-ai.js";
@@ -86,6 +88,7 @@ export function rulesConfigurationIdentity(
   accuracy: AccuracyRulesConfiguration,
   heat: HeatRulesConfiguration,
   balancedAi: BalancedAiConfiguration,
+  directionalArmor: DirectionalArmorRulesConfiguration = DIRECTIONAL_ARMOR_RULES,
 ): Readonly<Record<string, unknown>> {
   return {
     seconds: structuredClone(seconds),
@@ -94,6 +97,7 @@ export function rulesConfigurationIdentity(
     accuracy: normalizeAccuracyRulesConfiguration(accuracy),
     heat: normalizeHeatRulesConfiguration(heat),
     balancedAi: normalizeBalancedAiConfiguration(balancedAi),
+    directionalArmor: { distribution: { ...directionalArmor.distribution } },
   };
 }
 
@@ -104,6 +108,7 @@ export function hashRulesConfiguration(
   accuracy: AccuracyRulesConfiguration,
   heat: HeatRulesConfiguration,
   balancedAi: BalancedAiConfiguration,
+  directionalArmor: DirectionalArmorRulesConfiguration = DIRECTIONAL_ARMOR_RULES,
 ): string {
-  return canonicalSha256(rulesConfigurationIdentity(seconds, ticks, movement, accuracy, heat, balancedAi));
+  return canonicalSha256(rulesConfigurationIdentity(seconds, ticks, movement, accuracy, heat, balancedAi, directionalArmor));
 }

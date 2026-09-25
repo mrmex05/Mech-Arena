@@ -8,6 +8,7 @@ import { asId, type CombatantId } from "../domain/ids.js";
 import { MatchPhase, type MatchConfiguration } from "../domain/match.js";
 import { finalizeHeadlessMatchResult } from "../headless/single-match.js";
 import { mean, percentile } from "../reporting/statistics.js";
+import { totalArmor } from "../combat/directional-armor.js";
 import { STAGE9A_DUEL_PAIRS, generateDuelSeedSeries } from "./stage9a-combat-analysis.js";
 import { BODY_TO_DIAGONAL_LOADOUT, STAGE9B_BODY_IDS, STAGE9B_LOADOUT_IDS, createStage9bDuelConfiguration } from "./stage9b-factorial.js";
 
@@ -41,7 +42,7 @@ export function runStage9cDuel(seed:string,focal:{bodyId:string;durabilityId:str
   while(match.phase!==MatchPhase.FINISHED)stepMatch(match,{fireControlMode:"BALANCED_AUTONOMOUS"});
   const id=asId<"CombatantId">(focalFirst?"combatant-01":"combatant-02"),state=match.combatants.find(x=>x.id===id)!;
   const overkill=match.events.filter(e=>e.type==="STRUCTURE_DAMAGED"&&(e.payload as any).targetId===id).reduce((s,e)=>s+Number((e.payload as any).overkill),0);
-  return {result:finalizeHeadlessMatchResult(match),finalArmor:state.armor,finalStructure:state.structure,overkill};
+  return {result:finalizeHeadlessMatchResult(match),finalArmor:totalArmor(state.armorSections),finalStructure:state.structure,overkill};
 }
 
 export interface Stage9cCellRun {readonly bodyId:string;readonly durabilityId:string;readonly loadoutId:string;readonly matches:readonly Stage9cMatch[];readonly strata:readonly {opponentBodyId:string;spawnPair:readonly string[];orientation:"FOCAL_FIRST"|"FOCAL_SECOND";seeds:readonly string[];matches:readonly Stage9cMatch[]}[];}

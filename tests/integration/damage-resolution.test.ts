@@ -6,7 +6,7 @@ import { hashEventStream } from "../../src/events/event-serialization.js";
 import { asId } from "../../src/domain/ids.js";
 import type { AttackState } from "../../src/domain/attack.js";
 import { MatchPhase, type MatchState } from "../../src/domain/match.js";
-import { activeMatch, groupId, placePair, suspendTargeting } from "../helpers/combat.js";
+import { activeMatch, armorTotal, groupId, placePair, setArmor, suspendTargeting } from "../helpers/combat.js";
 
 function queuedHit(match: MatchState, attackerIndex: number, targetIndex: number, damage: number, suffix: string, resolveAfter = 1, result: "HIT" | "MISS" = "HIT"): AttackState {
   const attacker = match.combatants[attackerIndex]!;
@@ -40,7 +40,7 @@ function preEliminate(match: MatchState, indexes: readonly number[]): void {
   indexes.forEach((index, ordinal) => {
     const combatant = match.combatants[index]!;
     combatant.lifecycle = "DESTROYED";
-    combatant.armor = 0;
+    setArmor(combatant, 0);
     combatant.structure = 0;
     combatant.destructionTick = match.tick - indexes.length + ordinal;
     combatant.destructionEventSequence = ordinal;
@@ -53,11 +53,11 @@ test("lethal hit emits ordered damage facts, clamps overkill, credits one KO, an
   const match = activeMatch();
   preEliminate(match, [2, 3, 4, 5, 6, 7]);
   const target = match.combatants[1]!;
-  target.armor = 3; target.structure = 5;
+  setArmor(target, 3); target.structure = 5;
   queuedHit(match, 0, 1, 10, "lethal");
   const draws = match.rngDrawCount;
   stepMatch(match);
-  assert.equal(target.armor, 0);
+  assert.equal(armorTotal(target), 0);
   assert.equal(target.structure, 0);
   assert.equal(target.lifecycle, "DESTROYED");
   assert.equal(match.combatants[0]!.kos, 1);
@@ -76,7 +76,7 @@ test("lethal hit emits ordered damage facts, clamps overkill, credits one KO, an
 test("miss and hit against an already destroyed target apply no damage or duplicate KO", () => {
   const match = activeMatch();
   const target = match.combatants[1]!;
-  target.armor = 0; target.structure = 1;
+  setArmor(target, 0); target.structure = 1;
   const first = queuedHit(match, 0, 1, 2, "a");
   const late = queuedHit(match, 2, 1, 10, "b");
   stepMatch(match);
@@ -91,11 +91,11 @@ test("miss and hit against an already destroyed target apply no damage or duplic
 test("a stored miss removes no durability and consumes no damage RNG", () => {
   const match = activeMatch();
   const target = match.combatants[1]!;
-  const before = { armor: target.armor, structure: target.structure };
+  const before = { armor: structuredClone(target.armorSections), structure: target.structure };
   const draws = match.rngDrawCount;
   queuedHit(match, 0, 1, 1000, "miss", 1, "MISS");
   stepMatch(match);
-  assert.deepEqual({ armor: target.armor, structure: target.structure }, before);
+  assert.deepEqual({ armor: target.armorSections, structure: target.structure }, before);
   assert.equal(match.damageContributions.length, 0);
   assert.equal(match.rngDrawCount, draws);
 });
@@ -105,7 +105,7 @@ test("same-tick mutual destruction resolves every due attack and creates no winn
     const match = activeMatch();
     preEliminate(match, [2, 3, 4, 5, 6, 7]);
     const first = match.combatants[0]!; const second = match.combatants[1]!;
-    first.armor = 0; first.structure = 1; second.armor = 0; second.structure = 1;
+    setArmor(first, 0); first.structure = 1; setArmor(second, 0); second.structure = 1;
     queuedHit(match, 0, 1, 1, "a");
     queuedHit(match, 1, 0, 1, "b");
     const draws = match.rngDrawCount;
@@ -128,7 +128,7 @@ test("same-tick mutual destruction resolves every due attack and creates no winn
 test("three same-tick destructions share a group while placements follow attack order", () => {
   const match = activeMatch();
   preEliminate(match, [3, 4, 5, 6, 7]);
-  for (const combatant of match.combatants.slice(0, 3)) { combatant.armor = 0; combatant.structure = 1; }
+  for (const combatant of match.combatants.slice(0, 3)) { setArmor(combatant, 0); combatant.structure = 1; }
   queuedHit(match, 0, 1, 1, "a");
   queuedHit(match, 1, 2, 1, "b");
   queuedHit(match, 2, 0, 1, "c");
@@ -142,7 +142,7 @@ test("three same-tick destructions share a group while placements follow attack 
 test("a projectile survives shooter destruction and can later destroy its target", () => {
   const match = activeMatch();
   const shooter = match.combatants[0]!; const target = match.combatants[1]!;
-  shooter.armor = 0; shooter.structure = 1; target.armor = 0; target.structure = 1;
+  setArmor(shooter, 0); shooter.structure = 1; setArmor(target, 0); target.structure = 1;
   const projectile = queuedHit(match, 0, 1, 1, "delayed", 2);
   queuedHit(match, 2, 0, 1, "shooter-kill");
   stepMatch(match);
@@ -159,7 +159,7 @@ test("destroyed combatants remain inert and cannot fire or move on later ticks",
   const match = activeMatch();
   const destroyed = match.combatants[0]!;
   const target = match.combatants[1]!;
-  destroyed.armor = 0; destroyed.structure = 1;
+  setArmor(destroyed, 0); destroyed.structure = 1;
   queuedHit(match, 2, 0, 1, "destroy");
   stepMatch(match);
   const position = { ...destroyed.position! };
@@ -174,14 +174,14 @@ test("destroyed combatants remain inert and cannot fire or move on later ticks",
 
 test("more than one survivor continues and combat victory beats same-tick hard timeout", () => {
   const continuing = activeMatch();
-  continuing.combatants[1]!.armor = 0; continuing.combatants[1]!.structure = 1;
+  setArmor(continuing.combatants[1]!, 0); continuing.combatants[1]!.structure = 1;
   queuedHit(continuing, 0, 1, 1, "one-of-eight");
   stepMatch(continuing);
   assert.notEqual(continuing.phase, MatchPhase.FINISHED);
 
   const decisive = activeMatch();
   preEliminate(decisive, [2, 3, 4, 5, 6, 7]);
-  decisive.combatants[1]!.armor = 0; decisive.combatants[1]!.structure = 1;
+  setArmor(decisive.combatants[1]!, 0); decisive.combatants[1]!.structure = 1;
   decisive.tick = decisive.activeStartTick! + decisive.configuration.rules.hardTimeoutAfterActiveTicks - 1;
   queuedHit(decisive, 0, 1, 1, "limit");
   stepMatch(decisive);
@@ -200,7 +200,7 @@ test("scripted eight-combatant production firing reaches deterministic combat vi
     while (match.phase !== MatchPhase.FINISHED && guard < 20_000) {
       const target = match.combatants[targetIndex]!;
       if (target.lifecycle === "DESTROYED") { targetIndex += 1; continue; }
-      target.armor = 0;
+      setArmor(target, 0);
       target.structure = Math.min(target.structure, 1);
       placePair(winner, target, 18);
       stepMatch(match, { firingRequests: [{ attackerId: winner.id, targetId: target.id, weaponGroupId: groupId(winner, "autocannons") }] });
@@ -219,6 +219,6 @@ test("scripted eight-combatant production firing reaches deterministic combat vi
   assert.equal(first.finalHash, second.finalHash);
   assert.equal(first.match.tick, 1520);
   assert.equal(first.match.rngDrawCount, 21);
-  assert.equal(first.eventHash, "2a92a31cc611cc2383446df3d1bc2164f73b2af78531d52e3008ccb7df75b338");
-  assert.equal(first.finalHash, "fcd68426defa7e5a5d20eb773c4be3826e94b8e597533986192480b0d029345b");
+  assert.equal(first.eventHash, "35e6b33d09e304e7c544bf4963decab44458b78b9701854d64fae50f11b7ba0f");
+  assert.equal(first.finalHash, "44fe88b420aaab968386007164ed177e340d1bddaa95e0d3de62d00cce23aaee");
 });

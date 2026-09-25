@@ -1,5 +1,6 @@
 import type { CombatantId, MatchId, SpawnId } from "./ids.js";
 import type { Vector2 } from "./vector.js";
+import type { ArmorFacing } from "./armor.js";
 
 export type OutlierCategory = "ZERO_DAMAGE" | "NEVER_ACQUIRED_TARGET" | "EXCESSIVE_STATIONARY_TIME" | "EXTREME_DOGPILE" | "ACCURACY_ANOMALY" | "PATHFINDING_FAILURE" | "UNDER_30_SECOND_MATCH" | "OVER_120_SECOND_MATCH" | "HARD_TIMEOUT";
 export interface OutlierFlag { readonly category: OutlierCategory; readonly combatantId?: CombatantId; readonly measuredValue: number; readonly threshold?: number; readonly context: string; }
@@ -27,12 +28,19 @@ export interface CombatantTelemetryFoundation {
   searchObjectivesSelected: number; searchObjectivesReached: number; searchPathFailures: number;
   searchReacquisitions: number; searchReacquisitionTicksTotal: number;
   searchReacquisitionDurations: number[];
+  incomingHitsByFacing: Record<ArmorFacing, number>;
+  outgoingHitsByFacing: Record<ArmorFacing, number>;
+  armorDamageByFacing: Record<ArmorFacing, number>;
+  structureDamageByFacing: Record<ArmorFacing, number>;
+  depletedArmorHitsByFacing: Record<ArmorFacing, number>;
+  rearArmorDepletions: number;
+  lethalFacing?: ArmorFacing;
   previousPosition?: Vector2; currentBlockedInterval: number; lastCommitmentStartTick?: number;
   lastNavigationDiagnostics?: { blockedTicks: number; replans: number; pathFailures: number; recoveryAttempts: number };
 }
 
 export interface MatchTelemetryFoundation {
-  readonly schemaVersion: "telemetry-v3";
+  readonly schemaVersion: "telemetry-v4";
   readonly matchId: MatchId;
   readonly seed: string;
   startedTick: number;
@@ -52,6 +60,6 @@ export interface FinalCombatantTelemetry extends Omit<CombatantTelemetryFoundati
   readonly averageTargetDistance?: number; readonly averageCommitmentTicks?: number;
   readonly averageSearchReacquisitionTicks?: number; readonly unresolvedSearchAtFinish: boolean;
 }
-export interface FinalMatchTelemetry { readonly schemaVersion: "telemetry-v3"; readonly matchId: MatchId; readonly seed: string;
+export interface FinalMatchTelemetry { readonly schemaVersion: "telemetry-v4"; readonly matchId: MatchId; readonly seed: string;
   readonly durationTicks: number; readonly durationSeconds: number; readonly escalationTriggered: boolean; readonly hardTimeout: boolean;
   readonly finishReason?: string; readonly winnerId?: CombatantId; readonly combatants: readonly FinalCombatantTelemetry[]; readonly outliers: readonly OutlierFlag[]; }

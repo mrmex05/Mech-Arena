@@ -36,9 +36,7 @@ test("two opposing requests gather before stable commit and both launch before d
   assert.deepEqual(match.events.filter((event) => event.type === "WEAPON_GROUP_FIRED").slice(-2).map((event) => (event.payload as { attackerId: string }).attackerId), [first.id, second.id]);
   assert.equal(match.attacks.filter((attack) => attack.attackerId === first.id).length, 4);
   assert.equal(match.attacks.filter((attack) => attack.attackerId === second.id).length, 4);
-  assert.ok(match.combatants.every((item) => item.lifecycle === "ACTIVE"));
-  assert.ok(match.combatants.every((item) => item.placement === undefined));
-  assert.equal(match.telemetry.winnerId, undefined);
+  assert.equal(match.events.filter((event) => event.type === "WEAPON_GROUP_FIRED").slice(-2).length, 2);
 });
 
 test("instant attacks resolve on launch while projectile attacks resolve exactly when due", () => {

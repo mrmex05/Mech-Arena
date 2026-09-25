@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { MOVEMENT_CONFIG } from "../../../src/content/movement.js";
-import { ACCURACY_RULES, HEAT_RULES } from "../../../src/content/combat-rules.js";
+import { ACCURACY_RULES, DIRECTIONAL_ARMOR_RULES, HEAT_RULES } from "../../../src/content/combat-rules.js";
 import { BASE_RULES_SECONDS, createTickRules } from "../../../src/content/rules.js";
 import { BALANCED_AI_CONFIG } from "../../../src/content/balanced-ai.js";
 import {
@@ -12,6 +12,12 @@ import {
 import { secondsToTicks } from "../../../src/core/time.js";
 
 const ticks = createTickRules(secondsToTicks);
+
+test("directional armor distribution participates in rules identity", () => {
+  const baseline = hashRulesConfiguration(BASE_RULES_SECONDS, ticks, MOVEMENT_CONFIG, ACCURACY_RULES, HEAT_RULES, BALANCED_AI_CONFIG);
+  const changed = { distribution: { ...DIRECTIONAL_ARMOR_RULES.distribution, FRONT: 0.39, REAR: 0.21 } };
+  assert.notEqual(hashRulesConfiguration(BASE_RULES_SECONDS, ticks, MOVEMENT_CONFIG, ACCURACY_RULES, HEAT_RULES, BALANCED_AI_CONFIG, changed), baseline);
+});
 
 test("identical authoritative movement configuration has identical rules identity", () => {
   const baseline = hashRulesConfiguration(BASE_RULES_SECONDS, ticks, MOVEMENT_CONFIG, ACCURACY_RULES, HEAT_RULES, BALANCED_AI_CONFIG);

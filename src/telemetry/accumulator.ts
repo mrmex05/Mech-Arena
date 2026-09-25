@@ -5,6 +5,7 @@ import type { CombatantState } from "../domain/combatant.js";
 import type { MatchState } from "../domain/match.js";
 import type { CombatantTelemetryFoundation, FinalCombatantTelemetry, FinalMatchTelemetry, OutlierFlag } from "../domain/telemetry.js";
 import { canonicalSha256 } from "../core/hashes.js";
+import type { ArmorFacing } from "../domain/armor.js";
 
 function metric(match: MatchState, id: string): CombatantTelemetryFoundation {
   const value = match.telemetry.combatants.find((item) => item.combatantId === id);
@@ -19,9 +20,10 @@ export function accumulateTelemetryEvents(match: MatchState): void {
     if (event.type === "WEAPON_GROUP_FIRED") { const t = metric(match, p.attackerId); t.volleys += 1; t.shots += p.weaponInstanceIds.length; t.heatGenerated += p.heatGenerated;
       for (const id of p.weaponInstanceIds as string[]) { const c = match.combatants.find((x) => x.id === p.attackerId)!; const d = c.configuration.equipment.find((x) => x.instanceId === id)?.definition as any; if ((d?.missileCount ?? 1) > 1) t.missileLaunches += d.missileCount; } }
     else if (event.type === "ATTACK_HIT" || event.type === "ATTACK_MISSED") { const t = metric(match, p.attackerId); t.potentialDamage += p.potentialDamage;
-      event.type === "ATTACK_HIT" ? t.hits++ : t.misses++; if (p.missileOrdinal !== undefined) event.type === "ATTACK_HIT" ? t.missileHits++ : t.missileMisses++; }
+      event.type === "ATTACK_HIT" ? t.hits++ : t.misses++; if (event.type === "ATTACK_HIT" && p.facing !== undefined) { const facing=p.facing as ArmorFacing; t.outgoingHitsByFacing[facing]++; metric(match, p.targetId).incomingHitsByFacing[facing]++; } if (p.missileOrdinal !== undefined) event.type === "ATTACK_HIT" ? t.missileHits++ : t.missileMisses++; }
     else if (event.type === "ARMOR_DAMAGED" || event.type === "STRUCTURE_DAMAGED") { const a = metric(match, p.attackerId); const target = metric(match, p.targetId);
-      a.damageDealt += p.amountApplied; target.damageTaken += p.amountApplied; if (event.type === "ARMOR_DAMAGED") a.armorDamageDealt += p.amountApplied; else a.structureDamageDealt += p.amountApplied; }
+      const facing=p.facing as ArmorFacing; a.damageDealt += p.amountApplied; target.damageTaken += p.amountApplied; if (event.type === "ARMOR_DAMAGED") { a.armorDamageDealt += p.amountApplied; target.armorDamageByFacing[facing] += p.amountApplied; if (p.armorBefore > 0 && p.armorAfter === 0 && facing === "REAR") target.rearArmorDepletions++; } else { a.structureDamageDealt += p.amountApplied; target.structureDamageByFacing[facing] += p.amountApplied; if (!match.events.slice(0, index).some((prior) => prior.tick === event.tick && prior.type === "ARMOR_DAMAGED" && (prior.payload as any).attackId === p.attackId)) target.depletedArmorHitsByFacing[facing]++; } }
+    else if (event.type === "MECH_DESTROYED") metric(match, p.combatantId).lethalFacing = p.lethalFacing;
     else if (event.type === "TARGET_SELECTED") { const t = metric(match, p.combatantId); t.targetSelections++; if (p.previousTargetId === undefined) t.targetAcquisitions++; else t.targetSwitches++;
       if (t.lastCommitmentStartTick !== undefined) { t.commitmentTicksTotal += event.tick - t.lastCommitmentStartTick; t.commitmentsCompleted++; } t.lastCommitmentStartTick = event.tick;
       if (p.reason === "IMMEDIATE_THREAT_OVERRIDE") t.threatOverrides++; }
@@ -83,7 +85,7 @@ export function finalizeTelemetry(match: MatchState): FinalMatchTelemetry {
     if (t.pathFailures > 0) flags.push({ category: "PATHFINDING_FAILURE", combatantId: t.combatantId, measuredValue: t.pathFailures, threshold: 0, context: "Pathfinding failure events" });
     if (t.hits + t.misses >= 10 && (t.accuracy < TELEMETRY_CONFIG.lowAccuracyThreshold || t.accuracy > TELEMETRY_CONFIG.highAccuracyThreshold)) flags.push({ category: "ACCURACY_ANOMALY", combatantId: t.combatantId, measuredValue: t.accuracy, context: "Resolved attack accuracy" }); }
   match.telemetry.outliers = flags;
-  return Object.freeze({ schemaVersion: "telemetry-v3", matchId: match.id, seed: match.configuration.seedHex64, durationTicks, durationSeconds: seconds,
+  return Object.freeze({ schemaVersion: "telemetry-v4", matchId: match.id, seed: match.configuration.seedHex64, durationTicks, durationSeconds: seconds,
     escalationTriggered: match.telemetry.escalationTriggered, hardTimeout: match.telemetry.hardTimeout,
     ...(match.telemetry.finishReason === undefined ? {} : { finishReason: match.telemetry.finishReason }), ...(match.telemetry.winnerId === undefined ? {} : { winnerId: match.telemetry.winnerId }),
     combatants: Object.freeze(combatants), outliers: Object.freeze(flags) });

@@ -10,3 +10,7 @@ export interface AccuracyRulesConfiguration {
   readonly maximumAccuracy: number;
   readonly minimumFiringChance: number;
 }
+
+export interface DirectionalArmorRulesConfiguration {
+  readonly distribution: import("./armor.js").DirectionalArmorDistribution;
+}

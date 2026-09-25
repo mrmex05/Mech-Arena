@@ -16,6 +16,7 @@ import type { MutableVector2 } from "./vector.js";
 import type { NavigationState } from "./navigation.js";
 import type { WeaponGroupState } from "./weapon-group.js";
 import type { WeaponInstance } from "./weapon.js";
+import type { DirectionalArmor } from "./armor.js";
 
 export interface BuildEquipmentSlot {
   readonly slotId: string;
@@ -66,7 +67,7 @@ export interface CombatantState {
   position?: MutableVector2;
   velocity?: MutableVector2;
   facingRadians?: number;
-  armor: number;
+  armorSections: DirectionalArmor;
   structure: number;
   heat: CombatantHeatState;
   equipment: (EquipmentInstance | WeaponInstance)[];

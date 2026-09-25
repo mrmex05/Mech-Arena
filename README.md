@@ -28,6 +28,8 @@ Stage 9E holds Medium durability, thermal properties, capacity, and radius fixed
 
 Stage 9F crosses Light versus Assault speed with 50/100/150/200 native-ratio durability on the same controlled Medium body and all four loadouts. Its 2,304-duel evidence finds speed's positioning and hit-avoidance benefits persist, but do not disproportionately extend low-durability survival; durability remains dominant and speed interactions are loadout/spawn dependent.
 
+Stage 10A replaces the single runtime armor pool with deterministic FRONT/LEFT/RIGHT/REAR armor feeding shared structure. Existing total armor is conserved through a provisional generic 40/20/20/20 distribution. Facing is classified from immutable attack origin and defender pose at impact; Balanced AI remains facing-unaware. Stage 9 reports remain historical pre-facing evidence.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -65,6 +67,7 @@ npm run analyze:stage9c
 npm run analyze:stage9d
 npm run analyze:stage9e
 npm run analyze:stage9f
+npm run analyze:stage10a
 ```
 
 ## Deterministic replay contract

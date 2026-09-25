@@ -2,6 +2,7 @@ import { createStandardMatchConfiguration } from "../../src/content/standard-mat
 import { initializeMatch } from "../../src/core/initialize-match.js";
 import { stepMatch } from "../../src/core/step-match.js";
 import type { CombatantState } from "../../src/domain/combatant.js";
+import { totalArmor } from "../../src/combat/directional-armor.js";
 import type { WeaponGroupId } from "../../src/domain/ids.js";
 import { MatchPhase, type MatchState } from "../../src/domain/match.js";
 
@@ -31,3 +32,10 @@ export function groupId(combatant: CombatantState, suffix: string): WeaponGroupI
 export function suspendTargeting(match: MatchState): void {
   for (const combatant of match.combatants) combatant.ai.nextDecisionTick = Number.MAX_SAFE_INTEGER;
 }
+
+export function setArmor(combatant: CombatantState, total: number, facing: "FRONT" | "RIGHT" | "REAR" | "LEFT" = "FRONT"): void {
+  combatant.armorSections = { FRONT: 0, RIGHT: 0, REAR: 0, LEFT: 0 };
+  combatant.armorSections[facing] = total;
+}
+
+export function armorTotal(combatant: CombatantState): number { return totalArmor(combatant.armorSections); }

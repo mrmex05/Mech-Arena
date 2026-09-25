@@ -30,6 +30,8 @@ Stage 9E preserves the same control hash across 4,608 mobility-isolation duels. 
 
 Stage 9F preserves control hash `d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e` across 2,304 mobility × durability duels. Thirty-two cells contain 72 matches each. Analysis hash is `19b8eb3a55698f0ee300bccf275d45de48a9f3f334388331fc9318e2b6c051f2`; the repeated Light-speed × 50-durability × Assault-loadout cell hash is `73bc55555e3080c818e1ac95c69a9a830ec3fdb97d7d8a4a464f4e92839eb170`. Construction and interaction analysis add no gameplay RNG.
 
+Stage 10A intentionally changes authoritative gameplay, snapshots, events, rules identity, and prior gameplay hashes. The 100-seed `uint64-consecutive-v1` control (`0000000000000000` through `0000000000000063`) repeats with batch hash `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67` and analysis hash `1c1c093e0a767955093819697d806852ccaea9ef1b3653c2502347864cfd085e`. Facing classification, section damage, overflow, and telemetry consume zero RNG. Stage 9A–9F artifacts are explicitly pre-facing baselines and remain unchanged.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

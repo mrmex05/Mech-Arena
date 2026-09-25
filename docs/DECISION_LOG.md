@@ -42,6 +42,13 @@
 - **Status:** IMPLEMENTED / DIAGNOSTIC.
 - **Consequences:** Thirty-two cells with 72 duels each produce 2,304 matches. Speed improves positioning and hit avoidance at every total but does not extend low-durability survival; interactions vary by loadout and spawn. Schema is `stage9f-mobility-durability-analysis-v1`; no production identity changes.
 
+## Stage 10A — directional armor foundation
+
+- **Decision:** Replace runtime single-pool armor with FRONT/LEFT/RIGHT/REAR armor at a generic provisional 40/20/20/20 distribution and retain shared structure.
+- **Reason:** Facing, mobility, and turn rate require a minimal deterministic flanking consequence before further controlled study.
+- **Status:** IMPLEMENTED / PROVISIONAL.
+- **Consequences:** Facing is selected at impact from stored attack origin and current defender pose, consumes zero RNG, and is exposed through event schema v6 and telemetry v4. Balanced AI remains facing-unaware. Stage 9 evidence remains valid only for the historical single-pool model.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)
@@ -54,7 +61,7 @@ This log records durable approved decisions. It summarizes authority; it does no
 
 - Decision: telemetry configuration and accumulators do not participate in match/rules identity or authoritative final-state hashes.
 - Reason: telemetry observes gameplay and must not redefine replay equivalence.
-- Consequence: telemetry has a separate schema and canonical hash; its current Stage 8A identity is `telemetry-v3`.
+- Consequence: telemetry has a separate schema and canonical hash. Stage 8A used `telemetry-v3`; Stage 10A advances the current observational contract to `telemetry-v4` for directional-armor evidence.
 
 ## Stage 7B — deterministic benchmark evidence
 

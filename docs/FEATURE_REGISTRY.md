@@ -18,6 +18,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Stage 9D armor/structure isolation | IMPLEMENTED / DIAGNOSTIC | 256 fixed-total body × loadout × total × ratio cells; immutable layer evidence, no production ratio or tuning change. |
 | Stage 9E mobility isolation | IMPLEMENTED / DIAGNOSTIC | Fixed Medium body, 4×4 speed/turn matrix across four loadouts; read-only defense/positioning evidence, no gameplay change. |
 | Stage 9F mobility × durability | IMPLEMENTED / DIAGNOSTIC | Light/Assault speed × four native-ratio durability totals × four loadouts; interaction and marginal contrasts, no tuning. |
+| Stage 10A directional armor | IMPLEMENTED / PROVISIONAL | Four independent armor facings feed shared structure; impact-time geometry, facing telemetry, no facing-aware AI. |
 | Further Stage 8 remediation/tuning | PLANNED | Requires review of Stage 8D evidence and separate approval. |
 
 | Feature | Status | Current boundary |
