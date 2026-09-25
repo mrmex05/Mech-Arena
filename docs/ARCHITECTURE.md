@@ -160,6 +160,8 @@ Replay manifests contain version identities, seed, tick rate, normalized combata
 
 Stage 9B extends only this opt-in boundary. A specimen copies one authoritative chassis snapshot and one benchmark build's complete equipment/group snapshot. Production validation still enforces equipment capacity; only Stage 9B may explicitly permit an over-capacity diagnostic hybrid, preserving the body's original capacity value because capacity has no runtime combat effect. Generic AI sees capabilities and equipment, never specimen labels.
 
+Stage 9C reuses that explicit diagnostic boundary and clones only `chassis.armor` and `chassis.structure` from another production chassis. The configuration receives a separate diagnostic content identity and never mutates source content. Final armor, structure, and overkill are read after authoritative resolution solely for analysis and remain outside gameplay snapshots and telemetry schemas.
+
 The architecture preserves extension points for AI target memory and full telemetry. Attacks/projectiles, heat, weapon instances/groups, simultaneous elimination metadata, and placement are implemented.
 
 Not implemented:

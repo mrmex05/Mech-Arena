@@ -24,6 +24,8 @@ Stage 9A closes the current movement investigation and establishes non-authorita
 
 Stage 9B separates each benchmark into its existing chassis/body definition and complete loadout definition, then crosses all four of each diagnostically. Across 3,840 controlled duels, averaged win rates varied more by body (14.3% Light to 75.4% Assault) than loadout (37.5% Light package to 55.5% Assault package). This supports a strong body/survival-opportunity association while retaining measurable loadout and interaction effects. Hybrids are not production content, and the evidence does not approve balance changes.
 
+Stage 9C isolates armor and structure inside that body effect. Four production durability packages—35/15, 70/30, 105/45, and 140/60—are crossed with every body and loadout in 4,608 spawn-controlled duels. Within every body, higher durability strongly increases survival and victories. Holding durability equal reduces the prior body gradient to comparatively small and non-monotonic differences. Non-durability body properties and loadout interactions remain measurable, so the result does not identify a fair durability target or authorize production changes.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
@@ -47,7 +49,7 @@ The current repository proves deterministic configuration, deployment, arena geo
 - Armor-to-structure overflow, exact fractional damage, destruction/inertness, final-blow KO credit, actual-damage contribution records, simultaneous-elimination groups, provisional unique placement, and winner/zero-survivor combat finishes.
 - One generic Balanced target policy with scheduled direct-LOS perception, copied two-second memory, path/loadout/travel scoring, two-second commitment, deterministic tied-score RNG, and conservative recent-attacker override.
 
-**PLANNED/NEXT:** review Stage 9B factorial evidence and approve one bounded Stage 9C investigation. No tuning is implied by the diagnostic results.
+**PLANNED/NEXT:** review Stage 9C durability evidence and approve one bounded follow-up investigation. No tuning is implied by the diagnostic results.
 
 **NOT IMPLEMENTED:** general balance remediation, renderer, livestream adapters, accounts, website/Garage, and deferred gameplay/product systems.
 

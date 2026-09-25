@@ -20,6 +20,8 @@ Stage 9A adds a non-production deterministic experiment harness and causal-analy
 
 Stage 9B adds a diagnostic 4×4 chassis-body × benchmark-loadout factorial. Sixteen opt-in specimens face the same four original-build controls across three spawn relationships and both orientations. Body-owned thermal, movement, radius, and durability values remain intact; weapon heat and the complete equipment/group package follow the loadout. The report is evidence, not production content or permission to tune.
 
+Stage 9C adds a non-production durability intervention across all four bodies, all four native armor/structure packages, and all four loadouts. Its 64-cell, 4,608-duel experiment changes only armor and structure and preserves the Stage 8D control hash. Durability accounts for most of the Stage 9B body gradient in these duels, while smaller non-durability and loadout interactions remain; this is causal evidence, not a balance prescription.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -53,6 +55,7 @@ npm run test:determinism
 npm run test:math-random
 npm run analyze:stage9a
 npm run analyze:stage9b
+npm run analyze:stage9c
 ```
 
 ## Deterministic replay contract

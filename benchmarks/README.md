@@ -4,6 +4,8 @@
 
 `stage9b-chassis-loadout-factorial.json` and `.txt` are non-authoritative factorial evidence. They preserve separate body, loadout, opponent, spawn-relationship, and side-orientation dimensions. Experimental hybrids are not production builds and the report is not balance authority.
 
+`stage9c-durability-analysis.json` and `.txt` are non-authoritative durability-isolation evidence. They cross every body, native armor/structure package, and loadout while preserving all other production behavior. They are not production content or a tuning target.
+
 Files in this directory are historical measurement artifacts, not design authority and not locked balance targets.
 
 `stage7b-pre-tuning-100` uses 100 standard autonomous matches, seed series `uint64-consecutive-v1`, starting at `0000000000000000`. The JSON contains machine-readable aggregate and replay evidence; the text file is a concise human summary.

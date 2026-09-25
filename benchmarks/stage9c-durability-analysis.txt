@@ -1,0 +1,49 @@
+Stage 9C — Durability Causal Isolation
+Analysis hash: ae97be2aeb499b4144c01d28c39bc3958a4ade75f47025b483c7858556bc18c0
+Control hash: d57738663c056791fefc9fa0b99698977b6b8d636b48a1e8d632bb845cb35d1e
+Factorial duels: 4608
+Runtime: 437.27 sec; 776.09 matches/min
+
+Durability packages:
+  light: armor 35, structure 15, total 50
+  medium: armor 70, structure 30, total 100
+  heavy: armor 105, structure 45, total 150
+  assault: armor 140, structure 60, total 200
+
+Same body, durability varied (averaged across loadouts):
+  light body × light durability: win 14.2%, survival 12.58s, damage/s 4.22, KO/min 0.79
+  light body × medium durability: win 42.4%, survival 18.07s, damage/s 4.89, KO/min 1.45
+  light body × heavy durability: win 67.0%, survival 21.21s, damage/s 5.14, KO/min 1.93
+  light body × assault durability: win 84.0%, survival 22.17s, damage/s 5.41, KO/min 2.31
+  medium body × light durability: win 13.2%, survival 12.92s, damage/s 4.12, KO/min 0.65
+  medium body × medium durability: win 35.1%, survival 18.63s, damage/s 4.67, KO/min 1.26
+  medium body × heavy durability: win 62.2%, survival 21.90s, damage/s 4.96, KO/min 1.75
+  medium body × assault durability: win 80.2%, survival 23.49s, damage/s 5.10, KO/min 2.12
+  heavy body × light durability: win 12.5%, survival 13.06s, damage/s 3.83, KO/min 0.60
+  heavy body × medium durability: win 37.8%, survival 18.60s, damage/s 4.57, KO/min 1.26
+  heavy body × heavy durability: win 60.8%, survival 21.43s, damage/s 4.97, KO/min 1.73
+  heavy body × assault durability: win 81.2%, survival 23.25s, damage/s 5.11, KO/min 2.13
+  assault body × light durability: win 16.3%, survival 13.48s, damage/s 3.48, KO/min 0.76
+  assault body × medium durability: win 31.3%, survival 17.86s, damage/s 4.51, KO/min 1.09
+  assault body × heavy durability: win 57.6%, survival 21.67s, damage/s 4.92, KO/min 1.64
+  assault body × assault durability: win 74.3%, survival 23.45s, damage/s 5.02, KO/min 2.00
+
+Same durability, body varied (averaged across loadouts):
+  light durability × light body: win 14.2%, survival 12.58s, damage/s 4.22, KO/min 0.79
+  light durability × medium body: win 13.2%, survival 12.92s, damage/s 4.12, KO/min 0.65
+  light durability × heavy body: win 12.5%, survival 13.06s, damage/s 3.83, KO/min 0.60
+  light durability × assault body: win 16.3%, survival 13.48s, damage/s 3.48, KO/min 0.76
+  medium durability × light body: win 42.4%, survival 18.07s, damage/s 4.89, KO/min 1.45
+  medium durability × medium body: win 35.1%, survival 18.63s, damage/s 4.67, KO/min 1.26
+  medium durability × heavy body: win 37.8%, survival 18.60s, damage/s 4.57, KO/min 1.26
+  medium durability × assault body: win 31.3%, survival 17.86s, damage/s 4.51, KO/min 1.09
+  heavy durability × light body: win 67.0%, survival 21.21s, damage/s 5.14, KO/min 1.93
+  heavy durability × medium body: win 62.2%, survival 21.90s, damage/s 4.96, KO/min 1.75
+  heavy durability × heavy body: win 60.8%, survival 21.43s, damage/s 4.97, KO/min 1.73
+  heavy durability × assault body: win 57.6%, survival 21.67s, damage/s 4.92, KO/min 1.64
+  assault durability × light body: win 84.0%, survival 22.17s, damage/s 5.41, KO/min 2.31
+  assault durability × medium body: win 80.2%, survival 23.49s, damage/s 5.10, KO/min 2.12
+  assault durability × heavy body: win 81.2%, survival 23.25s, damage/s 5.11, KO/min 2.13
+  assault durability × assault body: win 74.3%, survival 23.45s, damage/s 5.02, KO/min 2.00
+
+Interpretation: diagnostic causal contrasts only; no production tuning is authorized. See JSON for all 64 cells and spawn strata.

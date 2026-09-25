@@ -14,6 +14,13 @@
 - **Status:** IMPLEMENTED / DIAGNOSTIC.
 - **Consequences:** Equipment capacity remains a body-owned value. Over-capacity hybrids receive a diagnostic validation exemption only; production remains strict. Analysis schema is `stage9b-chassis-loadout-factorial-v1`; no gameplay identity changes.
 
+## Stage 9C — durability causal isolation
+
+- **Decision:** Cross all four bodies, exact production armor/structure packages, and all four loadouts in a 64-cell diagnostic experiment.
+- **Reason:** Stage 9B found a large bundled body effect but could not distinguish durability from mobility, thermal capacity, or collision radius.
+- **Status:** IMPLEMENTED / DIAGNOSTIC.
+- **Consequences:** Only armor and structure are substituted. Three accepted seeds per established spawn relationship and both orientations against four native controls produce 72 duels per cell and 4,608 total. Schema is `stage9c-durability-analysis-v1`; production content and gameplay identity remain unchanged.
+
 This log records durable approved decisions. It summarizes authority; it does not create new design decisions.
 
 ## Stage 6B — loadout-derived autonomy (PROVISIONAL)
