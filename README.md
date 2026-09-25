@@ -30,6 +30,8 @@ Stage 9F crosses Light versus Assault speed with 50/100/150/200 native-ratio dur
 
 Stage 10A replaces the single runtime armor pool with deterministic FRONT/LEFT/RIGHT/REAR armor feeding shared structure. Existing total armor is conserved through a provisional generic 40/20/20/20 distribution. Facing is classified from immutable attack origin and defender pose at impact; Balanced AI remains facing-unaware. Stage 9 reports remain historical pre-facing evidence.
 
+Stage 10B is diagnostic only. A non-production controller drives defender-relative front/side/rear objectives through production navigation and combat. Across 432 controlled runs, meaningful flank positions occurred in 54.6%; static defenders permitted 91.7%, while a non-facing-aware closing objective reduced this to 17.6% and eliminated observed rear entry. This is capability evidence, not an approved AI or balance change.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -68,6 +70,7 @@ npm run analyze:stage9d
 npm run analyze:stage9e
 npm run analyze:stage9f
 npm run analyze:stage10a
+npm run analyze:stage10b
 ```
 
 ## Deterministic replay contract

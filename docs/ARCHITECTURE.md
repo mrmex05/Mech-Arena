@@ -1,5 +1,7 @@
 # Architecture
 
+Stage 10B adds no production dependency. `experiments/stage10b-flanking` constructs explicitly diagnostic configurations and supplies objectives through the existing movement API; it observes events/state and uses the existing scripted firing boundary. Its controller, spawn geometry, durability control, and report schema remain outside production content/rules/replay identity.
+
 This document describes the implemented architecture through Stage 8D.
 
 Stage 8B adds no gameplay architecture. `large-cohort.ts` is a reporting-only consumer of completed headless results. It creates a separate `stage8b-analysis-v1` canonical analysis hash, excluding wall-clock performance and leaving gameplay, telemetry, replay, and match identities unchanged.

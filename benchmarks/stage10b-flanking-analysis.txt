@@ -1,0 +1,32 @@
+Stage 10B — Directional Armor / Flanking Capability Analysis
+Analysis hash: 33c0d804ad7e7f4f893f171fa97ab84143da9d93e24a76b95db01c6c58b2cdcc
+Stage 10A production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Experimental runs: 432
+Overall: 432 runs; meaningful 236 (54.6%); side observed 260, rear observed 132; rear depletion 0; rear lethal 0
+
+Speed × defender turn:
+  assault speed × assault turn: 48 runs; meaningful 18 (37.5%); side observed 18, rear observed 12; rear depletion 0; rear lethal 0
+  assault speed × medium turn: 48 runs; meaningful 18 (37.5%); side observed 18, rear observed 12; rear depletion 0; rear lethal 0
+  assault speed × light turn: 48 runs; meaningful 18 (37.5%); side observed 18, rear observed 12; rear depletion 0; rear lethal 0
+  medium speed × assault turn: 48 runs; meaningful 42 (87.5%); side observed 42, rear observed 16; rear depletion 0; rear lethal 0
+  medium speed × medium turn: 48 runs; meaningful 24 (50.0%); side observed 30, rear observed 16; rear depletion 0; rear lethal 0
+  medium speed × light turn: 48 runs; meaningful 24 (50.0%); side observed 30, rear observed 16; rear depletion 0; rear lethal 0
+  light speed × assault turn: 48 runs; meaningful 40 (83.3%); side observed 42, rear observed 16; rear depletion 0; rear lethal 0
+  light speed × medium turn: 48 runs; meaningful 26 (54.2%); side observed 30, rear observed 16; rear depletion 0; rear lethal 0
+  light speed × light turn: 48 runs; meaningful 26 (54.2%); side observed 32, rear observed 16; rear depletion 0; rear lethal 0
+
+Defender response:
+  STATIC: 216 runs; meaningful 198 (91.7%); side observed 198, rear observed 132; rear depletion 0; rear lethal 0
+  CLOSING: 216 runs; meaningful 38 (17.6%); side observed 62, rear observed 0; rear depletion 0; rear lethal 0
+
+Terrain:
+  OPEN: 216 runs; meaningful 118 (54.6%); side observed 136, rear observed 66; rear depletion 0; rear lethal 0
+  RESTRICTED: 216 runs; meaningful 118 (54.6%); side observed 124, rear observed 66; rear depletion 0; rear lethal 0
+
+Transitions:
+  front-side: 144 runs; meaningful 62 (43.1%); side observed 76, rear observed 0; rear depletion 0; rear lethal 0
+  side-rear: 144 runs; meaningful 92 (63.9%); side observed 94, rear observed 72; rear depletion 0; rear lethal 0
+  front-rear: 144 runs; meaningful 82 (56.9%); side observed 90, rear observed 60; rear depletion 0; rear lethal 0
+
+Repeat hash: 6b737a7d959bdfe37bf8faf6ab4d96b750068911fe045e0b2a2c39b29d2afb70
+Diagnostic counterfactual evidence only; production Balanced AI remains facing-unaware and no tuning is authorized.

@@ -1,5 +1,7 @@
 # Feature Registry
 
+| Flanking capability analysis | DIAGNOSTIC | Stage 10B exercises production movement/combat through a defender-relative experimental controller; no production flanking or rear-defense AI. |
+
 This registry prevents planned or historical ideas from being mistaken for implementation authority.
 
 | Balanced engagement envelope | IMPLEMENTED / PROVISIONAL | Collective expected-DPS curve and 80% preferred band. |

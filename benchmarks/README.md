@@ -1,5 +1,7 @@
 # Benchmark Evidence
 
+`stage10b-flanking-analysis.{json,txt}` records a 432-run diagnostic capability experiment plus the unchanged Stage 10A 100-seed production control. Controlled durability/spawns and the defender-relative controller are non-production evidence, not design authority.
+
 `stage9a-combat-analysis.json` and `.txt` are non-authoritative causal-analysis evidence. They contain the unchanged Stage 8D control plus mirror-build FFAs and full-arena spawn-filtered/swapped duels. They are historical experimental results, not balance targets or design authority.
 
 `stage9b-chassis-loadout-factorial.json` and `.txt` are non-authoritative factorial evidence. They preserve separate body, loadout, opponent, spawn-relationship, and side-orientation dimensions. Experimental hybrids are not production builds and the report is not balance authority.

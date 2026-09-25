@@ -1,5 +1,13 @@
 # Decision Log
 
+## Stage 10B — measure flanking capability before adding tactics
+
+- Retain facing-unaware Balanced AI.
+- Use a non-production defender-relative controller and controlled 560 armor / 240 structure durability.
+- Define meaningful flank as 30 consecutive side/rear ticks plus a committed-fire opportunity.
+- Compare static and non-facing-aware closing responses; closing is ordinary movement toward the attacker, not rear-defense logic.
+- Treat `stage10b-flanking-analysis-v1` as experimental evidence only.
+
 ## Stage 9A — controlled evidence precedes tuning
 
 - **Decision:** Treat the Stage 8D 1,000-match FFA as control; add same-build mirror FFAs and full-arena, spawn-filtered, side-swapped 1v1s through the authoritative simulator.

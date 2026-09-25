@@ -34,6 +34,8 @@ Stage 9F holds Medium turn/radius/thermal properties fixed while crossing Light 
 
 Stage 10A extends the simplified Alpha-Strike-inspired durability model to four directional armor pools and shared structure; it does not implement classic hit locations or components. Every chassis uses the provisional FRONT 40%, LEFT 20%, RIGHT 20%, REAR 20% distribution while preserving total armor. Delayed attacks classify facing at impact using the defender's current pose and the stored launch origin. AI has no facing knowledge. The 100-seed control produced 93 combat victories, 7 zero-survivor finishes, no timeouts, and natural hits on all four facings.
 
+Stage 10B preserves that control hash and adds non-production capability experiments. The controller selects defender-relative positions, but movement, pathfinding, firing, heat, RNG, damage, and facing remain production systems. Meaningful flank means 30 consecutive side/rear ticks plus a committed-fire opportunity. The 432-run experiment demonstrates sustained side/rear firing while also showing that ordinary closing movement naturally rotates defenders and strongly suppresses rear access. No facing-aware policy is implemented or approved.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

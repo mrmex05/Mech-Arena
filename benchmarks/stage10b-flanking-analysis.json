@@ -1,0 +1,1633 @@
+{
+  "analysisHash": "33c0d804ad7e7f4f893f171fa97ab84143da9d93e24a76b95db01c6c58b2cdcc",
+  "deterministic": {
+    "schemaVersion": "stage10b-flanking-analysis-v1",
+    "productionControl": {
+      "batchHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+      "byBuild": [
+        {
+          "buildId": "assault-brawler",
+          "appearances": 200,
+          "incomingHits": {
+            "FRONT": 3246,
+            "RIGHT": 1069,
+            "REAR": 7,
+            "LEFT": 1006
+          },
+          "outgoingHits": {
+            "FRONT": 2050,
+            "RIGHT": 1747,
+            "REAR": 6,
+            "LEFT": 1609
+          },
+          "armorDamage": {
+            "FRONT": 9095,
+            "RIGHT": 2873.2,
+            "REAR": 62,
+            "LEFT": 3283.8
+          },
+          "structureDamage": {
+            "FRONT": 6525.666666666666,
+            "RIGHT": 1838.6,
+            "REAR": 0,
+            "LEFT": 1709.9333333333334
+          },
+          "lethal": {
+            "FRONT": 103,
+            "RIGHT": 19,
+            "REAR": 0,
+            "LEFT": 18
+          },
+          "rearArmorDepletions": 0,
+          "incomingPercent": {
+            "FRONT": 0.6092342342342343,
+            "RIGHT": 0.20063813813813813,
+            "REAR": 0.001313813813813814,
+            "LEFT": 0.18881381381381382
+          },
+          "outgoingPercent": {
+            "FRONT": 0.3787878787878788,
+            "RIGHT": 0.32280118255728013,
+            "REAR": 0.0011086474501108647,
+            "LEFT": 0.29730229120473023
+          }
+        },
+        {
+          "buildId": "heavy-fire-support",
+          "appearances": 200,
+          "incomingHits": {
+            "FRONT": 217,
+            "RIGHT": 1406,
+            "REAR": 0,
+            "LEFT": 1531
+          },
+          "outgoingHits": {
+            "FRONT": 1833,
+            "RIGHT": 1587,
+            "REAR": 16,
+            "LEFT": 1462
+          },
+          "armorDamage": {
+            "FRONT": 1050,
+            "RIGHT": 2724,
+            "REAR": 0,
+            "LEFT": 2889
+          },
+          "structureDamage": {
+            "FRONT": 486,
+            "RIGHT": 3764.2000000000007,
+            "REAR": 0,
+            "LEFT": 4273.666666666665
+          },
+          "lethal": {
+            "FRONT": 14,
+            "RIGHT": 78,
+            "REAR": 0,
+            "LEFT": 91
+          },
+          "rearArmorDepletions": 0,
+          "incomingPercent": {
+            "FRONT": 0.06880152187698162,
+            "RIGHT": 0.4457831325301205,
+            "REAR": 0,
+            "LEFT": 0.4854153455928979
+          },
+          "outgoingPercent": {
+            "FRONT": 0.3742343813801552,
+            "RIGHT": 0.324009799918334,
+            "REAR": 0.0032666394446712946,
+            "LEFT": 0.29848917925683954
+          }
+        },
+        {
+          "buildId": "light-skirmisher",
+          "appearances": 200,
+          "incomingHits": {
+            "FRONT": 130,
+            "RIGHT": 944,
+            "REAR": 15,
+            "LEFT": 824
+          },
+          "outgoingHits": {
+            "FRONT": 85,
+            "RIGHT": 529,
+            "REAR": 0,
+            "LEFT": 566
+          },
+          "armorDamage": {
+            "FRONT": 410,
+            "RIGHT": 729,
+            "REAR": 6.999999999999999,
+            "LEFT": 722
+          },
+          "structureDamage": {
+            "FRONT": 263,
+            "RIGHT": 1387.6000000000001,
+            "REAR": 4,
+            "LEFT": 1344.6
+          },
+          "lethal": {
+            "FRONT": 27,
+            "RIGHT": 87,
+            "REAR": 1,
+            "LEFT": 84
+          },
+          "rearArmorDepletions": 1,
+          "incomingPercent": {
+            "FRONT": 0.06795608991113435,
+            "RIGHT": 0.49346576058546787,
+            "REAR": 0.007841087297438577,
+            "LEFT": 0.43073706220595925
+          },
+          "outgoingPercent": {
+            "FRONT": 0.07203389830508475,
+            "RIGHT": 0.4483050847457627,
+            "REAR": 0,
+            "LEFT": 0.47966101694915253
+          }
+        },
+        {
+          "buildId": "medium-generalist",
+          "appearances": 200,
+          "incomingHits": {
+            "FRONT": 854,
+            "RIGHT": 996,
+            "REAR": 0,
+            "LEFT": 969
+          },
+          "outgoingHits": {
+            "FRONT": 479,
+            "RIGHT": 552,
+            "REAR": 0,
+            "LEFT": 693
+          },
+          "armorDamage": {
+            "FRONT": 2309,
+            "RIGHT": 1694,
+            "REAR": 0,
+            "LEFT": 1516
+          },
+          "structureDamage": {
+            "FRONT": 1488.0000000000002,
+            "RIGHT": 2250.4000000000005,
+            "REAR": 0,
+            "LEFT": 1987
+          },
+          "lethal": {
+            "FRONT": 67,
+            "RIGHT": 65,
+            "REAR": 0,
+            "LEFT": 53
+          },
+          "rearArmorDepletions": 0,
+          "incomingPercent": {
+            "FRONT": 0.3029443064916637,
+            "RIGHT": 0.35331677899964525,
+            "REAR": 0,
+            "LEFT": 0.34373891450869104
+          },
+          "outgoingPercent": {
+            "FRONT": 0.27784222737819025,
+            "RIGHT": 0.32018561484918795,
+            "REAR": 0,
+            "LEFT": 0.4019721577726218
+          }
+        }
+      ]
+    },
+    "design": {
+      "matches": 432,
+      "speeds": [
+        {
+          "id": "assault",
+          "value": 4
+        },
+        {
+          "id": "medium",
+          "value": 8
+        },
+        {
+          "id": "light",
+          "value": 10
+        }
+      ],
+      "turns": [
+        {
+          "id": "assault",
+          "value": 4
+        },
+        {
+          "id": "medium",
+          "value": 8
+        },
+        {
+          "id": "light",
+          "value": 10
+        }
+      ],
+      "transitions": [
+        {
+          "id": "front-side",
+          "sectors": [
+            "FRONT",
+            "LEFT"
+          ]
+        },
+        {
+          "id": "side-rear",
+          "sectors": [
+            "LEFT",
+            "REAR"
+          ]
+        },
+        {
+          "id": "front-rear",
+          "sectors": [
+            "FRONT",
+            "LEFT",
+            "REAR"
+          ]
+        }
+      ],
+      "terrain": [
+        {
+          "id": "OPEN",
+          "spawnPair": [
+            "spawn-01",
+            "spawn-04"
+          ]
+        },
+        {
+          "id": "RESTRICTED",
+          "spawnPair": [
+            "spawn-03",
+            "spawn-06"
+          ]
+        }
+      ],
+      "defenderResponses": [
+        "STATIC",
+        "CLOSING"
+      ],
+      "seedsPerCellTerrainOrientationResponse": 2,
+      "activeTicks": 1800,
+      "meaningfulFlank": "at least 30 consecutive ticks in LEFT/RIGHT/REAR plus at least one LOS/range/accuracy/thermal-legal weapon-group opportunity during flank occupancy",
+      "controlledDurability": {
+        "armor": 560,
+        "structure": 240,
+        "distribution": "40/20/20/20"
+      },
+      "controller": "transition phases have equal fixed duration; defender-relative objective refreshed every 15 ticks through production pathfinding/movement; CLOSING receives a non-facing-aware objective at attacker position; firing uses Stage 5 scripted requests"
+    },
+    "overall": {
+      "matches": 432,
+      "meaningfulFlanks": 236,
+      "meaningfulFlankRate": 0.5462962962962963,
+      "timeToSide": {
+        "observed": 260,
+        "mean": 1041.8153846153846,
+        "median": 1041,
+        "p90": 1547
+      },
+      "timeToRear": {
+        "observed": 132,
+        "mean": 1278.6363636363637,
+        "median": 1301.5,
+        "p90": 1708
+      },
+      "sectorTicks": {
+        "FRONT": 605864,
+        "RIGHT": 17946,
+        "REAR": 68820,
+        "LEFT": 84970
+      },
+      "firingOpportunities": {
+        "FRONT": 3104,
+        "RIGHT": 98,
+        "REAR": 366,
+        "LEFT": 522
+      },
+      "attacks": {
+        "FRONT": 12416,
+        "RIGHT": 392,
+        "REAR": 1464,
+        "LEFT": 2088
+      },
+      "hits": {
+        "FRONT": 8218,
+        "RIGHT": 251,
+        "REAR": 1169,
+        "LEFT": 1628
+      },
+      "armorDamage": {
+        "FRONT": 49308,
+        "RIGHT": 1506,
+        "REAR": 7014,
+        "LEFT": 9768
+      },
+      "structureDamage": {
+        "FRONT": 0,
+        "RIGHT": 0,
+        "REAR": 0,
+        "LEFT": 0
+      },
+      "rearDepletions": 0,
+      "rearLethals": 0,
+      "attacksWhileMoving": 12216,
+      "hitsWhileMoving": 7997,
+      "averageDistance": 24.8911474221119,
+      "attackerDistanceTraveled": 92.36303053897856,
+      "attackerAngularTravel": 9.564311603009601,
+      "defenderAngularRotation": 9.403544464954992,
+      "rngDraws": 35672
+    },
+    "cells": [
+      {
+        "attackerSpeedId": "assault",
+        "defenderTurnId": "assault",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 18,
+          "meaningfulFlankRate": 0.375,
+          "timeToSide": {
+            "observed": 18,
+            "mean": 1366.5555555555557,
+            "median": 1399,
+            "p90": 1575.8
+          },
+          "timeToRear": {
+            "observed": 12,
+            "mean": 1576.1666666666667,
+            "median": 1596.5,
+            "p90": 1774.8
+          },
+          "sectorTicks": {
+            "FRONT": 78598,
+            "RIGHT": 1844,
+            "REAR": 2686,
+            "LEFT": 3272
+          },
+          "firingOpportunities": {
+            "FRONT": 376,
+            "RIGHT": 8,
+            "REAR": 12,
+            "LEFT": 18
+          },
+          "attacks": {
+            "FRONT": 1504,
+            "RIGHT": 32,
+            "REAR": 48,
+            "LEFT": 72
+          },
+          "hits": {
+            "FRONT": 1006,
+            "RIGHT": 21,
+            "REAR": 31,
+            "LEFT": 60
+          },
+          "armorDamage": {
+            "FRONT": 6036,
+            "RIGHT": 126,
+            "REAR": 186,
+            "LEFT": 360
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1568,
+          "hitsWhileMoving": 1051,
+          "averageDistance": 29.248805152759434,
+          "attackerDistanceTraveled": 70.03392142287991,
+          "attackerAngularTravel": 5.904952821380012,
+          "defenderAngularRotation": 6.93249987331037,
+          "rngDraws": 3648
+        }
+      },
+      {
+        "attackerSpeedId": "assault",
+        "defenderTurnId": "medium",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 18,
+          "meaningfulFlankRate": 0.375,
+          "timeToSide": {
+            "observed": 18,
+            "mean": 1366.5555555555557,
+            "median": 1399,
+            "p90": 1575.8
+          },
+          "timeToRear": {
+            "observed": 12,
+            "mean": 1576.1666666666667,
+            "median": 1596.5,
+            "p90": 1774.8
+          },
+          "sectorTicks": {
+            "FRONT": 78598,
+            "RIGHT": 1844,
+            "REAR": 2686,
+            "LEFT": 3272
+          },
+          "firingOpportunities": {
+            "FRONT": 376,
+            "RIGHT": 8,
+            "REAR": 12,
+            "LEFT": 18
+          },
+          "attacks": {
+            "FRONT": 1504,
+            "RIGHT": 32,
+            "REAR": 48,
+            "LEFT": 72
+          },
+          "hits": {
+            "FRONT": 978,
+            "RIGHT": 20,
+            "REAR": 41,
+            "LEFT": 55
+          },
+          "armorDamage": {
+            "FRONT": 5868,
+            "RIGHT": 120,
+            "REAR": 246,
+            "LEFT": 330
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1568,
+          "hitsWhileMoving": 1025,
+          "averageDistance": 29.190917087848916,
+          "attackerDistanceTraveled": 70.3660100680902,
+          "attackerAngularTravel": 5.862506307358458,
+          "defenderAngularRotation": 7.3201183584771305,
+          "rngDraws": 3648
+        }
+      },
+      {
+        "attackerSpeedId": "assault",
+        "defenderTurnId": "light",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 18,
+          "meaningfulFlankRate": 0.375,
+          "timeToSide": {
+            "observed": 18,
+            "mean": 1366.5555555555557,
+            "median": 1399,
+            "p90": 1575.8
+          },
+          "timeToRear": {
+            "observed": 12,
+            "mean": 1576.1666666666667,
+            "median": 1596.5,
+            "p90": 1774.8
+          },
+          "sectorTicks": {
+            "FRONT": 78598,
+            "RIGHT": 1844,
+            "REAR": 2686,
+            "LEFT": 3272
+          },
+          "firingOpportunities": {
+            "FRONT": 376,
+            "RIGHT": 8,
+            "REAR": 12,
+            "LEFT": 18
+          },
+          "attacks": {
+            "FRONT": 1504,
+            "RIGHT": 32,
+            "REAR": 48,
+            "LEFT": 72
+          },
+          "hits": {
+            "FRONT": 1018,
+            "RIGHT": 20,
+            "REAR": 32,
+            "LEFT": 53
+          },
+          "armorDamage": {
+            "FRONT": 6108,
+            "RIGHT": 120,
+            "REAR": 192,
+            "LEFT": 318
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1560,
+          "hitsWhileMoving": 1051,
+          "averageDistance": 29.190068303056705,
+          "attackerDistanceTraveled": 70.33078764693195,
+          "attackerAngularTravel": 5.8303286917659385,
+          "defenderAngularRotation": 7.47246652326239,
+          "rngDraws": 3648
+        }
+      },
+      {
+        "attackerSpeedId": "medium",
+        "defenderTurnId": "assault",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 42,
+          "meaningfulFlankRate": 0.875,
+          "timeToSide": {
+            "observed": 42,
+            "mean": 1056.6190476190477,
+            "median": 1064,
+            "p90": 1415
+          },
+          "timeToRear": {
+            "observed": 16,
+            "mean": 1185,
+            "median": 1164.5,
+            "p90": 1404
+          },
+          "sectorTicks": {
+            "FRONT": 59312,
+            "RIGHT": 5760,
+            "REAR": 9840,
+            "LEFT": 11488
+          },
+          "firingOpportunities": {
+            "FRONT": 312,
+            "RIGHT": 32,
+            "REAR": 56,
+            "LEFT": 70
+          },
+          "attacks": {
+            "FRONT": 1248,
+            "RIGHT": 128,
+            "REAR": 224,
+            "LEFT": 280
+          },
+          "hits": {
+            "FRONT": 794,
+            "RIGHT": 79,
+            "REAR": 178,
+            "LEFT": 217
+          },
+          "armorDamage": {
+            "FRONT": 4764,
+            "RIGHT": 474,
+            "REAR": 1068,
+            "LEFT": 1302
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1288,
+          "hitsWhileMoving": 816,
+          "averageDistance": 23.53143928085801,
+          "attackerDistanceTraveled": 99.29890412126302,
+          "attackerAngularTravel": 10.174946661676204,
+          "defenderAngularRotation": 8.868543339690468,
+          "rngDraws": 4096
+        }
+      },
+      {
+        "attackerSpeedId": "medium",
+        "defenderTurnId": "medium",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 24,
+          "meaningfulFlankRate": 0.5,
+          "timeToSide": {
+            "observed": 30,
+            "mean": 1016.6,
+            "median": 1031,
+            "p90": 1504
+          },
+          "timeToRear": {
+            "observed": 16,
+            "mean": 1185,
+            "median": 1164.5,
+            "p90": 1404
+          },
+          "sectorTicks": {
+            "FRONT": 65066,
+            "RIGHT": 0,
+            "REAR": 9840,
+            "LEFT": 11494
+          },
+          "firingOpportunities": {
+            "FRONT": 346,
+            "RIGHT": 0,
+            "REAR": 56,
+            "LEFT": 68
+          },
+          "attacks": {
+            "FRONT": 1384,
+            "RIGHT": 0,
+            "REAR": 224,
+            "LEFT": 272
+          },
+          "hits": {
+            "FRONT": 923,
+            "RIGHT": 0,
+            "REAR": 181,
+            "LEFT": 211
+          },
+          "armorDamage": {
+            "FRONT": 5538,
+            "RIGHT": 0,
+            "REAR": 1086,
+            "LEFT": 1266
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1320,
+          "hitsWhileMoving": 873,
+          "averageDistance": 23.340029046057435,
+          "attackerDistanceTraveled": 100.2534659249739,
+          "attackerAngularTravel": 11.161770113788483,
+          "defenderAngularRotation": 10.671104226956905,
+          "rngDraws": 4096
+        }
+      },
+      {
+        "attackerSpeedId": "medium",
+        "defenderTurnId": "light",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 24,
+          "meaningfulFlankRate": 0.5,
+          "timeToSide": {
+            "observed": 30,
+            "mean": 1019.5333333333333,
+            "median": 1031,
+            "p90": 1504
+          },
+          "timeToRear": {
+            "observed": 16,
+            "mean": 1185,
+            "median": 1164.5,
+            "p90": 1404
+          },
+          "sectorTicks": {
+            "FRONT": 65160,
+            "RIGHT": 0,
+            "REAR": 9840,
+            "LEFT": 11400
+          },
+          "firingOpportunities": {
+            "FRONT": 346,
+            "RIGHT": 0,
+            "REAR": 56,
+            "LEFT": 68
+          },
+          "attacks": {
+            "FRONT": 1384,
+            "RIGHT": 0,
+            "REAR": 224,
+            "LEFT": 272
+          },
+          "hits": {
+            "FRONT": 897,
+            "RIGHT": 0,
+            "REAR": 175,
+            "LEFT": 221
+          },
+          "armorDamage": {
+            "FRONT": 5382,
+            "RIGHT": 0,
+            "REAR": 1050,
+            "LEFT": 1326
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1320,
+          "hitsWhileMoving": 853,
+          "averageDistance": 23.33377995465912,
+          "attackerDistanceTraveled": 100.96516683382862,
+          "attackerAngularTravel": 11.370419836844766,
+          "defenderAngularRotation": 11.04309089711042,
+          "rngDraws": 4096
+        }
+      },
+      {
+        "attackerSpeedId": "light",
+        "defenderTurnId": "assault",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 40,
+          "meaningfulFlankRate": 0.8333333333333334,
+          "timeToSide": {
+            "observed": 42,
+            "mean": 840.4285714285714,
+            "median": 780,
+            "p90": 1228
+          },
+          "timeToRear": {
+            "observed": 16,
+            "mean": 1149.125,
+            "median": 1144.5,
+            "p90": 1319
+          },
+          "sectorTicks": {
+            "FRONT": 55006,
+            "RIGHT": 6654,
+            "REAR": 10414,
+            "LEFT": 14326
+          },
+          "firingOpportunities": {
+            "FRONT": 288,
+            "RIGHT": 42,
+            "REAR": 54,
+            "LEFT": 94
+          },
+          "attacks": {
+            "FRONT": 1152,
+            "RIGHT": 168,
+            "REAR": 216,
+            "LEFT": 376
+          },
+          "hits": {
+            "FRONT": 765,
+            "RIGHT": 111,
+            "REAR": 173,
+            "LEFT": 277
+          },
+          "armorDamage": {
+            "FRONT": 4590,
+            "RIGHT": 666,
+            "REAR": 1038,
+            "LEFT": 1662
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1144,
+          "hitsWhileMoving": 736,
+          "averageDistance": 22.27926884220084,
+          "attackerDistanceTraveled": 107.65767273587655,
+          "attackerAngularTravel": 10.527244114433039,
+          "defenderAngularRotation": 8.916197618173749,
+          "rngDraws": 4136
+        }
+      },
+      {
+        "attackerSpeedId": "light",
+        "defenderTurnId": "medium",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 26,
+          "meaningfulFlankRate": 0.5416666666666666,
+          "timeToSide": {
+            "observed": 30,
+            "mean": 910.4666666666667,
+            "median": 971,
+            "p90": 1383
+          },
+          "timeToRear": {
+            "observed": 16,
+            "mean": 1149.125,
+            "median": 1144.5,
+            "p90": 1319
+          },
+          "sectorTicks": {
+            "FRONT": 62790,
+            "RIGHT": 0,
+            "REAR": 10414,
+            "LEFT": 13196
+          },
+          "firingOpportunities": {
+            "FRONT": 342,
+            "RIGHT": 0,
+            "REAR": 54,
+            "LEFT": 84
+          },
+          "attacks": {
+            "FRONT": 1368,
+            "RIGHT": 0,
+            "REAR": 216,
+            "LEFT": 336
+          },
+          "hits": {
+            "FRONT": 947,
+            "RIGHT": 0,
+            "REAR": 184,
+            "LEFT": 269
+          },
+          "armorDamage": {
+            "FRONT": 5682,
+            "RIGHT": 0,
+            "REAR": 1104,
+            "LEFT": 1614
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1224,
+          "hitsWhileMoving": 818,
+          "averageDistance": 21.955202729716834,
+          "attackerDistanceTraveled": 106.4365404503058,
+          "attackerAngularTravel": 12.739279617771219,
+          "defenderAngularRotation": 11.7019586863402,
+          "rngDraws": 4152
+        }
+      },
+      {
+        "attackerSpeedId": "light",
+        "defenderTurnId": "light",
+        "summary": {
+          "matches": 48,
+          "meaningfulFlanks": 26,
+          "meaningfulFlankRate": 0.5416666666666666,
+          "timeToSide": {
+            "observed": 32,
+            "mean": 906.375,
+            "median": 921,
+            "p90": 1371.8000000000002
+          },
+          "timeToRear": {
+            "observed": 16,
+            "mean": 1149.125,
+            "median": 1144.5,
+            "p90": 1319
+          },
+          "sectorTicks": {
+            "FRONT": 62736,
+            "RIGHT": 0,
+            "REAR": 10414,
+            "LEFT": 13250
+          },
+          "firingOpportunities": {
+            "FRONT": 342,
+            "RIGHT": 0,
+            "REAR": 54,
+            "LEFT": 84
+          },
+          "attacks": {
+            "FRONT": 1368,
+            "RIGHT": 0,
+            "REAR": 216,
+            "LEFT": 336
+          },
+          "hits": {
+            "FRONT": 890,
+            "RIGHT": 0,
+            "REAR": 174,
+            "LEFT": 265
+          },
+          "armorDamage": {
+            "FRONT": 5340,
+            "RIGHT": 0,
+            "REAR": 1044,
+            "LEFT": 1590
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 1224,
+          "hitsWhileMoving": 774,
+          "averageDistance": 21.950816401850002,
+          "attackerDistanceTraveled": 105.92480564665745,
+          "attackerAngularTravel": 12.507356262068392,
+          "defenderAngularRotation": 11.705920661273245,
+          "rngDraws": 4152
+        }
+      }
+    ],
+    "terrain": [
+      {
+        "id": "OPEN",
+        "summary": {
+          "matches": 216,
+          "meaningfulFlanks": 118,
+          "meaningfulFlankRate": 0.5462962962962963,
+          "timeToSide": {
+            "observed": 136,
+            "mean": 1098.0882352941176,
+            "median": 1059.5,
+            "p90": 1553
+          },
+          "timeToRear": {
+            "observed": 66,
+            "mean": 1342.2727272727273,
+            "median": 1319,
+            "p90": 1737
+          },
+          "sectorTicks": {
+            "FRONT": 309958,
+            "RIGHT": 9226,
+            "REAR": 30210,
+            "LEFT": 39406
+          },
+          "firingOpportunities": {
+            "FRONT": 1608,
+            "RIGHT": 54,
+            "REAR": 156,
+            "LEFT": 226
+          },
+          "attacks": {
+            "FRONT": 6432,
+            "RIGHT": 216,
+            "REAR": 624,
+            "LEFT": 904
+          },
+          "hits": {
+            "FRONT": 4209,
+            "RIGHT": 142,
+            "REAR": 506,
+            "LEFT": 721
+          },
+          "armorDamage": {
+            "FRONT": 25254,
+            "RIGHT": 852,
+            "REAR": 3036,
+            "LEFT": 4326
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 6344,
+          "hitsWhileMoving": 4096,
+          "averageDistance": 29.45846757334614,
+          "attackerDistanceTraveled": 98.94606566958184,
+          "attackerAngularTravel": 9.630195008256457,
+          "defenderAngularRotation": 9.328255400853676,
+          "rngDraws": 17792
+        }
+      },
+      {
+        "id": "RESTRICTED",
+        "summary": {
+          "matches": 216,
+          "meaningfulFlanks": 118,
+          "meaningfulFlankRate": 0.5462962962962963,
+          "timeToSide": {
+            "observed": 124,
+            "mean": 980.0967741935484,
+            "median": 980,
+            "p90": 1364
+          },
+          "timeToRear": {
+            "observed": 66,
+            "mean": 1215,
+            "median": 1287,
+            "p90": 1390
+          },
+          "sectorTicks": {
+            "FRONT": 295906,
+            "RIGHT": 8720,
+            "REAR": 38610,
+            "LEFT": 45564
+          },
+          "firingOpportunities": {
+            "FRONT": 1496,
+            "RIGHT": 44,
+            "REAR": 210,
+            "LEFT": 296
+          },
+          "attacks": {
+            "FRONT": 5984,
+            "RIGHT": 176,
+            "REAR": 840,
+            "LEFT": 1184
+          },
+          "hits": {
+            "FRONT": 4009,
+            "RIGHT": 109,
+            "REAR": 663,
+            "LEFT": 907
+          },
+          "armorDamage": {
+            "FRONT": 24054,
+            "RIGHT": 654,
+            "REAR": 3978,
+            "LEFT": 5442
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 5872,
+          "hitsWhileMoving": 3901,
+          "averageDistance": 20.323827270877725,
+          "attackerDistanceTraveled": 85.77999540837536,
+          "attackerAngularTravel": 9.498428197762776,
+          "defenderAngularRotation": 9.478833529056297,
+          "rngDraws": 17880
+        }
+      }
+    ],
+    "responses": [
+      {
+        "id": "STATIC",
+        "summary": {
+          "matches": 216,
+          "meaningfulFlanks": 198,
+          "meaningfulFlankRate": 0.9166666666666666,
+          "timeToSide": {
+            "observed": 198,
+            "mean": 1014.2424242424242,
+            "median": 1005,
+            "p90": 1504
+          },
+          "timeToRear": {
+            "observed": 132,
+            "mean": 1278.6363636363637,
+            "median": 1301.5,
+            "p90": 1708
+          },
+          "sectorTicks": {
+            "FRONT": 233220,
+            "RIGHT": 5532,
+            "REAR": 68820,
+            "LEFT": 81228
+          },
+          "firingOpportunities": {
+            "FRONT": 942,
+            "RIGHT": 24,
+            "REAR": 366,
+            "LEFT": 504
+          },
+          "attacks": {
+            "FRONT": 3768,
+            "RIGHT": 96,
+            "REAR": 1464,
+            "LEFT": 2016
+          },
+          "hits": {
+            "FRONT": 2542,
+            "RIGHT": 61,
+            "REAR": 1169,
+            "LEFT": 1584
+          },
+          "armorDamage": {
+            "FRONT": 15252,
+            "RIGHT": 366,
+            "REAR": 7014,
+            "LEFT": 9504
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 4920,
+          "hitsWhileMoving": 3366,
+          "averageDistance": 33.79605577688274,
+          "attackerDistanceTraveled": 84.6785127557228,
+          "attackerAngularTravel": 2.5817230820843755,
+          "defenderAngularRotation": 0,
+          "rngDraws": 16128
+        }
+      },
+      {
+        "id": "CLOSING",
+        "summary": {
+          "matches": 216,
+          "meaningfulFlanks": 38,
+          "meaningfulFlankRate": 0.17592592592592593,
+          "timeToSide": {
+            "observed": 62,
+            "mean": 1129.8709677419354,
+            "median": 1064,
+            "p90": 1671
+          },
+          "timeToRear": {
+            "observed": 0,
+            "mean": null,
+            "median": null,
+            "p90": null
+          },
+          "sectorTicks": {
+            "FRONT": 372644,
+            "RIGHT": 12414,
+            "REAR": 0,
+            "LEFT": 3742
+          },
+          "firingOpportunities": {
+            "FRONT": 2162,
+            "RIGHT": 74,
+            "REAR": 0,
+            "LEFT": 18
+          },
+          "attacks": {
+            "FRONT": 8648,
+            "RIGHT": 296,
+            "REAR": 0,
+            "LEFT": 72
+          },
+          "hits": {
+            "FRONT": 5676,
+            "RIGHT": 190,
+            "REAR": 0,
+            "LEFT": 44
+          },
+          "armorDamage": {
+            "FRONT": 34056,
+            "RIGHT": 1140,
+            "REAR": 0,
+            "LEFT": 264
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 7296,
+          "hitsWhileMoving": 4631,
+          "averageDistance": 15.98623906734108,
+          "attackerDistanceTraveled": 100.04754832223436,
+          "attackerAngularTravel": 16.546900123934865,
+          "defenderAngularRotation": 18.807088929909984,
+          "rngDraws": 19544
+        }
+      }
+    ],
+    "transitions": [
+      {
+        "id": "front-side",
+        "summary": {
+          "matches": 144,
+          "meaningfulFlanks": 62,
+          "meaningfulFlankRate": 0.4305555555555556,
+          "timeToSide": {
+            "observed": 76,
+            "mean": 1299.921052631579,
+            "median": 1335.5,
+            "p90": 1667
+          },
+          "timeToRear": {
+            "observed": 0,
+            "mean": null,
+            "median": null,
+            "p90": null
+          },
+          "sectorTicks": {
+            "FRONT": 224264,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 34936
+          },
+          "firingOpportunities": {
+            "FRONT": 1082,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 200
+          },
+          "attacks": {
+            "FRONT": 4328,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 800
+          },
+          "hits": {
+            "FRONT": 2933,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 637
+          },
+          "armorDamage": {
+            "FRONT": 17598,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 3822
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 3632,
+          "hitsWhileMoving": 2400,
+          "averageDistance": 28.234654367050158,
+          "attackerDistanceTraveled": 81.10391539327794,
+          "attackerAngularTravel": 4.158028874816613,
+          "defenderAngularRotation": 5.17292773648398,
+          "rngDraws": 11240
+        }
+      },
+      {
+        "id": "side-rear",
+        "summary": {
+          "matches": 144,
+          "meaningfulFlanks": 92,
+          "meaningfulFlankRate": 0.6388888888888888,
+          "timeToSide": {
+            "observed": 94,
+            "mean": 816.063829787234,
+            "median": 774,
+            "p90": 1399
+          },
+          "timeToRear": {
+            "observed": 72,
+            "mean": 1188.3333333333333,
+            "median": 1024.5,
+            "p90": 1708
+          },
+          "sectorTicks": {
+            "FRONT": 177798,
+            "RIGHT": 10798,
+            "REAR": 44040,
+            "LEFT": 26564
+          },
+          "firingOpportunities": {
+            "FRONT": 990,
+            "RIGHT": 58,
+            "REAR": 228,
+            "LEFT": 182
+          },
+          "attacks": {
+            "FRONT": 3960,
+            "RIGHT": 232,
+            "REAR": 912,
+            "LEFT": 728
+          },
+          "hits": {
+            "FRONT": 2570,
+            "RIGHT": 157,
+            "REAR": 728,
+            "LEFT": 573
+          },
+          "armorDamage": {
+            "FRONT": 15420,
+            "RIGHT": 942,
+            "REAR": 4368,
+            "LEFT": 3438
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 4384,
+          "hitsWhileMoving": 2879,
+          "averageDistance": 21.257110798579035,
+          "attackerDistanceTraveled": 98.58276234471717,
+          "attackerAngularTravel": 13.653584523128137,
+          "defenderAngularRotation": 12.414011991578025,
+          "rngDraws": 12648
+        }
+      },
+      {
+        "id": "front-rear",
+        "summary": {
+          "matches": 144,
+          "meaningfulFlanks": 82,
+          "meaningfulFlankRate": 0.5694444444444444,
+          "timeToSide": {
+            "observed": 90,
+            "mean": 1059.6444444444444,
+            "median": 1060,
+            "p90": 1553
+          },
+          "timeToRear": {
+            "observed": 60,
+            "mean": 1387,
+            "median": 1319,
+            "p90": 1514.4000000000003
+          },
+          "sectorTicks": {
+            "FRONT": 203802,
+            "RIGHT": 7148,
+            "REAR": 24780,
+            "LEFT": 23470
+          },
+          "firingOpportunities": {
+            "FRONT": 1032,
+            "RIGHT": 40,
+            "REAR": 138,
+            "LEFT": 140
+          },
+          "attacks": {
+            "FRONT": 4128,
+            "RIGHT": 160,
+            "REAR": 552,
+            "LEFT": 560
+          },
+          "hits": {
+            "FRONT": 2715,
+            "RIGHT": 94,
+            "REAR": 441,
+            "LEFT": 418
+          },
+          "armorDamage": {
+            "FRONT": 16290,
+            "RIGHT": 564,
+            "REAR": 2646,
+            "LEFT": 2508
+          },
+          "structureDamage": {
+            "FRONT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "LEFT": 0
+          },
+          "rearDepletions": 0,
+          "rearLethals": 0,
+          "attacksWhileMoving": 4200,
+          "hitsWhileMoving": 2718,
+          "averageDistance": 25.18167710070658,
+          "attackerDistanceTraveled": 97.40241387894072,
+          "attackerAngularTravel": 10.881321411084095,
+          "defenderAngularRotation": 10.623693666802959,
+          "rngDraws": 11784
+        }
+      }
+    ],
+    "repeat": {
+      "specs": [
+        {
+          "seed": "0000000010b0000a",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b00228",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "front-rear",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b01130",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "medium",
+          "transitionId": "side-rear",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b02012",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "light",
+          "transitionId": "front-side",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b1000a",
+          "attackerSpeedId": "medium",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b1023e",
+          "attackerSpeedId": "medium",
+          "defenderTurnId": "assault",
+          "transitionId": "front-rear",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b1110a",
+          "attackerSpeedId": "medium",
+          "defenderTurnId": "medium",
+          "transitionId": "side-rear",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b12013",
+          "attackerSpeedId": "medium",
+          "defenderTurnId": "light",
+          "transitionId": "front-side",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b20003",
+          "attackerSpeedId": "light",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b2020e",
+          "attackerSpeedId": "light",
+          "defenderTurnId": "assault",
+          "transitionId": "front-rear",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b21114",
+          "attackerSpeedId": "light",
+          "defenderTurnId": "medium",
+          "transitionId": "side-rear",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        {
+          "seed": "0000000010b22025",
+          "attackerSpeedId": "light",
+          "defenderTurnId": "light",
+          "transitionId": "front-side",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        }
+      ],
+      "hash": "6b737a7d959bdfe37bf8faf6ab4d96b750068911fe045e0b2a2c39b29d2afb70"
+    },
+    "representative": [
+      {
+        "spec": {
+          "seed": "0000000010b0000a",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "OPEN",
+          "orientation": "REVERSED",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "d097c478e2acda86245d194bce0daa8cb6f3419e97d1f1c8895e1ec02bca8262",
+        "stateHash": "dc3ad1625b4e052e4419f96c5398c97f63c94ade887152f88b66953d305a62da",
+        "meaningfulFlankTicks": 253
+      },
+      {
+        "spec": {
+          "seed": "0000000010b00031",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "OPEN",
+          "orientation": "REVERSED",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "8fe988b4d7a2bfecbefd64120902dbfa914055a26ce3fe791910712ddb38f19b",
+        "stateHash": "239a9c22d37fd0ca13caa318074e43171d2f5609630dd8955114476dafbfcb75",
+        "meaningfulFlankTicks": 253
+      },
+      {
+        "spec": {
+          "seed": "0000000010b00005",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "bb87997a0510c9a83ca5b5cee7dc3fc1fa1e272deb2522119b15c34f2ffcefa0",
+        "stateHash": "05dceccc5be8c56ec068facfb88dbd733701f7eeb9f148224087d03c5546b546",
+        "meaningfulFlankTicks": 493
+      },
+      {
+        "spec": {
+          "seed": "0000000010b00008",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "front-side",
+          "terrain": "RESTRICTED",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "6916a9107760c32e38a28bf24a816c97af6315409713effd6c0d83a1d0624717",
+        "stateHash": "dbccbb4a5cf0bc8e41fcd6375dac8bcd2176d3562f2532731787ed3309845ce8",
+        "meaningfulFlankTicks": 493
+      },
+      {
+        "spec": {
+          "seed": "0000000010b0010d",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "side-rear",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "8da4ba88cf9417598454934b6aad80f701965b47773f6c840886f73c0a3c51da",
+        "stateHash": "ac671b3b2baef135e25ba64c11a1eb3fe4160e12aa907fdcd4f1eab01feffec0",
+        "timeToFirstRear": 1737,
+        "meaningfulFlankTicks": 321
+      },
+      {
+        "spec": {
+          "seed": "0000000010b0010d",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "side-rear",
+          "terrain": "OPEN",
+          "orientation": "REVERSED",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "1101ed72ff4c1ddbc94e0ee24ec3f8770088976e2962f2e9fc49ecada521d39b",
+        "stateHash": "4ef3db7b1fd473606382aafdf4a4ae2bb5fe5d4b4496750d456ed295ab71061e",
+        "timeToFirstRear": 1708,
+        "meaningfulFlankTicks": 401
+      },
+      {
+        "spec": {
+          "seed": "0000000010b00129",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "side-rear",
+          "terrain": "OPEN",
+          "orientation": "FORWARD",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "f2397f451af4478594f82029935403c56f93c6b13e3c9b52e7d6f34fcc67fefb",
+        "stateHash": "389da29cf8ded375d2357ff0adbefd426ee7562bef5e2b5c3cdff352e22d0e83",
+        "timeToFirstRear": 1737,
+        "meaningfulFlankTicks": 321
+      },
+      {
+        "spec": {
+          "seed": "0000000010b00129",
+          "attackerSpeedId": "assault",
+          "defenderTurnId": "assault",
+          "transitionId": "side-rear",
+          "terrain": "OPEN",
+          "orientation": "REVERSED",
+          "defenderResponse": "STATIC"
+        },
+        "eventHash": "8ce40418cd1a354a2d12f0949df48f3ae4b43685ca2854bc7795a90c7b4e2b7c",
+        "stateHash": "74a3f7efce641114a4a2c26fd9ec351fe2c869605d6f58d1bb1be538e3c36416",
+        "timeToFirstRear": 1708,
+        "meaningfulFlankTicks": 401
+      }
+    ]
+  }
+}

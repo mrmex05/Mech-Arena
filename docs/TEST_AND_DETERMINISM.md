@@ -32,6 +32,8 @@ Stage 9F preserves control hash `d57738663c056791fefc9fa0b99698977b6b8d636b48a1e
 
 Stage 10A intentionally changes authoritative gameplay, snapshots, events, rules identity, and prior gameplay hashes. The 100-seed `uint64-consecutive-v1` control (`0000000000000000` through `0000000000000063`) repeats with batch hash `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67` and analysis hash `1c1c093e0a767955093819697d806852ccaea9ef1b3653c2502347864cfd085e`. Facing classification, section damage, overflow, and telemetry consume zero RNG. Stage 9A–9F artifacts are explicitly pre-facing baselines and remain unchanged.
 
+Stage 10B reproduces that batch hash unchanged. Its 432 diagnostic runs produce analysis hash `33c0d804ad7e7f4f893f171fa97ab84143da9d93e24a76b95db01c6c58b2cdcc` and representative repeat hash `6b737a7d959bdfe37bf8faf6ab4d96b750068911fe045e0b2a2c39b29d2afb70`. Controller decisions and observations consume no RNG; only production spawn and attack draws remain. Diagnostic configuration is not a production gameplay golden.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.
