@@ -52,6 +52,8 @@ Stage 10I applies one experiment-only tactical state machine to both participant
 
 Stage 10J observes the unchanged experiment and finds that explicit facing defense physically held front presentation; Stage 10I's defender-loss label was based on the wrong participant's presentation streak. This closes the physical-failure question for the tested sample but does not approve production integration or a tactical correction.
 
+Stage 10K corrects that reporting ownership without changing the policy. Angular evidence follows the actual angular-mode owner and presentation evidence follows the actual facing-defense owner. The corrected bounded evidence shows no defender-facing loss, so a further physical-permissiveness investigation is required before integration.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

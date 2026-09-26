@@ -192,3 +192,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10I reported no clean defender denial despite activating facing defense.
 - **Status:** IMPLEMENTED as diagnostic evidence only.
 - **Consequences:** Defenders presented FRONT for every sampled defense tick; the apparent loss classification used the first participant's own presentation streak. A future bounded stage may correct only diagnostic ownership and re-run classification before considering any tactical change.
+
+## Stage 10K: correct experimental role ownership
+
+- **Decision:** Derive attacker and defender evidence ownership from actual Stage 10I tactical modes and preserve the historical report unchanged.
+- **Reason:** Participant ordering is not semantic role ownership.
+- **Status:** IMPLEMENTED in experimental reporting only.
+- **Consequences:** The corrected cohort contains no genuine defender-presentation loss; production integration remains deferred because facing defense appears nearly perfect and route abandonment is common.

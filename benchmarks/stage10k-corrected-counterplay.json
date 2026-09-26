@@ -1,0 +1,842 @@
+{
+  "analysisHash": "3772aff3dec84c8adcaeacef265338c07abf54c6ce5fbf66cb451baa551a3757",
+  "deterministic": {
+    "schemaVersion": "stage10k-counterplay-attribution-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 160,
+      "matchups": [
+        [
+          "light",
+          "assault"
+        ],
+        [
+          "light",
+          "light"
+        ],
+        [
+          "assault",
+          "assault"
+        ],
+        [
+          "medium",
+          "assault"
+        ],
+        [
+          "light",
+          "medium"
+        ]
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ]
+    },
+    "overall": {
+      "runs": 160,
+      "classifications": {
+        "ATTACKER_WINS_ANGLE": 0,
+        "DEFENDER_DENIES_ANGLE": 50,
+        "DEFENDER_LOSES_PRESENTATION": 0,
+        "TERRAIN_DENIES_ROUTE": 0,
+        "ATTACKER_ABANDONS": 78,
+        "AMBIGUOUS": 32
+      },
+      "historical": {
+        "ATTACKER_WINS_ANGLE": 56,
+        "DEFENDER_DENIES_ANGLE": 0,
+        "DEFENDER_LOSES_PRESENTATION": 64,
+        "TERRAIN_DENIES_ROUTE": 0,
+        "ATTACKER_ABANDONS": 0,
+        "AMBIGUOUS": 40
+      },
+      "presentation": {
+        "ticks": 77145,
+        "FRONT": 77145,
+        "LEFT": 0,
+        "RIGHT": 0,
+        "REAR": 0,
+        "frontPercent": 1,
+        "sidePercent": 0,
+        "rearPercent": 0,
+        "maximumError": 0.3863704778219059
+      },
+      "angular": {
+        "episodes": 128,
+        "routesStarted": 2577,
+        "routesCompleted": 209,
+        "failures": 45,
+        "regenerations": 974
+      },
+      "defense": {
+        "episodes": 96,
+        "frontThroughout": 96,
+        "side": 0,
+        "rear": 0
+      },
+      "reverseDistance": 1012.0799999999911
+    },
+    "matchups": [
+      {
+        "matchup": "light-vs-assault",
+        "summary": {
+          "runs": 32,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 24,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 8,
+            "AMBIGUOUS": 0
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 32,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 0
+          },
+          "presentation": {
+            "ticks": 21705,
+            "FRONT": 21705,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.3863704778219059
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 247,
+            "routesCompleted": 130,
+            "failures": 0,
+            "regenerations": 85
+          },
+          "defense": {
+            "episodes": 32,
+            "frontThroughout": 32,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 299.36499999999813
+        }
+      },
+      {
+        "matchup": "light-vs-light",
+        "summary": {
+          "runs": 32,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 32,
+            "AMBIGUOUS": 0
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 32,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 0
+          },
+          "presentation": {
+            "ticks": 0,
+            "FRONT": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 0,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 1356,
+            "routesCompleted": 0,
+            "failures": 12,
+            "regenerations": 388
+          },
+          "defense": {
+            "episodes": 0,
+            "frontThroughout": 0,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 0
+        }
+      },
+      {
+        "matchup": "assault-vs-assault",
+        "summary": {
+          "runs": 32,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 32
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 32
+          },
+          "presentation": {
+            "ticks": 33300,
+            "FRONT": 33300,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.00018809989200363475
+          },
+          "angular": {
+            "episodes": 0,
+            "routesStarted": 0,
+            "routesCompleted": 0,
+            "failures": 0,
+            "regenerations": 0
+          },
+          "defense": {
+            "episodes": 32,
+            "frontThroughout": 32,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 406.6499999999939
+        }
+      },
+      {
+        "matchup": "medium-vs-assault",
+        "summary": {
+          "runs": 32,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 26,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 6,
+            "AMBIGUOUS": 0
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 32,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 0
+          },
+          "presentation": {
+            "ticks": 22140,
+            "FRONT": 22140,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.1055167374059156
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 218,
+            "routesCompleted": 79,
+            "failures": 1,
+            "regenerations": 105
+          },
+          "defense": {
+            "episodes": 32,
+            "frontThroughout": 32,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 306.0649999999985
+        }
+      },
+      {
+        "matchup": "light-vs-medium",
+        "summary": {
+          "runs": 32,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 32,
+            "AMBIGUOUS": 0
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 24,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 8
+          },
+          "presentation": {
+            "ticks": 0,
+            "FRONT": 0,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 0,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 756,
+            "routesCompleted": 0,
+            "failures": 32,
+            "regenerations": 396
+          },
+          "defense": {
+            "episodes": 0,
+            "frontThroughout": 0,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 0
+        }
+      }
+    ],
+    "terrains": [
+      {
+        "terrain": "OPEN",
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 16,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 16,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 16,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 8
+          },
+          "presentation": {
+            "ticks": 21105,
+            "FRONT": 21105,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.00005603398011366778
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 622,
+            "routesCompleted": 90,
+            "failures": 28,
+            "regenerations": 237
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 311.2874999999969
+        }
+      },
+      {
+        "terrain": "OBSTACLE_ADJACENT",
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 2,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 30,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 8,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 16
+          },
+          "presentation": {
+            "ticks": 14520,
+            "FRONT": 14520,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.10101432534852783
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 478,
+            "routesCompleted": 2,
+            "failures": 4,
+            "regenerations": 228
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 110.96750000000021
+        }
+      },
+      {
+        "terrain": "BOUNDARY_ADJACENT",
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 16,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 16,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 16,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 8
+          },
+          "presentation": {
+            "ticks": 20880,
+            "FRONT": 20880,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.3863704778219059
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 854,
+            "routesCompleted": 51,
+            "failures": 1,
+            "regenerations": 243
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 285.1749999999966
+        }
+      },
+      {
+        "terrain": "CONGESTION",
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 16,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 16,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 16,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 8
+          },
+          "presentation": {
+            "ticks": 20640,
+            "FRONT": 20640,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.00005603398011366778
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 623,
+            "routesCompleted": 66,
+            "failures": 12,
+            "regenerations": 266
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 304.6499999999971
+        }
+      }
+    ],
+    "ratios": [
+      {
+        "ratio": 0,
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 14,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 18,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 14,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 10
+          },
+          "presentation": {
+            "ticks": 16605,
+            "FRONT": 16605,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.27985442078458433
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 656,
+            "routesCompleted": 65,
+            "failures": 11,
+            "regenerations": 241
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 0
+        }
+      },
+      {
+        "ratio": 0.25,
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 12,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 20,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 14,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 10
+          },
+          "presentation": {
+            "ticks": 17955,
+            "FRONT": 17955,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.3863704778219059
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 643,
+            "routesCompleted": 49,
+            "failures": 11,
+            "regenerations": 246
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 208.59999999999948
+        }
+      },
+      {
+        "ratio": 0.4,
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 12,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 20,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 14,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 10
+          },
+          "presentation": {
+            "ticks": 20250,
+            "FRONT": 20250,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.09219756556371372
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 640,
+            "routesCompleted": 50,
+            "failures": 12,
+            "regenerations": 242
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 328.37999999999573
+        }
+      },
+      {
+        "ratio": 0.5,
+        "summary": {
+          "runs": 40,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 12,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 20,
+            "AMBIGUOUS": 8
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 14,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 16,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 10
+          },
+          "presentation": {
+            "ticks": 22335,
+            "FRONT": 22335,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.08003431268545924
+          },
+          "angular": {
+            "episodes": 32,
+            "routesStarted": 638,
+            "routesCompleted": 45,
+            "failures": 11,
+            "regenerations": 245
+          },
+          "defense": {
+            "episodes": 24,
+            "frontThroughout": 24,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 475.0999999999953
+        }
+      }
+    ],
+    "flanks": [
+      {
+        "flank": "CW",
+        "summary": {
+          "runs": 80,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 25,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 39,
+            "AMBIGUOUS": 16
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 28,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 32,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 20
+          },
+          "presentation": {
+            "ticks": 40170,
+            "FRONT": 40170,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.3863704778219059
+          },
+          "angular": {
+            "episodes": 64,
+            "routesStarted": 1486,
+            "routesCompleted": 122,
+            "failures": 24,
+            "regenerations": 449
+          },
+          "defense": {
+            "episodes": 48,
+            "frontThroughout": 48,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 512.9149999999959
+        }
+      },
+      {
+        "flank": "CCW",
+        "summary": {
+          "runs": 80,
+          "classifications": {
+            "ATTACKER_WINS_ANGLE": 0,
+            "DEFENDER_DENIES_ANGLE": 25,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 39,
+            "AMBIGUOUS": 16
+          },
+          "historical": {
+            "ATTACKER_WINS_ANGLE": 28,
+            "DEFENDER_DENIES_ANGLE": 0,
+            "DEFENDER_LOSES_PRESENTATION": 32,
+            "TERRAIN_DENIES_ROUTE": 0,
+            "ATTACKER_ABANDONS": 0,
+            "AMBIGUOUS": 20
+          },
+          "presentation": {
+            "ticks": 36975,
+            "FRONT": 36975,
+            "LEFT": 0,
+            "RIGHT": 0,
+            "REAR": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "maximumError": 0.27985442078458433
+          },
+          "angular": {
+            "episodes": 64,
+            "routesStarted": 1091,
+            "routesCompleted": 87,
+            "failures": 21,
+            "regenerations": 525
+          },
+          "defense": {
+            "episodes": 48,
+            "frontThroughout": 48,
+            "side": 0,
+            "rear": 0
+          },
+          "reverseDistance": 499.16499999999445
+        }
+      }
+    ],
+    "repeat": {
+      "hash": "e8e56f9fa2a70c45daead469ac826ee838a771140144d318495a122eb1fac9b0",
+      "specs": [
+        {
+          "seed": "0000000010100000",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010100001",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010100002",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010100003",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CCW"
+        }
+      ]
+    }
+  }
+}

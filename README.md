@@ -48,6 +48,8 @@ Stage 10I is an opt-in experiment that applies one capability-driven facing-awar
 
 Stage 10J diagnoses Stage 10I observationally. Per-tick presentation and turn-authority traces show the explicit defender remained FRONT throughout every sampled facing-defense episode; Stage 10I's apparent defender-loss result came from attributing the first participant's own facing streak to the defender. Production and Stage 10I behavior remain unchanged pending a bounded diagnostic-classification correction.
 
+Stage 10K corrects only that experimental ownership attribution. Tactical roles now derive from actual `ANGULAR_ATTACK` and `FACING_DEFENSE` mode ownership, while the historical Stage 10I artifact remains unchanged. The identical 160-duel rerun reports no genuine defender presentation loss and preserves production identity.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -95,6 +97,7 @@ npm run analyze:stage10g
 npm run analyze:stage10h
 npm run analyze:stage10i
 npm run analyze:stage10j
+npm run analyze:stage10k
 ```
 
 ## Deterministic replay contract

@@ -50,6 +50,8 @@ Stage 10I preserves production control `0adf6525636af2934baf8eea9cfb45d71a9562fe
 
 Stage 10J attaches an optional frozen read-only observer to identical Stage 10I execution. Tests compare observed and unobserved Stage 10I result hashes, events, state, decisions, and RNG. Episode construction, turn-rate counterfactuals, motion decomposition, and failure classification consume zero RNG and have a separate diagnostic analysis hash.
 
+Stage 10K derives semantic roles from actual tactical-mode ownership and reclassifies the unchanged 160 Stage 10I matches. Corrected attribution consumes zero RNG and is cross-checked against Stage 10J defender observations. The historical Stage 10I analysis remains immutable provenance.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.
