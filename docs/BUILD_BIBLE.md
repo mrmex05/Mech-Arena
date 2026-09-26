@@ -46,6 +46,8 @@ Stage 10F keeps that reverse executor unchanged and compares center chasing with
 
 Stage 10G replaces the moving carrot with four frozen world-space points at 45-degree spacing and 15-unit radius. Persistence reduces stalled ticks from Stage 10F's 198,068 angular-control ticks to 60,385, but only 1,139 of 60,724 generated points are reached; 14,665 arcs encounter invalid waypoint geometry, dominated by boundary relationships. The experimental route still fails to execute reliably, so zero meaningful flanks are not evidence that reverse defense is physically unflankable.
 
+Stage 10H constructs a connected subsequence from twelve 15-degree radius-15 candidates, validating each point and connection with production clearance/pathfinding before movement. All twelve static-open routes construct; Light completes 6/6 and Assault 1/6 within 1,800 ticks. Static defenders permit sustained side access in every run and rear access in four of six Light runs. Against the moving Stage 10E defender, 60/64 routes execute but no sustained side/rear flank occurs. This is capability evidence, not a production tactical policy.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

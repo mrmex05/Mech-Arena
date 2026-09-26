@@ -1,0 +1,1647 @@
+{
+  "analysisHash": "a5e9b429137e0c7fbd3a7e5b92edc1538ac9e44756b65f8843969b2f8335ed27",
+  "deterministic": {
+    "schemaVersion": "stage10h-route-validity-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 76,
+      "staticRuns": 12,
+      "movingRuns": 64,
+      "candidateSpacingDegrees": 15,
+      "candidateCount": 12,
+      "radius": 15,
+      "waypointLimitTicks": 360,
+      "staticSeedsPerCell": 3,
+      "movingSeedsPerCell": 1
+    },
+    "staticProof": {
+      "overall": {
+        "runs": 12,
+        "construction": {
+          "constructible": 12,
+          "unconstructible": 0,
+          "generated": 144,
+          "legal": 127,
+          "illegal": 17,
+          "connections": 127,
+          "direct": 116,
+          "pathValid": 127,
+          "rejected": 0,
+          "sideRoutes": 12,
+          "rearRoutes": 12,
+          "routeWaypoints": 127,
+          "meanPathLength": 8.632238977273326,
+          "meanPathWaypoints": 1.1512626262626264
+        },
+        "execution": {
+          "success": 7,
+          "constructionFailure": 0,
+          "executionFailure": 5,
+          "reached": 97,
+          "failed": 0,
+          "waypointTicks": {
+            "mean": 142.50515463917526,
+            "median": 37,
+            "p90": 204.60000000000014,
+            "maximum": 1648
+          },
+          "traversalTicks": {
+            "mean": 1151.9166666666667,
+            "median": 943,
+            "p90": 1766,
+            "maximum": 1782
+          },
+          "travel": 997.4744967794479,
+          "netDisplacement": 70.03287720078158,
+          "frozenAngular": 2.6072349433993556,
+          "currentAngular": 2.6072349433993556,
+          "objectiveChanges": 102,
+          "blockedTicks": 0,
+          "stalledTicks": 144,
+          "longestStall": 21,
+          "replans": 0,
+          "pathFailures": 0
+        },
+        "facing": {
+          "sideRate": 1,
+          "rearRate": 0.4166666666666667,
+          "sectors": {
+            "FRONT": 9682,
+            "RIGHT": 1877,
+            "REAR": 796,
+            "LEFT": 1724
+          },
+          "attacks": {
+            "FRONT": 140,
+            "RIGHT": 68,
+            "REAR": 24,
+            "LEFT": 48
+          },
+          "hits": {
+            "FRONT": 98,
+            "RIGHT": 51,
+            "REAR": 17,
+            "LEFT": 36
+          },
+          "damage": {
+            "FRONT": 588,
+            "RIGHT": 306,
+            "REAR": 102,
+            "LEFT": 216
+          },
+          "longestSide": {
+            "mean": 286.8333333333333,
+            "median": 221,
+            "p90": 446.6,
+            "maximum": 704
+          },
+          "longestRear": {
+            "mean": 66.33333333333333,
+            "median": 93.5,
+            "p90": 94,
+            "maximum": 233
+          }
+        },
+        "defender": {
+          "displacement": 0,
+          "rotation": 0,
+          "translated": 0,
+          "rejected": 0
+        },
+        "rngDraws": 644
+      },
+      "speeds": [
+        {
+          "speed": "light",
+          "summary": {
+            "runs": 6,
+            "construction": {
+              "constructible": 6,
+              "unconstructible": 0,
+              "generated": 72,
+              "legal": 64,
+              "illegal": 8,
+              "connections": 64,
+              "direct": 58,
+              "pathValid": 64,
+              "rejected": 0,
+              "sideRoutes": 6,
+              "rearRoutes": 6,
+              "routeWaypoints": 64,
+              "meanPathLength": 7.694481468963615,
+              "meanPathWaypoints": 1.1095959595959597
+            },
+            "execution": {
+              "success": 6,
+              "constructionFailure": 0,
+              "executionFailure": 0,
+              "reached": 64,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 64.71875,
+                "median": 32,
+                "p90": 114.00000000000009,
+                "maximum": 524
+              },
+              "traversalTicks": {
+                "mean": 690.3333333333334,
+                "median": 714,
+                "p90": 897.5,
+                "maximum": 949
+              },
+              "travel": 501.52176254110714,
+              "netDisplacement": 63.305189550432836,
+              "frozenAngular": 3.1403545615078463,
+              "currentAngular": 3.1403545615078463,
+              "objectiveChanges": 64,
+              "blockedTicks": 0,
+              "stalledTicks": 127,
+              "longestStall": 21,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 1,
+              "rearRate": 0.6666666666666666,
+              "sectors": {
+                "FRONT": 2105,
+                "RIGHT": 758,
+                "REAR": 563,
+                "LEFT": 716
+              },
+              "attacks": {
+                "FRONT": 52,
+                "RIGHT": 28,
+                "REAR": 20,
+                "LEFT": 28
+              },
+              "hits": {
+                "FRONT": 34,
+                "RIGHT": 20,
+                "REAR": 14,
+                "LEFT": 19
+              },
+              "damage": {
+                "FRONT": 204,
+                "RIGHT": 120,
+                "REAR": 84,
+                "LEFT": 114
+              },
+              "longestSide": {
+                "mean": 219.16666666666666,
+                "median": 205.5,
+                "p90": 262.5,
+                "maximum": 303
+              },
+              "longestRear": {
+                "mean": 93.83333333333333,
+                "median": 94,
+                "p90": 94,
+                "maximum": 94
+              }
+            },
+            "defender": {
+              "displacement": 0,
+              "rotation": 0,
+              "translated": 0,
+              "rejected": 0
+            },
+            "rngDraws": 298
+          }
+        },
+        {
+          "speed": "assault",
+          "summary": {
+            "runs": 6,
+            "construction": {
+              "constructible": 6,
+              "unconstructible": 0,
+              "generated": 72,
+              "legal": 63,
+              "illegal": 9,
+              "connections": 63,
+              "direct": 58,
+              "pathValid": 63,
+              "rejected": 0,
+              "sideRoutes": 6,
+              "rearRoutes": 6,
+              "routeWaypoints": 63,
+              "meanPathLength": 9.569996485583037,
+              "meanPathWaypoints": 1.192929292929293
+            },
+            "execution": {
+              "success": 1,
+              "constructionFailure": 0,
+              "executionFailure": 5,
+              "reached": 33,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 293.3636363636364,
+                "median": 78,
+                "p90": 1286.2,
+                "maximum": 1648
+              },
+              "traversalTicks": {
+                "mean": 1613.5,
+                "median": 1733,
+                "p90": 1775.5,
+                "maximum": 1782
+              },
+              "travel": 495.9527342383409,
+              "netDisplacement": 76.76056485113033,
+              "frozenAngular": 2.0741153252908644,
+              "currentAngular": 2.0741153252908644,
+              "objectiveChanges": 38,
+              "blockedTicks": 0,
+              "stalledTicks": 17,
+              "longestStall": 13,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 1,
+              "rearRate": 0.16666666666666666,
+              "sectors": {
+                "FRONT": 7577,
+                "RIGHT": 1119,
+                "REAR": 233,
+                "LEFT": 1008
+              },
+              "attacks": {
+                "FRONT": 88,
+                "RIGHT": 40,
+                "REAR": 4,
+                "LEFT": 20
+              },
+              "hits": {
+                "FRONT": 64,
+                "RIGHT": 31,
+                "REAR": 3,
+                "LEFT": 17
+              },
+              "damage": {
+                "FRONT": 384,
+                "RIGHT": 186,
+                "REAR": 18,
+                "LEFT": 102
+              },
+              "longestSide": {
+                "mean": 354.5,
+                "median": 336,
+                "p90": 577.5,
+                "maximum": 704
+              },
+              "longestRear": {
+                "mean": 38.833333333333336,
+                "median": 0,
+                "p90": 116.5,
+                "maximum": 233
+              }
+            },
+            "defender": {
+              "displacement": 0,
+              "rotation": 0,
+              "translated": 0,
+              "rejected": 0
+            },
+            "rngDraws": 346
+          }
+        }
+      ],
+      "flanks": [
+        {
+          "flank": "CW",
+          "summary": {
+            "runs": 6,
+            "construction": {
+              "constructible": 6,
+              "unconstructible": 0,
+              "generated": 72,
+              "legal": 63,
+              "illegal": 9,
+              "connections": 63,
+              "direct": 57,
+              "pathValid": 63,
+              "rejected": 0,
+              "sideRoutes": 6,
+              "rearRoutes": 6,
+              "routeWaypoints": 63,
+              "meanPathLength": 8.72795899474152,
+              "meanPathWaypoints": 1.1762626262626263
+            },
+            "execution": {
+              "success": 4,
+              "constructionFailure": 0,
+              "executionFailure": 2,
+              "reached": 49,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 136.87755102040816,
+                "median": 35,
+                "p90": 220.20000000000002,
+                "maximum": 1648
+              },
+              "traversalTicks": {
+                "mean": 1117.8333333333333,
+                "median": 891.5,
+                "p90": 1748,
+                "maximum": 1769
+              },
+              "travel": 503.3939172394543,
+              "netDisplacement": 68.05282532237847,
+              "frozenAngular": 2.7744229373236458,
+              "currentAngular": 2.7744229373236458,
+              "objectiveChanges": 51,
+              "blockedTicks": 0,
+              "stalledTicks": 70,
+              "longestStall": 21,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 1,
+              "rearRate": 0.5,
+              "sectors": {
+                "FRONT": 4419,
+                "RIGHT": 1877,
+                "REAR": 515,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 56,
+                "RIGHT": 68,
+                "REAR": 16,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 36,
+                "RIGHT": 51,
+                "REAR": 12,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 216,
+                "RIGHT": 306,
+                "REAR": 72,
+                "LEFT": 0
+              },
+              "longestSide": {
+                "mean": 286.3333333333333,
+                "median": 205.5,
+                "p90": 484.5,
+                "maximum": 704
+              },
+              "longestRear": {
+                "mean": 85.83333333333333,
+                "median": 94,
+                "p90": 163.5,
+                "maximum": 233
+              }
+            },
+            "defender": {
+              "displacement": 0,
+              "rotation": 0,
+              "translated": 0,
+              "rejected": 0
+            },
+            "rngDraws": 322
+          }
+        },
+        {
+          "flank": "CCW",
+          "summary": {
+            "runs": 6,
+            "construction": {
+              "constructible": 6,
+              "unconstructible": 0,
+              "generated": 72,
+              "legal": 64,
+              "illegal": 8,
+              "connections": 64,
+              "direct": 59,
+              "pathValid": 64,
+              "rejected": 0,
+              "sideRoutes": 6,
+              "rearRoutes": 6,
+              "routeWaypoints": 64,
+              "meanPathLength": 8.536518959805132,
+              "meanPathWaypoints": 1.1262626262626263
+            },
+            "execution": {
+              "success": 3,
+              "constructionFailure": 0,
+              "executionFailure": 3,
+              "reached": 48,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 148.25,
+                "median": 43,
+                "p90": 162.80000000000018,
+                "maximum": 1648
+              },
+              "traversalTicks": {
+                "mean": 1186,
+                "median": 1338,
+                "p90": 1760.5,
+                "maximum": 1782
+              },
+              "travel": 494.0805795399937,
+              "netDisplacement": 72.0129290791847,
+              "frozenAngular": 2.4400469494750645,
+              "currentAngular": 2.4400469494750645,
+              "objectiveChanges": 51,
+              "blockedTicks": 0,
+              "stalledTicks": 74,
+              "longestStall": 13,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 1,
+              "rearRate": 0.3333333333333333,
+              "sectors": {
+                "FRONT": 5263,
+                "RIGHT": 0,
+                "REAR": 281,
+                "LEFT": 1724
+              },
+              "attacks": {
+                "FRONT": 84,
+                "RIGHT": 0,
+                "REAR": 8,
+                "LEFT": 48
+              },
+              "hits": {
+                "FRONT": 62,
+                "RIGHT": 0,
+                "REAR": 5,
+                "LEFT": 36
+              },
+              "damage": {
+                "FRONT": 372,
+                "RIGHT": 0,
+                "REAR": 30,
+                "LEFT": 216
+              },
+              "longestSide": {
+                "mean": 287.3333333333333,
+                "median": 262.5,
+                "p90": 429,
+                "maximum": 451
+              },
+              "longestRear": {
+                "mean": 46.833333333333336,
+                "median": 46.5,
+                "p90": 94,
+                "maximum": 94
+              }
+            },
+            "defender": {
+              "displacement": 0,
+              "rotation": 0,
+              "translated": 0,
+              "rejected": 0
+            },
+            "rngDraws": 322
+          }
+        }
+      ]
+    },
+    "moving": {
+      "overall": {
+        "runs": 64,
+        "construction": {
+          "constructible": 64,
+          "unconstructible": 0,
+          "generated": 768,
+          "legal": 583,
+          "illegal": 185,
+          "connections": 583,
+          "direct": 551,
+          "pathValid": 583,
+          "rejected": 0,
+          "sideRoutes": 64,
+          "rearRoutes": 48,
+          "routeWaypoints": 583,
+          "meanPathLength": 6.344806920473386,
+          "meanPathWaypoints": 1.0720068993506497
+        },
+        "execution": {
+          "success": 60,
+          "constructionFailure": 0,
+          "executionFailure": 4,
+          "reached": 557,
+          "failed": 0,
+          "waypointTicks": {
+            "mean": 92.2064631956912,
+            "median": 78,
+            "p90": 143,
+            "maximum": 1648
+          },
+          "traversalTicks": {
+            "mean": 802.484375,
+            "median": 715,
+            "p90": 1527.4000000000003,
+            "maximum": 1782
+          },
+          "travel": 3635.6237842202404,
+          "netDisplacement": 45.547643067171045,
+          "frozenAngular": 2.5694813597594846,
+          "currentAngular": 2.105592571130003,
+          "objectiveChanges": 561,
+          "blockedTicks": 8,
+          "stalledTicks": 1061,
+          "longestStall": 30,
+          "replans": 0,
+          "pathFailures": 0
+        },
+        "facing": {
+          "sideRate": 0,
+          "rearRate": 0,
+          "sectors": {
+            "FRONT": 51466,
+            "RIGHT": 46,
+            "REAR": 0,
+            "LEFT": 16
+          },
+          "attacks": {
+            "FRONT": 1448,
+            "RIGHT": 12,
+            "REAR": 0,
+            "LEFT": 8
+          },
+          "hits": {
+            "FRONT": 1102,
+            "RIGHT": 8,
+            "REAR": 0,
+            "LEFT": 5
+          },
+          "damage": {
+            "FRONT": 6612,
+            "RIGHT": 48,
+            "REAR": 0,
+            "LEFT": 30
+          },
+          "longestSide": {
+            "mean": 0.96875,
+            "median": 0,
+            "p90": 0,
+            "maximum": 31
+          },
+          "longestRear": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          }
+        },
+        "defender": {
+          "displacement": 8.082953339126389,
+          "rotation": 2.0340081949805486,
+          "translated": 34361,
+          "rejected": 17167
+        },
+        "rngDraws": 3380
+      },
+      "ratios": [
+        {
+          "ratio": 0,
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 145,
+              "illegal": 47,
+              "connections": 145,
+              "direct": 136,
+              "pathValid": 145,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 12,
+              "routeWaypoints": 145,
+              "meanPathLength": 6.621620879651552,
+              "meanPathWaypoints": 1.072646103896104
+            },
+            "execution": {
+              "success": 14,
+              "constructionFailure": 0,
+              "executionFailure": 2,
+              "reached": 134,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 97.96268656716418,
+                "median": 78,
+                "p90": 147.20000000000002,
+                "maximum": 1387
+              },
+              "traversalTicks": {
+                "mean": 820.4375,
+                "median": 715,
+                "p90": 1431,
+                "maximum": 1782
+              },
+              "travel": 931.3782395861925,
+              "netDisplacement": 48.763736028580716,
+              "frozenAngular": 2.41882564842335,
+              "currentAngular": 2.41882564842335,
+              "objectiveChanges": 136,
+              "blockedTicks": 4,
+              "stalledTicks": 226,
+              "longestStall": 20,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 13176,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "attacks": {
+                "FRONT": 364,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 272,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 1632,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "longestSide": {
+                "mean": 0.5,
+                "median": 0,
+                "p90": 0,
+                "maximum": 8
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 0,
+              "rotation": 2.4417027671458245,
+              "translated": 0,
+              "rejected": 13184
+            },
+            "rngDraws": 848
+          }
+        },
+        {
+          "ratio": 0.25,
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 147,
+              "illegal": 45,
+              "connections": 147,
+              "direct": 140,
+              "pathValid": 147,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 12,
+              "routeWaypoints": 147,
+              "meanPathLength": 6.097055017461033,
+              "meanPathWaypoints": 1.0705627705627705
+            },
+            "execution": {
+              "success": 15,
+              "constructionFailure": 0,
+              "executionFailure": 1,
+              "reached": 139,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 91.14388489208633,
+                "median": 78,
+                "p90": 143,
+                "maximum": 1648
+              },
+              "traversalTicks": {
+                "mean": 791.8125,
+                "median": 715,
+                "p90": 1402,
+                "maximum": 1727
+              },
+              "travel": 878.87011588541,
+              "netDisplacement": 43.192795713636585,
+              "frozenAngular": 2.5664058645943837,
+              "currentAngular": 2.2135617693903695,
+              "objectiveChanges": 140,
+              "blockedTicks": 0,
+              "stalledTicks": 344,
+              "longestStall": 21,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 12727,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 352,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 275,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 1650,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "longestSide": {
+                "mean": 0.9375,
+                "median": 0,
+                "p90": 3.5,
+                "maximum": 8
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 6.836488403556164,
+              "rotation": 2.141332226104096,
+              "translated": 12196,
+              "rejected": 546
+            },
+            "rngDraws": 832
+          }
+        },
+        {
+          "ratio": 0.4,
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 144,
+              "illegal": 48,
+              "connections": 144,
+              "direct": 136,
+              "pathValid": 144,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 12,
+              "routeWaypoints": 144,
+              "meanPathLength": 6.643908048700336,
+              "meanPathWaypoints": 1.0857142857142856
+            },
+            "execution": {
+              "success": 15,
+              "constructionFailure": 0,
+              "executionFailure": 1,
+              "reached": 137,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 95.77372262773723,
+                "median": 78,
+                "p90": 147.40000000000006,
+                "maximum": 1387
+              },
+              "traversalTicks": {
+                "mean": 820.0625,
+                "median": 715,
+                "p90": 1331,
+                "maximum": 1761
+              },
+              "travel": 941.6398534979651,
+              "netDisplacement": 48.431110589316575,
+              "frozenAngular": 2.564384421691441,
+              "currentAngular": 1.8808572829359123,
+              "objectiveChanges": 138,
+              "blockedTicks": 4,
+              "stalledTicks": 264,
+              "longestStall": 20,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 13160,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 364,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 274,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 1644,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 11.513409395292442,
+              "rotation": 1.7664204519550717,
+              "translated": 11194,
+              "rejected": 1966
+            },
+            "rngDraws": 836
+          }
+        },
+        {
+          "ratio": 0.5,
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 147,
+              "illegal": 45,
+              "connections": 147,
+              "direct": 139,
+              "pathValid": 147,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 12,
+              "routeWaypoints": 147,
+              "meanPathLength": 6.0166437360806375,
+              "meanPathWaypoints": 1.0591044372294371
+            },
+            "execution": {
+              "success": 16,
+              "constructionFailure": 0,
+              "executionFailure": 0,
+              "reached": 147,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 84.63945578231292,
+                "median": 78,
+                "p90": 133.4000000000001,
+                "maximum": 659
+              },
+              "traversalTicks": {
+                "mean": 777.625,
+                "median": 701,
+                "p90": 1275,
+                "maximum": 1574
+              },
+              "travel": 883.7355752506749,
+              "netDisplacement": 41.80292993715041,
+              "frozenAngular": 2.7283095043287657,
+              "currentAngular": 1.9091255837703813,
+              "objectiveChanges": 147,
+              "blockedTicks": 0,
+              "stalledTicks": 227,
+              "longestStall": 30,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 12403,
+                "RIGHT": 31,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "attacks": {
+                "FRONT": 368,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 281,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 1686,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "longestSide": {
+                "mean": 2.4375,
+                "median": 0,
+                "p90": 4,
+                "maximum": 31
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 13.981915557656944,
+              "rotation": 1.7865773347172023,
+              "translated": 10971,
+              "rejected": 1471
+            },
+            "rngDraws": 864
+          }
+        }
+      ],
+      "terrains": [
+        {
+          "terrain": "OPEN",
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 167,
+              "illegal": 25,
+              "connections": 167,
+              "direct": 151,
+              "pathValid": 167,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 16,
+              "routeWaypoints": 167,
+              "meanPathLength": 8.695805968697844,
+              "meanPathWaypoints": 1.1451704545454544
+            },
+            "execution": {
+              "success": 12,
+              "constructionFailure": 0,
+              "executionFailure": 4,
+              "reached": 141,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 135.87943262411346,
+                "median": 47,
+                "p90": 297,
+                "maximum": 1648
+              },
+              "traversalTicks": {
+                "mean": 1197.4375,
+                "median": 1258,
+                "p90": 1761,
+                "maximum": 1782
+              },
+              "travel": 1367.8968747941378,
+              "netDisplacement": 67.97592153888603,
+              "frozenAngular": 2.935659370100055,
+              "currentAngular": 2.052761682735389,
+              "objectiveChanges": 145,
+              "blockedTicks": 8,
+              "stalledTicks": 405,
+              "longestStall": 30,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 19266,
+                "RIGHT": 46,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "attacks": {
+                "FRONT": 408,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 282,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 5
+              },
+              "damage": {
+                "FRONT": 1692,
+                "RIGHT": 48,
+                "REAR": 0,
+                "LEFT": 30
+              },
+              "longestSide": {
+                "mean": 3.875,
+                "median": 0,
+                "p90": 8,
+                "maximum": 31
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 13.313455988837338,
+              "rotation": 1.7948508675492827,
+              "translated": 13117,
+              "rejected": 6211
+            },
+            "rngDraws": 964
+          }
+        },
+        {
+          "terrain": "OBSTACLE_ADJACENT",
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 112,
+              "illegal": 80,
+              "connections": 112,
+              "direct": 96,
+              "pathValid": 112,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 16,
+              "routeWaypoints": 112,
+              "meanPathLength": 7.118936253991503,
+              "meanPathWaypoints": 1.1428571428571426
+            },
+            "execution": {
+              "success": 16,
+              "constructionFailure": 0,
+              "executionFailure": 0,
+              "reached": 112,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 103.78571428571429,
+                "median": 78.5,
+                "p90": 296,
+                "maximum": 317
+              },
+              "traversalTicks": {
+                "mean": 726.5,
+                "median": 726.5,
+                "p90": 1012,
+                "maximum": 1012
+              },
+              "travel": 812.8269094261091,
+              "netDisplacement": 41.910390725447186,
+              "frozenAngular": 2.3498412741633996,
+              "currentAngular": 2.103214786470347,
+              "objectiveChanges": 112,
+              "blockedTicks": 0,
+              "stalledTicks": 304,
+              "longestStall": 9,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 11624,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 352,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 279,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 1674,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 6.272718076375717,
+              "rotation": 2.103214786470357,
+              "translated": 6572,
+              "rejected": 5052
+            },
+            "rngDraws": 816
+          }
+        },
+        {
+          "terrain": "BOUNDARY_ADJACENT",
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 112,
+              "illegal": 80,
+              "connections": 112,
+              "direct": 112,
+              "pathValid": 112,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 0,
+              "routeWaypoints": 112,
+              "meanPathLength": 5.1189363984161105,
+              "meanPathWaypoints": 1
+            },
+            "execution": {
+              "success": 16,
+              "constructionFailure": 0,
+              "executionFailure": 0,
+              "reached": 112,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 71.64285714285714,
+                "median": 78,
+                "p90": 98,
+                "maximum": 244
+              },
+              "traversalTicks": {
+                "mean": 501.5,
+                "median": 501.5,
+                "p90": 715,
+                "maximum": 715
+              },
+              "travel": 573.9999999999993,
+              "netDisplacement": 33.29386449786576,
+              "frozenAngular": 1.8249936355235938,
+              "currentAngular": 1.636804994248606,
+              "objectiveChanges": 112,
+              "blockedTicks": 0,
+              "stalledTicks": 0,
+              "longestStall": 0,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 8024,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 288,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 223,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 1338,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 4.827927226023027,
+              "rotation": 1.6368049942486111,
+              "translated": 5258,
+              "rejected": 2766
+            },
+            "rngDraws": 688
+          }
+        },
+        {
+          "terrain": "CONGESTION",
+          "summary": {
+            "runs": 16,
+            "construction": {
+              "constructible": 16,
+              "unconstructible": 0,
+              "generated": 192,
+              "legal": 192,
+              "illegal": 0,
+              "connections": 192,
+              "direct": 192,
+              "pathValid": 192,
+              "rejected": 0,
+              "sideRoutes": 16,
+              "rearRoutes": 16,
+              "routeWaypoints": 192,
+              "meanPathLength": 4.445549060788101,
+              "meanPathWaypoints": 1
+            },
+            "execution": {
+              "success": 16,
+              "constructionFailure": 0,
+              "executionFailure": 0,
+              "reached": 192,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 65.375,
+                "median": 78,
+                "p90": 89.20000000000005,
+                "maximum": 203
+              },
+              "traversalTicks": {
+                "mean": 784.5,
+                "median": 804,
+                "p90": 1101,
+                "maximum": 1101
+              },
+              "travel": 880.899999999996,
+              "netDisplacement": 39.01039550648528,
+              "frozenAngular": 3.167431159250893,
+              "currentAngular": 2.6295888210656697,
+              "objectiveChanges": 192,
+              "blockedTicks": 0,
+              "stalledTicks": 352,
+              "longestStall": 20,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 12552,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 318,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 1908,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 7.917712065269471,
+              "rotation": 2.6011621316539433,
+              "translated": 9414,
+              "rejected": 3138
+            },
+            "rngDraws": 912
+          }
+        }
+      ],
+      "speeds": [
+        {
+          "speed": "light",
+          "summary": {
+            "runs": 32,
+            "construction": {
+              "constructible": 32,
+              "unconstructible": 0,
+              "generated": 384,
+              "legal": 292,
+              "illegal": 92,
+              "connections": 292,
+              "direct": 279,
+              "pathValid": 292,
+              "rejected": 0,
+              "sideRoutes": 32,
+              "rearRoutes": 24,
+              "routeWaypoints": 292,
+              "meanPathLength": 6.241892697172712,
+              "meanPathWaypoints": 1.0591517857142856
+            },
+            "execution": {
+              "success": 32,
+              "constructionFailure": 0,
+              "executionFailure": 0,
+              "reached": 292,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 53.27739726027397,
+                "median": 32,
+                "p90": 98,
+                "maximum": 660
+              },
+              "traversalTicks": {
+                "mean": 486.15625,
+                "median": 441,
+                "p90": 686.5,
+                "maximum": 1067
+              },
+              "travel": 1854.3529566284615,
+              "netDisplacement": 46.232895963074455,
+              "frozenAngular": 2.6168473556157195,
+              "currentAngular": 2.272355562023377,
+              "objectiveChanges": 292,
+              "blockedTicks": 0,
+              "stalledTicks": 717,
+              "longestStall": 30,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 15511,
+                "RIGHT": 38,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "attacks": {
+                "FRONT": 516,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 378,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 2268,
+                "RIGHT": 30,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "longestSide": {
+                "mean": 1.4375,
+                "median": 0,
+                "p90": 0,
+                "maximum": 31
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 5.071079457412479,
+              "rotation": 2.2849493925894095,
+              "translated": 11260,
+              "rejected": 4297
+            },
+            "rngDraws": 1280
+          }
+        },
+        {
+          "speed": "assault",
+          "summary": {
+            "runs": 32,
+            "construction": {
+              "constructible": 32,
+              "unconstructible": 0,
+              "generated": 384,
+              "legal": 291,
+              "illegal": 93,
+              "connections": 291,
+              "direct": 272,
+              "pathValid": 291,
+              "rejected": 0,
+              "sideRoutes": 32,
+              "rearRoutes": 24,
+              "routeWaypoints": 291,
+              "meanPathLength": 6.447721143774067,
+              "meanPathWaypoints": 1.0848620129870128
+            },
+            "execution": {
+              "success": 28,
+              "constructionFailure": 0,
+              "executionFailure": 4,
+              "reached": 265,
+              "failed": 0,
+              "waypointTicks": {
+                "mean": 135.10188679245283,
+                "median": 79,
+                "p90": 280.9999999999998,
+                "maximum": 1648
+              },
+              "traversalTicks": {
+                "mean": 1118.8125,
+                "median": 1039,
+                "p90": 1724.6000000000001,
+                "maximum": 1782
+              },
+              "travel": 1781.270827591782,
+              "netDisplacement": 44.86239017126765,
+              "frozenAngular": 2.5221153639032496,
+              "currentAngular": 1.9388295802366295,
+              "objectiveChanges": 269,
+              "blockedTicks": 8,
+              "stalledTicks": 344,
+              "longestStall": 20,
+              "replans": 0,
+              "pathFailures": 0
+            },
+            "facing": {
+              "sideRate": 0,
+              "rearRate": 0,
+              "sectors": {
+                "FRONT": 35955,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "attacks": {
+                "FRONT": 932,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 724,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 4344,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "longestSide": {
+                "mean": 0.5,
+                "median": 0,
+                "p90": 0,
+                "maximum": 8
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              }
+            },
+            "defender": {
+              "displacement": 11.094827220840296,
+              "rotation": 1.7830669973716882,
+              "translated": 23101,
+              "rejected": 12870
+            },
+            "rngDraws": 2100
+          }
+        }
+      ]
+    },
+    "repeat": {
+      "hash": "2e9c5a272d77d3e29bcd8754e9d4ffcaedfda7ca527ffe214ecb79bbe0a205d8",
+      "specs": [
+        {
+          "attackerSpeed": "light",
+          "flank": "CW",
+          "defenderMode": "STATIC",
+          "reverseRatio": 0,
+          "terrain": "OPEN",
+          "seed": "0000000010b00000"
+        },
+        {
+          "attackerSpeed": "light",
+          "flank": "CW",
+          "defenderMode": "STATIC",
+          "reverseRatio": 0,
+          "terrain": "OPEN",
+          "seed": "0000000010b00010"
+        },
+        {
+          "attackerSpeed": "light",
+          "flank": "CW",
+          "defenderMode": "REVERSE",
+          "reverseRatio": 0,
+          "terrain": "OPEN",
+          "seed": "0000000010b000c0"
+        },
+        {
+          "attackerSpeed": "light",
+          "flank": "CW",
+          "defenderMode": "REVERSE",
+          "reverseRatio": 0.25,
+          "terrain": "OPEN",
+          "seed": "0000000010b00100"
+        },
+        {
+          "attackerSpeed": "assault",
+          "flank": "CW",
+          "defenderMode": "STATIC",
+          "reverseRatio": 0,
+          "terrain": "OPEN",
+          "seed": "0000000010b00070"
+        },
+        {
+          "attackerSpeed": "assault",
+          "flank": "CW",
+          "defenderMode": "STATIC",
+          "reverseRatio": 0,
+          "terrain": "OPEN",
+          "seed": "0000000010b00080"
+        }
+      ]
+    }
+  }
+}

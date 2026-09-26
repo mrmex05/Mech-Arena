@@ -1,0 +1,20 @@
+Stage 10H — Prevalidated Angular Route Capability
+Analysis hash: a5e9b429137e0c7fbd3a7e5b92edc1538ac9e44756b65f8843969b2f8335ed27
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 76 (12 static, 64 moving)
+
+STATIC OPEN: construct 12/12; execute 7/12; reached 97/127; stalled 144; path failures 0
+MOVING: construct 64/64; execute 60/64; side 0.0%; rear 0.0%
+
+Reverse 0%: construct 16/16; execute 14/16; side 0.0%; rear 0.0%
+Reverse 25%: construct 16/16; execute 15/16; side 0.0%; rear 0.0%
+Reverse 40%: construct 16/16; execute 15/16; side 0.0%; rear 0.0%
+Reverse 50%: construct 16/16; execute 16/16; side 0.0%; rear 0.0%
+
+OPEN: construct 16/16; execute 12/16; path failures 0
+OBSTACLE_ADJACENT: construct 16/16; execute 16/16; path failures 0
+BOUNDARY_ADJACENT: construct 16/16; execute 16/16; path failures 0
+CONGESTION: construct 16/16; execute 16/16; path failures 0
+
+Repeat hash: 2e9c5a272d77d3e29bcd8754e9d4ffcaedfda7ca527ffe214ecb79bbe0a205d8
+Diagnostic evidence only; production movement and AI remain unchanged.
