@@ -4,6 +4,8 @@ Stage 10B adds no production dependency. `experiments/stage10b-flanking` constru
 
 Stage 10C follows the same boundary. `experiments/stage10c-orientation` varies only diagnostic defender objectives and turn-rate counterfactuals, then observes heading, velocity, attacker bearing, facing exposure, and combat events. No diagnostic field enters MatchState or replay identity.
 
+Stage 10D deliberately keeps reverse translation inside `experiments/stage10d-reverse-movement`. It invokes production movement for the attacker and production thermal/combat/damage phases, while the experimental defender step uses shared turn-rate and clearance primitives. Moving this into production would require an explicit travel direction separate from chassis facing and corresponding event/replay/renderer review.
+
 This document describes the implemented architecture through Stage 8D.
 
 Stage 8B adds no gameplay architecture. `large-cohort.ts` is a reporting-only consumer of completed headless results. It creates a separate `stage8b-analysis-v1` canonical analysis hash, excluding wall-clock performance and leaving gameplay, telemetry, replay, and match identities unchanged.

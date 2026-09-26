@@ -38,6 +38,8 @@ Stage 10B preserves that control hash and adds non-production capability experim
 
 Stage 10C holds the Light-like attacker and Stage 10B controller constant while varying defender objective and turn rate. Closing presents front armor because production movement rotates the chassis toward its destination; retreating instead presents rear armor because translation is forward-only along body facing. Lateral movement predictably presents side armor. This is locomotion evidence only and does not approve reverse movement or facing-aware AI.
 
+Stage 10D adds an experiment-local backstep primitive, not production locomotion. Ratios 0/25/50/75/100% retain actual chassis facing toward the attacker and validate each backward segment against production static clearance, bounds, and live separation. The model preserves front armor and permits ordinary fire, but the Assault-speed defender never opens distance from the Light and becomes heavily clearance-limited near terrain.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

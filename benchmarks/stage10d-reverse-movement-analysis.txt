@@ -1,0 +1,17 @@
+Stage 10D — Reverse/Backpedal Locomotion Feasibility
+Analysis hash: 372801dd703195505a36dc7494e3f641b65b62360cefe5001db6be98d9fc63f0
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 288
+
+STATIONARY: flank 100.0%; front 19089; rear 8739; net distance -22.19
+CLOSING: flank 47.2%; front 57449; rear 26; net distance -35.06
+PRODUCTION_RETREAT: flank 100.0%; front 12485; rear 50180; net distance -22.36
+
+Reverse 0%: flank 5.6%; front 64613; rear 0; net distance -36.56; static rejects 0
+Reverse 25%: flank 2.8%; front 64698; rear 0; net distance -27.26; static rejects 30542
+Reverse 50%: flank 0.0%; front 64699; rear 0; net distance -28.27; static rejects 46331
+Reverse 75%: flank 0.0%; front 64700; rear 0; net distance -27.93; static rejects 52566
+Reverse 100%: flank 0.0%; front 64700; rear 0; net distance -27.80; static rejects 55454
+
+Repeat hash: ebe93f999a579dcf421c26454b8e190acefce26e41fff8acbf98f26d39e08554
+Experimental evidence only; no production reverse locomotion or AI is implemented.

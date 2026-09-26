@@ -34,6 +34,8 @@ Stage 10B is diagnostic only. A non-production controller drives defender-relati
 
 Stage 10C isolates defender orientation without changing production behavior. Closing aligns movement and body heading toward the attacker and holds median front-angle error to 0.042 radians; lateral objectives present side armor, while retreat rotates the body almost exactly away from the attacker and exposes the rear. Current locomotion cannot translate away while maintaining front presentation because velocity is tied to facing.
 
+Stage 10D evaluates reverse translation offline only. An experimental defender faces the attacker with production turn limits while translating backward through production bounds/static-clearance checks. Reverse preserved front presentation and reduced flanking, but no tested Assault-speed ratio maintained separation from the faster Light; obstacle-backed runs frequently rejected movement. No production reverse capability is implemented.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -74,6 +76,7 @@ npm run analyze:stage9f
 npm run analyze:stage10a
 npm run analyze:stage10b
 npm run analyze:stage10c
+npm run analyze:stage10d
 ```
 
 ## Deterministic replay contract

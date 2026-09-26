@@ -4,6 +4,8 @@
 
 `stage10c-defender-orientation.{json,txt}` records 144 orientation-isolation runs across six diagnostic defender objectives, three turn rates, and mirrored orientations. It is non-authoritative evidence about current forward-only locomotion.
 
+`stage10d-reverse-movement-analysis.{json,txt}` records 288 experimental reverse-locomotion runs across five speed ratios, three turn rates, open/obstacle-backed geometry, and mirrored orientations. The reverse primitive is diagnostic only.
+
 `stage9a-combat-analysis.json` and `.txt` are non-authoritative causal-analysis evidence. They contain the unchanged Stage 8D control plus mirror-build FFAs and full-arena spawn-filtered/swapped duels. They are historical experimental results, not balance targets or design authority.
 
 `stage9b-chassis-loadout-factorial.json` and `.txt` are non-authoritative factorial evidence. They preserve separate body, loadout, opponent, spawn-relationship, and side-orientation dimensions. Experimental hybrids are not production builds and the report is not balance authority.

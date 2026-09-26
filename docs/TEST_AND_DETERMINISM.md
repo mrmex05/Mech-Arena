@@ -36,6 +36,8 @@ Stage 10B reproduces that batch hash unchanged. Its 432 diagnostic runs produce 
 
 Stage 10C again reproduces production batch hash `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. Its 144 diagnostic runs produce analysis hash `92932a73fc7c2a17f67f3e231a9f2575568f9295e791f796df70e4b75f736e6f` and representative repeat hash `5126bed41cb62a56d7d4900ae3a9a81de3ccae245ef6d690877ad94252f261df`. Defender objective selection and all orientation measurements consume zero RNG.
 
+Stage 10D reproduces the same production control. Its 288 diagnostic runs produce analysis hash `372801dd703195505a36dc7494e3f641b65b62360cefe5001db6be98d9fc63f0` and representative repeat hash `ebe93f999a579dcf421c26454b8e190acefce26e41fff8acbf98f26d39e08554`. Experimental reverse translation and clearance diagnostics consume zero RNG.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

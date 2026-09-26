@@ -2,6 +2,7 @@
 
 | Flanking capability analysis | DIAGNOSTIC | Stage 10B exercises production movement/combat through a defender-relative experimental controller; no production flanking or rear-defense AI. |
 | Defender orientation analysis | DIAGNOSTIC | Stage 10C measures objective→movement→body-facing coupling; no reverse movement or facing-aware AI. |
+| Reverse locomotion feasibility | DIAGNOSTIC | Stage 10D tests experiment-local backward translation; production movement remains forward-only. |
 
 This registry prevents planned or historical ideas from being mistaken for implementation authority.
 

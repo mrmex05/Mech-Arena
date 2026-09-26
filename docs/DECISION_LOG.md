@@ -15,6 +15,13 @@
 - Preserve forward-only production locomotion: retreat rotates the chassis toward the retreat destination and therefore presents rear armor.
 - Do not infer approval for backpedaling, torso rotation, or facing-aware policy.
 
+## Stage 10D — test reverse locomotion offline
+
+- Keep reverse movement out of production MatchState and Balanced AI.
+- Test five explicit ratios from 0% through 100% of forward speed.
+- Face the attacker using production turn limits; translate opposite actual facing only after production-style clearance checks.
+- Record that front preservation is mechanically feasible, but separation and obstacle handling remain limiting constraints.
+
 ## Stage 9A — controlled evidence precedes tuning
 
 - **Decision:** Treat the Stage 8D 1,000-match FFA as control; add same-build mirror FFAs and full-arena, spawn-filtered, side-swapped 1v1s through the authoritative simulator.
