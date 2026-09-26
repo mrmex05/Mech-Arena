@@ -25,6 +25,7 @@ export type Stage10iMode = typeof STAGE10I_MODES[number];
 export type Stage10iCapability = "light" | "medium" | "assault";
 export type Stage10iTerrain = "OPEN" | "OBSTACLE_ADJACENT" | "BOUNDARY_ADJACENT" | "CONGESTION";
 export type Stage10iFlank = "CW" | "CCW";
+export type Stage10iDefenseModel = "CURRENT_STAGE10E" | "ORDINARY_MOVEMENT_COUPLED" | "TURN_LIMITED_TRANSLATION_COUPLED";
 
 export const STAGE10I_POLICY = Object.freeze({
   decisionIntervalTicks: 15,
@@ -89,6 +90,7 @@ export interface Stage10iSpec {
   readonly reverseRatio: 0 | 0.25 | 0.4 | 0.5;
   readonly terrain: Stage10iTerrain;
   readonly flank: Stage10iFlank;
+  readonly defenseModel?: Stage10iDefenseModel;
 }
 
 interface RouteState { route: ValidatedRoute; points: readonly Vector2[]; index: number; createdTick: number; center: Vector2; targetFacing: number; previousPosition: Vector2; noProgress: number; }
@@ -149,6 +151,7 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
   const [first, second] = actors as [CombatantState, CombatantState]; place(spec, first, second, blockers);
   for (const c of match.combatants) c.ai.nextDecisionTick = Number.MAX_SAFE_INTEGER;
   const ds = [diagnostic(), diagnostic()], routes: (RouteState | undefined)[] = [undefined, undefined], previous = [{ ...first.position! }, { ...second.position! }];
+  const defenseModel=spec.defenseModel??"CURRENT_STAGE10E";
   let seen = match.events.length, ticks = 0;
   for (let localTick = 0; localTick < EXPERIMENT_ACTIVE_TICKS && first.lifecycle === "ACTIVE" && second.lifecycle === "ACTIVE"; localTick++) {
     match.tick++; ticks++; const pair: [CombatantState, CombatantState][] = [[first, second], [second, first]], reverseSteps: ({ displacement: number; reason?: string } | undefined)[] = [undefined, undefined];
@@ -171,6 +174,8 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
         if (stale) { d.routesRegenerated++; d.regenerationReasons[stale] = (d.regenerationReasons[stale] ?? 0) + 1; delete actor.navigation; routes[i] = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick); if (routes[i]) d.routesConstructed++; else { d.routeFailures++; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } }
         const active = routes[i]; if (active) { const point = active.points[active.index]!; if (!actor.navigation || distance(actor.navigation.objective, point) > 1e-9) { if (!setMovementObjective(match, actor.id, point)) { d.routeFailures++; routes[i] = undefined; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } } }
       } else if (d.mode === "ENGAGE_FRONTALLY") setMovementObjective(match, actor.id, { ...target.position! });
+      else if(d.mode==="FACING_DEFENSE"&&defenseModel==="ORDINARY_MOVEMENT_COUPLED")setMovementObjective(match,actor.id,{...target.position!});
+      else if(d.mode==="FACING_DEFENSE"&&defenseModel==="TURN_LIMITED_TRANSLATION_COUPLED"){const dx=actor.position!.x-target.position!.x,dy=actor.position!.y-target.position!.y,len=Math.hypot(dx,dy)||1;setMovementObjective(match,actor.id,{x:actor.position!.x+dx/len*15,y:actor.position!.y+dy/len*15});}
       else delete actor.navigation;
     }
     for (const b of blockers) delete b.navigation;
@@ -178,7 +183,7 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
     for (let i = 0; i < 2; i++) {
       const [actor, target] = pair[i]!, d = ds[i]!, moved = distance(previous[i]!, actor.position!); d.travel += moved; previous[i] = { ...actor.position! }; const route = routes[i];
       if (route) { route.noProgress = moved < 1e-6 ? route.noProgress + 1 : 0; route.previousPosition = { ...actor.position! }; const point = route.points[route.index]!; if (distance(actor.position!, point) <= MOVEMENT_CONFIG.waypointTolerance) { route.index++; delete actor.navigation; if (route.index >= route.points.length) { d.routesCompleted++; routes[i] = undefined; d.mode = "ENGAGE_FRONTALLY"; d.modeSince = match.tick; } } }
-      if (d.mode === "FACING_DEFENSE" && hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!)) { delete actor.navigation; const rr = stepExperimentalReverse(match, actor, target, spec.reverseRatio); reverseSteps[i] = { displacement: rr.displacement, reason: rr.reason }; d.reverseTicks++; d.reverseDistance += rr.displacement; if (rr.displacement === 0 && spec.reverseRatio > 0) d.reverseRejected++; }
+      if (d.mode === "FACING_DEFENSE"&&defenseModel==="CURRENT_STAGE10E" && hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!)) { delete actor.navigation; const rr = stepExperimentalReverse(match, actor, target, spec.reverseRatio); reverseSteps[i] = { displacement: rr.displacement, reason: rr.reason }; d.reverseTicks++; d.reverseDistance += rr.displacement; if (rr.displacement === 0 && spec.reverseRatio > 0) d.reverseRejected++; }
       d.modeTicks[d.mode]++; d.heatIntegral += actor.heat.current;
       const incomingFace = classifyAttackFacing(actor.position!, actor.facingRadians!, target.position!, target.position!); d.facingTicks[incomingFace]++;
       if (incomingFace === "REAR") { d.rearRun++; d.sideRun = 0; if (d.timeToRear === undefined) d.timeToRear = localTick; } else if (incomingFace === "LEFT" || incomingFace === "RIGHT") { d.sideRun++; d.rearRun = 0; if (d.timeToSide === undefined) d.timeToSide = localTick; } else { d.sideRun = d.rearRun = 0; }

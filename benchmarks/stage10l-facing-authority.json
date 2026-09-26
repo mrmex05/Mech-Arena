@@ -1,0 +1,2493 @@
+{
+  "analysisHash": "c2c0f672bd5a0651d53dd1fe88dfbdeafad9c6a50441f1db44ed7da1e9c592ae",
+  "deterministic": {
+    "schemaVersion": "stage10l-facing-authority-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 384,
+      "matchups": [
+        [
+          "light",
+          "assault"
+        ],
+        [
+          "medium",
+          "assault"
+        ],
+        [
+          "light",
+          "light"
+        ],
+        [
+          "assault",
+          "assault"
+        ]
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ],
+      "models": [
+        "CURRENT_STAGE10E",
+        "ORDINARY_MOVEMENT_COUPLED",
+        "TURN_LIMITED_TRANSLATION_COUPLED"
+      ]
+    },
+    "overall": {
+      "runs": 384,
+      "classifications": {
+        "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 78,
+        "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+        "MOVEMENT_COUPLING_CREATES_OPENING": 8,
+        "TERRAIN_CREATES_OPENING": 29,
+        "REVERSE_PRESERVES_PRESENTATION": 60,
+        "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 209,
+        "AMBIGUOUS": 0
+      },
+      "presentation": {
+        "ticks": 331395,
+        "front": 179008,
+        "side": 18543,
+        "rear": 133844,
+        "frontPercent": 0.54016505982287,
+        "sidePercent": 0.055954374688815464,
+        "rearPercent": 0.4038805654883145,
+        "meanError": 1.3546766548437656,
+        "medianRunError": 0.0025930406572345355,
+        "p90RunError": 3.141013415414655,
+        "maximumError": 3.141592653589793,
+        "longestSide": 308,
+        "longestRear": 1760
+      },
+      "exposure": {
+        "any": 96,
+        "atLeast15": 96,
+        "atLeast30": 96,
+        "atLeast60": 96
+      },
+      "authority": {
+        "trackable": 328695,
+        "untrackable": 2700,
+        "deficitIntegral": 802.8111857429793,
+        "peakRequired": 2.7462199184607528,
+        "longestDeficit": 67
+      },
+      "coupling": {
+        "forward": 7340.515495420025,
+        "reverse": 1145.9891778487786,
+        "lateral": 3896.886241302828,
+        "translating": 250523,
+        "stationaryRotation": 16846,
+        "rotatingTranslation": 189804,
+        "meanMovementFacingAngle": 1.088940645930962,
+        "rejected": 7907
+      },
+      "exploitation": {
+        "attacks": 3356,
+        "hits": 2075,
+        "armorDamage": 9850
+      }
+    },
+    "models": [
+      {
+        "model": "CURRENT_STAGE10E",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 22,
+            "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+            "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+            "TERRAIN_CREATES_OPENING": 0,
+            "REVERSE_PRESERVES_PRESENTATION": 60,
+            "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 46,
+            "AMBIGUOUS": 0
+          },
+          "presentation": {
+            "ticks": 76320,
+            "front": 76320,
+            "side": 0,
+            "rear": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "meanError": 0.0005950589012467375,
+            "medianRunError": 0,
+            "p90RunError": 0.0009594621831675809,
+            "maximumError": 0.3863704778219059,
+            "longestSide": 0,
+            "longestRear": 0
+          },
+          "exposure": {
+            "any": 0,
+            "atLeast15": 0,
+            "atLeast30": 0,
+            "atLeast60": 0
+          },
+          "authority": {
+            "trackable": 76091,
+            "untrackable": 229,
+            "deficitIntegral": 71.11290757072922,
+            "peakRequired": 2.356840827438056,
+            "longestDeficit": 38
+          },
+          "coupling": {
+            "forward": 0,
+            "reverse": 1073.8493843852145,
+            "lateral": 61.54449998151255,
+            "translating": 52832,
+            "stationaryRotation": 10010,
+            "rotatingTranslation": 27828,
+            "meanMovementFacingAngle": 3.0705086094881,
+            "rejected": 7907
+          },
+          "exploitation": {
+            "attacks": 0,
+            "hits": 0,
+            "armorDamage": 0
+          }
+        }
+      },
+      {
+        "model": "ORDINARY_MOVEMENT_COUPLED",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 56,
+            "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+            "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+            "TERRAIN_CREATES_OPENING": 0,
+            "REVERSE_PRESERVES_PRESENTATION": 0,
+            "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 72,
+            "AMBIGUOUS": 0
+          },
+          "presentation": {
+            "ticks": 88320,
+            "front": 88320,
+            "side": 0,
+            "rear": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "meanError": 0.01315286375628349,
+            "medianRunError": 0.006600500427152767,
+            "p90RunError": 0.02266712513305329,
+            "maximumError": 0.684751717753949,
+            "longestSide": 0,
+            "longestRear": 0
+          },
+          "exposure": {
+            "any": 0,
+            "atLeast15": 0,
+            "atLeast30": 0,
+            "atLeast60": 0
+          },
+          "authority": {
+            "trackable": 87173,
+            "untrackable": 1147,
+            "deficitIntegral": 432.58492754318996,
+            "peakRequired": 2.7462199184607528,
+            "longestDeficit": 59
+          },
+          "coupling": {
+            "forward": 2879.5131180629623,
+            "reverse": 6.508805640066175,
+            "lateral": 1703.2689796767318,
+            "translating": 88224,
+            "stationaryRotation": 0,
+            "rotatingTranslation": 80840,
+            "meanMovementFacingAngle": 0.6629206965247474,
+            "rejected": 0
+          },
+          "exploitation": {
+            "attacks": 16,
+            "hits": 10,
+            "armorDamage": 60
+          }
+        }
+      },
+      {
+        "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+            "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+            "MOVEMENT_COUPLING_CREATES_OPENING": 8,
+            "TERRAIN_CREATES_OPENING": 29,
+            "REVERSE_PRESERVES_PRESENTATION": 0,
+            "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 91,
+            "AMBIGUOUS": 0
+          },
+          "presentation": {
+            "ticks": 166755,
+            "front": 14368,
+            "side": 18543,
+            "rear": 133844,
+            "frontPercent": 0.0861623339629996,
+            "sidePercent": 0.11119906449581722,
+            "rearPercent": 0.8026386015411832,
+            "meanError": 2.68493295079399,
+            "medianRunError": 3.1246013652319977,
+            "p90RunError": 3.1415926535897922,
+            "maximumError": 3.141592653589793,
+            "longestSide": 308,
+            "longestRear": 1760
+          },
+          "exposure": {
+            "any": 96,
+            "atLeast15": 96,
+            "atLeast30": 96,
+            "atLeast60": 96
+          },
+          "authority": {
+            "trackable": 165431,
+            "untrackable": 1324,
+            "deficitIntegral": 299.1133506290608,
+            "peakRequired": 2.0830562310170464,
+            "longestDeficit": 67
+          },
+          "coupling": {
+            "forward": 4461.00237735706,
+            "reverse": 65.6309878234975,
+            "lateral": 2132.0727616445843,
+            "translating": 109467,
+            "stationaryRotation": 6836,
+            "rotatingTranslation": 81136,
+            "meanMovementFacingAngle": 0.47592471753028703,
+            "rejected": 0
+          },
+          "exploitation": {
+            "attacks": 3340,
+            "hits": 2065,
+            "armorDamage": 9790
+          }
+        }
+      }
+    ],
+    "matchups": [
+      {
+        "matchup": "light-vs-assault",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 6,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 18,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 8,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 21750,
+                "front": 21750,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.0017247820816568512,
+                "medianRunError": 0,
+                "p90RunError": 0.001317821468209744,
+                "maximumError": 0.3863704778219059,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 21601,
+                "untrackable": 149,
+                "deficitIntegral": 59.35076876977655,
+                "peakRequired": 2.356840827438056,
+                "longestDeficit": 38
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 353.9416819760357,
+                "lateral": 25.173875150309645,
+                "translating": 16485,
+                "stationaryRotation": 4697,
+                "rotatingTranslation": 14000,
+                "meanMovementFacingAngle": 3.039922063314317,
+                "rejected": 408
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 20,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 12,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 26295,
+                "front": 26295,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.015782420806539074,
+                "medianRunError": 0.007686616823562975,
+                "p90RunError": 0.05406521923385975,
+                "maximumError": 0.684751717753949,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 25526,
+                "untrackable": 769,
+                "deficitIntegral": 307.5546648590848,
+                "peakRequired": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "coupling": {
+                "forward": 1182.1922925089966,
+                "reverse": 2.415703576656002,
+                "lateral": 336.8686443691191,
+                "translating": 26263,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 24797,
+                "meanMovementFacingAngle": 0.28992543228375783,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 2,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 30,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 54675,
+                "front": 7863,
+                "side": 12304,
+                "rear": 34508,
+                "frontPercent": 0.14381344307270233,
+                "sidePercent": 0.22503886602652035,
+                "rearPercent": 0.6311476909007773,
+                "meanError": 2.325300636361636,
+                "medianRunError": 2.745809755635841,
+                "p90RunError": 3.140772840783637,
+                "maximumError": 3.141592653589793,
+                "longestSide": 308,
+                "longestRear": 1708
+              },
+              "exposure": {
+                "any": 32,
+                "atLeast15": 32,
+                "atLeast30": 32,
+                "atLeast60": 32
+              },
+              "authority": {
+                "trackable": 53551,
+                "untrackable": 1124,
+                "deficitIntegral": 278.22350398713144,
+                "peakRequired": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "coupling": {
+                "forward": 1556.4973029099517,
+                "reverse": 65.6309878234975,
+                "lateral": 1064.2320801547928,
+                "translating": 42824,
+                "stationaryRotation": 3472,
+                "rotatingTranslation": 37864,
+                "meanMovementFacingAngle": 0.6613248019471797,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 1176,
+                "hits": 700,
+                "armorDamage": 3602
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "medium-vs-assault",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 8,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 18,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 6,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 21195,
+                "front": 21195,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.00037275164712449564,
+                "medianRunError": 0,
+                "p90RunError": 0.0013041360154756993,
+                "maximumError": 0.1055167374059156,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 21115,
+                "untrackable": 80,
+                "deficitIntegral": 11.762138800952677,
+                "peakRequired": 1.6825781876885415,
+                "longestDeficit": 26
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 314.6329283430807,
+                "lateral": 36.34991930759388,
+                "translating": 15443,
+                "stationaryRotation": 5309,
+                "rotatingTranslation": 13820,
+                "meanMovementFacingAngle": 3.007005763753736,
+                "rejected": 602
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 4,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 28,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 31335,
+                "front": 31335,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.01061504249044829,
+                "medianRunError": 0.006459400183648434,
+                "p90RunError": 0.02018635464800678,
+                "maximumError": 0.6714168204079307,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 30957,
+                "untrackable": 378,
+                "deficitIntegral": 125.03026268410503,
+                "peakRequired": 2.2793186667674092,
+                "longestDeficit": 59
+              },
+              "coupling": {
+                "forward": 1333.3110937575925,
+                "reverse": 4.091532658840956,
+                "lateral": 587.5803824953166,
+                "translating": 31303,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 30313,
+                "meanMovementFacingAngle": 0.4273110644720088,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 10,
+                "armorDamage": 60
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 3,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 29,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 54480,
+                "front": 6089,
+                "side": 5375,
+                "rear": 43016,
+                "frontPercent": 0.11176578560939794,
+                "sidePercent": 0.09866005873715125,
+                "rearPercent": 0.7895741556534508,
+                "meanError": 2.6121735774537593,
+                "medianRunError": 3.129089346967632,
+                "p90RunError": 3.1407186050579954,
+                "maximumError": 3.141592653589793,
+                "longestSide": 152,
+                "longestRear": 1706
+              },
+              "exposure": {
+                "any": 32,
+                "atLeast15": 32,
+                "atLeast30": 32,
+                "atLeast60": 32
+              },
+              "authority": {
+                "trackable": 54280,
+                "untrackable": 200,
+                "deficitIntegral": 20.889846641929374,
+                "peakRequired": 1.848310016881669,
+                "longestDeficit": 32
+              },
+              "coupling": {
+                "forward": 1853.51973642913,
+                "reverse": 0,
+                "lateral": 995.7958447952396,
+                "translating": 44660,
+                "stationaryRotation": 2276,
+                "rotatingTranslation": 39924,
+                "meanMovementFacingAngle": 0.4977212823451403,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 1204,
+                "hits": 736,
+                "armorDamage": 3526
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "light-vs-light",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 0,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 0,
+                "lateral": 0,
+                "translating": 0,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 0,
+                "meanMovementFacingAngle": 0,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 0,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 0,
+                "lateral": 0,
+                "translating": 0,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 0,
+                "meanMovementFacingAngle": 0,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 0,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 0,
+                "lateral": 0,
+                "translating": 0,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 0,
+                "meanMovementFacingAngle": 0,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "assault-vs-assault",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 8,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 24,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 0,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 33375,
+                "front": 33375,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 1.2401687214946833e-8,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0.0001513591816166837,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 33375,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0.011285993520218085,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 405.27477406609813,
+                "lateral": 0.02070552360903841,
+                "translating": 20904,
+                "stationaryRotation": 4,
+                "rotatingTranslation": 8,
+                "meanMovementFacingAngle": 3.141542558031468,
+                "rejected": 6897
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 32,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 0,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 30690,
+                "front": 30690,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.013491033411821994,
+                "medianRunError": 0.017038964317384497,
+                "p90RunError": 0.017038964317386274,
+                "maximumError": 0.01704339417509715,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 30690,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 1.022603650505829,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 364.0097317963714,
+                "reverse": 0.0015694045692158827,
+                "lateral": 778.8199528122967,
+                "translating": 30658,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 25730,
+                "meanMovementFacingAngle": 1.223011470120807,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 8,
+                "TERRAIN_CREATES_OPENING": 24,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 0,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 57600,
+                "front": 416,
+                "side": 864,
+                "rear": 56320,
+                "frontPercent": 0.007222222222222222,
+                "sidePercent": 0.015,
+                "rearPercent": 0.9777777777777777,
+                "meanError": 3.095120927376706,
+                "medianRunError": 3.141592653589787,
+                "p90RunError": 3.141592653589793,
+                "maximumError": 3.141592653589793,
+                "longestSide": 27,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 32,
+                "atLeast15": 32,
+                "atLeast30": 32,
+                "atLeast60": 32
+              },
+              "authority": {
+                "trackable": 57600,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0.5054640318687476,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 1050.9853380179775,
+                "reverse": 0,
+                "lateral": 72.04483669454915,
+                "translating": 21983,
+                "stationaryRotation": 1088,
+                "rotatingTranslation": 3348,
+                "meanMovementFacingAngle": 0.07047469707355268,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 960,
+                "hits": 629,
+                "armorDamage": 2662
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "terrains": [
+      {
+        "terrain": "OPEN",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 6,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 18,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 8,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 22335,
+                "front": 22335,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 5.0175939210806154e-9,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0.00005603398011366778,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 22335,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0.6620065099509986,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 341.46613703305604,
+                "lateral": 0.010352761810326832,
+                "translating": 17373,
+                "stationaryRotation": 2328,
+                "rotatingTranslation": 9109,
+                "meanMovementFacingAngle": 3.141562514939235,
+                "rejected": 1044
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 16,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 22950,
+                "front": 22950,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.010007325725708284,
+                "medianRunError": 0.0077198724534039975,
+                "p90RunError": 0.017038964317386274,
+                "maximumError": 0.029880402109476734,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 22905,
+                "untrackable": 45,
+                "deficitIntegral": 7.098985426292803,
+                "peakRequired": 1.754480761689159,
+                "longestDeficit": 1
+              },
+              "coupling": {
+                "forward": 769.76998782229,
+                "reverse": 0.36212733081833653,
+                "lateral": 378.48105680264575,
+                "translating": 22926,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 21245,
+                "meanMovementFacingAngle": 0.6036897126350534,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 10,
+                "armorDamage": 60
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 8,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 43200,
+                "front": 640,
+                "side": 1272,
+                "rear": 41288,
+                "frontPercent": 0.014814814814814815,
+                "sidePercent": 0.029444444444444443,
+                "rearPercent": 0.9557407407407408,
+                "meanError": 3.021058425328755,
+                "medianRunError": 3.1272847939374455,
+                "p90RunError": 3.1415926535897842,
+                "maximumError": 3.141592653589793,
+                "longestSide": 70,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 43200,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 1.3015061457398502,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 1426.4435799317039,
+                "reverse": 0,
+                "lateral": 432.95362852836877,
+                "translating": 30320,
+                "stationaryRotation": 1688,
+                "rotatingTranslation": 25560,
+                "meanMovementFacingAngle": 0.294651929511237,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 800,
+                "hits": 476,
+                "armorDamage": 2110
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "OBSTACLE_ADJACENT",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 4,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 6,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 22,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 14340,
+                "front": 14340,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.0004632046415817785,
+                "medianRunError": 0,
+                "p90RunError": 0.001306945944373688,
+                "maximumError": 0.10101432534852783,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 14340,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0.7776487457182668,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 138.8791867168493,
+                "lateral": 20.53552080720415,
+                "translating": 7932,
+                "stationaryRotation": 2515,
+                "rotatingTranslation": 4051,
+                "meanMovementFacingAngle": 2.9906586394186574,
+                "rejected": 3126
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 12,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 19665,
+                "front": 19665,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.01635443489552972,
+                "medianRunError": 0.005740913182812335,
+                "p90RunError": 0.04042773684069396,
+                "maximumError": 0.6077419109154416,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 19301,
+                "untrackable": 364,
+                "deficitIntegral": 108.14286733727096,
+                "peakRequired": 2.156644520114348,
+                "longestDeficit": 32
+              },
+              "coupling": {
+                "forward": 624.7503759008515,
+                "reverse": 1.8634784302737901,
+                "lateral": 380.00452632295503,
+                "translating": 19641,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 16873,
+                "meanMovementFacingAngle": 0.6848314713515231,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 8,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 43200,
+                "front": 3900,
+                "side": 8252,
+                "rear": 31048,
+                "frontPercent": 0.09027777777777778,
+                "sidePercent": 0.19101851851851853,
+                "rearPercent": 0.7187037037037037,
+                "meanError": 2.5410941459276524,
+                "medianRunError": 2.6590214295170433,
+                "p90RunError": 3.141592653589793,
+                "maximumError": 3.141592653589793,
+                "longestSide": 285,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 43056,
+                "untrackable": 144,
+                "deficitIntegral": 51.44237512966111,
+                "peakRequired": 2.0830562310170464,
+                "longestDeficit": 9
+              },
+              "coupling": {
+                "forward": 1052.6218216480827,
+                "reverse": 33.50082391273382,
+                "lateral": 535.8373227869047,
+                "translating": 27103,
+                "stationaryRotation": 2644,
+                "rotatingTranslation": 19352,
+                "meanMovementFacingAngle": 0.5169865586709343,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 992,
+                "hits": 662,
+                "armorDamage": 3134
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "BOUNDARY_ADJACENT",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 6,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 18,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 8,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 19395,
+                "front": 19395,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.0019990940301576727,
+                "medianRunError": 0,
+                "p90RunError": 0.00149366009068647,
+                "maximumError": 0.3863704778219059,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 19166,
+                "untrackable": 229,
+                "deficitIntegral": 71.11290757072922,
+                "peakRequired": 2.356840827438056,
+                "longestDeficit": 38
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 308.41711597938297,
+                "lateral": 30.76569132594987,
+                "translating": 12059,
+                "stationaryRotation": 2661,
+                "rotatingTranslation": 6653,
+                "meanMovementFacingAngle": 2.9294871706477217,
+                "rejected": 2873
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 12,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 23715,
+                "front": 23715,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.009822624969072767,
+                "medianRunError": 0.006499725850815707,
+                "p90RunError": 0.017038964317386274,
+                "maximumError": 0.1209636366988498,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 23495,
+                "untrackable": 220,
+                "deficitIntegral": 47.24620283696506,
+                "peakRequired": 1.9660806624514748,
+                "longestDeficit": 18
+              },
+              "coupling": {
+                "forward": 800.5610586246584,
+                "reverse": 2.223558521676436,
+                "lateral": 411.21250504139874,
+                "translating": 23691,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 21733,
+                "meanMovementFacingAngle": 0.6112957538018324,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 13,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 19,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 37155,
+                "front": 8672,
+                "side": 6839,
+                "rear": 21644,
+                "frontPercent": 0.23340061902839457,
+                "sidePercent": 0.18406674740950074,
+                "rearPercent": 0.5825326335621047,
+                "meanError": 2.134581499407714,
+                "medianRunError": 1.0644622820347471,
+                "p90RunError": 3.1415926535897887,
+                "maximumError": 3.141592653589793,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 37083,
+                "untrackable": 72,
+                "deficitIntegral": 23.08803686319505,
+                "peakRequired": 2.068121711643549,
+                "longestDeficit": 8
+              },
+              "coupling": {
+                "forward": 938.6790482428146,
+                "reverse": 20.05185935949659,
+                "lateral": 268.8147158240457,
+                "translating": 22144,
+                "stationaryRotation": 816,
+                "rotatingTranslation": 8896,
+                "meanMovementFacingAngle": 0.34153856746981476,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 508,
+                "hits": 306,
+                "armorDamage": 1820
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "CONGESTION",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 6,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 18,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 8,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 20250,
+                "front": 20250,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 20250,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 0.5991962865606126,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 285.0869446559262,
+                "lateral": 10.232935086548217,
+                "translating": 15468,
+                "stationaryRotation": 2506,
+                "rotatingTranslation": 8015,
+                "meanMovementFacingAngle": 3.141592653589751,
+                "rejected": 864
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 16,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 21990,
+                "front": 21990,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.017164133159972773,
+                "medianRunError": 0.006665373174314482,
+                "p90RunError": 0.03099089367889549,
+                "maximumError": 0.684751717753949,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 21472,
+                "untrackable": 518,
+                "deficitIntegral": 270.096871942661,
+                "peakRequired": 2.7462199184607528,
+                "longestDeficit": 59
+              },
+              "coupling": {
+                "forward": 684.4316957151605,
+                "reverse": 2.0596413572976107,
+                "lateral": 533.5708915097325,
+                "translating": 21966,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 20989,
+                "meanMovementFacingAngle": 0.7608277586357829,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 8,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 43200,
+                "front": 1156,
+                "side": 2180,
+                "rear": 39864,
+                "frontPercent": 0.02675925925925926,
+                "sidePercent": 0.050462962962962966,
+                "rearPercent": 0.9227777777777778,
+                "meanError": 2.9659867481685454,
+                "medianRunError": 3.127428364799504,
+                "p90RunError": 3.1415926535897922,
+                "maximumError": 3.141592653589793,
+                "longestSide": 228,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 42092,
+                "untrackable": 1108,
+                "deficitIntegral": 224.58293863620463,
+                "peakRequired": 1.7753155172166046,
+                "longestDeficit": 67
+              },
+              "coupling": {
+                "forward": 1043.2579275344585,
+                "reverse": 12.078304551267117,
+                "lateral": 894.467094505263,
+                "translating": 29900,
+                "stationaryRotation": 1688,
+                "rotatingTranslation": 27328,
+                "meanMovementFacingAngle": 0.722049759645394,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 1040,
+                "hits": 621,
+                "armorDamage": 2726
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "ratios": [
+      {
+        "ratio": 0,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 22,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 10,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 15735,
+                "front": 15735,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.0009153138869647636,
+                "medianRunError": 0,
+                "p90RunError": 0,
+                "maximumError": 0.27985442078458433,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 15604,
+                "untrackable": 131,
+                "deficitIntegral": 35.58120272129814,
+                "peakRequired": 2.0830205573276572,
+                "longestDeficit": 38
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 8.993577891810578,
+                "lateral": 0.053256076396798815,
+                "translating": 224,
+                "stationaryRotation": 9204,
+                "rotatingTranslation": 224,
+                "meanMovementFacingAngle": 0,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 14,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 18,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 22725,
+                "front": 22725,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.012556055778013503,
+                "medianRunError": 0.006600500427152767,
+                "p90RunError": 0.022104309051486602,
+                "maximumError": 0.684751717753949,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 22471,
+                "untrackable": 254,
+                "deficitIntegral": 95.6563167866312,
+                "peakRequired": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "coupling": {
+                "forward": 713.7597345574478,
+                "reverse": 0.9013985540648053,
+                "lateral": 446.0630142878276,
+                "translating": 22701,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 20860,
+                "meanMovementFacingAngle": 0.6947851865255399,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 2,
+                "armorDamage": 12
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 2,
+                "TERRAIN_CREATES_OPENING": 8,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 22,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 42420,
+                "front": 4123,
+                "side": 4836,
+                "rear": 33461,
+                "frontPercent": 0.09719471947194719,
+                "sidePercent": 0.11400282885431401,
+                "rearPercent": 0.7888024516737387,
+                "meanError": 2.648830989122161,
+                "medianRunError": 3.1246013652319977,
+                "p90RunError": 3.141592653589792,
+                "maximumError": 3.141592653589793,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 42089,
+                "untrackable": 331,
+                "deficitIntegral": 74.77833765726518,
+                "peakRequired": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "coupling": {
+                "forward": 1097.7886610994235,
+                "reverse": 16.40774695587438,
+                "lateral": 528.4126286315337,
+                "translating": 26958,
+                "stationaryRotation": 1709,
+                "rotatingTranslation": 20236,
+                "meanMovementFacingAngle": 0.47946775900748967,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 844,
+                "hits": 514,
+                "armorDamage": 2476
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.25,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 20,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 12,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 17055,
+                "front": 17055,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.0013695511727181192,
+                "medianRunError": 0,
+                "p90RunError": 0.0006813364889215024,
+                "maximumError": 0.3863704778219059,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 16975,
+                "untrackable": 80,
+                "deficitIntegral": 30.698644106900915,
+                "peakRequired": 2.356840827438056,
+                "longestDeficit": 34
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 218.788786904816,
+                "lateral": 7.604448474126452,
+                "translating": 16919,
+                "stationaryRotation": 62,
+                "rotatingTranslation": 8974,
+                "meanMovementFacingAngle": 3.0869241012465554,
+                "rejected": 186
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 14,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 18,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 21945,
+                "front": 21945,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.012958601329727676,
+                "medianRunError": 0.006479563017232071,
+                "p90RunError": 0.022104309051486602,
+                "maximumError": 0.684751717753949,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 21683,
+                "untrackable": 262,
+                "deficitIntegral": 92.29151901854553,
+                "peakRequired": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "coupling": {
+                "forward": 720.025715120355,
+                "reverse": 1.284133386134972,
+                "lateral": 422.11896883389363,
+                "translating": 21921,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 20083,
+                "meanMovementFacingAngle": 0.6571787394904303,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 3,
+                "armorDamage": 18
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 2,
+                "TERRAIN_CREATES_OPENING": 7,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 23,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 41445,
+                "front": 3419,
+                "side": 4565,
+                "rear": 33461,
+                "frontPercent": 0.08249487272288575,
+                "sidePercent": 0.110145976595488,
+                "rearPercent": 0.8073591506816262,
+                "meanError": 2.6970934242536555,
+                "medianRunError": 3.1246013652319977,
+                "p90RunError": 3.141592653589792,
+                "maximumError": 3.141592653589793,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 41114,
+                "untrackable": 331,
+                "deficitIntegral": 74.77833765726518,
+                "peakRequired": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "coupling": {
+                "forward": 1121.3643804133683,
+                "reverse": 16.40774695587438,
+                "lateral": 534.9038815322418,
+                "translating": 27513,
+                "stationaryRotation": 1709,
+                "rotatingTranslation": 20303,
+                "meanMovementFacingAngle": 0.474868335756146,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 506,
+                "armorDamage": 2460
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.4,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 20,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 12,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 19665,
+                "front": 19665,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.00013730783579619978,
+                "medianRunError": 0,
+                "p90RunError": 0.0010872125036686955,
+                "maximumError": 0.08870324110362837,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 19665,
+                "untrackable": 0,
+                "deficitIntegral": 0,
+                "peakRequired": 1.3925734428050873,
+                "longestDeficit": 0
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 361.6535349547595,
+                "lateral": 20.032210209089914,
+                "translating": 17135,
+                "stationaryRotation": 318,
+                "rotatingTranslation": 8578,
+                "meanMovementFacingAngle": 3.0863909501688007,
+                "rejected": 2476
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 14,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 18,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 21150,
+                "front": 21150,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.013189606081932228,
+                "medianRunError": 0.0065692668539356625,
+                "p90RunError": 0.022104309051486602,
+                "maximumError": 0.684751717753949,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 20855,
+                "untrackable": 295,
+                "deficitIntegral": 101.2079091585763,
+                "peakRequired": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "coupling": {
+                "forward": 707.2421224726429,
+                "reverse": 2.7914274636431107,
+                "lateral": 397.6927123366992,
+                "translating": 21126,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 19295,
+                "meanMovementFacingAngle": 0.6385554699961133,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 3,
+                "armorDamage": 18
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 2,
+                "TERRAIN_CREATES_OPENING": 7,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 23,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 41445,
+                "front": 3407,
+                "side": 4577,
+                "rear": 33461,
+                "frontPercent": 0.08220533236819882,
+                "sidePercent": 0.11043551695017494,
+                "rearPercent": 0.8073591506816262,
+                "meanError": 2.6975614403450168,
+                "medianRunError": 3.1246013652319977,
+                "p90RunError": 3.141592653589792,
+                "maximumError": 3.141592653589793,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 41114,
+                "untrackable": 331,
+                "deficitIntegral": 74.77833765726518,
+                "peakRequired": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "coupling": {
+                "forward": 1128.8643804133685,
+                "reverse": 16.40774695587438,
+                "lateral": 534.9038815322424,
+                "translating": 27663,
+                "stationaryRotation": 1709,
+                "rotatingTranslation": 20303,
+                "meanMovementFacingAngle": 0.4722934071380127,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 526,
+                "armorDamage": 2408
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.5,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 20,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 12,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 23865,
+                "front": 23865,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.00020760852671781473,
+                "medianRunError": 0,
+                "p90RunError": 0.0013419240806327437,
+                "maximumError": 0.08003431268545924,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 23847,
+                "untrackable": 18,
+                "deficitIntegral": 4.833060742530183,
+                "peakRequired": 1.98741895333292,
+                "longestDeficit": 11
+              },
+              "coupling": {
+                "forward": 0,
+                "reverse": 484.41348463382843,
+                "lateral": 33.854585221899406,
+                "translating": 18554,
+                "stationaryRotation": 426,
+                "rotatingTranslation": 10052,
+                "meanMovementFacingAngle": 3.0779418484608394,
+                "rejected": 5245
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armorDamage": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 14,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 0,
+                "TERRAIN_CREATES_OPENING": 0,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 18,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 22500,
+                "front": 22500,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "meanError": 0.013910572648260521,
+                "medianRunError": 0.006665373174314482,
+                "p90RunError": 0.02018635464800678,
+                "maximumError": 0.684751717753949,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "any": 0,
+                "atLeast15": 0,
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "authority": {
+                "trackable": 22164,
+                "untrackable": 336,
+                "deficitIntegral": 143.4291825794368,
+                "peakRequired": 2.7462199184607528,
+                "longestDeficit": 59
+              },
+              "coupling": {
+                "forward": 738.4855459125148,
+                "reverse": 1.5318462362232863,
+                "lateral": 437.39428421831144,
+                "translating": 22476,
+                "stationaryRotation": 0,
+                "rotatingTranslation": 20602,
+                "meanMovementFacingAngle": 0.6592391441259758,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 2,
+                "armorDamage": 12
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_TRACKS_WITHIN_PHYSICAL_AUTHORITY": 0,
+                "ATTACKER_EXCEEDS_TURN_AUTHORITY": 0,
+                "MOVEMENT_COUPLING_CREATES_OPENING": 2,
+                "TERRAIN_CREATES_OPENING": 7,
+                "REVERSE_PRESERVES_PRESENTATION": 0,
+                "ATTACKER_ROUTE_FAILS_BEFORE_TEST": 23,
+                "AMBIGUOUS": 0
+              },
+              "presentation": {
+                "ticks": 41445,
+                "front": 3419,
+                "side": 4565,
+                "rear": 33461,
+                "frontPercent": 0.08249487272288575,
+                "sidePercent": 0.110145976595488,
+                "rearPercent": 0.8073591506816262,
+                "meanError": 2.697095253656593,
+                "medianRunError": 3.1246013652319977,
+                "p90RunError": 3.141592653589792,
+                "maximumError": 3.141592653589793,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "any": 24,
+                "atLeast15": 24,
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "authority": {
+                "trackable": 41114,
+                "untrackable": 331,
+                "deficitIntegral": 74.77833765726518,
+                "peakRequired": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "coupling": {
+                "forward": 1112.984955430898,
+                "reverse": 16.40774695587438,
+                "lateral": 533.8523699485643,
+                "translating": 27333,
+                "stationaryRotation": 1709,
+                "rotatingTranslation": 20294,
+                "meanMovementFacingAngle": 0.47716877632335636,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 519,
+                "armorDamage": 2446
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "680a0343117aec879b51b38c1c295e71758a30a5b96f8196f36137ac1b00b2e4",
+      "specs": [
+        {
+          "seed": "0000000010c0000c",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CW",
+          "defenseModel": "CURRENT_STAGE10E"
+        },
+        {
+          "seed": "0000000010c0000d",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CW",
+          "defenseModel": "ORDINARY_MOVEMENT_COUPLED"
+        },
+        {
+          "seed": "0000000010c0000e",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CW",
+          "defenseModel": "TURN_LIMITED_TRANSLATION_COUPLED"
+        },
+        {
+          "seed": "0000000010c0000f",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CCW",
+          "defenseModel": "CURRENT_STAGE10E"
+        },
+        {
+          "seed": "0000000010c00010",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CCW",
+          "defenseModel": "ORDINARY_MOVEMENT_COUPLED"
+        },
+        {
+          "seed": "0000000010c00011",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CCW",
+          "defenseModel": "TURN_LIMITED_TRANSLATION_COUPLED"
+        }
+      ]
+    }
+  }
+}

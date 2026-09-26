@@ -199,3 +199,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Participant ordering is not semantic role ownership.
 - **Status:** IMPLEMENTED in experimental reporting only.
 - **Consequences:** The corrected cohort contains no genuine defender-presentation loss; production integration remains deferred because facing defense appears nearly perfect and route abandonment is common.
+
+## Stage 10L: isolate facing authority from movement coupling
+
+- **Decision:** Compare the exact Stage 10E facing/reverse executor with two diagnostic production-navigation controls without changing physical turn rates or production gameplay.
+- **Reason:** Correct Stage 10K ownership showed perfect front presentation, leaving controller privilege versus raw turn authority unresolved.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** Ordinary closing movement also preserves front presentation; forcing travel away through ordinary forward-only navigation exposes rear armor because movement heading owns facing. This demonstrates a real authority difference, but not a healthy production retreat policy. Further production integration remains unapproved.

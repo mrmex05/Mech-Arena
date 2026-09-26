@@ -54,6 +54,8 @@ Stage 10J observes the unchanged experiment and finds that explicit facing defen
 
 Stage 10K corrects that reporting ownership without changing the policy. Angular evidence follows the actual angular-mode owner and presentation evidence follows the actual facing-defense owner. The corrected bounded evidence shows no defender-facing loss, so a further physical-permissiveness investigation is required before integration.
 
+Stage 10L performs that investigation diagnostically. The Stage 10E executor may rotate toward its target at the chassis turn limit while applying signed reverse translation, so facing and travel heading are independent; rotation has no angular acceleration or inertia. Ordinary production movement instead turns facing toward the path direction and translates forward. Stage 10L retains the same physical turn rates while comparing exact Stage 10E behavior, ordinary closing, and a target-opposed forward-translation counterfactual. The counterfactual exposes movement/facing coupling costs but is not a proposed production controller.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
