@@ -28,7 +28,8 @@
     "analyze:stage10b": "npm run build && node dist/src/tools/run-stage10b.js",
     "analyze:stage10c": "npm run build && node dist/src/tools/run-stage10c.js",
     "analyze:stage10d": "npm run build && node dist/src/tools/run-stage10d.js",
-    "analyze:stage10e": "npm run build && node dist/src/tools/run-stage10e.js"
+    "analyze:stage10e": "npm run build && node dist/src/tools/run-stage10e.js",
+    "analyze:stage10f": "npm run build && node dist/src/tools/run-stage10f.js"
   },
   "devDependencies": {
     "@types/node": "24.5.2",

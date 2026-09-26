@@ -188,3 +188,5 @@ Not implemented:
 ### Stage 10E reverse locomotion experiment
 
 Stage 10E is outside the authoritative match pipeline. Its executor separates actual chassis facing from reverse travel heading and applies production turn limits, radius-aware static clearance, arena bounds, live separation, firing, and damage. Candidate headings are deterministic and restricted to the reverse hemisphere. Existing navigation remains sufficient for geometric route discovery, but production reverse would require reverse-aware path execution or a small bounded local-clearance layer plus explicit movement mode/state. Existing production callers and replay identity are unchanged.
+
+Stage 10F adds only experiment-local objective generation. `CENTER` requests the defender's observed current position; `ANGULAR` requests a point 30 degrees around the defender's current observed bearing; `INTERCEPT` adds bounded lead from current observed defender velocity. Both flank directions are explicit, production navigation executes attacker objectives, and controller decisions consume no RNG. Production AI remains facing/reverse/angular unaware.

@@ -40,6 +40,8 @@ Stage 10D reproduces the same production control. Its 288 diagnostic runs produc
 
 Stage 10E again preserves production control `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. Its 216 diagnostic runs produce analysis hash `6f296a3ddcc9b01e18bd86d764c9ee68227da910a8bdf778326dd1aa9c2a71d8` and representative repeat hash `38020cc0e6dacd5a779039d9bfcfe26a2b76d847c2ae76ecb717fbf3d83ab860`. The experiment distinguishes chassis facing from signed reverse travel and uses stable bounded clearance candidates. Candidate selection, recovery, and measurements consume zero RNG; production movement and replay identity remain unchanged.
 
+Stage 10F preserves the same production control. Its 576 diagnostic runs produce analysis hash `a051cb44300c4318b6d0f4189f616e58f929fe83e8e7ae7b836d6a05abf32cb1` and representative repeat hash `68533c15498a652a74812b31fd10992054a633fca7c9620c39978f49242980a5`. Center/angular/intercept objective generation, side selection, interception, congestion setup, and analysis consume zero RNG; only ordinary production spawn and weapon draws remain.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

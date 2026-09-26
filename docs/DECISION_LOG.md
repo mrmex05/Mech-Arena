@@ -157,3 +157,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10D established tactical value but its direct backstep repeatedly struck terrain. The bounded candidate layer tests whether a small executor can recover without a second pathfinder or unrestricted strafing.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** Production AI, movement, versions, hashes, and replay behavior remain unchanged. Terrain recovery is feasible around obstacles, but arena boundaries can still legitimately pin a reverse-only command. No production ratio is selected.
+
+## Stage 10F: retain reverse as experimental after angular-controller isolation
+
+- **Decision:** Compare center chasing against simple 30-degree angular-lead and current-velocity intercept controllers without changing Stage 10E locomotion.
+- **Reason:** Stage 10E could not distinguish mechanical flank denial from controller limitations.
+- **Status:** IMPLEMENTED as diagnostic evidence only.
+- **Consequences:** Light speed increases angular generation relative to Assault speed, but the tested experimental controllers produce no meaningful flanks and show substantial moving-objective stalls. More bounded controller research is required before production reverse integration; gameplay identity remains unchanged.

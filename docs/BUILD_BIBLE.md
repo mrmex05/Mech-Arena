@@ -42,6 +42,8 @@ Stage 10D adds an experiment-local backstep primitive, not production locomotion
 
 Stage 10E tests a smaller production-design contract without changing production: desired chassis facing, reverse travel direction, and signed speed are distinct experimental inputs. Direct reverse is preferred; a stable sequence of ±15/30/45/60-degree candidates supplies local clearance recovery while excluding lateral/forward motion. Open and obstacle-adjacent cells improve useful translation over blind backsteps, while boundary-adjacent cells show that bounded local execution appropriately stops when no useful reverse route exists. No reverse ratio or tactical policy is approved.
 
+Stage 10F keeps that reverse executor unchanged and compares center chasing with 30-degree angular-lead and bounded current-velocity intercept objectives. Light speed creates more angle than Assault speed under the same controller, but neither experimental objective produces meaningful flank access in the full cohort. Moving-objective stalls, terrain sensitivity, and directional asymmetry prevent attributing the result solely to reverse physics. Production adoption is not approved.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

@@ -1,0 +1,24 @@
+Stage 10F — Angular Attacker / Reverse-Defense Isolation
+Analysis hash: a051cb44300c4318b6d0f4189f616e58f929fe83e8e7ae7b836d6a05abf32cb1
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 576
+
+CENTER: flank 2.1%; side 4078; rear 722; angular gain 9.088; travel/rad 2645.4; side attacks 120; rear attacks 16
+ANGULAR: flank 0.0%; side 184; rear 0; angular gain 3.456; travel/rad 3490.9; side attacks 44; rear attacks 0
+INTERCEPT: flank 0.0%; side 185; rear 0; angular gain 3.823; travel/rad 3323.8; side attacks 48; rear attacks 0
+
+CENTER 0%: flank 4.2%; gain 12.020; net separation -31.70
+CENTER 25%: flank 4.2%; gain 9.679; net separation -30.59
+CENTER 40%: flank 0.0%; gain 7.507; net separation -30.01
+CENTER 50%: flank 0.0%; gain 7.144; net separation -31.81
+ANGULAR 0%: flank 0.0%; gain 4.191; net separation -10.94
+ANGULAR 25%: flank 0.0%; gain 3.400; net separation -10.19
+ANGULAR 40%: flank 0.0%; gain 3.274; net separation -6.69
+ANGULAR 50%: flank 0.0%; gain 2.959; net separation -5.11
+INTERCEPT 0%: flank 0.0%; gain 4.223; net separation -13.31
+INTERCEPT 25%: flank 0.0%; gain 3.927; net separation -11.70
+INTERCEPT 40%: flank 0.0%; gain 3.926; net separation -8.85
+INTERCEPT 50%: flank 0.0%; gain 3.215; net separation -6.07
+
+Repeat hash: 68533c15498a652a74812b31fd10992054a633fca7c9620c39978f49242980a5
+Experimental evidence only; production reverse movement and angular AI remain unimplemented.

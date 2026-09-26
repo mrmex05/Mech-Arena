@@ -38,6 +38,8 @@ Stage 10D evaluates reverse translation offline only. An experimental defender f
 
 Stage 10E remains diagnostic and tests a minimum reverse-aware execution contract: desired chassis facing is independent from a signed reverse travel request, and blocked direct backsteps try a stable bounded set of clearance-checked headings no more than 60 degrees from directly backward. The 216-run report covers open, obstacle-adjacent, and boundary-adjacent relationships at 0/25/40/50 percent reverse speed. It does not enable reverse locomotion or facing-aware AI in production.
 
+Stage 10F compares the existing center-chasing control with diagnostic angular and current-velocity intercept objectives against the unchanged Stage 10E reverse executor. Across 576 controlled runs, the simple experimental controllers generated some angular motion but no meaningful flanks and were frequently stalled by moving-objective geometry; this negative result points to further controller research rather than production reverse integration.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -80,6 +82,7 @@ npm run analyze:stage10b
 npm run analyze:stage10c
 npm run analyze:stage10d
 npm run analyze:stage10e
+npm run analyze:stage10f
 ```
 
 ## Deterministic replay contract

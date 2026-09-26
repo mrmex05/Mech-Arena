@@ -4,6 +4,7 @@
 | Defender orientation analysis | DIAGNOSTIC | Stage 10C measures objective→movement→body-facing coupling; no reverse movement or facing-aware AI. |
 | Reverse locomotion feasibility | DIAGNOSTIC | Stage 10D tests experiment-local backward translation; production movement remains forward-only. |
 | Reverse-aware locomotion design | DIAGNOSTIC | Stage 10E separates facing from signed reverse travel and tests bounded clearance recovery; production movement/AI remain reverse-unaware. |
+| Angular attacker isolation | DIAGNOSTIC | Stage 10F compares center/angular/intercept objectives against Stage 10E reverse with speed, terrain, direction, and congestion controls; no production controller. |
 
 This registry prevents planned or historical ideas from being mistaken for implementation authority.
 

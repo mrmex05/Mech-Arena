@@ -1,0 +1,6022 @@
+{
+  "analysisHash": "a051cb44300c4318b6d0f4189f616e58f929fe83e8e7ae7b836d6a05abf32cb1",
+  "deterministic": {
+    "schemaVersion": "stage10f-angular-flanking-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 576,
+      "controllers": [
+        "CENTER",
+        "ANGULAR",
+        "INTERCEPT"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "attackerSpeeds": [
+        "light",
+        "assault"
+      ],
+      "defenderTurns": [
+        "assault",
+        "medium",
+        "light"
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "flankDirections": [
+        "CW",
+        "CCW"
+      ],
+      "seedsPerCell": 1,
+      "durationTicks": 1800,
+      "meaningfulFlank": "30 consecutive side/rear ticks plus committed fire"
+    },
+    "controllers": [
+      {
+        "controller": "CENTER",
+        "summary": {
+          "runs": 192,
+          "meaningfulFlanks": 4,
+          "meaningfulFlankRate": 0.020833333333333332,
+          "sectorTicks": {
+            "FRONT": 340800,
+            "RIGHT": 3868,
+            "REAR": 722,
+            "LEFT": 210
+          },
+          "opportunities": {
+            "FRONT": 2165,
+            "RIGHT": 25,
+            "REAR": 4,
+            "LEFT": 5
+          },
+          "attacks": {
+            "FRONT": 8660,
+            "RIGHT": 100,
+            "REAR": 16,
+            "LEFT": 20
+          },
+          "hits": {
+            "FRONT": 5865,
+            "RIGHT": 63,
+            "REAR": 12,
+            "LEFT": 10
+          },
+          "damage": {
+            "FRONT": 35190,
+            "RIGHT": 378,
+            "REAR": 72,
+            "LEFT": 60
+          },
+          "timeToSide": {
+            "mean": 220.95238095238096,
+            "median": 0,
+            "p90": 814,
+            "maximum": 1217
+          },
+          "timeToRear": {
+            "mean": 758,
+            "median": 758,
+            "p90": 758,
+            "maximum": 758
+          },
+          "longestSide": {
+            "mean": 14.458333333333334,
+            "median": 0,
+            "p90": 3,
+            "maximum": 762
+          },
+          "longestRear": {
+            "mean": 2.2083333333333335,
+            "median": 0,
+            "p90": 0,
+            "maximum": 212
+          },
+          "angular": {
+            "travel": 18.086002594088992,
+            "defenderRotation": 18.138377286617622,
+            "gain": 9.087533016322269,
+            "loss": 8.998468606454747,
+            "positiveTicks": 116714,
+            "stalledAdvantageTicks": 119088,
+            "perTravel": 0.06250857187229623,
+            "perSecond": 0.30291776721074243,
+            "beforeFirstShot": 0.02504191929310011,
+            "whileFiring": 21.277857867667834
+          },
+          "separation": {
+            "start": 35.10790603848438,
+            "minimum": 4.0102667202183735,
+            "mean": 10.361124283168134,
+            "end": 4.0796606049455795,
+            "net": -31.028245433538768,
+            "closurePerSecond": 1.034274847784627,
+            "withinEnvelopeTicks": 326644,
+            "excessivelyCloseTicks": 233106
+          },
+          "path": {
+            "travel": 24039.977328840996,
+            "objectiveChanges": 19688,
+            "replans": 163,
+            "blockedTicks": 7532,
+            "directionReversals": 3184,
+            "stalledTicks": 7484
+          },
+          "defender": {
+            "reverseTranslated": 225494,
+            "reverseRejected": 120106,
+            "reverseLateral": 73.84476153886033,
+            "pinnedTicks": 120106,
+            "shots": 8784,
+            "hits": 5637,
+            "damage": 33822,
+            "averageHeat": 59.164047067900235
+          },
+          "rngDraws": 18924
+        },
+        "ratios": [
+          {
+            "ratio": 0,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 2,
+              "meaningfulFlankRate": 0.041666666666666664,
+              "sectorTicks": {
+                "FRONT": 83883,
+                "RIGHT": 1647,
+                "REAR": 722,
+                "LEFT": 148
+              },
+              "opportunities": {
+                "FRONT": 527,
+                "RIGHT": 11,
+                "REAR": 4,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2108,
+                "RIGHT": 44,
+                "REAR": 16,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1439,
+                "RIGHT": 28,
+                "REAR": 12,
+                "LEFT": 5
+              },
+              "damage": {
+                "FRONT": 8634,
+                "RIGHT": 168,
+                "REAR": 72,
+                "LEFT": 30
+              },
+              "timeToSide": {
+                "mean": 115.6,
+                "median": 0,
+                "p90": 289,
+                "maximum": 289
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 20.729166666666668,
+                "median": 0,
+                "p90": 3.9000000000000554,
+                "maximum": 469
+              },
+              "longestRear": {
+                "mean": 8.833333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "angular": {
+                "travel": 23.30268490562304,
+                "defenderRotation": 23.155298150135867,
+                "gain": 12.019868731912409,
+                "loss": 11.28281606917777,
+                "positiveTicks": 38166,
+                "stalledAdvantageTicks": 13431,
+                "perTravel": 0.08985331764771608,
+                "perSecond": 0.400662291063747,
+                "beforeFirstShot": 0.035861794859579334,
+                "whileFiring": 6.815874724060754
+              },
+              "separation": {
+                "start": 35.44609644033283,
+                "minimum": 3.695105914042584,
+                "mean": 9.553037612720738,
+                "end": 3.7463925024018128,
+                "net": -31.69970393793099,
+                "closurePerSecond": 1.0566567979310342,
+                "withinEnvelopeTicks": 81923,
+                "excessivelyCloseTicks": 64276
+              },
+              "path": {
+                "travel": 6108.112896830558,
+                "objectiveChanges": 4260,
+                "replans": 0,
+                "blockedTicks": 6,
+                "directionReversals": 576,
+                "stalledTicks": 8
+              },
+              "defender": {
+                "reverseTranslated": 0,
+                "reverseRejected": 86400,
+                "reverseLateral": 0,
+                "pinnedTicks": 86400,
+                "shots": 2176,
+                "hits": 1406,
+                "damage": 8436,
+                "averageHeat": 58.52563271604861
+              },
+              "rngDraws": 4688
+            }
+          },
+          {
+            "ratio": 0.25,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 2,
+              "meaningfulFlankRate": 0.041666666666666664,
+              "sectorTicks": {
+                "FRONT": 84414,
+                "RIGHT": 1943,
+                "REAR": 0,
+                "LEFT": 43
+              },
+              "opportunities": {
+                "FRONT": 540,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2160,
+                "RIGHT": 48,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1440,
+                "RIGHT": 30,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 8640,
+                "RIGHT": 180,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 232.57142857142858,
+                "median": 0,
+                "p90": 814,
+                "maximum": 814
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 33.583333333333336,
+                "median": 0,
+                "p90": 9.500000000000021,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 19.558981088079804,
+                "defenderRotation": 19.68738915411709,
+                "gain": 9.678571258286256,
+                "loss": 9.880408244208555,
+                "positiveTicks": 30236,
+                "stalledAdvantageTicks": 27408,
+                "perTravel": 0.06511261726218544,
+                "perSecond": 0.3226190419428753,
+                "beforeFirstShot": 0.018941320757056363,
+                "whileFiring": 5.729685317230227
+              },
+              "separation": {
+                "start": 34.880731377407876,
+                "minimum": 4.216350978594751,
+                "mean": 10.040481837200343,
+                "end": 4.286794679027033,
+                "net": -30.593936698380833,
+                "closurePerSecond": 1.0197978899460283,
+                "withinEnvelopeTicks": 81856,
+                "excessivelyCloseTicks": 57768
+              },
+              "path": {
+                "travel": 6136.6354251707735,
+                "objectiveChanges": 5501,
+                "replans": 0,
+                "blockedTicks": 6,
+                "directionReversals": 1038,
+                "stalledTicks": 0
+              },
+              "defender": {
+                "reverseTranslated": 79977,
+                "reverseRejected": 6423,
+                "reverseLateral": 10.789156020297092,
+                "pinnedTicks": 6423,
+                "shots": 2212,
+                "hits": 1406,
+                "damage": 8436,
+                "averageHeat": 59.63462962962885
+              },
+              "rngDraws": 4764
+            }
+          },
+          {
+            "ratio": 0.4,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86122,
+                "RIGHT": 262,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 550,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2200,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1473,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 8838,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 405.6666666666667,
+                "median": 0,
+                "p90": 1217,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 3.125,
+                "median": 0,
+                "p90": 3.3000000000000043,
+                "maximum": 61
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 15.236174672337315,
+                "defenderRotation": 15.361723242577325,
+                "gain": 7.507318048247317,
+                "loss": 7.7288549698996505,
+                "positiveTicks": 25525,
+                "stalledAdvantageTicks": 38044,
+                "perTravel": 0.049455078046810326,
+                "perSecond": 0.25024393494157715,
+                "beforeFirstShot": 0.02530875164491671,
+                "whileFiring": 4.5404077118477275
+              },
+              "separation": {
+                "start": 34.31752874341776,
+                "minimum": 4.239579532993852,
+                "mean": 10.452170484392148,
+                "end": 4.308015868209972,
+                "net": -30.009512875207786,
+                "closurePerSecond": 1.0003170958402599,
+                "withinEnvelopeTicks": 81857,
+                "excessivelyCloseTicks": 56938
+              },
+              "path": {
+                "travel": 5843.345503984841,
+                "objectiveChanges": 5044,
+                "replans": 78,
+                "blockedTicks": 3512,
+                "directionReversals": 849,
+                "stalledTicks": 3518
+              },
+              "defender": {
+                "reverseTranslated": 73978,
+                "reverseRejected": 12422,
+                "reverseLateral": 23.51053346659543,
+                "pinnedTicks": 12422,
+                "shots": 2200,
+                "hits": 1439,
+                "damage": 8634,
+                "averageHeat": 59.30224537036961
+              },
+              "rngDraws": 4744
+            }
+          },
+          {
+            "ratio": 0.5,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86381,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "opportunities": {
+                "FRONT": 548,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2192,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1513,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9078,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.3958333333333333,
+                "median": 0,
+                "p90": 0,
+                "maximum": 8
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 14.246169710315883,
+                "defenderRotation": 14.34909859964018,
+                "gain": 7.144374026843103,
+                "loss": 7.10179514253304,
+                "positiveTicks": 22787,
+                "stalledAdvantageTicks": 40205,
+                "perTravel": 0.04561327453247325,
+                "perSecond": 0.2381458008947702,
+                "beforeFirstShot": 0.020055809910848026,
+                "whileFiring": 4.191890114529084
+              },
+              "separation": {
+                "start": 35.787267592779195,
+                "minimum": 3.8900304552423037,
+                "mean": 11.39880719835935,
+                "end": 3.9774393701435358,
+                "net": -31.80982822263567,
+                "closurePerSecond": 1.060327607421188,
+                "withinEnvelopeTicks": 81008,
+                "excessivelyCloseTicks": 54124
+              },
+              "path": {
+                "travel": 5951.883502854813,
+                "objectiveChanges": 4883,
+                "replans": 85,
+                "blockedTicks": 4008,
+                "directionReversals": 721,
+                "stalledTicks": 3958
+              },
+              "defender": {
+                "reverseTranslated": 71539,
+                "reverseRejected": 14861,
+                "reverseLateral": 39.54507205196782,
+                "pinnedTicks": 14861,
+                "shots": 2196,
+                "hits": 1386,
+                "damage": 8316,
+                "averageHeat": 59.1936805555548
+              },
+              "rngDraws": 4728
+            }
+          }
+        ],
+        "speeds": [
+          {
+            "speed": "light",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 4,
+              "meaningfulFlankRate": 0.041666666666666664,
+              "sectorTicks": {
+                "FRONT": 168079,
+                "RIGHT": 3848,
+                "REAR": 722,
+                "LEFT": 151
+              },
+              "opportunities": {
+                "FRONT": 1095,
+                "RIGHT": 24,
+                "REAR": 4,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 4380,
+                "RIGHT": 96,
+                "REAR": 16,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 2826,
+                "RIGHT": 60,
+                "REAR": 12,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 16956,
+                "RIGHT": 360,
+                "REAR": 72,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 356.9230769230769,
+                "median": 0,
+                "p90": 1136.4000000000003,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 28.09375,
+                "median": 0,
+                "p90": 13,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 4.416666666666667,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "angular": {
+                "travel": 29.65783761846136,
+                "defenderRotation": 29.62911879839396,
+                "gain": 14.829806006331316,
+                "loss": 14.828031466288623,
+                "positiveTicks": 66887,
+                "stalledAdvantageTicks": 40713,
+                "perTravel": 0.08153631305871191,
+                "perSecond": 0.4943268668777108,
+                "beforeFirstShot": 0.020894252391234464,
+                "whileFiring": 17.555152556881488
+              },
+              "separation": {
+                "start": 34.952945305730815,
+                "minimum": 3.4678542659094007,
+                "mean": 6.863778782257786,
+                "end": 3.603252526451102,
+                "net": -31.34969277927971,
+                "closurePerSecond": 1.0449897593093238,
+                "withinEnvelopeTicks": 168267,
+                "excessivelyCloseTicks": 144643
+              },
+              "path": {
+                "travel": 16512.703822707837,
+                "objectiveChanges": 10507,
+                "replans": 162,
+                "blockedTicks": 7470,
+                "directionReversals": 2120,
+                "stalledTicks": 7468
+              },
+              "defender": {
+                "reverseTranslated": 115216,
+                "reverseRejected": 57584,
+                "reverseLateral": 16.32463705370429,
+                "pinnedTicks": 57584,
+                "shots": 4492,
+                "hits": 2615,
+                "damage": 15690,
+                "averageHeat": 61.00639756944353
+              },
+              "rngDraws": 9664
+            }
+          },
+          {
+            "speed": "assault",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172721,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 59
+              },
+              "opportunities": {
+                "FRONT": 1070,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4280,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 3039,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 18234,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.8229166666666666,
+                "median": 0,
+                "p90": 0,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 6.5141675697166646,
+                "defenderRotation": 6.647635774841287,
+                "gain": 3.345260026313215,
+                "loss": 3.1689057466208688,
+                "positiveTicks": 49827,
+                "stalledAdvantageTicks": 78375,
+                "perTravel": 0.04348083068588063,
+                "perSecond": 0.11150866754377381,
+                "beforeFirstShot": 0.029189586194965755,
+                "whileFiring": 3.722705310786308
+              },
+              "separation": {
+                "start": 35.26286677123798,
+                "minimum": 4.552679174527348,
+                "mean": 13.858469784078485,
+                "end": 4.556068683440068,
+                "net": -30.706798087797925,
+                "closurePerSecond": 1.0235599362599308,
+                "withinEnvelopeTicks": 158377,
+                "excessivelyCloseTicks": 88463
+              },
+              "path": {
+                "travel": 7527.273506133166,
+                "objectiveChanges": 9181,
+                "replans": 1,
+                "blockedTicks": 62,
+                "directionReversals": 1064,
+                "stalledTicks": 16
+              },
+              "defender": {
+                "reverseTranslated": 110278,
+                "reverseRejected": 62522,
+                "reverseLateral": 57.52012448515604,
+                "pinnedTicks": 62522,
+                "shots": 4292,
+                "hits": 3022,
+                "damage": 18132,
+                "averageHeat": 57.32169656635721
+              },
+              "rngDraws": 9260
+            }
+          }
+        ],
+        "turns": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 4,
+              "meaningfulFlankRate": 0.0625,
+              "sectorTicks": {
+                "FRONT": 110465,
+                "RIGHT": 3851,
+                "REAR": 722,
+                "LEFT": 162
+              },
+              "opportunities": {
+                "FRONT": 710,
+                "RIGHT": 23,
+                "REAR": 4,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2840,
+                "RIGHT": 92,
+                "REAR": 16,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1934,
+                "RIGHT": 58,
+                "REAR": 12,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 11604,
+                "RIGHT": 348,
+                "REAR": 72,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 356.9230769230769,
+                "median": 0,
+                "p90": 1136.4000000000003,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 42.359375,
+                "median": 0,
+                "p90": 32,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 6.625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "angular": {
+                "travel": 17.794283105280083,
+                "defenderRotation": 17.672423462341545,
+                "gain": 9.05839439763861,
+                "loss": 8.735887526808833,
+                "positiveTicks": 38777,
+                "stalledAdvantageTicks": 40194,
+                "perTravel": 0.06315729451956023,
+                "perSecond": 0.30194647992128704,
+                "beforeFirstShot": 0.023072373338816732,
+                "whileFiring": 6.936848439045265
+              },
+              "separation": {
+                "start": 34.08336195272716,
+                "minimum": 3.657919259749841,
+                "mean": 9.474522030429089,
+                "end": 3.730734599412671,
+                "net": -30.35262735331448,
+                "closurePerSecond": 1.011754245110483,
+                "withinEnvelopeTicks": 110615,
+                "excessivelyCloseTicks": 78564
+              },
+              "path": {
+                "travel": 7977.130218593278,
+                "objectiveChanges": 6591,
+                "replans": 54,
+                "blockedTicks": 2493,
+                "directionReversals": 1142,
+                "stalledTicks": 2488
+              },
+              "defender": {
+                "reverseTranslated": 75770,
+                "reverseRejected": 39430,
+                "reverseLateral": 25.040716994186354,
+                "pinnedTicks": 39430,
+                "shots": 2952,
+                "hits": 1910,
+                "damage": 11460,
+                "averageHeat": 59.886302083332566
+              },
+              "rngDraws": 6352
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115196,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 733,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2932,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 2005,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 12030,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.0625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 4
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 18.124791725264032,
+                "defenderRotation": 18.234638699998925,
+                "gain": 9.106224640270113,
+                "loss": 9.01856613153067,
+                "positiveTicks": 38112,
+                "stalledAdvantageTicks": 40477,
+                "perTravel": 0.06222247147538215,
+                "perSecond": 0.30354082134233723,
+                "beforeFirstShot": 0.02706171383178657,
+                "whileFiring": 7.103977905285912
+              },
+              "separation": {
+                "start": 35.835510593390474,
+                "minimum": 3.7979106029251684,
+                "mean": 10.329567003302898,
+                "end": 3.861680028703326,
+                "net": -31.97383056468714,
+                "closurePerSecond": 1.0657943521562383,
+                "withinEnvelopeTicks": 108737,
+                "excessivelyCloseTicks": 77441
+              },
+              "path": {
+                "travel": 8043.9492596769,
+                "objectiveChanges": 6543,
+                "replans": 54,
+                "blockedTicks": 2496,
+                "directionReversals": 977,
+                "stalledTicks": 2502
+              },
+              "defender": {
+                "reverseTranslated": 75180,
+                "reverseRejected": 40020,
+                "reverseLateral": 20.687885800295845,
+                "pinnedTicks": 40020,
+                "shots": 2928,
+                "hits": 1894,
+                "damage": 11364,
+                "averageHeat": 59.2178703703696
+              },
+              "rngDraws": 6312
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115139,
+                "RIGHT": 13,
+                "REAR": 0,
+                "LEFT": 48
+              },
+              "opportunities": {
+                "FRONT": 722,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "attacks": {
+                "FRONT": 2888,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "hits": {
+                "FRONT": 1926,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 11556,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.953125,
+                "median": 0,
+                "p90": 2.1000000000000085,
+                "maximum": 13
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 18.3389329517229,
+                "defenderRotation": 18.508069697512408,
+                "gain": 9.097980011058082,
+                "loss": 9.240952161024747,
+                "positiveTicks": 39825,
+                "stalledAdvantageTicks": 38417,
+                "perTravel": 0.06214594962194647,
+                "perSecond": 0.30326600036860274,
+                "beforeFirstShot": 0.024991670708697025,
+                "whileFiring": 7.237031523336614
+              },
+              "separation": {
+                "start": 35.404845569335606,
+                "minimum": 4.574970297980115,
+                "mean": 11.279283815772448,
+                "end": 4.646567186720774,
+                "net": -30.75827838261482,
+                "closurePerSecond": 1.0252759460871612,
+                "withinEnvelopeTicks": 107292,
+                "excessivelyCloseTicks": 77101
+              },
+              "path": {
+                "travel": 8018.897850570811,
+                "objectiveChanges": 6554,
+                "replans": 55,
+                "blockedTicks": 2543,
+                "directionReversals": 1065,
+                "stalledTicks": 2494
+              },
+              "defender": {
+                "reverseTranslated": 74544,
+                "reverseRejected": 40656,
+                "reverseLateral": 28.11615874437814,
+                "pinnedTicks": 40656,
+                "shots": 2904,
+                "hits": 1833,
+                "damage": 10998,
+                "averageHeat": 58.38796874999922
+              },
+              "rngDraws": 6260
+            }
+          }
+        ],
+        "terrains": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86208,
+                "RIGHT": 104,
+                "REAR": 0,
+                "LEFT": 88
+              },
+              "opportunities": {
+                "FRONT": 461,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 5
+              },
+              "attacks": {
+                "FRONT": 1844,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 20
+              },
+              "hits": {
+                "FRONT": 1229,
+                "RIGHT": 14,
+                "REAR": 0,
+                "LEFT": 10
+              },
+              "damage": {
+                "FRONT": 7374,
+                "RIGHT": 84,
+                "REAR": 0,
+                "LEFT": 60
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 4,
+                "median": 0,
+                "p90": 13,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 15.194286911550089,
+                "defenderRotation": 15.820915186232392,
+                "gain": 7.775271861950011,
+                "loss": 7.419014222479938,
+                "positiveTicks": 31031,
+                "stalledAdvantageTicks": 26992,
+                "perTravel": 0.048871155580313436,
+                "perSecond": 0.2591757287316671,
+                "beforeFirstShot": 0.10016767717240044,
+                "whileFiring": 4.142115165714455
+              },
+              "separation": {
+                "start": 60.23162415393764,
+                "minimum": 5.472600858438992,
+                "mean": 22.27129683084448,
+                "end": 5.496788547756242,
+                "net": -54.7348356061814,
+                "closurePerSecond": 1.824494520206046,
+                "withinEnvelopeTicks": 67444,
+                "excessivelyCloseTicks": 39414
+              },
+              "path": {
+                "travel": 6527.75204141611,
+                "objectiveChanges": 4700,
+                "replans": 1,
+                "blockedTicks": 56,
+                "directionReversals": 300,
+                "stalledTicks": 24
+              },
+              "defender": {
+                "reverseTranslated": 58972,
+                "reverseRejected": 27428,
+                "reverseLateral": 17.829953106457907,
+                "pinnedTicks": 27428,
+                "shots": 1872,
+                "hits": 1160,
+                "damage": 6960,
+                "averageHeat": 48.83979938271568
+              },
+              "rngDraws": 4092
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1580,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9480,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 19.562325354867383,
+                "defenderRotation": 19.561891046946414,
+                "gain": 9.781162212608264,
+                "loss": 9.781162212608265,
+                "positiveTicks": 31810,
+                "stalledAdvantageTicks": 25562,
+                "perTravel": 0.07251275988673198,
+                "perSecond": 0.3260387404202753,
+                "beforeFirstShot": 0,
+                "whileFiring": 5.980721642952844
+              },
+              "separation": {
+                "start": 30,
+                "minimum": 3.417624228861852,
+                "mean": 6.625769484001089,
+                "end": 3.599917557029403,
+                "net": -26.400082442970596,
+                "closurePerSecond": 0.8800027480990193,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 67548
+              },
+              "path": {
+                "travel": 5966.923918634873,
+                "objectiveChanges": 4818,
+                "replans": 0,
+                "blockedTicks": 6,
+                "directionReversals": 2108,
+                "stalledTicks": 0
+              },
+              "defender": {
+                "reverseTranslated": 52740,
+                "reverseRejected": 33660,
+                "reverseLateral": 31.834624374598086,
+                "pinnedTicks": 33660,
+                "shots": 2304,
+                "hits": 1505,
+                "damage": 9030,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1531,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9186,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 10.747815942207962,
+                "defenderRotation": 10.747778814280878,
+                "gain": 5.373907044852707,
+                "loss": 5.373907044852707,
+                "positiveTicks": 17291,
+                "stalledAdvantageTicks": 53298,
+                "perTravel": 0.04091356495734042,
+                "perSecond": 0.17913023482842352,
+                "beforeFirstShot": 0,
+                "whileFiring": 3.3416574107390495
+              },
+              "separation": {
+                "start": 26.20000000000002,
+                "minimum": 3.538137981929438,
+                "mean": 6.000967404276918,
+                "end": 3.607502364709971,
+                "net": -22.592497635290034,
+                "closurePerSecond": 0.7530832545096672,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 69246
+              },
+              "path": {
+                "travel": 4906.248467700753,
+                "objectiveChanges": 4650,
+                "replans": 162,
+                "blockedTicks": 7470,
+                "directionReversals": 764,
+                "stalledTicks": 7460
+              },
+              "defender": {
+                "reverseTranslated": 48982,
+                "reverseRejected": 37418,
+                "reverseLateral": 24.11547929652871,
+                "pinnedTicks": 37418,
+                "shots": 2304,
+                "hits": 1489,
+                "damage": 8934,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "CONGESTION",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 4,
+              "meaningfulFlankRate": 0.08333333333333333,
+              "sectorTicks": {
+                "FRONT": 81792,
+                "RIGHT": 3764,
+                "REAR": 722,
+                "LEFT": 122
+              },
+              "opportunities": {
+                "FRONT": 552,
+                "RIGHT": 20,
+                "REAR": 4,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2208,
+                "RIGHT": 80,
+                "REAR": 16,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1525,
+                "RIGHT": 49,
+                "REAR": 12,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9150,
+                "RIGHT": 294,
+                "REAR": 72,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 773.3333333333334,
+                "median": 814,
+                "p90": 1217,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 53.833333333333336,
+                "median": 0,
+                "p90": 61,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 8.833333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "angular": {
+                "travel": 26.839582167730587,
+                "defenderRotation": 26.42292409901081,
+                "gain": 13.419790945878107,
+                "loss": 13.419790945878107,
+                "positiveTicks": 36582,
+                "stalledAdvantageTicks": 13236,
+                "perTravel": 0.08773680706479925,
+                "perSecond": 0.4473263648626036,
+                "beforeFirstShot": 0,
+                "whileFiring": 7.8133636482614435
+              },
+              "separation": {
+                "start": 24,
+                "minimum": 3.6127038116432098,
+                "mean": 6.546463413550083,
+                "end": 3.614433950286742,
+                "net": -20.38556604971327,
+                "closurePerSecond": 0.6795188683237755,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 56898
+              },
+              "path": {
+                "travel": 6639.0529010892515,
+                "objectiveChanges": 5520,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 12,
+                "stalledTicks": 0
+              },
+              "defender": {
+                "reverseTranslated": 64800,
+                "reverseRejected": 21600,
+                "reverseLateral": 0.06470476127563018,
+                "pinnedTicks": 21600,
+                "shots": 2304,
+                "hits": 1483,
+                "damage": 8898,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          }
+        ],
+        "flanks": [
+          {
+            "flank": "CW",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 2,
+              "meaningfulFlankRate": 0.020833333333333332,
+              "sectorTicks": {
+                "FRONT": 170393,
+                "RIGHT": 1921,
+                "REAR": 361,
+                "LEFT": 125
+              },
+              "opportunities": {
+                "FRONT": 1093,
+                "RIGHT": 12,
+                "REAR": 2,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4372,
+                "RIGHT": 48,
+                "REAR": 8,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 2938,
+                "RIGHT": 27,
+                "REAR": 6,
+                "LEFT": 8
+              },
+              "damage": {
+                "FRONT": 17628,
+                "RIGHT": 162,
+                "REAR": 36,
+                "LEFT": 48
+              },
+              "timeToSide": {
+                "mean": 232,
+                "median": 0,
+                "p90": 854.2999999999998,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 14.53125,
+                "median": 0,
+                "p90": 1.5,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 2.2083333333333335,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "angular": {
+                "travel": 18.180467416489876,
+                "defenderRotation": 18.248390836464736,
+                "gain": 18.153087694221536,
+                "loss": 0.027378812360334532,
+                "positiveTicks": 109338,
+                "stalledAdvantageTicks": 60319,
+                "perTravel": 0.1248078688939943,
+                "perSecond": 0.605102923140718,
+                "beforeFirstShot": 0.019960179233701397,
+                "whileFiring": 10.68555164867573
+              },
+              "separation": {
+                "start": 34.34741131357901,
+                "minimum": 3.960250119686495,
+                "mean": 9.801242081483236,
+                "end": 4.0285555926373755,
+                "net": -30.318855720941638,
+                "closurePerSecond": 1.010628524031388,
+                "withinEnvelopeTicks": 164720,
+                "excessivelyCloseTicks": 117979
+              },
+              "path": {
+                "travel": 11996.431043879693,
+                "objectiveChanges": 9944,
+                "replans": 82,
+                "blockedTicks": 3785,
+                "directionReversals": 1561,
+                "stalledTicks": 3738
+              },
+              "defender": {
+                "reverseTranslated": 112768,
+                "reverseRejected": 60032,
+                "reverseLateral": 40.62246756123503,
+                "pinnedTicks": 60032,
+                "shots": 4432,
+                "hits": 2842,
+                "damage": 17052,
+                "averageHeat": 59.87887249228307
+              },
+              "rngDraws": 9544
+            }
+          },
+          {
+            "flank": "CCW",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 2,
+              "meaningfulFlankRate": 0.020833333333333332,
+              "sectorTicks": {
+                "FRONT": 170407,
+                "RIGHT": 1947,
+                "REAR": 361,
+                "LEFT": 85
+              },
+              "opportunities": {
+                "FRONT": 1072,
+                "RIGHT": 13,
+                "REAR": 2,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 4288,
+                "RIGHT": 52,
+                "REAR": 8,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 2927,
+                "RIGHT": 36,
+                "REAR": 6,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 17562,
+                "RIGHT": 216,
+                "REAR": 36,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 210.9090909090909,
+                "median": 0,
+                "p90": 814,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 14.385416666666666,
+                "median": 0,
+                "p90": 3.5,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 2.2083333333333335,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "angular": {
+                "travel": 17.991537771688115,
+                "defenderRotation": 18.0283637367705,
+                "gain": 0.021978338423005006,
+                "loss": 17.969558400549165,
+                "positiveTicks": 7376,
+                "stalledAdvantageTicks": 58769,
+                "perTravel": 0.00020927485059824005,
+                "perSecond": 0.0007326112807668336,
+                "beforeFirstShot": 0.030123659352498822,
+                "whileFiring": 10.592306218992062
+              },
+              "separation": {
+                "start": 35.868400763389786,
+                "minimum": 4.060283320750253,
+                "mean": 10.921006484853054,
+                "end": 4.130765617253795,
+                "net": -31.737635146136,
+                "closurePerSecond": 1.057921171537867,
+                "withinEnvelopeTicks": 161924,
+                "excessivelyCloseTicks": 115127
+              },
+              "path": {
+                "travel": 12043.546284961294,
+                "objectiveChanges": 9744,
+                "replans": 81,
+                "blockedTicks": 3747,
+                "directionReversals": 1623,
+                "stalledTicks": 3746
+              },
+              "defender": {
+                "reverseTranslated": 112726,
+                "reverseRejected": 60074,
+                "reverseLateral": 33.22229397762532,
+                "pinnedTicks": 60074,
+                "shots": 4352,
+                "hits": 2795,
+                "damage": 16770,
+                "averageHeat": 58.44922164351768
+              },
+              "rngDraws": 9380
+            }
+          }
+        ]
+      },
+      {
+        "controller": "ANGULAR",
+        "summary": {
+          "runs": 192,
+          "meaningfulFlanks": 0,
+          "meaningfulFlankRate": 0,
+          "sectorTicks": {
+            "FRONT": 345416,
+            "RIGHT": 135,
+            "REAR": 0,
+            "LEFT": 49
+          },
+          "opportunities": {
+            "FRONT": 2127,
+            "RIGHT": 9,
+            "REAR": 0,
+            "LEFT": 2
+          },
+          "attacks": {
+            "FRONT": 8508,
+            "RIGHT": 36,
+            "REAR": 0,
+            "LEFT": 8
+          },
+          "hits": {
+            "FRONT": 6697,
+            "RIGHT": 31,
+            "REAR": 0,
+            "LEFT": 3
+          },
+          "damage": {
+            "FRONT": 40182,
+            "RIGHT": 186,
+            "REAR": 0,
+            "LEFT": 18
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "longestSide": {
+            "mean": 0.9583333333333334,
+            "median": 0,
+            "p90": 0,
+            "maximum": 35
+          },
+          "longestRear": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "angular": {
+            "travel": 3.462701197464677,
+            "defenderRotation": 3.622883216244778,
+            "gain": 3.4562920502212138,
+            "loss": 0.006409142671079847,
+            "positiveTicks": 183744,
+            "stalledAdvantageTicks": 160654,
+            "perTravel": 0.039357137032646705,
+            "perSecond": 0.11520973500737382,
+            "beforeFirstShot": 0.03190395090334553,
+            "whileFiring": 4.112553801246227
+          },
+          "separation": {
+            "start": 34.103764664928,
+            "minimum": 19.655849262120096,
+            "mean": 25.652701618831713,
+            "end": 25.87467455638019,
+            "net": -8.229090108547863,
+            "closurePerSecond": 0.2743030036182622,
+            "withinEnvelopeTicks": 313844,
+            "excessivelyCloseTicks": 912
+          },
+          "path": {
+            "travel": 12065.724509383539,
+            "objectiveChanges": 9549,
+            "replans": 0,
+            "blockedTicks": 0,
+            "directionReversals": 166,
+            "stalledTicks": 202495
+          },
+          "defender": {
+            "reverseTranslated": 182008,
+            "reverseRejected": 163592,
+            "reverseLateral": 360.4073829795723,
+            "pinnedTicks": 163592,
+            "shots": 8544,
+            "hits": 6472,
+            "damage": 38832,
+            "averageHeat": 57.5574435763879
+          },
+          "rngDraws": 18440
+        },
+        "ratios": [
+          {
+            "ratio": 0,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86357,
+                "RIGHT": 43,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 497,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 1988,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1605,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9630,
+                "RIGHT": 48,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.8958333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 4.194289881763641,
+                "defenderRotation": 4.345453566241101,
+                "gain": 4.19113793088857,
+                "loss": 0.003151950875070512,
+                "positiveTicks": 32820,
+                "stalledAdvantageTicks": 53365,
+                "perTravel": 0.04324661088796442,
+                "perSecond": 0.13970459769628565,
+                "beforeFirstShot": 0.005402672876916943,
+                "whileFiring": 1.2358038733962857
+              },
+              "separation": {
+                "start": 34.79083528969426,
+                "minimum": 23.565741733282284,
+                "mean": 25.20398782603913,
+                "end": 23.852251673715653,
+                "net": -10.938583615978603,
+                "closurePerSecond": 0.3646194538659535,
+                "withinEnvelopeTicks": 74851,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 2731.9019828280743,
+                "objectiveChanges": 2215,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 5,
+                "stalledTicks": 53196
+              },
+              "defender": {
+                "reverseTranslated": 0,
+                "reverseRejected": 86400,
+                "reverseLateral": 0,
+                "pinnedTicks": 86400,
+                "shots": 1996,
+                "hits": 1527,
+                "damage": 9162,
+                "averageHeat": 54.306475694443684
+              },
+              "rngDraws": 4328
+            }
+          },
+          {
+            "ratio": 0.25,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86364,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 550,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2200,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1713,
+                "RIGHT": 9,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10278,
+                "RIGHT": 54,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.75,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.4069667290043744,
+                "defenderRotation": 3.573330678392844,
+                "gain": 3.4003312968235764,
+                "loss": 0.006635432180799539,
+                "positiveTicks": 50544,
+                "stalledAdvantageTicks": 35481,
+                "perTravel": 0.03996776637166414,
+                "perSecond": 0.11334437656078583,
+                "beforeFirstShot": 0.04199976510833695,
+                "whileFiring": 0.9992934385091754
+              },
+              "separation": {
+                "start": 33.642579329638345,
+                "minimum": 17.276146738547954,
+                "mean": 23.785290437455178,
+                "end": 23.456431221979617,
+                "net": -10.186148107658713,
+                "closurePerSecond": 0.33953827025529054,
+                "withinEnvelopeTicks": 81972,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3096.4963998980784,
+                "objectiveChanges": 2441,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 9,
+                "stalledTicks": 49816
+              },
+              "defender": {
+                "reverseTranslated": 66361,
+                "reverseRejected": 20039,
+                "reverseLateral": 65.36182728325966,
+                "pinnedTicks": 20039,
+                "shots": 2208,
+                "hits": 1671,
+                "damage": 10026,
+                "averageHeat": 59.33378279320911
+              },
+              "rngDraws": 4756
+            }
+          },
+          {
+            "ratio": 0.4,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86339,
+                "RIGHT": 28,
+                "REAR": 0,
+                "LEFT": 33
+              },
+              "opportunities": {
+                "FRONT": 531,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2124,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1707,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 10242,
+                "RIGHT": 42,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.2708333333333333,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.2825197302270723,
+                "defenderRotation": 3.430525869585844,
+                "gain": 3.27437531763915,
+                "loss": 0.008144409315381925,
+                "positiveTicks": 51495,
+                "stalledAdvantageTicks": 34683,
+                "perTravel": 0.03800324532803375,
+                "perSecond": 0.10914584392130493,
+                "beforeFirstShot": 0.052705422941308165,
+                "whileFiring": 0.9914385781006789
+              },
+              "separation": {
+                "start": 34.56109619228495,
+                "minimum": 19.434169188824843,
+                "mean": 26.900512203805935,
+                "end": 27.874659298976706,
+                "net": -6.686436893308237,
+                "closurePerSecond": 0.22288122977694125,
+                "withinEnvelopeTicks": 78186,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3170.94392285527,
+                "objectiveChanges": 2462,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 11,
+                "stalledTicks": 49506
+              },
+              "defender": {
+                "reverseTranslated": 59728,
+                "reverseRejected": 26672,
+                "reverseLateral": 134.6100760619173,
+                "pinnedTicks": 26672,
+                "shots": 2136,
+                "hits": 1617,
+                "damage": 9702,
+                "averageHeat": 57.021840277777024
+              },
+              "rngDraws": 4608
+            }
+          },
+          {
+            "ratio": 0.5,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86356,
+                "RIGHT": 28,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 549,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2196,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1672,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "damage": {
+                "FRONT": 10032,
+                "RIGHT": 42,
+                "REAR": 0,
+                "LEFT": 6
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.9166666666666666,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 2.9670284488636383,
+                "defenderRotation": 3.1422227507593212,
+                "gain": 2.9593236555335696,
+                "loss": 0.00770477831306741,
+                "positiveTicks": 48885,
+                "stalledAdvantageTicks": 37125,
+                "perTravel": 0.03621092554292454,
+                "perSecond": 0.09864412185111898,
+                "beforeFirstShot": 0.02750794268682007,
+                "whileFiring": 0.8860179112400868
+              },
+              "separation": {
+                "start": 33.4205478480946,
+                "minimum": 18.34733938782529,
+                "mean": 26.72101600802664,
+                "end": 28.315356030848676,
+                "net": -5.105191817245912,
+                "closurePerSecond": 0.17017306057486378,
+                "withinEnvelopeTicks": 78835,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3066.382203802117,
+                "objectiveChanges": 2431,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 141,
+                "stalledTicks": 49977
+              },
+              "defender": {
+                "reverseTranslated": 55919,
+                "reverseRejected": 30481,
+                "reverseLateral": 160.43547963439514,
+                "pinnedTicks": 30481,
+                "shots": 2204,
+                "hits": 1657,
+                "damage": 9942,
+                "averageHeat": 59.56767554012268
+              },
+              "rngDraws": 4748
+            }
+          }
+        ],
+        "speeds": [
+          {
+            "speed": "light",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172718,
+                "RIGHT": 82,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 1072,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 4288,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 3321,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 19926,
+                "RIGHT": 108,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.8541666666666666,
+                "median": 0,
+                "p90": 0,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 5.15439297741323,
+                "defenderRotation": 5.299293678508166,
+                "gain": 5.149932325301443,
+                "loss": 0.004460652111788144,
+                "positiveTicks": 84816,
+                "stalledAdvantageTicks": 88376,
+                "perTravel": 0.042090296703872904,
+                "perSecond": 0.17166441084338138,
+                "beforeFirstShot": 0.04311404509260299,
+                "whileFiring": 3.0449694599454826
+              },
+              "separation": {
+                "start": 34.46142097027102,
+                "minimum": 19.086691951928408,
+                "mean": 24.73848468885998,
+                "end": 25.853250277121276,
+                "net": -8.608170693149761,
+                "closurePerSecond": 0.28693902310499236,
+                "withinEnvelopeTicks": 159420,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 8219.68368386815,
+                "objectiveChanges": 4393,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 18,
+                "stalledTicks": 106969
+              },
+              "defender": {
+                "reverseTranslated": 93201,
+                "reverseRejected": 79599,
+                "reverseLateral": 115.47476672974757,
+                "pinnedTicks": 79599,
+                "shots": 4304,
+                "hits": 3181,
+                "damage": 19086,
+                "averageHeat": 58.10593460648064
+              },
+              "rngDraws": 9284
+            }
+          },
+          {
+            "speed": "assault",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172698,
+                "RIGHT": 53,
+                "REAR": 0,
+                "LEFT": 49
+              },
+              "opportunities": {
+                "FRONT": 1055,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 4220,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 3376,
+                "RIGHT": 13,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 20256,
+                "RIGHT": 78,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.0625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 1.7710094175161293,
+                "defenderRotation": 1.9464727539813869,
+                "gain": 1.7626517751409871,
+                "loss": 0.00835763323037155,
+                "positiveTicks": 98928,
+                "stalledAdvantageTicks": 72278,
+                "perTravel": 0.0366239773614205,
+                "perSecond": 0.058755059171366225,
+                "beforeFirstShot": 0.020693856714088077,
+                "whileFiring": 1.0675843413007442
+              },
+              "separation": {
+                "start": 33.74610835958501,
+                "minimum": 20.225006572311795,
+                "mean": 26.566918548803482,
+                "end": 25.89609883563905,
+                "net": -7.850009523945978,
+                "closurePerSecond": 0.26166698413153217,
+                "withinEnvelopeTicks": 154424,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 3846.0408255153934,
+                "objectiveChanges": 5156,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 148,
+                "stalledTicks": 95526
+              },
+              "defender": {
+                "reverseTranslated": 88807,
+                "reverseRejected": 83993,
+                "reverseLateral": 244.93261624982452,
+                "pinnedTicks": 83993,
+                "shots": 4240,
+                "hits": 3291,
+                "damage": 19746,
+                "averageHeat": 57.00895254629543
+              },
+              "rngDraws": 9156
+            }
+          }
+        ],
+        "turns": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115108,
+                "RIGHT": 59,
+                "REAR": 0,
+                "LEFT": 33
+              },
+              "opportunities": {
+                "FRONT": 726,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2904,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2276,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 13656,
+                "RIGHT": 48,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.4375,
+                "median": 0,
+                "p90": 0,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.545964882399603,
+                "defenderRotation": 3.717314703900609,
+                "gain": 3.535732554350085,
+                "loss": 0.010232328049519457,
+                "positiveTicks": 62426,
+                "stalledAdvantageTicks": 51894,
+                "perTravel": 0.03992714654178954,
+                "perSecond": 0.11785775181166945,
+                "beforeFirstShot": 0.02972916666012368,
+                "whileFiring": 1.4084019629436817
+              },
+              "separation": {
+                "start": 33.136974119706295,
+                "minimum": 18.106856596895756,
+                "mean": 23.972595990917505,
+                "end": 24.184797540443906,
+                "net": -8.952176579262376,
+                "closurePerSecond": 0.2984058859754127,
+                "withinEnvelopeTicks": 107212,
+                "excessivelyCloseTicks": 304
+              },
+              "path": {
+                "travel": 4115.544365547813,
+                "objectiveChanges": 3261,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 18,
+                "stalledTicks": 66327
+              },
+              "defender": {
+                "reverseTranslated": 60513,
+                "reverseRejected": 54687,
+                "reverseLateral": 120.36765289786139,
+                "pinnedTicks": 54687,
+                "shots": 2912,
+                "hits": 2214,
+                "damage": 13284,
+                "averageHeat": 58.97957899305478
+              },
+              "rngDraws": 6276
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115124,
+                "RIGHT": 60,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 698,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2792,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2247,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "damage": {
+                "FRONT": 13482,
+                "RIGHT": 96,
+                "REAR": 0,
+                "LEFT": 6
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.1875,
+                "median": 0,
+                "p90": 2.8000000000000114,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.441996668734647,
+                "defenderRotation": 3.618364944199331,
+                "gain": 3.4374923801021358,
+                "loss": 0.00450428617810561,
+                "positiveTicks": 59787,
+                "stalledAdvantageTicks": 55044,
+                "perTravel": 0.03976063369333045,
+                "perSecond": 0.11458307933673784,
+                "beforeFirstShot": 0.030870983382815603,
+                "whileFiring": 1.3634024403152019
+              },
+              "separation": {
+                "start": 33.228380174171775,
+                "minimum": 20.598702985539173,
+                "mean": 25.935605104358768,
+                "end": 26.637132979412037,
+                "net": -6.591247194759722,
+                "closurePerSecond": 0.21970823982532417,
+                "withinEnvelopeTicks": 105062,
+                "excessivelyCloseTicks": 304
+              },
+              "path": {
+                "travel": 3899.5742155694807,
+                "objectiveChanges": 3056,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 9,
+                "stalledTicks": 69417
+              },
+              "defender": {
+                "reverseTranslated": 61125,
+                "reverseRejected": 54075,
+                "reverseLateral": 114.41668950567296,
+                "pinnedTicks": 54075,
+                "shots": 2816,
+                "hits": 2147,
+                "damage": 12882,
+                "averageHeat": 57.05872395833257
+              },
+              "rngDraws": 6080
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115184,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 703,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2812,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 2174,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 13044,
+                "RIGHT": 42,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.25,
+                "median": 0,
+                "p90": 0,
+                "maximum": 13
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.4001420412597936,
+                "defenderRotation": 3.5329700006343945,
+                "gain": 3.3956512162114283,
+                "loss": 0.0044908137856144725,
+                "positiveTicks": 61531,
+                "stalledAdvantageTicks": 53716,
+                "perTravel": 0.03838363086282014,
+                "perSecond": 0.11318837387371426,
+                "beforeFirstShot": 0.035111702667097316,
+                "whileFiring": 1.3407493979873433
+              },
+              "separation": {
+                "start": 35.94593970090603,
+                "minimum": 20.261988203925352,
+                "mean": 27.04990376121892,
+                "end": 26.802093149284527,
+                "net": -9.1438465516215,
+                "closurePerSecond": 0.30479488505405,
+                "withinEnvelopeTicks": 101570,
+                "excessivelyCloseTicks": 304
+              },
+              "path": {
+                "travel": 4050.6059282662486,
+                "objectiveChanges": 3232,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 139,
+                "stalledTicks": 66751
+              },
+              "defender": {
+                "reverseTranslated": 60370,
+                "reverseRejected": 54830,
+                "reverseLateral": 125.62304057603778,
+                "pinnedTicks": 54830,
+                "shots": 2816,
+                "hits": 2111,
+                "damage": 12666,
+                "averageHeat": 56.63402777777702
+              },
+              "rngDraws": 6084
+            }
+          }
+        ],
+        "terrains": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86216,
+                "RIGHT": 135,
+                "REAR": 0,
+                "LEFT": 49
+              },
+              "opportunities": {
+                "FRONT": 399,
+                "RIGHT": 9,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 1596,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1198,
+                "RIGHT": 31,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 7188,
+                "RIGHT": 186,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 3.8333333333333335,
+                "median": 0,
+                "p90": 16,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 2.3660581464178887,
+                "defenderRotation": 3.0068583365275554,
+                "gain": 2.3430381139264758,
+                "loss": 0.02302001420187087,
+                "positiveTicks": 45162,
+                "stalledAdvantageTicks": 39577,
+                "perTravel": 0.024814889088038278,
+                "perSecond": 0.07810127046421587,
+                "beforeFirstShot": 0.12703622299008946,
+                "whileFiring": 0.7371733152752089
+              },
+              "separation": {
+                "start": 56.21505865971212,
+                "minimum": 24.720455188456175,
+                "mean": 36.83115858667059,
+                "end": 29.85977485098597,
+                "net": -26.355283808726142,
+                "closurePerSecond": 0.8785094602908713,
+                "withinEnvelopeTicks": 57806,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3606.082463088226,
+                "objectiveChanges": 3075,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 160,
+                "stalledTicks": 40384
+              },
+              "defender": {
+                "reverseTranslated": 59209,
+                "reverseRejected": 27191,
+                "reverseLateral": 52.32586788737141,
+                "pinnedTicks": 27191,
+                "shots": 1632,
+                "hits": 1177,
+                "damage": 7062,
+                "averageHeat": 42.41338541666632
+              },
+              "rngDraws": 3608
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1886,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 11316,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 0.07493110465836073,
+                "defenderRotation": 0.07493110465835962,
+                "gain": 0.07493110465836073,
+                "loss": 0,
+                "positiveTicks": 3156,
+                "stalledAdvantageTicks": 83268,
+                "perTravel": 0.015033726375555015,
+                "perSecond": 0.002497703488612025,
+                "beforeFirstShot": 0.0001706307095918902,
+                "whileFiring": 0.00819027406041073
+              },
+              "separation": {
+                "start": 30,
+                "minimum": 26.47920932140988,
+                "mean": 27.185637676988566,
+                "end": 27.165928341222394,
+                "net": -2.834071658777598,
+                "closurePerSecond": 0.09446905529258669,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 238.49999999999943,
+                "objectiveChanges": 210,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 0,
+                "stalledTicks": 83250
+              },
+              "defender": {
+                "reverseTranslated": 4494,
+                "reverseRejected": 81906,
+                "reverseLateral": 0.06495190528383289,
+                "pinnedTicks": 81906,
+                "shots": 2304,
+                "hits": 1850,
+                "damage": 11100,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1837,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 11022,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 1.3654758662754463,
+                "defenderRotation": 1.3654329625433945,
+                "gain": 1.3654758662754463,
+                "loss": 0,
+                "positiveTicks": 55293,
+                "stalledAdvantageTicks": 31515,
+                "perTravel": 0.052353474114863054,
+                "perSecond": 0.04551586220918155,
+                "beforeFirstShot": 0.00019547680414788715,
+                "whileFiring": 0.46283474780196876
+              },
+              "separation": {
+                "start": 26.20000000000002,
+                "minimum": 15.241341771599998,
+                "mean": 23.214826781662765,
+                "end": 31.102103484890083,
+                "net": 4.902103484890103,
+                "closurePerSecond": -0.1634034494963368,
+                "withinEnvelopeTicks": 83238,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 1253.2499999999993,
+                "objectiveChanges": 1158,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 0,
+                "stalledTicks": 69030
+              },
+              "defender": {
+                "reverseTranslated": 54039,
+                "reverseRejected": 32361,
+                "reverseLateral": 259.5833002594038,
+                "pinnedTicks": 32361,
+                "shots": 2304,
+                "hits": 1798,
+                "damage": 10788,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "CONGESTION",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1776,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10656,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 10.044339672507027,
+                "defenderRotation": 10.0443104612498,
+                "gain": 10.04172311602458,
+                "loss": 0.0026165564824485177,
+                "positiveTicks": 80133,
+                "stalledAdvantageTicks": 6294,
+                "perTravel": 0.06522645855213045,
+                "perSecond": 0.3347241038674859,
+                "beforeFirstShot": 0.00021347310955288634,
+                "whileFiring": 2.9043554641086384
+              },
+              "separation": {
+                "start": 24,
+                "minimum": 12.182390767014304,
+                "mean": 15.379183430004964,
+                "end": 15.370891548422167,
+                "net": -8.629108451577837,
+                "closurePerSecond": 0.28763694838592774,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 6967.892046295315,
+                "objectiveChanges": 5106,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 6,
+                "stalledTicks": 9831
+              },
+              "defender": {
+                "reverseTranslated": 64266,
+                "reverseRejected": 22134,
+                "reverseLateral": 48.43326292751315,
+                "pinnedTicks": 22134,
+                "shots": 2304,
+                "hits": 1647,
+                "damage": 9882,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          }
+        ],
+        "flanks": [
+          {
+            "flank": "CW",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172701,
+                "RIGHT": 83,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 1058,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 4232,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 3369,
+                "RIGHT": 14,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "damage": {
+                "FRONT": 20214,
+                "RIGHT": 84,
+                "REAR": 0,
+                "LEFT": 6
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.03125,
+                "median": 0,
+                "p90": 0,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.2758513837004055,
+                "defenderRotation": 3.4365571190127255,
+                "gain": 3.267295352798897,
+                "loss": 0.008556029265238149,
+                "positiveTicks": 96646,
+                "stalledAdvantageTicks": 74997,
+                "perTravel": 0.03818323935555096,
+                "perSecond": 0.10890984509329649,
+                "beforeFirstShot": 0.025340730381611016,
+                "whileFiring": 1.9850456883026215
+              },
+              "separation": {
+                "start": 34.399142084018614,
+                "minimum": 20.97002575475192,
+                "mean": 26.626527425116212,
+                "end": 28.19839831028082,
+                "net": -6.200743773737808,
+                "closurePerSecond": 0.20669145912459364,
+                "withinEnvelopeTicks": 154351,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 6073.230523463949,
+                "objectiveChanges": 4814,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 144,
+                "stalledTicks": 100664
+              },
+              "defender": {
+                "reverseTranslated": 95653,
+                "reverseRejected": 77147,
+                "reverseLateral": 216.57551097922192,
+                "pinnedTicks": 77147,
+                "shots": 4248,
+                "hits": 3224,
+                "damage": 19344,
+                "averageHeat": 57.29925540123372
+              },
+              "rngDraws": 9172
+            }
+          },
+          {
+            "flank": "CCW",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172715,
+                "RIGHT": 52,
+                "REAR": 0,
+                "LEFT": 33
+              },
+              "opportunities": {
+                "FRONT": 1069,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 4276,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 3328,
+                "RIGHT": 17,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 19968,
+                "RIGHT": 102,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.8854166666666666,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.6495510112289584,
+                "defenderRotation": 3.8092093134768272,
+                "gain": 3.645288747643537,
+                "loss": 0.0042622560769215445,
+                "positiveTicks": 87098,
+                "stalledAdvantageTicks": 85657,
+                "perTravel": 0.04053103470974243,
+                "perSecond": 0.12150962492145127,
+                "beforeFirstShot": 0.03846717142508005,
+                "whileFiring": 2.1275081129436053
+              },
+              "separation": {
+                "start": 33.80838724583743,
+                "minimum": 18.341672769488284,
+                "mean": 24.678875812547247,
+                "end": 23.55095080247951,
+                "net": -10.257436443357932,
+                "closurePerSecond": 0.341914548111931,
+                "withinEnvelopeTicks": 159493,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 5992.493985919592,
+                "objectiveChanges": 4735,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 22,
+                "stalledTicks": 101831
+              },
+              "defender": {
+                "reverseTranslated": 86355,
+                "reverseRejected": 86445,
+                "reverseLateral": 143.83187200035022,
+                "pinnedTicks": 86445,
+                "shots": 4296,
+                "hits": 3248,
+                "damage": 19488,
+                "averageHeat": 57.81563175154235
+              },
+              "rngDraws": 9268
+            }
+          }
+        ]
+      },
+      {
+        "controller": "INTERCEPT",
+        "summary": {
+          "runs": 192,
+          "meaningfulFlanks": 0,
+          "meaningfulFlankRate": 0,
+          "sectorTicks": {
+            "FRONT": 345415,
+            "RIGHT": 75,
+            "REAR": 0,
+            "LEFT": 110
+          },
+          "opportunities": {
+            "FRONT": 2158,
+            "RIGHT": 5,
+            "REAR": 0,
+            "LEFT": 7
+          },
+          "attacks": {
+            "FRONT": 8632,
+            "RIGHT": 20,
+            "REAR": 0,
+            "LEFT": 28
+          },
+          "hits": {
+            "FRONT": 6738,
+            "RIGHT": 14,
+            "REAR": 0,
+            "LEFT": 21
+          },
+          "damage": {
+            "FRONT": 40428,
+            "RIGHT": 84,
+            "REAR": 0,
+            "LEFT": 126
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "longestSide": {
+            "mean": 0.9635416666666666,
+            "median": 0,
+            "p90": 0,
+            "maximum": 33
+          },
+          "longestRear": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "angular": {
+            "travel": 3.8286962379866183,
+            "defenderRotation": 3.9883791675582034,
+            "gain": 3.8225686060406976,
+            "loss": 0.0061276299615758145,
+            "positiveTicks": 191069,
+            "stalledAdvantageTicks": 155317,
+            "perTravel": 0.040384491405675904,
+            "perSecond": 0.12741895353468977,
+            "beforeFirstShot": 0.028675801719307784,
+            "whileFiring": 4.593199303099665
+          },
+          "separation": {
+            "start": 34.33971525189934,
+            "minimum": 18.331544005913255,
+            "mean": 24.569905471940277,
+            "end": 24.357541932906855,
+            "net": -9.982173318992528,
+            "closurePerSecond": 0.33273911063308376,
+            "withinEnvelopeTicks": 315991,
+            "excessivelyCloseTicks": 912
+          },
+          "path": {
+            "travel": 12705.6181086786,
+            "objectiveChanges": 10067,
+            "replans": 0,
+            "blockedTicks": 1,
+            "directionReversals": 43,
+            "stalledTicks": 194695
+          },
+          "defender": {
+            "reverseTranslated": 178458,
+            "reverseRejected": 167142,
+            "reverseLateral": 330.80617063990695,
+            "pinnedTicks": 167142,
+            "shots": 8676,
+            "hits": 6559,
+            "damage": 39354,
+            "averageHeat": 58.48398919752986
+          },
+          "rngDraws": 18700
+        },
+        "ratios": [
+          {
+            "ratio": 0,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86327,
+                "RIGHT": 13,
+                "REAR": 0,
+                "LEFT": 60
+              },
+              "opportunities": {
+                "FRONT": 511,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "attacks": {
+                "FRONT": 2044,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "hits": {
+                "FRONT": 1625,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "damage": {
+                "FRONT": 9750,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 72
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.5208333333333333,
+                "median": 0,
+                "p90": 1.200000000000017,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 4.224355016296528,
+                "defenderRotation": 4.411437286855362,
+                "gain": 4.222888049171277,
+                "loss": 0.0014669655243647235,
+                "positiveTicks": 35402,
+                "stalledAdvantageTicks": 51259,
+                "perTravel": 0.043044353254799474,
+                "perSecond": 0.14076293497237582,
+                "beforeFirstShot": 0.009602764187782756,
+                "whileFiring": 1.2439061034610148
+              },
+              "separation": {
+                "start": 34.18080850263742,
+                "minimum": 20.586678810071312,
+                "mean": 23.296698420675543,
+                "end": 20.87265348921175,
+                "net": -13.308155013425667,
+                "closurePerSecond": 0.44360516711418896,
+                "withinEnvelopeTicks": 76793,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 2861.33593621484,
+                "objectiveChanges": 2374,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 5,
+                "stalledTicks": 50800
+              },
+              "defender": {
+                "reverseTranslated": 0,
+                "reverseRejected": 86400,
+                "reverseLateral": 0,
+                "pinnedTicks": 86400,
+                "shots": 2060,
+                "hits": 1586,
+                "damage": 9516,
+                "averageHeat": 55.66135609567823
+              },
+              "rngDraws": 4460
+            }
+          },
+          {
+            "ratio": 0.25,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86382,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "opportunities": {
+                "FRONT": 552,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2208,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1726,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 10356,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.375,
+                "median": 0,
+                "p90": 0,
+                "maximum": 8
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.932737760858846,
+                "defenderRotation": 4.091002799080583,
+                "gain": 3.926682204828428,
+                "loss": 0.006055556030417593,
+                "positiveTicks": 53614,
+                "stalledAdvantageTicks": 33668,
+                "perTravel": 0.04183969165860043,
+                "perSecond": 0.13088940682761424,
+                "beforeFirstShot": 0.028306205351264824,
+                "whileFiring": 1.203863223835958
+              },
+              "separation": {
+                "start": 34.32994912639088,
+                "minimum": 17.155662524750216,
+                "mean": 23.88019727316915,
+                "end": 22.62989090164562,
+                "net": -11.700058224745241,
+                "closurePerSecond": 0.39000194082484124,
+                "withinEnvelopeTicks": 79976,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3297.440055104308,
+                "objectiveChanges": 2616,
+                "replans": 0,
+                "blockedTicks": 1,
+                "directionReversals": 8,
+                "stalledTicks": 47195
+              },
+              "defender": {
+                "reverseTranslated": 65731,
+                "reverseRejected": 20669,
+                "reverseLateral": 65.58198822924402,
+                "pinnedTicks": 20669,
+                "shots": 2220,
+                "hits": 1665,
+                "damage": 9990,
+                "averageHeat": 59.798749999999195
+              },
+              "rngDraws": 4776
+            }
+          },
+          {
+            "ratio": 0.4,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86390,
+                "RIGHT": 10,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 550,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2200,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1711,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10266,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.20833333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 4
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.9378562807668067,
+                "defenderRotation": 4.0621974975882225,
+                "gain": 3.9259390615639465,
+                "loss": 0.011917219202859005,
+                "positiveTicks": 52629,
+                "stalledAdvantageTicks": 33169,
+                "perTravel": 0.04034489794360443,
+                "perSecond": 0.1308646353854649,
+                "beforeFirstShot": 0.039219880220182836,
+                "whileFiring": 1.1558370321331353
+              },
+              "separation": {
+                "start": 34.21323187350364,
+                "minimum": 17.308489409931244,
+                "mean": 24.664154075489105,
+                "end": 25.367416726181034,
+                "net": -8.845815147322591,
+                "closurePerSecond": 0.29486050491075305,
+                "withinEnvelopeTicks": 80738,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3443.3517123319934,
+                "objectiveChanges": 2628,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 11,
+                "stalledTicks": 46993
+              },
+              "defender": {
+                "reverseTranslated": 57566,
+                "reverseRejected": 28834,
+                "reverseLateral": 111.33526345306888,
+                "pinnedTicks": 28834,
+                "shots": 2200,
+                "hits": 1683,
+                "damage": 10098,
+                "averageHeat": 59.62890432098689
+              },
+              "rngDraws": 4736
+            }
+          },
+          {
+            "ratio": 0.5,
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86316,
+                "RIGHT": 37,
+                "REAR": 0,
+                "LEFT": 47
+              },
+              "opportunities": {
+                "FRONT": 545,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2180,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1676,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 10056,
+                "RIGHT": 42,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.75,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.219835894024275,
+                "defenderRotation": 3.388879086708663,
+                "gain": 3.2147651085991136,
+                "loss": 0.005070779088661936,
+                "positiveTicks": 49424,
+                "stalledAdvantageTicks": 37221,
+                "perTravel": 0.03630902276569923,
+                "perSecond": 0.10715883695330385,
+                "beforeFirstShot": 0.03757435711800072,
+                "whileFiring": 0.9895929436695567
+              },
+              "separation": {
+                "start": 34.63487150506558,
+                "minimum": 18.275345278900236,
+                "mean": 26.43857211842732,
+                "end": 28.560206614589006,
+                "net": -6.0746648904765586,
+                "closurePerSecond": 0.20248882968255186,
+                "withinEnvelopeTicks": 78484,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 3103.4904050274586,
+                "objectiveChanges": 2449,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 19,
+                "stalledTicks": 49707
+              },
+              "defender": {
+                "reverseTranslated": 55161,
+                "reverseRejected": 31239,
+                "reverseLateral": 153.888918957594,
+                "pinnedTicks": 31239,
+                "shots": 2196,
+                "hits": 1625,
+                "damage": 9750,
+                "averageHeat": 58.84694637345603
+              },
+              "rngDraws": 4728
+            }
+          }
+        ],
+        "speeds": [
+          {
+            "speed": "light",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172702,
+                "RIGHT": 19,
+                "REAR": 0,
+                "LEFT": 79
+              },
+              "opportunities": {
+                "FRONT": 1081,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4324,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 3361,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 11
+              },
+              "damage": {
+                "FRONT": 20166,
+                "RIGHT": 30,
+                "REAR": 0,
+                "LEFT": 66
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.0208333333333333,
+                "median": 0,
+                "p90": 0,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 5.813866524875659,
+                "defenderRotation": 5.952554196498582,
+                "gain": 5.808782206557745,
+                "loss": 0.005084317517470331,
+                "positiveTicks": 88348,
+                "stalledAdvantageTicks": 84084,
+                "perTravel": 0.04409817346433275,
+                "perSecond": 0.19362607355192485,
+                "beforeFirstShot": 0.03814001923738223,
+                "whileFiring": 3.471991367599607
+              },
+              "separation": {
+                "start": 34.649142084018614,
+                "minimum": 18.128362916498165,
+                "mean": 23.34073514842146,
+                "end": 24.67873350580963,
+                "net": -9.970408578208966,
+                "closurePerSecond": 0.33234695260696606,
+                "withinEnvelopeTicks": 161214,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 8644.959111023138,
+                "objectiveChanges": 4618,
+                "replans": 0,
+                "blockedTicks": 1,
+                "directionReversals": 11,
+                "stalledTicks": 103556
+              },
+              "defender": {
+                "reverseTranslated": 92377,
+                "reverseRejected": 80423,
+                "reverseLateral": 114.48246830030078,
+                "pinnedTicks": 80423,
+                "shots": 4340,
+                "hits": 3185,
+                "damage": 19110,
+                "averageHeat": 58.81978780864109
+              },
+              "rngDraws": 9356
+            }
+          },
+          {
+            "speed": "assault",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172713,
+                "RIGHT": 56,
+                "REAR": 0,
+                "LEFT": 31
+              },
+              "opportunities": {
+                "FRONT": 1077,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "attacks": {
+                "FRONT": 4308,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "hits": {
+                "FRONT": 3377,
+                "RIGHT": 9,
+                "REAR": 0,
+                "LEFT": 10
+              },
+              "damage": {
+                "FRONT": 20262,
+                "RIGHT": 54,
+                "REAR": 0,
+                "LEFT": 60
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.90625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 1.8435259510975668,
+                "defenderRotation": 2.0242041386178293,
+                "gain": 1.8363550055236362,
+                "loss": 0.007170942405681298,
+                "positiveTicks": 102721,
+                "stalledAdvantageTicks": 71233,
+                "perTravel": 0.03667080934701901,
+                "perSecond": 0.061211833517454566,
+                "beforeFirstShot": 0.01921158420123334,
+                "whileFiring": 1.121207935500058
+              },
+              "separation": {
+                "start": 34.0302884197801,
+                "minimum": 18.534725095328344,
+                "mean": 25.799075795459103,
+                "end": 24.036350360004075,
+                "net": -9.993938059776056,
+                "closurePerSecond": 0.333131268659202,
+                "withinEnvelopeTicks": 154777,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 4060.658997655463,
+                "objectiveChanges": 5449,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 32,
+                "stalledTicks": 91139
+              },
+              "defender": {
+                "reverseTranslated": 86081,
+                "reverseRejected": 86719,
+                "reverseLateral": 216.32370233960611,
+                "pinnedTicks": 86719,
+                "shots": 4336,
+                "hits": 3374,
+                "damage": 20244,
+                "averageHeat": 58.14819058641888
+              },
+              "rngDraws": 9344
+            }
+          }
+        ],
+        "turns": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115088,
+                "RIGHT": 41,
+                "REAR": 0,
+                "LEFT": 71
+              },
+              "opportunities": {
+                "FRONT": 721,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 2884,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 2232,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 13392,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.75,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 4.140002377989454,
+                "defenderRotation": 4.290250148164007,
+                "gain": 4.13649833529672,
+                "loss": 0.0035040379403598054,
+                "positiveTicks": 67546,
+                "stalledAdvantageTicks": 48806,
+                "perTravel": 0.04198458033644979,
+                "perSecond": 0.13788327784322404,
+                "beforeFirstShot": 0.022619942046485236,
+                "whileFiring": 1.647718508494
+              },
+              "separation": {
+                "start": 34.40293079032767,
+                "minimum": 18.206833180377206,
+                "mean": 24.421200263591068,
+                "end": 23.782809936686633,
+                "net": -10.620120853641028,
+                "closurePerSecond": 0.35400402845470114,
+                "withinEnvelopeTicks": 105836,
+                "excessivelyCloseTicks": 304
+              },
+              "path": {
+                "travel": 4519.719339933042,
+                "objectiveChanges": 3591,
+                "replans": 0,
+                "blockedTicks": 1,
+                "directionReversals": 15,
+                "stalledTicks": 61372
+              },
+              "defender": {
+                "reverseTranslated": 59429,
+                "reverseRejected": 55771,
+                "reverseLateral": 110.46487913612164,
+                "pinnedTicks": 55771,
+                "shots": 2904,
+                "hits": 2209,
+                "damage": 13254,
+                "averageHeat": 58.58594618055476
+              },
+              "rngDraws": 6256
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115152,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 36
+              },
+              "opportunities": {
+                "FRONT": 728,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 2912,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 2300,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "damage": {
+                "FRONT": 13800,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 72
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.75,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.68316718533903,
+                "defenderRotation": 3.855976880035106,
+                "gain": 3.678378168734988,
+                "loss": 0.004789015403377367,
+                "positiveTicks": 61732,
+                "stalledAdvantageTicks": 53942,
+                "perTravel": 0.03973991924986429,
+                "perSecond": 0.12261260562449966,
+                "beforeFirstShot": 0.02796592248188033,
+                "whileFiring": 1.4794403449558278
+              },
+              "separation": {
+                "start": 33.10830223995699,
+                "minimum": 17.957803540586575,
+                "mean": 23.6019876130189,
+                "end": 24.249113868439565,
+                "net": -8.859188371517414,
+                "closurePerSecond": 0.2953062790505806,
+                "withinEnvelopeTicks": 107543,
+                "excessivelyCloseTicks": 304
+              },
+              "path": {
+                "travel": 4047.1805452925573,
+                "objectiveChanges": 3171,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 11,
+                "stalledTicks": 67669
+              },
+              "defender": {
+                "reverseTranslated": 60121,
+                "reverseRejected": 55079,
+                "reverseLateral": 117.67080964417623,
+                "pinnedTicks": 55079,
+                "shots": 2924,
+                "hits": 2229,
+                "damage": 13374,
+                "averageHeat": 59.31921874999922
+              },
+              "rngDraws": 6300
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 64,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 115175,
+                "RIGHT": 22,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "opportunities": {
+                "FRONT": 709,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2836,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2206,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 13236,
+                "RIGHT": 30,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.390625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 13
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.6629191506313554,
+                "defenderRotation": 3.8189104744755067,
+                "gain": 3.652829314090366,
+                "loss": 0.010089836540990271,
+                "positiveTicks": 61791,
+                "stalledAdvantageTicks": 52569,
+                "perTravel": 0.03942897463071358,
+                "perSecond": 0.12176097713634552,
+                "beforeFirstShot": 0.03544154062955779,
+                "whileFiring": 1.466040449649837
+              },
+              "separation": {
+                "start": 35.507912725413455,
+                "minimum": 18.829995296775962,
+                "mean": 25.686528539210872,
+                "end": 25.04070199359435,
+                "net": -10.467210731819097,
+                "closurePerSecond": 0.34890702439397,
+                "withinEnvelopeTicks": 102612,
+                "excessivelyCloseTicks": 304
+              },
+              "path": {
+                "travel": 4138.718223452999,
+                "objectiveChanges": 3305,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 17,
+                "stalledTicks": 65654
+              },
+              "defender": {
+                "reverseTranslated": 58908,
+                "reverseRejected": 56292,
+                "reverseLateral": 102.67048185960897,
+                "pinnedTicks": 56292,
+                "shots": 2848,
+                "hits": 2121,
+                "damage": 12726,
+                "averageHeat": 57.54680266203628
+              },
+              "rngDraws": 6144
+            }
+          }
+        ],
+        "terrains": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86215,
+                "RIGHT": 75,
+                "REAR": 0,
+                "LEFT": 110
+              },
+              "opportunities": {
+                "FRONT": 430,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "attacks": {
+                "FRONT": 1720,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 28
+              },
+              "hits": {
+                "FRONT": 1245,
+                "RIGHT": 14,
+                "REAR": 0,
+                "LEFT": 21
+              },
+              "damage": {
+                "FRONT": 7470,
+                "RIGHT": 84,
+                "REAR": 0,
+                "LEFT": 126
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 3.8541666666666665,
+                "median": 0,
+                "p90": 13.900000000000013,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.0660352670326834,
+                "defenderRotation": 3.704831367468667,
+                "gain": 3.043664313880139,
+                "loss": 0.022370945215161586,
+                "positiveTicks": 52757,
+                "stalledAdvantageTicks": 34237,
+                "perTravel": 0.026034356064024152,
+                "perSecond": 0.1014554771293379,
+                "beforeFirstShot": 0.11412362625393847,
+                "whileFiring": 0.8937143708017725
+              },
+              "separation": {
+                "start": 57.158861007597466,
+                "minimum": 21.020214688411627,
+                "mean": 34.011335475864335,
+                "end": 24.723596215188405,
+                "net": -32.435264792409065,
+                "closurePerSecond": 1.0811754930803026,
+                "withinEnvelopeTicks": 59545,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 4179.752262324887,
+                "objectiveChanges": 3542,
+                "replans": 0,
+                "blockedTicks": 1,
+                "directionReversals": 37,
+                "stalledTicks": 33349
+              },
+              "defender": {
+                "reverseTranslated": 57129,
+                "reverseRejected": 29271,
+                "reverseLateral": 47.35958452423507,
+                "pinnedTicks": 29271,
+                "shots": 1764,
+                "hits": 1253,
+                "damage": 7518,
+                "averageHeat": 46.11956790123417
+              },
+              "rngDraws": 3868
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1883,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 11298,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 0.07538693038028343,
+                "defenderRotation": 0.07538693038028166,
+                "gain": 0.07538693038028343,
+                "loss": 0,
+                "positiveTicks": 3336,
+                "stalledAdvantageTicks": 83088,
+                "perTravel": 0.014599067127463257,
+                "perSecond": 0.0025128976793427804,
+                "beforeFirstShot": 0.0001706307095918902,
+                "whileFiring": 0.00819027406041073
+              },
+              "separation": {
+                "start": 30,
+                "minimum": 26.39763134283579,
+                "mean": 26.99505751371448,
+                "end": 26.96266667412105,
+                "net": -3.037333325878951,
+                "closurePerSecond": 0.10124444419596508,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 247.5000000000002,
+                "objectiveChanges": 222,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 0,
+                "stalledTicks": 83070
+              },
+              "defender": {
+                "reverseTranslated": 4494,
+                "reverseRejected": 81906,
+                "reverseLateral": 0.06495190528383289,
+                "pinnedTicks": 81906,
+                "shots": 2304,
+                "hits": 1875,
+                "damage": 11250,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1834,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 11004,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 1.371804498028494,
+                "defenderRotation": 1.3717693573291434,
+                "gain": 1.371804498028494,
+                "loss": 0,
+                "positiveTicks": 54783,
+                "stalledAdvantageTicks": 31830,
+                "perTravel": 0.05239946723690717,
+                "perSecond": 0.045726816600949814,
+                "beforeFirstShot": 0.00019547680414788715,
+                "whileFiring": 0.45943591613148094
+              },
+              "separation": {
+                "start": 26.20000000000002,
+                "minimum": 14.601204264353173,
+                "mean": 22.647907407373424,
+                "end": 30.470353316448325,
+                "net": 4.270353316448323,
+                "closurePerSecond": -0.14234511054827745,
+                "withinEnvelopeTicks": 83646,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 1257.7499999999975,
+                "objectiveChanges": 1164,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 0,
+                "stalledTicks": 68940
+              },
+              "defender": {
+                "reverseTranslated": 54036,
+                "reverseRejected": 32364,
+                "reverseLateral": 253.89126084200558,
+                "pinnedTicks": 32364,
+                "shots": 2304,
+                "hits": 1776,
+                "damage": 10656,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "CONGESTION",
+            "summary": {
+              "runs": 48,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1776,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10656,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 10.801558256504995,
+                "defenderRotation": 10.801529015054726,
+                "gain": 10.799418681873853,
+                "loss": 0.002139574631141672,
+                "positiveTicks": 80193,
+                "stalledAdvantageTicks": 6162,
+                "perTravel": 0.06850507519430894,
+                "perSecond": 0.3599806227291283,
+                "beforeFirstShot": 0.00021347310955288634,
+                "whileFiring": 3.2318587421060005
+              },
+              "separation": {
+                "start": 24,
+                "minimum": 11.307125728052412,
+                "mean": 14.625321490808863,
+                "end": 15.273551525869642,
+                "net": -8.72644847413036,
+                "closurePerSecond": 0.29088161580434524,
+                "withinEnvelopeTicks": 86400,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 7020.615846353715,
+                "objectiveChanges": 5139,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 6,
+                "stalledTicks": 9336
+              },
+              "defender": {
+                "reverseTranslated": 62799,
+                "reverseRejected": 23601,
+                "reverseLateral": 29.490373368382436,
+                "pinnedTicks": 23601,
+                "shots": 2304,
+                "hits": 1655,
+                "damage": 9930,
+                "averageHeat": 62.60546296296206
+              },
+              "rngDraws": 4944
+            }
+          }
+        ],
+        "flanks": [
+          {
+            "flank": "CW",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172653,
+                "RIGHT": 61,
+                "REAR": 0,
+                "LEFT": 86
+              },
+              "opportunities": {
+                "FRONT": 1087,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 5
+              },
+              "attacks": {
+                "FRONT": 4348,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 20
+              },
+              "hits": {
+                "FRONT": 3373,
+                "RIGHT": 10,
+                "REAR": 0,
+                "LEFT": 17
+              },
+              "damage": {
+                "FRONT": 20238,
+                "RIGHT": 60,
+                "REAR": 0,
+                "LEFT": 102
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.53125,
+                "median": 0,
+                "p90": 1.5,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 3.655222089950055,
+                "defenderRotation": 3.8372420574956347,
+                "gain": 3.6494982976404295,
+                "loss": 0.005723789141377222,
+                "positiveTicks": 102100,
+                "stalledAdvantageTicks": 72002,
+                "perTravel": 0.03888402996489165,
+                "perSecond": 0.12164994325468105,
+                "beforeFirstShot": 0.03534117509733684,
+                "whileFiring": 2.1687165377351523
+              },
+              "separation": {
+                "start": 33.50110848360896,
+                "minimum": 18.825687466154655,
+                "mean": 24.63756255961611,
+                "end": 25.746838213650776,
+                "net": -7.7542702699581945,
+                "closurePerSecond": 0.2584756756652734,
+                "withinEnvelopeTicks": 158489,
+                "excessivelyCloseTicks": 0
+              },
+              "path": {
+                "travel": 6575.759898138789,
+                "objectiveChanges": 5139,
+                "replans": 0,
+                "blockedTicks": 1,
+                "directionReversals": 15,
+                "stalledTicks": 95752
+              },
+              "defender": {
+                "reverseTranslated": 95430,
+                "reverseRejected": 77370,
+                "reverseLateral": 201.0831261128295,
+                "pinnedTicks": 77370,
+                "shots": 4380,
+                "hits": 3317,
+                "damage": 19902,
+                "averageHeat": 59.0436757330238
+              },
+              "rngDraws": 9432
+            }
+          },
+          {
+            "flank": "CCW",
+            "summary": {
+              "runs": 96,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 172762,
+                "RIGHT": 14,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "opportunities": {
+                "FRONT": 1071,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 4284,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 3365,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 20190,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.3958333333333333,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "angular": {
+                "travel": 4.002170386023168,
+                "defenderRotation": 4.1395162776207775,
+                "gain": 3.9956389144409505,
+                "loss": 0.006531470781774407,
+                "positiveTicks": 88969,
+                "stalledAdvantageTicks": 83315,
+                "perTravel": 0.0418849528464601,
+                "perSecond": 0.13318796381469833,
+                "beforeFirstShot": 0.022010428341278726,
+                "whileFiring": 2.4244827653645125
+              },
+              "separation": {
+                "start": 35.178322020189746,
+                "minimum": 17.837400545671844,
+                "mean": 24.50224838426445,
+                "end": 22.96824565216292,
+                "net": -12.210076368026835,
+                "closurePerSecond": 0.4070025456008946,
+                "withinEnvelopeTicks": 157502,
+                "excessivelyCloseTicks": 912
+              },
+              "path": {
+                "travel": 6129.858210539809,
+                "objectiveChanges": 4928,
+                "replans": 0,
+                "blockedTicks": 0,
+                "directionReversals": 28,
+                "stalledTicks": 98943
+              },
+              "defender": {
+                "reverseTranslated": 83028,
+                "reverseRejected": 89772,
+                "reverseLateral": 129.72304452707738,
+                "pinnedTicks": 89772,
+                "shots": 4296,
+                "hits": 3242,
+                "damage": 19452,
+                "averageHeat": 57.924302662036176
+              },
+              "rngDraws": 9268
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "68533c15498a652a74812b31fd10992054a633fca7c9620c39978f49242980a5",
+      "specs": [
+        {
+          "seed": "0000000010f00000",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "assault",
+          "terrain": "OPEN",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010f002f0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010f005e0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010f008d0",
+          "controller": "CENTER",
+          "reverseRatio": 0.4,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "BOUNDARY_ADJACENT",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010f00bc0",
+          "controller": "CENTER",
+          "reverseRatio": 0.5,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "BOUNDARY_ADJACENT",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010f00eb0",
+          "controller": "ANGULAR",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010f011a0",
+          "controller": "ANGULAR",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010f01490",
+          "controller": "ANGULAR",
+          "reverseRatio": 0.4,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OPEN",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010f01780",
+          "controller": "ANGULAR",
+          "reverseRatio": 0.5,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OPEN",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010f01a70",
+          "controller": "INTERCEPT",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010f01d60",
+          "controller": "INTERCEPT",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010f02050",
+          "controller": "INTERCEPT",
+          "reverseRatio": 0.4,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "BOUNDARY_ADJACENT",
+          "flank": "CCW"
+        }
+      ]
+    },
+    "representative": [
+      {
+        "spec": {
+          "seed": "0000000010f00060",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "17615e91a4e975569bb2a75aadcf03849b7338d8d1f70d8bf6a54ca2bd80162e",
+        "stateHash": "67857a8bda3af19967a68770d982be6dafb90dd1d7e53500d449f31fd64b4749",
+        "rngDraws": 103,
+        "meaningfulFlank": true,
+        "angular": {
+          "attackerTravel": 45.790321753075915,
+          "defenderRotation": 38.60048361132896,
+          "relativeGain": 45.790321753075915,
+          "relativeLoss": 0,
+          "positiveTicks": 1677,
+          "stalledAdvantageTicks": 123,
+          "perTravel": 0.2355969886755867,
+          "perSecond": 1.5263440584358638,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.2796116876530217
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.598025206444739,
+          "mean": 4.534428310777696,
+          "end": 3.600437677772044,
+          "net": -20.399562322227958,
+          "closurePerSecond": 0.6799854107409319,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1637
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00070",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "9dec4ede3fcdd4b45511f3c1a2b258e6d292ed98d763d2d8fe8a5a93e4f52a44",
+        "stateHash": "18d0e1ab4f08f48476b8c7a356ec702b0cfee7b3415870c5a73cdaacbfa2631d",
+        "rngDraws": 103,
+        "meaningfulFlank": true,
+        "angular": {
+          "attackerTravel": 45.790321753075915,
+          "defenderRotation": 38.60048361132896,
+          "relativeGain": 0,
+          "relativeLoss": 45.790321753075915,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 123,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.2796116876530217
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.598025206444739,
+          "mean": 4.534428310777696,
+          "end": 3.600437677772044,
+          "net": -20.399562322227958,
+          "closurePerSecond": 0.6799854107409319,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1637
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f000e0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "306e900667728a2708270b172f1134b693fa6b527d5c067befc7ff505476f054",
+        "stateHash": "82e90df1e51a15b356acf0c31033ccb4af1c481921299bf3de3f0b0dd836a69b",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.790321753075915,
+          "defenderRotation": 45.79032175307576,
+          "relativeGain": 45.790321753075915,
+          "relativeLoss": 0,
+          "positiveTicks": 1677,
+          "stalledAdvantageTicks": 123,
+          "perTravel": 0.2355969886755867,
+          "perSecond": 1.5263440584358638,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.2796116876530217
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.598025206444739,
+          "mean": 4.534428310777696,
+          "end": 3.600437677772044,
+          "net": -20.399562322227958,
+          "closurePerSecond": 0.6799854107409319,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1637
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f000f0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "cf54af2ecd600807f8c97e1dbf86bf23aa5382cf5b2ae9df6c0679589e742816",
+        "stateHash": "76189cd10c816929928101b8f55e38c91817d858bae6e7bd8e26171bfd517207",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.790321753075915,
+          "defenderRotation": 45.79032175307576,
+          "relativeGain": 0,
+          "relativeLoss": 45.790321753075915,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 123,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.2796116876530217
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.598025206444739,
+          "mean": 4.534428310777696,
+          "end": 3.600437677772044,
+          "net": -20.399562322227958,
+          "closurePerSecond": 0.6799854107409319,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1637
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00160",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "dd3803a035b8c8c515d4c42b6772adc58cffba065191c84d1fcdda206e3c91df",
+        "stateHash": "c1673ce1d0a17b9f753c97a87d1f1f85d15333365cd58b964dbe1ffc735fd500",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.790321753075915,
+          "defenderRotation": 45.79032175307576,
+          "relativeGain": 45.790321753075915,
+          "relativeLoss": 0,
+          "positiveTicks": 1677,
+          "stalledAdvantageTicks": 123,
+          "perTravel": 0.2355969886755867,
+          "perSecond": 1.5263440584358638,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.2796116876530217
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.598025206444739,
+          "mean": 4.534428310777696,
+          "end": 3.600437677772044,
+          "net": -20.399562322227958,
+          "closurePerSecond": 0.6799854107409319,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1637
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00170",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "355890e82400e1892673ad4ddf71b5c091ce105a828e6b6b778cf2dc78f5d668",
+        "stateHash": "a2d6f847029fef80f08173eefeb91c7281f46fd8931465a84e0658504ff93eb6",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.790321753075915,
+          "defenderRotation": 45.79032175307576,
+          "relativeGain": 0,
+          "relativeLoss": 45.790321753075915,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 123,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.2796116876530217
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.598025206444739,
+          "mean": 4.534428310777696,
+          "end": 3.600437677772044,
+          "net": -20.399562322227958,
+          "closurePerSecond": 0.6799854107409319,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1637
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f001e0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "e70718148329ff1533770363676c239b188673e4ca0a3861bdf5c432fb316b5c",
+        "stateHash": "32722a340726779e375ed6bc4f4184d88d491a985897133c3841ba0b11dac2b7",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 15.410788904545944,
+          "defenderRotation": 15.410788904545939,
+          "relativeGain": 15.410788904545944,
+          "relativeLoss": 0,
+          "positiveTicks": 1493,
+          "stalledAdvantageTicks": 307,
+          "perTravel": 0.19624356340860158,
+          "perSecond": 0.5136929634848648,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.09350748714994239
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.599685419793971,
+          "mean": 5.943366826018131,
+          "end": 3.601,
+          "net": -20.399,
+          "closurePerSecond": 0.6799666666666667,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1392
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f001f0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "14b5f9362c6af7650a92430ac0c999c41b24b51a8a65eaa3f1aec9b03a534d44",
+        "stateHash": "4416938459b6519e5185c5a14742eaa6db9940fedbccba20829a4b8c1fdd3c8f",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 15.410788904545944,
+          "defenderRotation": 15.410788904545939,
+          "relativeGain": 0,
+          "relativeLoss": 15.410788904545944,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 307,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.09350748714994239
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.599685419793971,
+          "mean": 5.943366826018131,
+          "end": 3.601,
+          "net": -20.399,
+          "closurePerSecond": 0.6799666666666667,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1392
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00260",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "47c02b51cf463a6df7d9b1cf03d3972abdf8628797feebd2e96e6f226a967aeb",
+        "stateHash": "b8a6fea2a09ebb0a12f6c2ad6c2cde88ab80dfa672b96ae55de06588da8074df",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 15.410788904545944,
+          "defenderRotation": 15.410788904545939,
+          "relativeGain": 15.410788904545944,
+          "relativeLoss": 0,
+          "positiveTicks": 1493,
+          "stalledAdvantageTicks": 307,
+          "perTravel": 0.19624356340860158,
+          "perSecond": 0.5136929634848648,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.09350748714994239
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.599685419793971,
+          "mean": 5.943366826018131,
+          "end": 3.601,
+          "net": -20.399,
+          "closurePerSecond": 0.6799666666666667,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1392
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00270",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "ccc14b0ae5498eec694b56296dfae284c1ddc894d8ce265ce9f0df3dfe5eb008",
+        "stateHash": "6307068ca17945df70e4d0fddff94b97663c6b12566d20ec9cd1448099544540",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 15.410788904545944,
+          "defenderRotation": 15.410788904545939,
+          "relativeGain": 0,
+          "relativeLoss": 15.410788904545944,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 307,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.09350748714994239
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.599685419793971,
+          "mean": 5.943366826018131,
+          "end": 3.601,
+          "net": -20.399,
+          "closurePerSecond": 0.6799666666666667,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1392
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f002e0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "b564b035b573c379e1d1b90071ea85a9e110503013e7c3a3dc6fe6480ec948be",
+        "stateHash": "28a6f7110c46c26a73bc5e4751d23691916e9583ce4f4de7c41c654e3e48fc54",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 15.410788904545944,
+          "defenderRotation": 15.410788904545939,
+          "relativeGain": 15.410788904545944,
+          "relativeLoss": 0,
+          "positiveTicks": 1493,
+          "stalledAdvantageTicks": 307,
+          "perTravel": 0.19624356340860158,
+          "perSecond": 0.5136929634848648,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.09350748714994239
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.599685419793971,
+          "mean": 5.943366826018131,
+          "end": 3.601,
+          "net": -20.399,
+          "closurePerSecond": 0.6799666666666667,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1392
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f002f0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "ba692c049321c493ea572ec7415647ad2232b03115baefaa3177da5cab1b88ce",
+        "stateHash": "ec19510dbf15320acd1f0ed522c75200aea95cf6d329aaacc8e8500c5b71655b",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 15.410788904545944,
+          "defenderRotation": 15.410788904545939,
+          "relativeGain": 0,
+          "relativeLoss": 15.410788904545944,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 307,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.09350748714994239
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.599685419793971,
+          "mean": 5.943366826018131,
+          "end": 3.601,
+          "net": -20.399,
+          "closurePerSecond": 0.6799666666666667,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1392
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00360",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "light",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "73fd894a1306301805fdc6f99b5db48af1376e036a8f4c64090400ed23c52e51",
+        "stateHash": "38aa61d231fe09ef0fbc94ebbc695b150ae5e093cab47c964f965712a7c5d812",
+        "rngDraws": 103,
+        "meaningfulFlank": true,
+        "angular": {
+          "attackerTravel": 39.60130067416884,
+          "defenderRotation": 38.0807824178491,
+          "relativeGain": 39.60130067416884,
+          "relativeLoss": 0,
+          "positiveTicks": 1664,
+          "stalledAdvantageTicks": 136,
+          "perTravel": 0.20665873485132702,
+          "perSecond": 1.320043355805628,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.24936150642724186
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.6000765100347785,
+          "mean": 4.657727859115024,
+          "end": 3.6016065704984235,
+          "net": -20.398393429501578,
+          "closurePerSecond": 0.6799464476500526,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1610
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00370",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "light",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "97696791faa3440e9ea9eaac01ce098576a90a0e39c024a6be018ebd25158a23",
+        "stateHash": "98ae034f43561b3f122079d1086c24554d5adbedf8acb6ab61b713eb08f5697b",
+        "rngDraws": 103,
+        "meaningfulFlank": true,
+        "angular": {
+          "attackerTravel": 39.60130067416884,
+          "defenderRotation": 38.0807824178491,
+          "relativeGain": 0,
+          "relativeLoss": 39.60130067416884,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 136,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.24936150642724186
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.6000765100347785,
+          "mean": 4.657727859115024,
+          "end": 3.6016065704984235,
+          "net": -20.398393429501578,
+          "closurePerSecond": 0.6799464476500526,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1610
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f003e0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "light",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "1377746769221ad1ea891c884fc4b1febc759242f9573cbd47b0f8e6efa7cf2f",
+        "stateHash": "9c4fb257e974f78e27f5da72f5233da95f70daac921cc1d928262b90ae197a93",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.24580633270493,
+          "defenderRotation": 45.2458063327049,
+          "relativeGain": 45.24580633270493,
+          "relativeLoss": 0,
+          "positiveTicks": 1664,
+          "stalledAdvantageTicks": 136,
+          "perTravel": 0.22861523012958548,
+          "perSecond": 1.5081935444234977,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.27222061662978625
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611218440859431,
+          "mean": 4.662224214669029,
+          "end": 3.6135000000000006,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1610
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f003f0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "light",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "4676039b23503e931da7b4b148250cd6429e2eef4818b330ad7d429e98c7ba90",
+        "stateHash": "cbfb9fc446b7a9690c8a8ea3e5f5e4125f996e84e7ba7301d06a715d66d3b716",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.24580633270493,
+          "defenderRotation": 45.2458063327049,
+          "relativeGain": 0,
+          "relativeLoss": 45.24580633270493,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 136,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.27222061662978625
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611218440859431,
+          "mean": 4.662224214669029,
+          "end": 3.6135000000000006,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1610
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00460",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "light",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "c795d3b14516949ca92ce97b1a23148e6d86c837cb30a9a0cb669d09036c7981",
+        "stateHash": "db4466a15a0744ede47b169eec065011e3f00e98305d74938b031086f86c829b",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.24580633270493,
+          "defenderRotation": 45.2458063327049,
+          "relativeGain": 45.24580633270493,
+          "relativeLoss": 0,
+          "positiveTicks": 1664,
+          "stalledAdvantageTicks": 136,
+          "perTravel": 0.22861523012958548,
+          "perSecond": 1.5081935444234977,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.27222061662978625
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611218440859431,
+          "mean": 4.662224214669029,
+          "end": 3.6135000000000006,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1610
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00470",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "light",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "f101f356bd0522c0379fcbfa835291bdfd7b748240cc928e7030b48dc0ab7bde",
+        "stateHash": "1cb4e7ce7874a4c792655c527e915b3324043eb0a1b4ce0c5b36547107717ddc",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 45.24580633270493,
+          "defenderRotation": 45.2458063327049,
+          "relativeGain": 0,
+          "relativeLoss": 45.24580633270493,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 136,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.27222061662978625
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611218440859431,
+          "mean": 4.662224214669029,
+          "end": 3.6135000000000006,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 1610
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f004e0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "7bc5a9304d73d257d1ec5e249668e088b60ae83bfad4c6cd9c13b91be4b6ee3a",
+        "stateHash": "ef7b3c7c48b3c492473eaa35673326e46ae74c9420aa144069ec44bbe68c0421",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 10.166945573343835,
+          "defenderRotation": 10.16694557334382,
+          "relativeGain": 10.166945573343835,
+          "relativeLoss": 0,
+          "positiveTicks": 1390,
+          "stalledAdvantageTicks": 410,
+          "perTravel": 0.13528488466231148,
+          "perSecond": 0.3388981857781278,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.053858793741820676
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611980955920666,
+          "mean": 7.858609361734274,
+          "end": 3.6135,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 626
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f004f0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "assault",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "e5947a48ecf267c2eb68dd726df6372686d37001cdf4e213e9c80327283154cf",
+        "stateHash": "56382a0fdbbb209979eb9178f257e80794575b2df40c3d0ae7725aa4ccd2425d",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 10.166945573343835,
+          "defenderRotation": 10.16694557334382,
+          "relativeGain": 0,
+          "relativeLoss": 10.166945573343835,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 410,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.053858793741820676
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611980955920666,
+          "mean": 7.858609361734274,
+          "end": 3.6135,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 626
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00560",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "a08f8a277b4d6f9302e726d48a738e59fc4b0dce16a0fdfb107f8b6685e05d3c",
+        "stateHash": "aa14373d2c7ce03b4c220a02b9052a63173dee688ee5b50f6090b9b580840eee",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 10.166945573343835,
+          "defenderRotation": 10.16694557334382,
+          "relativeGain": 10.166945573343835,
+          "relativeLoss": 0,
+          "positiveTicks": 1390,
+          "stalledAdvantageTicks": 410,
+          "perTravel": 0.13528488466231148,
+          "perSecond": 0.3388981857781278,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.053858793741820676
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611980955920666,
+          "mean": 7.858609361734274,
+          "end": 3.6135,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 626
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f00570",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "48135904682bf4642102cf4d4429e9ac30cd64e53e6a59fd1b0be28dd1950781",
+        "stateHash": "196dbf94b74a0669ad5e51b4cdf2e9a54de2dd5d2da14644d83b8c20d00bb49b",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 10.166945573343835,
+          "defenderRotation": 10.16694557334382,
+          "relativeGain": 0,
+          "relativeLoss": 10.166945573343835,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 410,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.053858793741820676
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611980955920666,
+          "mean": 7.858609361734274,
+          "end": 3.6135,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 626
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f005e0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        "eventHash": "227d68c770f2a6d50da8d756d79a4a76ffcdbe7a7be0113c3c40ee868dddd33a",
+        "stateHash": "a98e089f6e8639dfa65b182a1643a9f9acc50abc1678dfa537530db81b29673e",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 10.166945573343835,
+          "defenderRotation": 10.16694557334382,
+          "relativeGain": 10.166945573343835,
+          "relativeLoss": 0,
+          "positiveTicks": 1390,
+          "stalledAdvantageTicks": 410,
+          "perTravel": 0.13528488466231148,
+          "perSecond": 0.3388981857781278,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.053858793741820676
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611980955920666,
+          "mean": 7.858609361734274,
+          "end": 3.6135,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 626
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010f005f0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        "eventHash": "b55a3ef8c37c969f7f8debf1c23d116b2f3e7ae83bf347e4dbe6866a3b093457",
+        "stateHash": "d345967907cb582b2a2e71cda93eb55788ed56d475367be67cdec7767e73502a",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "angular": {
+          "attackerTravel": 10.166945573343835,
+          "defenderRotation": 10.16694557334382,
+          "relativeGain": 0,
+          "relativeLoss": 10.166945573343835,
+          "positiveTicks": 0,
+          "stalledAdvantageTicks": 410,
+          "perTravel": 0,
+          "perSecond": 0,
+          "beforeFirstShot": 0,
+          "whileFiring": 0.053858793741820676
+        },
+        "separation": {
+          "start": 24,
+          "minimum": 3.611980955920666,
+          "mean": 7.858609361734274,
+          "end": 3.6135,
+          "net": -20.386499999999998,
+          "closurePerSecond": 0.67955,
+          "withinEnvelopeTicks": 1800,
+          "excessivelyCloseTicks": 626
+        }
+      }
+    ]
+  }
+}
