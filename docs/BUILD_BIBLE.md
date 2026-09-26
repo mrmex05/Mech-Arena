@@ -48,6 +48,8 @@ Stage 10G replaces the moving carrot with four frozen world-space points at 45-d
 
 Stage 10H constructs a connected subsequence from twelve 15-degree radius-15 candidates, validating each point and connection with production clearance/pathfinding before movement. All twelve static-open routes construct; Light completes 6/6 and Assault 1/6 within 1,800 ticks. Static defenders permit sustained side access in every run and rear access in four of six Light runs. Against the moving Stage 10E defender, 60/64 routes execute but no sustained side/rear flank occurs. This is capability evidence, not a production tactical policy.
 
+Stage 10I applies one experiment-only tactical state machine to both participants. Choices derive from speed capability, current geometry, own directional armor, route feasibility, and perceived target pose; chassis/build labels and enemy armor health are excluded. Short Stage 10H routes and Stage 10E reverse execution are reused with production firing and heat active. This establishes bounded capability-dependent interaction, not permission for normal FFA integration.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

@@ -73,6 +73,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Crafting/upgrading | FUTURE | Outside v0.1. |
 | Pilot progression/skills/injuries | FUTURE | Pilot modifier remains zero in v0.1. |
 | Production doctrines | FUTURE | Balanced only in v0.1; future doctrines alter decisions, not hidden stats. |
+| Facing-aware tactical policy | EXPERIMENTAL | Stage 10I opt-in generic state machine only; normal Balanced AI remains facing-unaware. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |
 | Bounties | FUTURE | Rewards only; cannot influence targeting. |

@@ -178,3 +178,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10G mixed illegal route construction with execution and tactical outcomes.
 - **Status:** IMPLEMENTED as diagnostic evidence only.
 - **Consequences:** Valid static routes demonstrate Light traversal and side/rear access; moving routes mostly execute while the defender preserves front. This supports a later bounded production-policy design review, not immediate integration or tuning.
+
+## Stage 10I: test one generic facing-aware policy without production integration
+
+- **Decision:** Apply the same capability/geometry policy to both participants using short Stage 10H routes, 60-tick minimum commitment, bounded deterministic staleness, and unchanged Stage 10E reverse controls.
+- **Reason:** Stage 10H established route feasibility but did not test voluntary attacker/defender counterplay from identical decision logic.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** Mobile specimens select angular movement and slow front-armor-favored specimens select facing defense without label branches. The evidence is not approval to integrate or tune production AI.

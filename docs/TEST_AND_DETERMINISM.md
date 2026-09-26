@@ -46,6 +46,8 @@ Stage 10G preserves production control `0adf6525636af2934baf8eea9cfb45d71a9562fe
 
 Stage 10H preserves the same production control. Its 76 diagnostic runs produce analysis hash `a5e9b429137e0c7fbd3a7e5b92edc1538ac9e44756b65f8843969b2f8335ed27` and representative repeat hash `2e9c5a272d77d3e29bcd8754e9d4ffcaedfda7ca527ffe214ecb79bbe0a205d8`. Candidate generation, legality/path validation, connected-subsequence selection, route freezing, execution classification, and analysis consume zero RNG.
 
+Stage 10I preserves production control `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. Its opt-in policy evaluation, commitment, short-route staleness, and reverse selection consume zero RNG. Only production initialization and weapon launches draw. Stage 10I report/repeat hashes are diagnostic identities; production Balanced AI has no Stage 10I integration.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

@@ -44,6 +44,8 @@ Stage 10G freezes four 45-degree world-space arc waypoints around the defender's
 
 Stage 10H prevalidates 15-degree angular candidates and every connection with existing radius geometry and production pathfinding before freezing a route. All static-open routes construct; Light completes every route while Assault completes one of six within the fixed window. Moving-defender routes execute in 60 of 64 runs but create no sustained flank, providing the first clean separation between valid route execution and defender counter-movement.
 
+Stage 10I is an opt-in experiment that applies one capability-driven facing-aware policy to both duel participants. It selects frontal engagement, a short prevalidated angular route, bounded Stage 10E facing defense, or recovery from copied own/perceived geometry only. The bounded report demonstrates capability-dependent choices without enabling the policy in production Balanced AI.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -89,6 +91,7 @@ npm run analyze:stage10e
 npm run analyze:stage10f
 npm run analyze:stage10g
 npm run analyze:stage10h
+npm run analyze:stage10i
 ```
 
 ## Deterministic replay contract
