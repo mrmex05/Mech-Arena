@@ -185,3 +185,6 @@ Not implemented:
 - Headless batch execution and reports
 - Renderer and replay viewer
 - Livestream/platform integration or product systems
+### Stage 10E reverse locomotion experiment
+
+Stage 10E is outside the authoritative match pipeline. Its executor separates actual chassis facing from reverse travel heading and applies production turn limits, radius-aware static clearance, arena bounds, live separation, firing, and damage. Candidate headings are deterministic and restricted to the reverse hemisphere. Existing navigation remains sufficient for geometric route discovery, but production reverse would require reverse-aware path execution or a small bounded local-clearance layer plus explicit movement mode/state. Existing production callers and replay identity are unchanged.

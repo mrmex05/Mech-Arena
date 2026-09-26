@@ -40,6 +40,8 @@ Stage 10C holds the Light-like attacker and Stage 10B controller constant while 
 
 Stage 10D adds an experiment-local backstep primitive, not production locomotion. Ratios 0/25/50/75/100% retain actual chassis facing toward the attacker and validate each backward segment against production static clearance, bounds, and live separation. The model preserves front armor and permits ordinary fire, but the Assault-speed defender never opens distance from the Light and becomes heavily clearance-limited near terrain.
 
+Stage 10E tests a smaller production-design contract without changing production: desired chassis facing, reverse travel direction, and signed speed are distinct experimental inputs. Direct reverse is preferred; a stable sequence of ±15/30/45/60-degree candidates supplies local clearance recovery while excluding lateral/forward motion. Open and obstacle-adjacent cells improve useful translation over blind backsteps, while boundary-adjacent cells show that bounded local execution appropriately stops when no useful reverse route exists. No reverse ratio or tactical policy is approved.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

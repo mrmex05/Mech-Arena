@@ -36,6 +36,8 @@ Stage 10C isolates defender orientation without changing production behavior. Cl
 
 Stage 10D evaluates reverse translation offline only. An experimental defender faces the attacker with production turn limits while translating backward through production bounds/static-clearance checks. Reverse preserved front presentation and reduced flanking, but no tested Assault-speed ratio maintained separation from the faster Light; obstacle-backed runs frequently rejected movement. No production reverse capability is implemented.
 
+Stage 10E remains diagnostic and tests a minimum reverse-aware execution contract: desired chassis facing is independent from a signed reverse travel request, and blocked direct backsteps try a stable bounded set of clearance-checked headings no more than 60 degrees from directly backward. The 216-run report covers open, obstacle-adjacent, and boundary-adjacent relationships at 0/25/40/50 percent reverse speed. It does not enable reverse locomotion or facing-aware AI in production.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -77,6 +79,7 @@ npm run analyze:stage10a
 npm run analyze:stage10b
 npm run analyze:stage10c
 npm run analyze:stage10d
+npm run analyze:stage10e
 ```
 
 ## Deterministic replay contract

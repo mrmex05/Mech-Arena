@@ -1,0 +1,16 @@
+Stage 10E — Reverse Locomotion Production-Design Experiment
+Analysis hash: 6f296a3ddcc9b01e18bd86d764c9ee68227da910a8bdf778326dd1aa9c2a71d8
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 216
+
+Reverse 0%: flank 1.9%; front 96950; rear 0; net distance -32.18; translated 0/97200; static 0; boundary 0; pinned 0; lateral 0.0; reverse 0.0
+Reverse 25%: flank 0.0%; front 97128; rear 0; net distance -18.93; translated 61167/97200; static 9036; boundary 26997; pinned 0; lateral 102.7; reverse 729.9
+Reverse 40%: flank 0.0%; front 97129; rear 0; net distance -18.60; translated 47008/97200; static 10224; boundary 39968; pinned 0; lateral 52.2; reverse 926.6
+Reverse 50%: flank 0.0%; front 97129; rear 0; net distance -17.88; translated 42432/97200; static 10620; boundary 44148; pinned 0; lateral 52.6; reverse 1046.6
+
+OPEN: translated 71047/97200; static 0; boundary 26153; pinned 0; recovery 0/37; lateral 5.7
+OBSTACLE_ADJACENT: translated 67320/97200; static 29880; boundary 0; pinned 0; recovery 108/108; lateral 201.7
+BOUNDARY_ADJACENT: translated 12240/97200; static 0; boundary 84960; pinned 0; recovery 0/54; lateral 0.2
+
+Repeat hash: 38020cc0e6dacd5a779039d9bfcfe26a2b76d847c2ae76ecb717fbf3d83ab860
+Experimental evidence only; production movement and Balanced AI remain reverse-unaware.

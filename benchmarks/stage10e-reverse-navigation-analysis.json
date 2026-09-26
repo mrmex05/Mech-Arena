@@ -1,0 +1,2339 @@
+{
+  "analysisHash": "6f296a3ddcc9b01e18bd86d764c9ee68227da910a8bdf778326dd1aa9c2a71d8",
+  "deterministic": {
+    "schemaVersion": "stage10e-reverse-navigation-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 216,
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "turnRates": [
+        "assault",
+        "medium",
+        "light"
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT"
+      ],
+      "orientations": [
+        "FORWARD",
+        "REVERSED"
+      ],
+      "seedsPerCell": 3,
+      "durationTicks": 1800,
+      "candidateOffsetsDegrees": [
+        0,
+        -15,
+        15,
+        -30,
+        30,
+        -45,
+        45,
+        -60,
+        60
+      ],
+      "contract": "desired chassis facing plus reverse travel heading and signed speed; deterministic local clearance candidates only"
+    },
+    "ratios": [
+      {
+        "ratio": 0,
+        "summary": {
+          "runs": 54,
+          "meaningfulFlanks": 1,
+          "meaningfulFlankRate": 0.018518518518518517,
+          "sectorTicks": {
+            "FRONT": 96950,
+            "RIGHT": 235,
+            "REAR": 0,
+            "LEFT": 15
+          },
+          "timeToSide": {
+            "mean": 203.14285714285714,
+            "median": 0,
+            "p90": 568.8000000000005,
+            "maximum": 1422
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "timeToMeaningful": {
+            "mean": 1633,
+            "median": 1633,
+            "p90": 1633,
+            "maximum": 1633
+          },
+          "distance": {
+            "net": -32.17875435569916,
+            "mean": 16.71787398456217,
+            "minimum": 7.106577815425561
+          },
+          "angular": {
+            "attackerGain": 2.291087896929711,
+            "defenderRotation": 2.4885701598485017,
+            "stalledAdvantageTicks": 96028
+          },
+          "reverse": {
+            "commanded": 97200,
+            "translated": 0,
+            "rejectedStatic": 0,
+            "rejectedBoundary": 0,
+            "rejectedLive": 0,
+            "pinned": 0,
+            "repeatedRejects": 0,
+            "recoveries": 0,
+            "recoverySuccess": 0,
+            "headingChanges": 0,
+            "lateral": 0,
+            "reverse": 0,
+            "maximumDeviation": 0,
+            "zeroProgressIntervals": 54,
+            "pinnedTicks": 97200
+          },
+          "firing": {
+            "shots": 2412,
+            "hits": 1863,
+            "damage": 11178,
+            "averageHeat": 57.24668724279762,
+            "averageSpeed": 0
+          },
+          "rngDraws": 5226
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 1,
+              "meaningfulFlankRate": 0.05555555555555555,
+              "sectorTicks": {
+                "FRONT": 32184,
+                "RIGHT": 208,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "timeToSide": {
+                "mean": 474,
+                "median": 0,
+                "p90": 1137.6000000000001,
+                "maximum": 1422
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": 1633,
+                "median": 1633,
+                "p90": 1633,
+                "maximum": 1633
+              },
+              "distance": {
+                "net": -32.172521051921066,
+                "mean": 16.736310086240174,
+                "minimum": 7.105654250902225
+              },
+              "angular": {
+                "attackerGain": 2.9384947544666598,
+                "defenderRotation": 3.130428419983826,
+                "stalledAdvantageTicks": 31339
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 0,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 0,
+                "recoveries": 0,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 0,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 32400
+              },
+              "firing": {
+                "shots": 804,
+                "hits": 621,
+                "damage": 3726,
+                "averageHeat": 57.24668724279762,
+                "averageSpeed": 0
+              },
+              "rngDraws": 1742
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32381,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -32.18187100758822,
+                "mean": 16.714847637092333,
+                "minimum": 7.107039597661117
+              },
+              "angular": {
+                "attackerGain": 1.9622799244061153,
+                "defenderRotation": 2.1605621473620027,
+                "stalledAdvantageTicks": 32338
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 0,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 0,
+                "recoveries": 0,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 0,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 32400
+              },
+              "firing": {
+                "shots": 804,
+                "hits": 621,
+                "damage": 3726,
+                "averageHeat": 57.24668724279762,
+                "averageSpeed": 0
+              },
+              "rngDraws": 1742
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32385,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -32.18187100758822,
+                "mean": 16.702464230354067,
+                "minimum": 7.107039597713342
+              },
+              "angular": {
+                "attackerGain": 1.9724890119163527,
+                "defenderRotation": 2.174719912199669,
+                "stalledAdvantageTicks": 32351
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 0,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 0,
+                "recoveries": 0,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 0,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 32400
+              },
+              "firing": {
+                "shots": 804,
+                "hits": 621,
+                "damage": 3726,
+                "averageHeat": 57.24668724279762,
+                "averageSpeed": 0
+              },
+              "rngDraws": 1742
+            }
+          }
+        ],
+        "terrain": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 1,
+              "meaningfulFlankRate": 0.05555555555555555,
+              "sectorTicks": {
+                "FRONT": 32150,
+                "RIGHT": 235,
+                "REAR": 0,
+                "LEFT": 15
+              },
+              "timeToSide": {
+                "mean": 203.14285714285714,
+                "median": 0,
+                "p90": 568.8000000000005,
+                "maximum": 1422
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": 1633,
+                "median": 1633,
+                "p90": 1633,
+                "maximum": 1633
+              },
+              "distance": {
+                "net": -58.06916700886524,
+                "mean": 24.416737884762625,
+                "minimum": 3.595513320431731
+              },
+              "angular": {
+                "attackerGain": 4.1556557532829,
+                "defenderRotation": 4.74810254203929,
+                "stalledAdvantageTicks": 31402
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 0,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 0,
+                "recoveries": 0,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 0,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 32400
+              },
+              "firing": {
+                "shots": 684,
+                "hits": 489,
+                "damage": 2934,
+                "averageHeat": 46.529135802468744,
+                "averageSpeed": 0
+              },
+              "rngDraws": 1518
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -26.390316206053246,
+                "mean": 10.10828308694598,
+                "minimum": 3.6009999780240225
+              },
+              "angular": {
+                "attackerGain": 2.4761618368366567,
+                "defenderRotation": 2.4761618368366456,
+                "stalledAdvantageTicks": 32226
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 0,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 0,
+                "recoveries": 0,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 0,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 32400
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 666,
+                "damage": 3996,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0
+              },
+              "rngDraws": 1854
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -12.07677985217907,
+                "mean": 15.62860098197796,
+                "minimum": 14.123220147820938
+              },
+              "angular": {
+                "attackerGain": 0.24144610066957206,
+                "defenderRotation": 0.24144610066956673,
+                "stalledAdvantageTicks": 32400
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 0,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 0,
+                "recoveries": 0,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 0,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 32400
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 708,
+                "damage": 4248,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0
+              },
+              "rngDraws": 1854
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.25,
+        "summary": {
+          "runs": 54,
+          "meaningfulFlanks": 0,
+          "meaningfulFlankRate": 0,
+          "sectorTicks": {
+            "FRONT": 97128,
+            "RIGHT": 57,
+            "REAR": 0,
+            "LEFT": 15
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "timeToMeaningful": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "distance": {
+            "net": -18.931254052474035,
+            "mean": 23.406564704060834,
+            "minimum": 15.654993671348452
+          },
+          "angular": {
+            "attackerGain": 1.918185706744662,
+            "defenderRotation": 2.114542103520486,
+            "stalledAdvantageTicks": 96902
+          },
+          "reverse": {
+            "commanded": 97200,
+            "translated": 61167,
+            "rejectedStatic": 9036,
+            "rejectedBoundary": 26997,
+            "rejectedLive": 0,
+            "pinned": 0,
+            "repeatedRejects": 35973,
+            "recoveries": 60,
+            "recoverySuccess": 36,
+            "headingChanges": 8267,
+            "lateral": 102.66364072384442,
+            "reverse": 729.9065567994921,
+            "maximumDeviation": 1.0471975511965976,
+            "zeroProgressIntervals": 39,
+            "pinnedTicks": 36033
+          },
+          "firing": {
+            "shots": 2256,
+            "hits": 1786,
+            "damage": 10716,
+            "averageHeat": 54.530144032921086,
+            "averageSpeed": 0.471967592592602
+          },
+          "rngDraws": 4890
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32362,
+                "RIGHT": 30,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -18.831163568235908,
+                "mean": 23.42426732969901,
+                "minimum": 15.653494881606902
+              },
+              "angular": {
+                "attackerGain": 1.8935531968971218,
+                "defenderRotation": 2.081870913376924,
+                "stalledAdvantageTicks": 32213
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 20388,
+                "rejectedStatic": 3012,
+                "rejectedBoundary": 9000,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 11992,
+                "recoveries": 20,
+                "recoverySuccess": 12,
+                "headingChanges": 2922,
+                "lateral": 34.80718273980877,
+                "reverse": 243.135586024431,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 13,
+                "pinnedTicks": 12012
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 598,
+                "damage": 3588,
+                "averageHeat": 54.530144032921086,
+                "averageSpeed": 0.4719444444444643
+              },
+              "rngDraws": 1630
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32381,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -18.898860538681785,
+                "mean": 23.39999999855412,
+                "minimum": 15.655614212501453
+              },
+              "angular": {
+                "attackerGain": 1.9008395078427525,
+                "defenderRotation": 2.0991056544459012,
+                "stalledAdvantageTicks": 32338
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 20392,
+                "rejectedStatic": 3012,
+                "rejectedBoundary": 8996,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 11988,
+                "recoveries": 20,
+                "recoverySuccess": 12,
+                "headingChanges": 2681,
+                "lateral": 34.030924232890925,
+                "reverse": 243.35431447660966,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 13,
+                "pinnedTicks": 12008
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 596,
+                "damage": 3576,
+                "averageHeat": 54.530144032921086,
+                "averageSpeed": 0.4720370370370456
+              },
+              "rngDraws": 1630
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32385,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -19.063738050504398,
+                "mean": 23.395426783929327,
+                "minimum": 15.655871919936958
+              },
+              "angular": {
+                "attackerGain": 1.9601644154941096,
+                "defenderRotation": 2.1626497427386293,
+                "stalledAdvantageTicks": 32351
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 20387,
+                "rejectedStatic": 3012,
+                "rejectedBoundary": 9001,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 11993,
+                "recoveries": 20,
+                "recoverySuccess": 12,
+                "headingChanges": 2664,
+                "lateral": 33.8255337511447,
+                "reverse": 243.41665629845141,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 13,
+                "pinnedTicks": 12013
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 592,
+                "damage": 3552,
+                "averageHeat": 54.530144032921086,
+                "averageSpeed": 0.47192129629629576
+              },
+              "rngDraws": 1630
+            }
+          }
+        ],
+        "terrain": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32328,
+                "RIGHT": 57,
+                "REAR": 0,
+                "LEFT": 15
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -22.630361533749394,
+                "mean": 40.78201522333657,
+                "minimum": 26.886055738822638
+              },
+              "angular": {
+                "attackerGain": 0.907726314770572,
+                "defenderRotation": 1.4947675047616618,
+                "stalledAdvantageTicks": 32162
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 32043,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 357,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 351,
+                "recoveries": 6,
+                "recoverySuccess": 0,
+                "headingChanges": 407,
+                "lateral": 4.887714517792758,
+                "reverse": 398.06888513095373,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 3,
+                "pinnedTicks": 357
+              },
+              "firing": {
+                "shots": 528,
+                "hits": 402,
+                "damage": 2412,
+                "averageHeat": 38.37950617283914,
+                "averageSpeed": 0.7417361111111134
+              },
+              "rngDraws": 1182
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -24.4288672925886,
+                "mean": 12.259197284170087,
+                "minimum": 3.6134586063067613
+              },
+              "angular": {
+                "attackerGain": 4.797415153240624,
+                "defenderRotation": 4.799443153577009,
+                "stalledAdvantageTicks": 32340
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 23364,
+                "rejectedStatic": 9036,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 9000,
+                "recoveries": 36,
+                "recoverySuccess": 36,
+                "headingChanges": 7842,
+                "lateral": 97.71769192090362,
+                "reverse": 259.84533835762295,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 9036
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 658,
+                "damage": 3948,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0.5408333333333288
+              },
+              "rngDraws": 1854
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -9.73453333108409,
+                "mean": 17.17848160467577,
+                "minimum": 16.465466668915916
+              },
+              "angular": {
+                "attackerGain": 0.04941565222278932,
+                "defenderRotation": 0.04941565222278399,
+                "stalledAdvantageTicks": 32400
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 5760,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 26640,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 26622,
+                "recoveries": 18,
+                "recoverySuccess": 0,
+                "headingChanges": 18,
+                "lateral": 0.058234285148067166,
+                "reverse": 71.99233331091546,
+                "maximumDeviation": 0.2617993877991494,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 26640
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 726,
+                "damage": 4356,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0.13333333333336347
+              },
+              "rngDraws": 1854
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.4,
+        "summary": {
+          "runs": 54,
+          "meaningfulFlanks": 0,
+          "meaningfulFlankRate": 0,
+          "sectorTicks": {
+            "FRONT": 97129,
+            "RIGHT": 56,
+            "REAR": 0,
+            "LEFT": 15
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "timeToMeaningful": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "distance": {
+            "net": -18.60283400567034,
+            "mean": 23.42369143537685,
+            "minimum": 15.871745186892793
+          },
+          "angular": {
+            "attackerGain": 1.5337822634840075,
+            "defenderRotation": 1.7269901681870068,
+            "stalledAdvantageTicks": 96855
+          },
+          "reverse": {
+            "commanded": 97200,
+            "translated": 47008,
+            "rejectedStatic": 10224,
+            "rejectedBoundary": 39968,
+            "rejectedLive": 0,
+            "pinned": 0,
+            "repeatedRejects": 50123,
+            "recoveries": 69,
+            "recoverySuccess": 36,
+            "headingChanges": 2754,
+            "lateral": 52.18874956175752,
+            "reverse": 926.6075432543846,
+            "maximumDeviation": 1.0471975511965976,
+            "zeroProgressIntervals": 51,
+            "pinnedTicks": 50192
+          },
+          "firing": {
+            "shots": 2256,
+            "hits": 1785,
+            "damage": 10710,
+            "averageHeat": 54.44958847736554,
+            "averageSpeed": 0.5803456790123538
+          },
+          "rngDraws": 4890
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32363,
+                "RIGHT": 29,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -18.60489500551381,
+                "mean": 23.4046238751525,
+                "minimum": 15.843825333057488
+              },
+              "angular": {
+                "attackerGain": 1.606083965311658,
+                "defenderRotation": 1.7909161973132859,
+                "stalledAdvantageTicks": 32166
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 15672,
+                "rejectedStatic": 3408,
+                "rejectedBoundary": 13320,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 16705,
+                "recoveries": 23,
+                "recoverySuccess": 12,
+                "headingChanges": 904,
+                "lateral": 17.30747737158297,
+                "reverse": 308.95408828529764,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 17,
+                "pinnedTicks": 16728
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 595,
+                "damage": 3570,
+                "averageHeat": 54.44958847736554,
+                "averageSpeed": 0.5804444444444551
+              },
+              "rngDraws": 1630
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32381,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -18.76655340344085,
+                "mean": 23.401566797706025,
+                "minimum": 15.844350491931547
+              },
+              "angular": {
+                "attackerGain": 1.5686143300092832,
+                "defenderRotation": 1.763829038212588,
+                "stalledAdvantageTicks": 32338
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 15671,
+                "rejectedStatic": 3408,
+                "rejectedBoundary": 13321,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 16706,
+                "recoveries": 23,
+                "recoverySuccess": 12,
+                "headingChanges": 924,
+                "lateral": 17.494527547277418,
+                "reverse": 308.85524659873226,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 17,
+                "pinnedTicks": 16729
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 595,
+                "damage": 3570,
+                "averageHeat": 54.44958847736554,
+                "averageSpeed": 0.5804074074074189
+              },
+              "rngDraws": 1630
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32385,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -18.437053608056274,
+                "mean": 23.46488363327202,
+                "minimum": 15.927059735689362
+              },
+              "angular": {
+                "attackerGain": 1.4266484951310834,
+                "defenderRotation": 1.6262252690351444,
+                "stalledAdvantageTicks": 32351
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 15665,
+                "rejectedStatic": 3408,
+                "rejectedBoundary": 13327,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 16712,
+                "recoveries": 23,
+                "recoverySuccess": 12,
+                "headingChanges": 926,
+                "lateral": 17.386744642897106,
+                "reverse": 308.79820837035413,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 17,
+                "pinnedTicks": 16735
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 595,
+                "damage": 3570,
+                "averageHeat": 54.44958847736554,
+                "averageSpeed": 0.5801851851851877
+              },
+              "rngDraws": 1630
+            }
+          }
+        ],
+        "terrain": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32329,
+                "RIGHT": 56,
+                "REAR": 0,
+                "LEFT": 15
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -26.321238004661218,
+                "mean": 39.60736141543577,
+                "minimum": 27.57861178675654
+              },
+              "angular": {
+                "attackerGain": 0.7841375387792142,
+                "defenderRotation": 1.3663471069762254,
+                "stalledAdvantageTicks": 32103
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 21232,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 11168,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 11153,
+                "recoveries": 15,
+                "recoverySuccess": 0,
+                "headingChanges": 18,
+                "lateral": 0.6662834615165695,
+                "reverse": 424.2822729985639,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 15,
+                "pinnedTicks": 11168
+              },
+              "firing": {
+                "shots": 528,
+                "hits": 417,
+                "damage": 2502,
+                "averageHeat": 38.13783950617248,
+                "averageSpeed": 0.7863703703703713
+              },
+              "rngDraws": 1182
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -19.702946109022367,
+                "mean": 13.518731511387479,
+                "minimum": 3.6209416772491974
+              },
+              "angular": {
+                "attackerGain": 3.767506223366967,
+                "defenderRotation": 3.764920369278954,
+                "stalledAdvantageTicks": 32352
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 22176,
+                "rejectedStatic": 10224,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 10188,
+                "recoveries": 36,
+                "recoverySuccess": 36,
+                "headingChanges": 2718,
+                "lateral": 51.42929124400405,
+                "reverse": 430.3375369583565,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 10224
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 660,
+                "damage": 3960,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0.8213333333333366
+              },
+              "rngDraws": 1854
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -9.78431790332735,
+                "mean": 17.14498137930732,
+                "minimum": 16.415682096672647
+              },
+              "angular": {
+                "attackerGain": 0.04970302830584039,
+                "defenderRotation": 0.049703028305838615,
+                "stalledAdvantageTicks": 32400
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 3600,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 28800,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 28782,
+                "recoveries": 18,
+                "recoverySuccess": 0,
+                "headingChanges": 18,
+                "lateral": 0.09317485623690748,
+                "reverse": 71.9877332974641,
+                "maximumDeviation": 0.2617993877991494,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 28800
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 708,
+                "damage": 4248,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0.133333333333354
+              },
+              "rngDraws": 1854
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.5,
+        "summary": {
+          "runs": 54,
+          "meaningfulFlanks": 0,
+          "meaningfulFlankRate": 0,
+          "sectorTicks": {
+            "FRONT": 97129,
+            "RIGHT": 56,
+            "REAR": 0,
+            "LEFT": 15
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "timeToMeaningful": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "distance": {
+            "net": -17.875641101756607,
+            "mean": 23.369440542832287,
+            "minimum": 16.22677791014143
+          },
+          "angular": {
+            "attackerGain": 1.5136474900688113,
+            "defenderRotation": 1.7061316448352202,
+            "stalledAdvantageTicks": 96855
+          },
+          "reverse": {
+            "commanded": 97200,
+            "translated": 42432,
+            "rejectedStatic": 10620,
+            "rejectedBoundary": 44148,
+            "rejectedLive": 0,
+            "pinned": 0,
+            "repeatedRejects": 54698,
+            "recoveries": 70,
+            "recoverySuccess": 36,
+            "headingChanges": 1874,
+            "lateral": 52.62422922814545,
+            "reverse": 1046.5952554157482,
+            "maximumDeviation": 1.0471975511965976,
+            "zeroProgressIntervals": 52,
+            "pinnedTicks": 54768
+          },
+          "firing": {
+            "shots": 2256,
+            "hits": 1801,
+            "damage": 10806,
+            "averageHeat": 54.39075102880587,
+            "averageSpeed": 0.6548148148148094
+          },
+          "rngDraws": 4890
+        },
+        "turnRates": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32363,
+                "RIGHT": 29,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -17.765592139876595,
+                "mean": 23.378720948127853,
+                "minimum": 16.22985504786267
+              },
+              "angular": {
+                "attackerGain": 1.5162368530898316,
+                "defenderRotation": 1.700093449816085,
+                "stalledAdvantageTicks": 32166
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 14177,
+                "rejectedStatic": 3540,
+                "rejectedBoundary": 14683,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 18200,
+                "recoveries": 23,
+                "recoverySuccess": 12,
+                "headingChanges": 621,
+                "lateral": 16.98483020545951,
+                "reverse": 350.00478681601413,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 17,
+                "pinnedTicks": 18223
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 596,
+                "damage": 3576,
+                "averageHeat": 54.390751028805866,
+                "averageSpeed": 0.6563425925925871
+              },
+              "rngDraws": 1630
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32381,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -18.151485003078502,
+                "mean": 23.254257283364776,
+                "minimum": 16.066249117608905
+              },
+              "angular": {
+                "attackerGain": 1.5598684685331814,
+                "defenderRotation": 1.7544371022546694,
+                "stalledAdvantageTicks": 32338
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 14173,
+                "rejectedStatic": 3540,
+                "rejectedBoundary": 14687,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 18204,
+                "recoveries": 23,
+                "recoverySuccess": 12,
+                "headingChanges": 627,
+                "lateral": 17.822934749406755,
+                "reverse": 349.43230837269533,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 17,
+                "pinnedTicks": 18227
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 602,
+                "damage": 3612,
+                "averageHeat": 54.390751028805866,
+                "averageSpeed": 0.6561574074074068
+              },
+              "rngDraws": 1630
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32385,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -17.709846162314737,
+                "mean": 23.475343397004252,
+                "minimum": 16.384229564952733
+              },
+              "angular": {
+                "attackerGain": 1.4648371485834195,
+                "defenderRotation": 1.6638643824349097,
+                "stalledAdvantageTicks": 32351
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 14082,
+                "rejectedStatic": 3540,
+                "rejectedBoundary": 14778,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 18294,
+                "recoveries": 24,
+                "recoverySuccess": 12,
+                "headingChanges": 626,
+                "lateral": 17.816464273279195,
+                "reverse": 347.15816022703825,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 18318
+              },
+              "firing": {
+                "shots": 752,
+                "hits": 603,
+                "damage": 3618,
+                "averageHeat": 54.390751028805866,
+                "averageSpeed": 0.6519444444444356
+              },
+              "rngDraws": 1630
+            }
+          }
+        ],
+        "terrain": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32329,
+                "RIGHT": 56,
+                "REAR": 0,
+                "LEFT": 15
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -26.5262958965427,
+                "mean": 38.930184962416185,
+                "minimum": 28.588435125741423
+              },
+              "angular": {
+                "attackerGain": 0.6182506819974459,
+                "defenderRotation": 1.1994135460273891,
+                "stalledAdvantageTicks": 32163
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 17772,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 14628,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 14612,
+                "recoveries": 16,
+                "recoverySuccess": 0,
+                "headingChanges": 8,
+                "lateral": 0.11468115424621776,
+                "reverse": 444.25981072905375,
+                "maximumDeviation": 0.7853981633974483,
+                "zeroProgressIntervals": 16,
+                "pinnedTicks": 14628
+              },
+              "firing": {
+                "shots": 528,
+                "hits": 412,
+                "damage": 2472,
+                "averageHeat": 37.96132716049348,
+                "averageSpeed": 0.8227777777777692
+              },
+              "rngDraws": 1182
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -17.366640161078408,
+                "mean": 13.978252866016096,
+                "minimum": 3.6258858523315993
+              },
+              "angular": {
+                "attackerGain": 3.8734411642550635,
+                "defenderRotation": 3.8697307645243475,
+                "stalledAdvantageTicks": 32292
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 21780,
+                "rejectedStatic": 10620,
+                "rejectedBoundary": 0,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 10584,
+                "recoveries": 36,
+                "recoverySuccess": 36,
+                "headingChanges": 1866,
+                "lateral": 52.50954807389923,
+                "reverse": 530.3354446866939,
+                "maximumDeviation": 1.0471975511965976,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 10620
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 681,
+                "damage": 4086,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 1.0083333333333342
+              },
+              "rngDraws": 1854
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 18,
+              "meaningfulFlanks": 0,
+              "meaningfulFlankRate": 0,
+              "sectorTicks": {
+                "FRONT": 32400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToMeaningful": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "distance": {
+                "net": -9.733987247648713,
+                "mean": 17.199883800064576,
+                "minimum": 16.466012752351283
+              },
+              "angular": {
+                "attackerGain": 0.04925062395392388,
+                "defenderRotation": 0.04925062395392743,
+                "stalledAdvantageTicks": 32400
+              },
+              "reverse": {
+                "commanded": 32400,
+                "translated": 2880,
+                "rejectedStatic": 0,
+                "rejectedBoundary": 29520,
+                "rejectedLive": 0,
+                "pinned": 0,
+                "repeatedRejects": 29502,
+                "recoveries": 18,
+                "recoverySuccess": 0,
+                "headingChanges": 0,
+                "lateral": 0,
+                "reverse": 71.99999999999983,
+                "maximumDeviation": 0,
+                "zeroProgressIntervals": 18,
+                "pinnedTicks": 29520
+              },
+              "firing": {
+                "shots": 864,
+                "hits": 708,
+                "damage": 4248,
+                "averageHeat": 62.60546296296205,
+                "averageSpeed": 0.13333333333332575
+              },
+              "rngDraws": 1854
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "38020cc0e6dacd5a779039d9bfcfe26a2b76d847c2ae76ecb717fbf3d83ab860",
+      "specs": [
+        {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0,
+          "defenderTurnId": "assault",
+          "terrain": "OPEN",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0,
+          "defenderTurnId": "medium",
+          "terrain": "OPEN",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0,
+          "defenderTurnId": "light",
+          "terrain": "OPEN",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0.25,
+          "defenderTurnId": "assault",
+          "terrain": "OPEN",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0.25,
+          "defenderTurnId": "medium",
+          "terrain": "OPEN",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0.25,
+          "defenderTurnId": "light",
+          "terrain": "OPEN",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0.4,
+          "defenderTurnId": "assault",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0.4,
+          "defenderTurnId": "medium",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0.4,
+          "defenderTurnId": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "FORWARD"
+        },
+        {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0.5,
+          "defenderTurnId": "assault",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0.5,
+          "defenderTurnId": "medium",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "REVERSED"
+        },
+        {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0.5,
+          "defenderTurnId": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "REVERSED"
+        }
+      ]
+    },
+    "representative": [
+      {
+        "spec": {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0,
+          "defenderTurnId": "assault",
+          "terrain": "OPEN",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "85c7e049816774ed07fdeff6c838c7f9bf08ed2618b96fafc19bed993a9ed27e",
+        "stateHash": "82b39526baf549b921a616542eba83db84598c93bdd6bd2b0e349aa283c43ec6",
+        "rngDraws": 55,
+        "meaningfulFlank": true,
+        "netDistance": -76.39489347872238,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 0,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 0,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 0,
+          "recoveries": 0,
+          "recoverySuccess": 0,
+          "headingChanges": 0,
+          "lateral": 0,
+          "reverse": 0,
+          "maximumDeviation": 0,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1800
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0,
+          "defenderTurnId": "medium",
+          "terrain": "OPEN",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "b313d355ce0fdcf469dfb65ccdf9f16af4ecf29d78cd9400b547765a25d42dd8",
+        "stateHash": "28f8eb40909c18cf6b6c0d5fdcd2633fa8aa75835ffc1749ed224b1cbb5bc189",
+        "rngDraws": 91,
+        "meaningfulFlank": false,
+        "netDistance": -76.40524975587844,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 0,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 0,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 0,
+          "recoveries": 0,
+          "recoverySuccess": 0,
+          "headingChanges": 0,
+          "lateral": 0,
+          "reverse": 0,
+          "maximumDeviation": 0,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1800
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0,
+          "defenderTurnId": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "652c54480761a106b02500497256e28c04ba6741dbf27061d12523345523acc3",
+        "stateHash": "333e72b36733b4764c1450f860a3471e43f904880af9c7501bda8594df1bf098",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -26.399,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 0,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 0,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 0,
+          "recoveries": 0,
+          "recoverySuccess": 0,
+          "headingChanges": 0,
+          "lateral": 0,
+          "reverse": 0,
+          "maximumDeviation": 0,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1800
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0.25,
+          "defenderTurnId": "assault",
+          "terrain": "BOUNDARY_ADJACENT",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "c88d749c5a2c644f12c0193bb19e3524ece59276e7e50f7bf5550b3aaeb02936",
+        "stateHash": "e47672bc2cdc0cd23d16a01f1f64ba4ebe8c09d74f80bd7a1b2dbe6038397fe5",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -9.734533331084087,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 320,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 1480,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 1479,
+          "recoveries": 1,
+          "recoverySuccess": 0,
+          "headingChanges": 1,
+          "lateral": 0.0032352380637815092,
+          "reverse": 3.9995740728286364,
+          "maximumDeviation": 0.2617993877991494,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1480
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0.25,
+          "defenderTurnId": "light",
+          "terrain": "OPEN",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "9df890cae87c6bd934964d2f813164517b09d5b890200f439a7f14fda5685d67",
+        "stateHash": "af9cba647345ad363cce589d6b347b2b1b45d36dbf710cd3167f1fca4d87c4f6",
+        "rngDraws": 7,
+        "meaningfulFlank": false,
+        "netDistance": 21.268295952806028,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 1702,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 98,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 97,
+          "recoveries": 1,
+          "recoverySuccess": 0,
+          "headingChanges": 1,
+          "lateral": 0.010825317547305483,
+          "reverse": 21.26874999999933,
+          "maximumDeviation": 1.0471975511965976,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 98
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0.4,
+          "defenderTurnId": "assault",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "f61e872031cc79ad584f40ea8de136883aa1d5dbb3161ce5ff5df3709d1a6b8e",
+        "stateHash": "934476d65ff1bae020cb12b803f2a5e2925220da49b16d1be7ab32af23b8ce4c",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -19.682512981304264,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 1232,
+          "rejectedStatic": 568,
+          "rejectedBoundary": 0,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 566,
+          "recoveries": 2,
+          "recoverySuccess": 2,
+          "headingChanges": 149,
+          "lateral": 2.841542412122771,
+          "reverse": 23.91411942233255,
+          "maximumDeviation": 1.0471975511965976,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 568
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0.4,
+          "defenderTurnId": "medium",
+          "terrain": "BOUNDARY_ADJACENT",
+          "orientation": "FORWARD"
+        },
+        "eventHash": "3016b171fe7e3b50660ff4442f1d904b511ddb9e8a0a7e232d3fa55058b5c558",
+        "stateHash": "efc2497c500c8ff90ccf7987c7c97e437fc53f28d30f74b75fc2693ae9af8141",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -9.784317903327352,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 200,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 1600,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 1599,
+          "recoveries": 1,
+          "recoverySuccess": 0,
+          "headingChanges": 1,
+          "lateral": 0.005176380902050416,
+          "reverse": 3.9993185165257845,
+          "maximumDeviation": 0.2617993877991494,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1600
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00020",
+          "reverseRatio": 0.4,
+          "defenderTurnId": "light",
+          "terrain": "BOUNDARY_ADJACENT",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "d902f8f7f8e516cb137c04b912af0257516ca28fb7a7e20e948f47f901378313",
+        "stateHash": "80fde104462a2670c093a6c8dd64506da737ac68bf6615aaf3a1174bc047eff1",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -9.784317903327352,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 200,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 1600,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 1599,
+          "recoveries": 1,
+          "recoverySuccess": 0,
+          "headingChanges": 1,
+          "lateral": 0.005176380902050416,
+          "reverse": 3.9993185165257845,
+          "maximumDeviation": 0.2617993877991494,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1600
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00010",
+          "reverseRatio": 0.5,
+          "defenderTurnId": "medium",
+          "terrain": "OPEN",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "426d8dbc34f8b34ff624d6102c7012f1951cca992409bc6e1d360a095e037521",
+        "stateHash": "6b65572b7e4c54ec0e6e123d104dcc3b46a1730da5648a43bd4d328b836b9816",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -8.352624174691968,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 736,
+          "rejectedStatic": 0,
+          "rejectedBoundary": 1064,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 1063,
+          "recoveries": 1,
+          "recoverySuccess": 0,
+          "headingChanges": 0,
+          "lateral": 0,
+          "reverse": 18.400000000000023,
+          "maximumDeviation": 0,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 1064
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010e00000",
+          "reverseRatio": 0.5,
+          "defenderTurnId": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "orientation": "REVERSED"
+        },
+        "eventHash": "dcb7ac95480f1539de6d10862768c8d367e52cc6c24bea6a72c67c46dab64327",
+        "stateHash": "85051e7ec415a2872e9531e7eb6605cc5b1942fec39648594952cc031df464e5",
+        "rngDraws": 103,
+        "meaningfulFlank": false,
+        "netDistance": -17.39611601129589,
+        "reverse": {
+          "commanded": 1800,
+          "translated": 1210,
+          "rejectedStatic": 590,
+          "rejectedBoundary": 0,
+          "rejectedLive": 0,
+          "pinned": 0,
+          "repeatedRejects": 588,
+          "recoveries": 2,
+          "recoverySuccess": 2,
+          "headingChanges": 104,
+          "lateral": 2.9643811006249217,
+          "reverse": 29.436471987069318,
+          "maximumDeviation": 1.0471975511965976,
+          "zeroProgressIntervals": 1,
+          "pinnedTicks": 590
+        }
+      }
+    ]
+  }
+}

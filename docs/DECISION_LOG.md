@@ -151,3 +151,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Raw build totals confound movement exposure, survival, turn behavior, collision radius, and physical blockage.
 - **Status:** IMPLEMENTED as diagnostic evidence only.
 - **Consequences:** Gameplay versions/hashes remain unchanged. Evidence shows turning-in-place dominates the current blocked counter; Assault's raw dominance is primarily exposure-related, while radius and build remain confounded by content.
+## Stage 10E: test bounded reverse-aware execution before production adoption
+
+- **Decision:** Keep reverse locomotion opt-in and diagnostic. Test 0/25/40/50-percent ratios with independent desired facing and deterministic local headings at 0, ±15, ±30, ±45, and ±60 degrees from directly backward.
+- **Reason:** Stage 10D established tactical value but its direct backstep repeatedly struck terrain. The bounded candidate layer tests whether a small executor can recover without a second pathfinder or unrestricted strafing.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** Production AI, movement, versions, hashes, and replay behavior remain unchanged. Terrain recovery is feasible around obstacles, but arena boundaries can still legitimately pin a reverse-only command. No production ratio is selected.
