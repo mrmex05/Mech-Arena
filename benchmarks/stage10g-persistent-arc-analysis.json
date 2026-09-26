@@ -1,0 +1,5080 @@
+{
+  "analysisHash": "b9d8039a4a4492b4244434aba8f928a624786a620a36601a9c1eb0dd27e47c6e",
+  "deterministic": {
+    "schemaVersion": "stage10g-persistent-arc-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 576,
+      "controllers": [
+        "CENTER",
+        "STAGE10F_ANGULAR",
+        "PERSISTENT_ARC"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "speeds": [
+        "light",
+        "assault"
+      ],
+      "turns": [
+        "assault",
+        "medium",
+        "light"
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ],
+      "seedsPerCell": 1,
+      "durationTicks": 1800,
+      "arc": {
+        "radius": 15,
+        "spacingDegrees": 45,
+        "points": 4,
+        "staleDistance": 20,
+        "maximumWaypointTicks": 300
+      }
+    },
+    "controllers": [
+      {
+        "controller": "CENTER",
+        "summary": {
+          "runs": 192,
+          "meaningfulSideRate": 0.020833333333333332,
+          "meaningfulRearRate": 0.010416666666666666,
+          "sectorTicks": {
+            "FRONT": 340822,
+            "RIGHT": 3823,
+            "REAR": 722,
+            "LEFT": 233
+          },
+          "opportunities": {
+            "FRONT": 2196,
+            "RIGHT": 27,
+            "REAR": 4,
+            "LEFT": 6
+          },
+          "attacks": {
+            "FRONT": 8784,
+            "RIGHT": 108,
+            "REAR": 16,
+            "LEFT": 24
+          },
+          "hits": {
+            "FRONT": 5997,
+            "RIGHT": 61,
+            "REAR": 10,
+            "LEFT": 16
+          },
+          "damage": {
+            "FRONT": 35982,
+            "RIGHT": 366,
+            "REAR": 60,
+            "LEFT": 96
+          },
+          "timeToSide": {
+            "mean": 210.9090909090909,
+            "median": 0,
+            "p90": 814,
+            "maximum": 1217
+          },
+          "timeToRear": {
+            "mean": 758,
+            "median": 758,
+            "p90": 758,
+            "maximum": 758
+          },
+          "longestSide": {
+            "mean": 14.34375,
+            "median": 0,
+            "p90": 3.9000000000000057,
+            "maximum": 762
+          },
+          "longestRear": {
+            "mean": 2.2083333333333335,
+            "median": 0,
+            "p90": 0,
+            "maximum": 212
+          },
+          "arc": {
+            "created": 0,
+            "completed": 0,
+            "invalidated": 0,
+            "invalidations": {},
+            "waypointsCreated": 0,
+            "waypointsReached": 0,
+            "waypointsSkipped": 0,
+            "attemptTicks": 0,
+            "stalledTicks": 7506,
+            "longestStall": 0,
+            "pathFailures": 0,
+            "originalCenterAngularTravel": 0,
+            "currentDefenderAngularTravel": 18.256527384903766,
+            "maximumDefenderDisplacement": 0,
+            "maximumDefenderRotation": 0
+          },
+          "path": {
+            "travel": 23992.5485271872,
+            "objectiveChanges": 19816,
+            "replans": 163,
+            "blockedTicks": 7526
+          },
+          "separation": {
+            "start": 34.09791807192535,
+            "minimum": 3.790304825217355,
+            "mean": 9.44916005705717,
+            "end": 3.8599670988247667,
+            "net": -30.23795097310055,
+            "withinEnvelopeTicks": 331495
+          },
+          "defender": {
+            "translated": 226502,
+            "rejected": 119098,
+            "pinnedTicks": 119098,
+            "shots": 8924
+          },
+          "rngDraws": 19200
+        },
+        "ratios": [
+          {
+            "ratio": 0,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0.041666666666666664,
+              "meaningfulRearRate": 0.041666666666666664,
+              "sectorTicks": {
+                "FRONT": 83924,
+                "RIGHT": 1624,
+                "REAR": 722,
+                "LEFT": 130
+              },
+              "opportunities": {
+                "FRONT": 541,
+                "RIGHT": 12,
+                "REAR": 4,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2164,
+                "RIGHT": 48,
+                "REAR": 16,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1493,
+                "RIGHT": 25,
+                "REAR": 10,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 8958,
+                "RIGHT": 150,
+                "REAR": 60,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 115.6,
+                "median": 0,
+                "p90": 289,
+                "maximum": 289
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 19.875,
+                "median": 0,
+                "p90": 1.200000000000017,
+                "maximum": 469
+              },
+              "longestRear": {
+                "mean": 8.833333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 6,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 23.34933081985019,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6103.766838673787,
+                "objectiveChanges": 4309,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 35.315808750685285,
+                "minimum": 3.5343112874005804,
+                "mean": 8.593943642967716,
+                "end": 3.5853341456703043,
+                "net": -31.73047460501496,
+                "withinEnvelopeTicks": 83078
+              },
+              "defender": {
+                "translated": 0,
+                "rejected": 86400,
+                "pinnedTicks": 86400,
+                "shots": 2224
+              },
+              "rngDraws": 4788
+            }
+          },
+          {
+            "ratio": 0.25,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0.041666666666666664,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 84463,
+                "RIGHT": 1902,
+                "REAR": 0,
+                "LEFT": 35
+              },
+              "opportunities": {
+                "FRONT": 545,
+                "RIGHT": 11,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2180,
+                "RIGHT": 44,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1458,
+                "RIGHT": 25,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 8748,
+                "RIGHT": 150,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 325.6,
+                "median": 0,
+                "p90": 814,
+                "maximum": 814
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 32.5625,
+                "median": 0,
+                "p90": 0.9000000000000128,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 8,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 19.581352551657897,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6136.416464655295,
+                "objectiveChanges": 5491,
+                "replans": 0,
+                "blockedTicks": 6
+              },
+              "separation": {
+                "start": 34.541537923684366,
+                "minimum": 3.7657809322410287,
+                "mean": 9.368260673471424,
+                "end": 3.8362246326733107,
+                "net": -30.705313291011038,
+                "withinEnvelopeTicks": 82906
+              },
+              "defender": {
+                "translated": 79794,
+                "rejected": 6606,
+                "pinnedTicks": 6606,
+                "shots": 2232
+              },
+              "rngDraws": 4800
+            }
+          },
+          {
+            "ratio": 0.4,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86075,
+                "RIGHT": 297,
+                "REAR": 0,
+                "LEFT": 28
+              },
+              "opportunities": {
+                "FRONT": 555,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2220,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1547,
+                "RIGHT": 11,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 9282,
+                "RIGHT": 66,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 304.25,
+                "median": 0,
+                "p90": 1217,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 4.104166666666667,
+                "median": 0,
+                "p90": 9.500000000000021,
+                "maximum": 61
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 3510,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 15.307280930411359,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 5834.462753977894,
+                "objectiveChanges": 5085,
+                "replans": 78,
+                "blockedTicks": 3511
+              },
+              "separation": {
+                "start": 33.718074635151446,
+                "minimum": 4.155586675533596,
+                "mean": 9.80280747185104,
+                "end": 4.223982184871387,
+                "net": -29.494092450280046,
+                "withinEnvelopeTicks": 82678
+              },
+              "defender": {
+                "translated": 74535,
+                "rejected": 11865,
+                "pinnedTicks": 11865,
+                "shots": 2240
+              },
+              "rngDraws": 4820
+            }
+          },
+          {
+            "ratio": 0.5,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86360,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 40
+              },
+              "opportunities": {
+                "FRONT": 555,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2220,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1499,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 5
+              },
+              "damage": {
+                "FRONT": 8994,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 30
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.8333333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 3982,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 14.788145237695696,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 5917.90246988022,
+                "objectiveChanges": 4931,
+                "replans": 85,
+                "blockedTicks": 4009
+              },
+              "separation": {
+                "start": 32.81625097818046,
+                "minimum": 3.7055404056942094,
+                "mean": 10.031628439938544,
+                "end": 3.7943274320841005,
+                "net": -29.021923546096374,
+                "withinEnvelopeTicks": 82833
+              },
+              "defender": {
+                "translated": 72173,
+                "rejected": 14227,
+                "pinnedTicks": 14227,
+                "shots": 2228
+              },
+              "rngDraws": 4792
+            }
+          }
+        ],
+        "speeds": [
+          {
+            "speed": "light",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0.041666666666666664,
+              "meaningfulRearRate": 0.020833333333333332,
+              "sectorTicks": {
+                "FRONT": 168150,
+                "RIGHT": 3772,
+                "REAR": 722,
+                "LEFT": 156
+              },
+              "opportunities": {
+                "FRONT": 1099,
+                "RIGHT": 22,
+                "REAR": 4,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4396,
+                "RIGHT": 88,
+                "REAR": 16,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 2845,
+                "RIGHT": 49,
+                "REAR": 10,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 17070,
+                "RIGHT": 294,
+                "REAR": 60,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 386.6666666666667,
+                "median": 144.5,
+                "p90": 1176.7000000000003,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 27.354166666666668,
+                "median": 0,
+                "p90": 4,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 4.416666666666667,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 7484,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 29.740563717753787,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 16502.20693162988,
+                "objectiveChanges": 10490,
+                "replans": 162,
+                "blockedTicks": 7473
+              },
+              "separation": {
+                "start": 34.72890772043687,
+                "minimum": 3.4673072606682136,
+                "mean": 6.7596281769995725,
+                "end": 3.603252526451102,
+                "net": -31.125655193985764,
+                "withinEnvelopeTicks": 168580
+              },
+              "defender": {
+                "translated": 115129,
+                "rejected": 57671,
+                "pinnedTicks": 57671,
+                "shots": 4504
+              },
+              "rngDraws": 9688
+            }
+          },
+          {
+            "speed": "assault",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 172672,
+                "RIGHT": 51,
+                "REAR": 0,
+                "LEFT": 77
+              },
+              "opportunities": {
+                "FRONT": 1097,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4388,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 3152,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 9
+              },
+              "damage": {
+                "FRONT": 18912,
+                "RIGHT": 72,
+                "REAR": 0,
+                "LEFT": 54
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.3333333333333333,
+                "median": 0,
+                "p90": 1.5,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 22,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 6.7724910520537875,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 7490.341595557335,
+                "objectiveChanges": 9326,
+                "replans": 1,
+                "blockedTicks": 53
+              },
+              "separation": {
+                "start": 33.46692842341386,
+                "minimum": 4.113302389766496,
+                "mean": 12.13869193711478,
+                "end": 4.116681671198441,
+                "net": -29.35024675221543,
+                "withinEnvelopeTicks": 162915
+              },
+              "defender": {
+                "translated": 111373,
+                "rejected": 61427,
+                "pinnedTicks": 61427,
+                "shots": 4420
+              },
+              "rngDraws": 9512
+            }
+          }
+        ],
+        "turns": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0.0625,
+              "meaningfulRearRate": 0.03125,
+              "sectorTicks": {
+                "FRONT": 110488,
+                "RIGHT": 3804,
+                "REAR": 722,
+                "LEFT": 186
+              },
+              "opportunities": {
+                "FRONT": 723,
+                "RIGHT": 22,
+                "REAR": 4,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2892,
+                "RIGHT": 88,
+                "REAR": 16,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1974,
+                "RIGHT": 52,
+                "REAR": 10,
+                "LEFT": 6
+              },
+              "damage": {
+                "FRONT": 11844,
+                "RIGHT": 312,
+                "REAR": 60,
+                "LEFT": 36
+              },
+              "timeToSide": {
+                "mean": 356.9230769230769,
+                "median": 0,
+                "p90": 1136.4000000000003,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 42,
+                "median": 0,
+                "p90": 32,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 6.625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 2504,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 18.07667728188419,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 7950.083371555253,
+                "objectiveChanges": 6694,
+                "replans": 55,
+                "blockedTicks": 2537
+              },
+              "separation": {
+                "start": 32.44574439603484,
+                "minimum": 3.5428088009574994,
+                "mean": 8.252095626128176,
+                "end": 3.6083986028636774,
+                "net": -28.83734579317115,
+                "withinEnvelopeTicks": 113055
+              },
+              "defender": {
+                "translated": 76353,
+                "rejected": 38847,
+                "pinnedTicks": 38847,
+                "shots": 3004
+              },
+              "rngDraws": 6456
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 115153,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 31
+              },
+              "opportunities": {
+                "FRONT": 734,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2936,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 2005,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 5
+              },
+              "damage": {
+                "FRONT": 12030,
+                "RIGHT": 30,
+                "REAR": 0,
+                "LEFT": 30
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.734375,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 2508,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 18.585759442630692,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 7996.309608760061,
+                "objectiveChanges": 6603,
+                "replans": 54,
+                "blockedTicks": 2496
+              },
+              "separation": {
+                "start": 33.84000146727069,
+                "minimum": 4.241462439771581,
+                "mean": 9.968342503321406,
+                "end": 4.313675539919524,
+                "net": -29.526325927351156,
+                "withinEnvelopeTicks": 109589
+              },
+              "defender": {
+                "translated": 75047,
+                "rejected": 40153,
+                "pinnedTicks": 40153,
+                "shots": 2960
+              },
+              "rngDraws": 6368
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 115181,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 739,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2956,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 2018,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 5
+              },
+              "damage": {
+                "FRONT": 12108,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 30
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.296875,
+                "median": 0,
+                "p90": 0,
+                "maximum": 13
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 2494,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 18.107145430196443,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 8046.155546871885,
+                "objectiveChanges": 6519,
+                "replans": 54,
+                "blockedTicks": 2493
+              },
+              "separation": {
+                "start": 36.00800835247064,
+                "minimum": 3.5866432349229855,
+                "mean": 10.127042041721957,
+                "end": 3.657827153691132,
+                "net": -32.350181198779495,
+                "withinEnvelopeTicks": 108851
+              },
+              "defender": {
+                "translated": 75102,
+                "rejected": 40098,
+                "pinnedTicks": 40098,
+                "shots": 2960
+              },
+              "rngDraws": 6376
+            }
+          }
+        ],
+        "terrains": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86230,
+                "RIGHT": 59,
+                "REAR": 0,
+                "LEFT": 111
+              },
+              "opportunities": {
+                "FRONT": 492,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 6
+              },
+              "attacks": {
+                "FRONT": 1968,
+                "RIGHT": 28,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "hits": {
+                "FRONT": 1319,
+                "RIGHT": 15,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "damage": {
+                "FRONT": 7914,
+                "RIGHT": 90,
+                "REAR": 0,
+                "LEFT": 96
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 3.5416666666666665,
+                "median": 0,
+                "p90": 9.500000000000021,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 46,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 15.876386074809181,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6480.323239762321,
+                "objectiveChanges": 4828,
+                "replans": 1,
+                "blockedTicks": 50
+              },
+              "separation": {
+                "start": 56.19167228770154,
+                "minimum": 4.592753278434915,
+                "mean": 18.623439926400632,
+                "end": 4.618014523272987,
+                "net": -51.57365776442851,
+                "withinEnvelopeTicks": 72295
+              },
+              "defender": {
+                "translated": 59980,
+                "rejected": 26420,
+                "pinnedTicks": 26420,
+                "shots": 2012
+              },
+              "rngDraws": 4368
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1575,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9450,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 0,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 19.562325354867383,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 5966.923918634873,
+                "objectiveChanges": 4818,
+                "replans": 0,
+                "blockedTicks": 6
+              },
+              "separation": {
+                "start": 30,
+                "minimum": 3.417624228861852,
+                "mean": 6.625769484001089,
+                "end": 3.599917557029403,
+                "net": -26.400082442970596,
+                "withinEnvelopeTicks": 86400
+              },
+              "defender": {
+                "translated": 52740,
+                "rejected": 33660,
+                "pinnedTicks": 33660,
+                "shots": 2304
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1597,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9582,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 7460,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 10.747815942207962,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 4906.248467700753,
+                "objectiveChanges": 4650,
+                "replans": 162,
+                "blockedTicks": 7470
+              },
+              "separation": {
+                "start": 26.20000000000002,
+                "minimum": 3.538137981929438,
+                "mean": 6.000967404276918,
+                "end": 3.607502364709971,
+                "net": -22.592497635290034,
+                "withinEnvelopeTicks": 86400
+              },
+              "defender": {
+                "translated": 48982,
+                "rejected": 37418,
+                "pinnedTicks": 37418,
+                "shots": 2304
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "CONGESTION",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0.08333333333333333,
+              "meaningfulRearRate": 0.041666666666666664,
+              "sectorTicks": {
+                "FRONT": 81792,
+                "RIGHT": 3764,
+                "REAR": 722,
+                "LEFT": 122
+              },
+              "opportunities": {
+                "FRONT": 552,
+                "RIGHT": 20,
+                "REAR": 4,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2208,
+                "RIGHT": 80,
+                "REAR": 16,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1506,
+                "RIGHT": 46,
+                "REAR": 10,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9036,
+                "RIGHT": 276,
+                "REAR": 60,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 773.3333333333334,
+                "median": 814,
+                "p90": 1217,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 53.833333333333336,
+                "median": 0,
+                "p90": 61,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 8.833333333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 0,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 26.839582167730587,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6639.0529010892515,
+                "objectiveChanges": 5520,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 24,
+                "minimum": 3.6127038116432098,
+                "mean": 6.546463413550083,
+                "end": 3.614433950286742,
+                "net": -20.38556604971327,
+                "withinEnvelopeTicks": 86400
+              },
+              "defender": {
+                "translated": 64800,
+                "rejected": 21600,
+                "pinnedTicks": 21600,
+                "shots": 2304
+              },
+              "rngDraws": 4944
+            }
+          }
+        ],
+        "flanks": [
+          {
+            "flank": "CW",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0.020833333333333332,
+              "meaningfulRearRate": 0.010416666666666666,
+              "sectorTicks": {
+                "FRONT": 170392,
+                "RIGHT": 1898,
+                "REAR": 361,
+                "LEFT": 149
+              },
+              "opportunities": {
+                "FRONT": 1101,
+                "RIGHT": 13,
+                "REAR": 2,
+                "LEFT": 4
+              },
+              "attacks": {
+                "FRONT": 4404,
+                "RIGHT": 52,
+                "REAR": 8,
+                "LEFT": 16
+              },
+              "hits": {
+                "FRONT": 3030,
+                "RIGHT": 23,
+                "REAR": 5,
+                "LEFT": 10
+              },
+              "damage": {
+                "FRONT": 18180,
+                "RIGHT": 138,
+                "REAR": 30,
+                "LEFT": 60
+              },
+              "timeToSide": {
+                "mean": 178.46153846153845,
+                "median": 0,
+                "p90": 709.0000000000005,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 14.541666666666666,
+                "median": 0,
+                "p90": 6,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 2.2083333333333335,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 3752,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 18.33191980510803,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 11995.778445560545,
+                "objectiveChanges": 9946,
+                "replans": 82,
+                "blockedTicks": 3785
+              },
+              "separation": {
+                "start": 33.82102998845681,
+                "minimum": 3.8749869785080633,
+                "mean": 9.306592506669395,
+                "end": 3.9446035982573817,
+                "net": -29.876426390199416,
+                "withinEnvelopeTicks": 166171
+              },
+              "defender": {
+                "translated": 113859,
+                "rejected": 58941,
+                "pinnedTicks": 58941,
+                "shots": 4472
+              },
+              "rngDraws": 9624
+            }
+          },
+          {
+            "flank": "CCW",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0.020833333333333332,
+              "meaningfulRearRate": 0.010416666666666666,
+              "sectorTicks": {
+                "FRONT": 170430,
+                "RIGHT": 1925,
+                "REAR": 361,
+                "LEFT": 84
+              },
+              "opportunities": {
+                "FRONT": 1095,
+                "RIGHT": 14,
+                "REAR": 2,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 4380,
+                "RIGHT": 56,
+                "REAR": 8,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 2967,
+                "RIGHT": 38,
+                "REAR": 5,
+                "LEFT": 6
+              },
+              "damage": {
+                "FRONT": 17802,
+                "RIGHT": 228,
+                "REAR": 30,
+                "LEFT": 36
+              },
+              "timeToSide": {
+                "mean": 257.77777777777777,
+                "median": 0,
+                "p90": 894.6,
+                "maximum": 1217
+              },
+              "timeToRear": {
+                "mean": 758,
+                "median": 758,
+                "p90": 758,
+                "maximum": 758
+              },
+              "longestSide": {
+                "mean": 14.145833333333334,
+                "median": 0,
+                "p90": 0,
+                "maximum": 762
+              },
+              "longestRear": {
+                "mean": 2.2083333333333335,
+                "median": 0,
+                "p90": 0,
+                "maximum": 212
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 3754,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 18.18113496469951,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 11996.770081626653,
+                "objectiveChanges": 9870,
+                "replans": 81,
+                "blockedTicks": 3741
+              },
+              "separation": {
+                "start": 34.37480615539394,
+                "minimum": 3.7056226719266463,
+                "mean": 9.591727607444968,
+                "end": 3.7753305993921624,
+                "net": -30.599475556001778,
+                "withinEnvelopeTicks": 165324
+              },
+              "defender": {
+                "translated": 112643,
+                "rejected": 60157,
+                "pinnedTicks": 60157,
+                "shots": 4452
+              },
+              "rngDraws": 9576
+            }
+          }
+        ]
+      },
+      {
+        "controller": "STAGE10F_ANGULAR",
+        "summary": {
+          "runs": 192,
+          "meaningfulSideRate": 0,
+          "meaningfulRearRate": 0,
+          "sectorTicks": {
+            "FRONT": 345353,
+            "RIGHT": 220,
+            "REAR": 0,
+            "LEFT": 27
+          },
+          "opportunities": {
+            "FRONT": 2174,
+            "RIGHT": 13,
+            "REAR": 0,
+            "LEFT": 2
+          },
+          "attacks": {
+            "FRONT": 8696,
+            "RIGHT": 52,
+            "REAR": 0,
+            "LEFT": 8
+          },
+          "hits": {
+            "FRONT": 6884,
+            "RIGHT": 36,
+            "REAR": 0,
+            "LEFT": 7
+          },
+          "damage": {
+            "FRONT": 41304,
+            "RIGHT": 216,
+            "REAR": 0,
+            "LEFT": 42
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "longestSide": {
+            "mean": 1.2864583333333333,
+            "median": 0,
+            "p90": 0,
+            "maximum": 35
+          },
+          "longestRear": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "arc": {
+            "created": 0,
+            "completed": 0,
+            "invalidated": 0,
+            "invalidations": {},
+            "waypointsCreated": 0,
+            "waypointsReached": 0,
+            "waypointsSkipped": 0,
+            "attemptTicks": 0,
+            "stalledTicks": 198068,
+            "longestStall": 0,
+            "pathFailures": 0,
+            "originalCenterAngularTravel": 0,
+            "currentDefenderAngularTravel": 3.5672522307151167,
+            "maximumDefenderDisplacement": 0,
+            "maximumDefenderRotation": 0
+          },
+          "path": {
+            "travel": 12435.122507994694,
+            "objectiveChanges": 9846,
+            "replans": 0,
+            "blockedTicks": 0
+          },
+          "separation": {
+            "start": 33.38679846120873,
+            "minimum": 18.304138273993175,
+            "mean": 24.54363768293705,
+            "end": 24.479021040655926,
+            "net": -8.907777420552838,
+            "withinEnvelopeTicks": 319453
+          },
+          "defender": {
+            "translated": 181603,
+            "rejected": 163997,
+            "pinnedTicks": 163997,
+            "shots": 8756
+          },
+          "rngDraws": 18856
+        },
+        "ratios": [
+          {
+            "ratio": 0,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86359,
+                "RIGHT": 38,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "opportunities": {
+                "FRONT": 534,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2136,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1752,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 10512,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.8541666666666666,
+                "median": 0,
+                "p90": 0,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 49479,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 4.36475007752175,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 3048.2430659069632,
+                "objectiveChanges": 2463,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 34.74203343790467,
+                "minimum": 18.742907850064785,
+                "mean": 21.529547592627434,
+                "end": 19.03098940608994,
+                "net": -15.711044031814728,
+                "withinEnvelopeTicks": 80451
+              },
+              "defender": {
+                "translated": 0,
+                "rejected": 86400,
+                "pinnedTicks": 86400,
+                "shots": 2144
+              },
+              "rngDraws": 4624
+            }
+          },
+          {
+            "ratio": 0.25,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86356,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "opportunities": {
+                "FRONT": 548,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2192,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1740,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10440,
+                "RIGHT": 42,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.9166666666666666,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 49304,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.470969978983821,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 3107.2172605046258,
+                "objectiveChanges": 2475,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 33.249871257017695,
+                "minimum": 17.425227861454896,
+                "mean": 24.29857008309727,
+                "end": 23.91256242960401,
+                "net": -9.337308827413688,
+                "withinEnvelopeTicks": 80514
+              },
+              "defender": {
+                "translated": 66463,
+                "rejected": 19937,
+                "pinnedTicks": 19937,
+                "shots": 2200
+              },
+              "rngDraws": 4736
+            }
+          },
+          {
+            "ratio": 0.4,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86316,
+                "RIGHT": 84,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 548,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2192,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1712,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10272,
+                "RIGHT": 72,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.75,
+                "median": 0,
+                "p90": 4,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 49945,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.2899140258910955,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 3115.587686619604,
+                "objectiveChanges": 2433,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 32.70208406346592,
+                "minimum": 18.17740936326012,
+                "mean": 25.645822648787227,
+                "end": 26.559769732726917,
+                "net": -6.142314330738994,
+                "withinEnvelopeTicks": 80046
+              },
+              "defender": {
+                "translated": 58971,
+                "rejected": 27429,
+                "pinnedTicks": 27429,
+                "shots": 2216
+              },
+              "rngDraws": 4768
+            }
+          },
+          {
+            "ratio": 0.5,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86322,
+                "RIGHT": 62,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 544,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2176,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1680,
+                "RIGHT": 14,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 10080,
+                "RIGHT": 84,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.625,
+                "median": 0,
+                "p90": 1.200000000000017,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 49340,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.143374840463823,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 3164.0744949635,
+                "objectiveChanges": 2475,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 32.85320508644679,
+                "minimum": 18.871008021192907,
+                "mean": 26.70061040723631,
+                "end": 28.412762594202807,
+                "net": -4.440442492243977,
+                "withinEnvelopeTicks": 78442
+              },
+              "defender": {
+                "translated": 56169,
+                "rejected": 30231,
+                "pinnedTicks": 30231,
+                "shots": 2196
+              },
+              "rngDraws": 4728
+            }
+          }
+        ],
+        "speeds": [
+          {
+            "speed": "light",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 172673,
+                "RIGHT": 124,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "opportunities": {
+                "FRONT": 1117,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 4468,
+                "RIGHT": 32,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 3491,
+                "RIGHT": 23,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 20946,
+                "RIGHT": 138,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.3229166666666667,
+                "median": 0,
+                "p90": 1.5,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 104991,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 5.3386684768203025,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 8466.635438975141,
+                "objectiveChanges": 4527,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 32.13388130545186,
+                "minimum": 16.722180017280536,
+                "mean": 22.26053984297454,
+                "end": 23.31166203848055,
+                "net": -8.822219266971311,
+                "withinEnvelopeTicks": 164732
+              },
+              "defender": {
+                "translated": 94272,
+                "rejected": 78528,
+                "pinnedTicks": 78528,
+                "shots": 4504
+              },
+              "rngDraws": 9680
+            }
+          },
+          {
+            "speed": "assault",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 172680,
+                "RIGHT": 96,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "opportunities": {
+                "FRONT": 1057,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 4228,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 3393,
+                "RIGHT": 13,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 20358,
+                "RIGHT": 78,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.25,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 93077,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 1.795835984609938,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 3968.4870690195544,
+                "objectiveChanges": 5319,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 34.639715616965645,
+                "minimum": 19.886096530705824,
+                "mean": 26.8267355228996,
+                "end": 25.64638004283127,
+                "net": -8.993335574134385,
+                "withinEnvelopeTicks": 154721
+              },
+              "defender": {
+                "translated": 87331,
+                "rejected": 85469,
+                "pinnedTicks": 85469,
+                "shots": 4252
+              },
+              "rngDraws": 9176
+            }
+          }
+        ],
+        "turns": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 115060,
+                "RIGHT": 132,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "opportunities": {
+                "FRONT": 721,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2884,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 2290,
+                "RIGHT": 10,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 13740,
+                "RIGHT": 60,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 2.1875,
+                "median": 0,
+                "p90": 0,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 66882,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.391687781851279,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 4018.622557231332,
+                "objectiveChanges": 3224,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 33.968731190942144,
+                "minimum": 18.445855208906668,
+                "mean": 24.973330100459023,
+                "end": 24.834690010082195,
+                "net": -9.134041180859946,
+                "withinEnvelopeTicks": 106036
+              },
+              "defender": {
+                "translated": 60875,
+                "rejected": 54325,
+                "pinnedTicks": 54325,
+                "shots": 2900
+              },
+              "rngDraws": 6248
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 115128,
+                "RIGHT": 56,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 733,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2932,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2317,
+                "RIGHT": 17,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 13902,
+                "RIGHT": 102,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.125,
+                "median": 0,
+                "p90": 4,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 66205,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.7687045909201293,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 4227.2844949013925,
+                "objectiveChanges": 3271,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 32.55019733024963,
+                "minimum": 18.45310614615664,
+                "mean": 23.996558066488028,
+                "end": 24.789655802982796,
+                "net": -7.760541527266826,
+                "withinEnvelopeTicks": 107609
+              },
+              "defender": {
+                "translated": 60631,
+                "rejected": 54569,
+                "pinnedTicks": 54569,
+                "shots": 2960
+              },
+              "rngDraws": 6368
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 115165,
+                "RIGHT": 32,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "opportunities": {
+                "FRONT": 720,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2880,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2277,
+                "RIGHT": 9,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 13662,
+                "RIGHT": 54,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.546875,
+                "median": 0,
+                "p90": 0,
+                "maximum": 13
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 64981,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.541364319373958,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 4189.2154558619695,
+                "objectiveChanges": 3351,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 33.64146686243453,
+                "minimum": 18.013453466916214,
+                "mean": 24.66102488186416,
+                "end": 23.812717308902748,
+                "net": -9.82874955353177,
+                "withinEnvelopeTicks": 105808
+              },
+              "defender": {
+                "translated": 60097,
+                "rejected": 55103,
+                "pinnedTicks": 55103,
+                "shots": 2896
+              },
+              "rngDraws": 6240
+            }
+          }
+        ],
+        "terrains": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86153,
+                "RIGHT": 220,
+                "REAR": 0,
+                "LEFT": 27
+              },
+              "opportunities": {
+                "FRONT": 446,
+                "RIGHT": 13,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 1784,
+                "RIGHT": 52,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1352,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 8112,
+                "RIGHT": 216,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 5.145833333333333,
+                "median": 0,
+                "p90": 16,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 35957,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 2.7842622794196505,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 3975.480461699379,
+                "objectiveChanges": 3372,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 53.347193844835054,
+                "minimum": 19.31361123594851,
+                "mean": 32.39490284309196,
+                "end": 24.27716078808899,
+                "net": -29.070033056746052,
+                "withinEnvelopeTicks": 63415
+              },
+              "defender": {
+                "translated": 58804,
+                "rejected": 27596,
+                "pinnedTicks": 27596,
+                "shots": 1844
+              },
+              "rngDraws": 4024
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1903,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 11418,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 83250,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 0.07493110465836073,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 238.49999999999943,
+                "objectiveChanges": 210,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 30,
+                "minimum": 26.47920932140988,
+                "mean": 27.185637676988566,
+                "end": 27.165928341222394,
+                "net": -2.834071658777598,
+                "withinEnvelopeTicks": 86400
+              },
+              "defender": {
+                "translated": 4494,
+                "rejected": 81906,
+                "pinnedTicks": 81906,
+                "shots": 2304
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1856,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 11136,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 69030,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 1.3654758662754463,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 1253.2499999999993,
+                "objectiveChanges": 1158,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 26.20000000000002,
+                "minimum": 15.241341771599998,
+                "mean": 23.214826781662765,
+                "end": 31.102103484890083,
+                "net": 4.902103484890103,
+                "withinEnvelopeTicks": 83238
+              },
+              "defender": {
+                "translated": 54039,
+                "rejected": 32361,
+                "pinnedTicks": 32361,
+                "shots": 2304
+              },
+              "rngDraws": 4944
+            }
+          },
+          {
+            "terrain": "CONGESTION",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86400,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 576,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2304,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1773,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10638,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 9831,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 10.044339672507027,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6967.892046295315,
+                "objectiveChanges": 5106,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 24,
+                "minimum": 12.182390767014304,
+                "mean": 15.379183430004964,
+                "end": 15.370891548422167,
+                "net": -8.629108451577837,
+                "withinEnvelopeTicks": 86400
+              },
+              "defender": {
+                "translated": 64266,
+                "rejected": 22134,
+                "pinnedTicks": 22134,
+                "shots": 2304
+              },
+              "rngDraws": 4944
+            }
+          }
+        ],
+        "flanks": [
+          {
+            "flank": "CW",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 172661,
+                "RIGHT": 131,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "opportunities": {
+                "FRONT": 1068,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 4272,
+                "RIGHT": 32,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 3409,
+                "RIGHT": 23,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 20454,
+                "RIGHT": 138,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.4479166666666667,
+                "median": 0,
+                "p90": 3,
+                "maximum": 35
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 98859,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.465609640571854,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6364.876501143292,
+                "objectiveChanges": 4935,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 33.58763228363231,
+                "minimum": 19.71116734756657,
+                "mean": 25.414875761594075,
+                "end": 26.618997655537513,
+                "net": -6.968634628094808,
+                "withinEnvelopeTicks": 157763
+              },
+              "defender": {
+                "translated": 94427,
+                "rejected": 78373,
+                "pinnedTicks": 78373,
+                "shots": 4304
+              },
+              "rngDraws": 9280
+            }
+          },
+          {
+            "flank": "CCW",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 172692,
+                "RIGHT": 89,
+                "REAR": 0,
+                "LEFT": 19
+              },
+              "opportunities": {
+                "FRONT": 1106,
+                "RIGHT": 5,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 4424,
+                "RIGHT": 20,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 3475,
+                "RIGHT": 13,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 20850,
+                "RIGHT": 78,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.125,
+                "median": 0,
+                "p90": 0,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 0,
+                "completed": 0,
+                "invalidated": 0,
+                "invalidations": {},
+                "waypointsCreated": 0,
+                "waypointsReached": 0,
+                "waypointsSkipped": 0,
+                "attemptTicks": 0,
+                "stalledTicks": 99209,
+                "longestStall": 0,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 0,
+                "currentDefenderAngularTravel": 3.6688948208583896,
+                "maximumDefenderDisplacement": 0,
+                "maximumDefenderRotation": 0
+              },
+              "path": {
+                "travel": 6070.2460068514,
+                "objectiveChanges": 4911,
+                "replans": 0,
+                "blockedTicks": 0
+              },
+              "separation": {
+                "start": 33.18596463878519,
+                "minimum": 16.8971092004198,
+                "mean": 23.67239960428007,
+                "end": 22.339044425774304,
+                "net": -10.846920213010888,
+                "withinEnvelopeTicks": 161690
+              },
+              "defender": {
+                "translated": 87176,
+                "rejected": 85624,
+                "pinnedTicks": 85624,
+                "shots": 4452
+              },
+              "rngDraws": 9576
+            }
+          }
+        ]
+      },
+      {
+        "controller": "PERSISTENT_ARC",
+        "summary": {
+          "runs": 192,
+          "meaningfulSideRate": 0,
+          "meaningfulRearRate": 0,
+          "sectorTicks": {
+            "FRONT": 330594,
+            "RIGHT": 119,
+            "REAR": 0,
+            "LEFT": 88
+          },
+          "opportunities": {
+            "FRONT": 2040,
+            "RIGHT": 9,
+            "REAR": 0,
+            "LEFT": 4
+          },
+          "attacks": {
+            "FRONT": 8160,
+            "RIGHT": 36,
+            "REAR": 0,
+            "LEFT": 16
+          },
+          "hits": {
+            "FRONT": 6244,
+            "RIGHT": 24,
+            "REAR": 0,
+            "LEFT": 13
+          },
+          "damage": {
+            "FRONT": 37464,
+            "RIGHT": 144,
+            "REAR": 0,
+            "LEFT": 78
+          },
+          "timeToSide": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "timeToRear": {
+            "mean": null,
+            "median": null,
+            "p90": null,
+            "maximum": null
+          },
+          "longestSide": {
+            "mean": 1.078125,
+            "median": 0,
+            "p90": 0,
+            "maximum": 33
+          },
+          "longestRear": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "arc": {
+            "created": 15181,
+            "completed": 205,
+            "invalidated": 14799,
+            "invalidations": {
+              "INVALID_WAYPOINTS": 14665,
+              "NO_PROGRESS": 101,
+              "DEFENDER_DISPLACED": 33
+            },
+            "waypointsCreated": 60724,
+            "waypointsReached": 1139,
+            "waypointsSkipped": 59004,
+            "attemptTicks": 330935,
+            "stalledTicks": 60385,
+            "longestStall": 300,
+            "pathFailures": 0,
+            "originalCenterAngularTravel": 7.283599277005798,
+            "currentDefenderAngularTravel": 6.394458565311223,
+            "maximumDefenderDisplacement": 20.01982450257215,
+            "maximumDefenderRotation": 3.1412106469992658
+          },
+          "path": {
+            "travel": 22899.88345170724,
+            "objectiveChanges": 1306,
+            "replans": 68,
+            "blockedTicks": 5761
+          },
+          "separation": {
+            "start": 34.81931191674912,
+            "minimum": 11.480969764851869,
+            "mean": 21.802912558378182,
+            "end": 20.697773975262646,
+            "net": -14.121537941486496,
+            "withinEnvelopeTicks": 308126
+          },
+          "defender": {
+            "translated": 222916,
+            "rejected": 107885,
+            "pinnedTicks": 107885,
+            "shots": 8208
+          },
+          "rngDraws": 17764
+        },
+        "ratios": [
+          {
+            "ratio": 0,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86283,
+                "RIGHT": 50,
+                "REAR": 0,
+                "LEFT": 36
+              },
+              "opportunities": {
+                "FRONT": 545,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2180,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1695,
+                "RIGHT": 11,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 10170,
+                "RIGHT": 66,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.7916666666666667,
+                "median": 0,
+                "p90": 1.200000000000017,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 168,
+                "completed": 89,
+                "invalidated": 31,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 31
+                },
+                "waypointsCreated": 672,
+                "waypointsReached": 404,
+                "waypointsSkipped": 167,
+                "attemptTicks": 86369,
+                "stalledTicks": 4881,
+                "longestStall": 64,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 9.992638200655279,
+                "currentDefenderAngularTravel": 9.982752029766326,
+                "maximumDefenderDisplacement": 2.6483328461049336,
+                "maximumDefenderRotation": 3.1412106469992658
+              },
+              "path": {
+                "travel": 7025.077887362708,
+                "objectiveChanges": 452,
+                "replans": 6,
+                "blockedTicks": 1109
+              },
+              "separation": {
+                "start": 33.171565206836966,
+                "minimum": 7.780503756625521,
+                "mean": 15.633673354656798,
+                "end": 12.353378963431624,
+                "net": -20.81818624340534,
+                "withinEnvelopeTicks": 83375
+              },
+              "defender": {
+                "translated": 0,
+                "rejected": 86369,
+                "pinnedTicks": 86369,
+                "shots": 2196
+              },
+              "rngDraws": 4728
+            }
+          },
+          {
+            "ratio": 0.25,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 82127,
+                "RIGHT": 44,
+                "REAR": 0,
+                "LEFT": 20
+              },
+              "opportunities": {
+                "FRONT": 500,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2000,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 1524,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 7
+              },
+              "damage": {
+                "FRONT": 9144,
+                "RIGHT": 48,
+                "REAR": 0,
+                "LEFT": 42
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.3333333333333333,
+                "median": 0,
+                "p90": 1.200000000000017,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 4301,
+                "completed": 48,
+                "invalidated": 4209,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 4176,
+                  "NO_PROGRESS": 30,
+                  "DEFENDER_DISPLACED": 3
+                },
+                "waypointsCreated": 17204,
+                "waypointsReached": 288,
+                "waypointsSkipped": 16785,
+                "attemptTicks": 82224,
+                "stalledTicks": 15999,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 6.999850235276965,
+                "currentDefenderAngularTravel": 6.066522072679985,
+                "maximumDefenderDisplacement": 20.00484158881673,
+                "maximumDefenderRotation": 3.138982785805645
+              },
+              "path": {
+                "travel": 5582.442522926524,
+                "objectiveChanges": 323,
+                "replans": 8,
+                "blockedTicks": 682
+              },
+              "separation": {
+                "start": 34.624610850522764,
+                "minimum": 11.395531293652175,
+                "mean": 21.34282434636415,
+                "end": 19.09873703922689,
+                "net": -15.525873811295867,
+                "withinEnvelopeTicks": 77133
+              },
+              "defender": {
+                "translated": 79156,
+                "rejected": 3035,
+                "pinnedTicks": 3035,
+                "shots": 2020
+              },
+              "rngDraws": 4376
+            }
+          },
+          {
+            "ratio": 0.4,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 81256,
+                "RIGHT": 22,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "opportunities": {
+                "FRONT": 497,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 1988,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1513,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9078,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 15
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 5199,
+                "completed": 45,
+                "invalidated": 5114,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 5073,
+                  "NO_PROGRESS": 35,
+                  "DEFENDER_DISPLACED": 6
+                },
+                "waypointsCreated": 20796,
+                "waypointsReached": 245,
+                "waypointsSkipped": 20399,
+                "attemptTicks": 81327,
+                "stalledTicks": 19078,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 6.327912102395985,
+                "currentDefenderAngularTravel": 5.1616381270873335,
+                "maximumDefenderDisplacement": 20.017215050765188,
+                "maximumDefenderRotation": 3.1399856986581938
+              },
+              "path": {
+                "travel": 5295.2782901710525,
+                "objectiveChanges": 279,
+                "replans": 21,
+                "blockedTicks": 2056
+              },
+              "separation": {
+                "start": 35.335367019285876,
+                "minimum": 13.163333385898932,
+                "mean": 24.516833709486647,
+                "end": 25.174371071659554,
+                "net": -10.160995947626317,
+                "withinEnvelopeTicks": 74810
+              },
+              "defender": {
+                "translated": 72267,
+                "rejected": 9019,
+                "pinnedTicks": 9019,
+                "shots": 1996
+              },
+              "rngDraws": 4328
+            }
+          },
+          {
+            "ratio": 0.5,
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 80928,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "opportunities": {
+                "FRONT": 498,
+                "RIGHT": 1,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 1992,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 1512,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 9072,
+                "RIGHT": 18,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.5625,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 5513,
+                "completed": 23,
+                "invalidated": 5445,
+                "invalidations": {
+                  "NO_PROGRESS": 36,
+                  "INVALID_WAYPOINTS": 5385,
+                  "DEFENDER_DISPLACED": 24
+                },
+                "waypointsCreated": 22052,
+                "waypointsReached": 202,
+                "waypointsSkipped": 21653,
+                "attemptTicks": 81015,
+                "stalledTicks": 20427,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 5.813996569694936,
+                "currentDefenderAngularTravel": 4.3669220317112325,
+                "maximumDefenderDisplacement": 20.01982450257215,
+                "maximumDefenderRotation": 2.780999342775093
+              },
+              "path": {
+                "travel": 4997.084751246984,
+                "objectiveChanges": 252,
+                "replans": 33,
+                "blockedTicks": 1914
+              },
+              "separation": {
+                "start": 36.14570459035103,
+                "minimum": 13.584510623230807,
+                "mean": 25.718318823005106,
+                "end": 26.164608826732543,
+                "net": -9.981095763618484,
+                "withinEnvelopeTicks": 72808
+              },
+              "defender": {
+                "translated": 71493,
+                "rejected": 9462,
+                "pinnedTicks": 9462,
+                "shots": 1996
+              },
+              "rngDraws": 4332
+            }
+          }
+        ],
+        "speeds": [
+          {
+            "speed": "light",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 164473,
+                "RIGHT": 47,
+                "REAR": 0,
+                "LEFT": 64
+              },
+              "opportunities": {
+                "FRONT": 1073,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4292,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 3214,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 11
+              },
+              "damage": {
+                "FRONT": 19284,
+                "RIGHT": 72,
+                "REAR": 0,
+                "LEFT": 66
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.15625,
+                "median": 0,
+                "p90": 3.5,
+                "maximum": 32
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 8483,
+                "completed": 173,
+                "invalidated": 8216,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 8153,
+                  "NO_PROGRESS": 61,
+                  "DEFENDER_DISPLACED": 2
+                },
+                "waypointsCreated": 33932,
+                "waypointsReached": 825,
+                "waypointsSkipped": 32859,
+                "attemptTicks": 164647,
+                "stalledTicks": 38857,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 10.711342588140935,
+                "currentDefenderAngularTravel": 9.605956660185607,
+                "maximumDefenderDisplacement": 20.016818087874135,
+                "maximumDefenderRotation": 3.1412106469992658
+              },
+              "path": {
+                "travel": 15672.018126890964,
+                "objectiveChanges": 896,
+                "replans": 65,
+                "blockedTicks": 5063
+              },
+              "separation": {
+                "start": 33.9001580925087,
+                "minimum": 8.42417367661913,
+                "mean": 18.424255529659593,
+                "end": 19.3235283295479,
+                "net": -14.576629762960819,
+                "withinEnvelopeTicks": 159931
+              },
+              "defender": {
+                "translated": 116537,
+                "rejected": 48047,
+                "pinnedTicks": 48047,
+                "shots": 4324
+              },
+              "rngDraws": 9324
+            }
+          },
+          {
+            "speed": "assault",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 166121,
+                "RIGHT": 72,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "opportunities": {
+                "FRONT": 967,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 3868,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 3030,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 18180,
+                "RIGHT": 72,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1,
+                "median": 0,
+                "p90": 0,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 6698,
+                "completed": 32,
+                "invalidated": 6583,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 6512,
+                  "NO_PROGRESS": 40,
+                  "DEFENDER_DISPLACED": 31
+                },
+                "waypointsCreated": 26792,
+                "waypointsReached": 314,
+                "waypointsSkipped": 26145,
+                "attemptTicks": 166288,
+                "stalledTicks": 21528,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 3.855855965870649,
+                "currentDefenderAngularTravel": 3.1829604704368304,
+                "maximumDefenderDisplacement": 20.01982450257215,
+                "maximumDefenderRotation": 3.1405073571827185
+              },
+              "path": {
+                "travel": 7227.865324816303,
+                "objectiveChanges": 410,
+                "replans": 3,
+                "blockedTicks": 698
+              },
+              "separation": {
+                "start": 35.73846574098959,
+                "minimum": 14.537765853084593,
+                "mean": 25.181569587096746,
+                "end": 22.072019620977404,
+                "net": -13.666446120012196,
+                "withinEnvelopeTicks": 148195
+              },
+              "defender": {
+                "translated": 106379,
+                "rejected": 59838,
+                "pinnedTicks": 59838,
+                "shots": 3884
+              },
+              "rngDraws": 8440
+            }
+          }
+        ],
+        "turns": [
+          {
+            "turn": "assault",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 110300,
+                "RIGHT": 73,
+                "REAR": 0,
+                "LEFT": 56
+              },
+              "opportunities": {
+                "FRONT": 681,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "attacks": {
+                "FRONT": 2724,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "hits": {
+                "FRONT": 2064,
+                "RIGHT": 11,
+                "REAR": 0,
+                "LEFT": 8
+              },
+              "damage": {
+                "FRONT": 12384,
+                "RIGHT": 66,
+                "REAR": 0,
+                "LEFT": 48
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 2.015625,
+                "median": 0,
+                "p90": 5.600000000000023,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 4900,
+                "completed": 70,
+                "invalidated": 4771,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 4728,
+                  "NO_PROGRESS": 33,
+                  "DEFENDER_DISPLACED": 10
+                },
+                "waypointsCreated": 19600,
+                "waypointsReached": 385,
+                "waypointsSkipped": 19023,
+                "attemptTicks": 110472,
+                "stalledTicks": 19953,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 7.254183029945513,
+                "currentDefenderAngularTravel": 6.385092469656135,
+                "maximumDefenderDisplacement": 20.017026460705402,
+                "maximumDefenderRotation": 3.1412106469992658
+              },
+              "path": {
+                "travel": 7658.980226247635,
+                "objectiveChanges": 441,
+                "replans": 22,
+                "blockedTicks": 1865
+              },
+              "separation": {
+                "start": 34.76230781570609,
+                "minimum": 11.62762752243189,
+                "mean": 21.797731620875375,
+                "end": 20.730923149447758,
+                "net": -14.031384666258337,
+                "withinEnvelopeTicks": 102830
+              },
+              "defender": {
+                "translated": 74891,
+                "rejected": 35538,
+                "pinnedTicks": 35538,
+                "shots": 2740
+              },
+              "rngDraws": 5932
+            }
+          },
+          {
+            "turn": "medium",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 110103,
+                "RIGHT": 27,
+                "REAR": 0,
+                "LEFT": 20
+              },
+              "opportunities": {
+                "FRONT": 687,
+                "RIGHT": 4,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2748,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2098,
+                "RIGHT": 7,
+                "REAR": 0,
+                "LEFT": 2
+              },
+              "damage": {
+                "FRONT": 12588,
+                "RIGHT": 42,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.734375,
+                "median": 0,
+                "p90": 0,
+                "maximum": 16
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 5178,
+                "completed": 68,
+                "invalidated": 5050,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 5003,
+                  "NO_PROGRESS": 35,
+                  "DEFENDER_DISPLACED": 12
+                },
+                "waypointsCreated": 20712,
+                "waypointsReached": 383,
+                "waypointsSkipped": 20133,
+                "attemptTicks": 110197,
+                "stalledTicks": 20287,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 7.39490685540422,
+                "currentDefenderAngularTravel": 6.46268663882622,
+                "maximumDefenderDisplacement": 20.017215050765188,
+                "maximumDefenderRotation": 3.140937031765068
+              },
+              "path": {
+                "travel": 7617.875313041314,
+                "objectiveChanges": 440,
+                "replans": 23,
+                "blockedTicks": 1954
+              },
+              "separation": {
+                "start": 33.710938047599434,
+                "minimum": 11.363125003973401,
+                "mean": 21.170847777649925,
+                "end": 20.599152229531335,
+                "net": -13.1117858180681,
+                "withinEnvelopeTicks": 104030
+              },
+              "defender": {
+                "translated": 74554,
+                "rejected": 35596,
+                "pinnedTicks": 35596,
+                "shots": 2768
+              },
+              "rngDraws": 5984
+            }
+          },
+          {
+            "turn": "light",
+            "summary": {
+              "runs": 64,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 110191,
+                "RIGHT": 19,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "opportunities": {
+                "FRONT": 672,
+                "RIGHT": 2,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 2688,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 2082,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "damage": {
+                "FRONT": 12492,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 18
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.484375,
+                "median": 0,
+                "p90": 0,
+                "maximum": 13
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 5103,
+                "completed": 67,
+                "invalidated": 4978,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 4934,
+                  "NO_PROGRESS": 33,
+                  "DEFENDER_DISPLACED": 11
+                },
+                "waypointsCreated": 20412,
+                "waypointsReached": 371,
+                "waypointsSkipped": 19848,
+                "attemptTicks": 110266,
+                "stalledTicks": 20145,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 7.201707945667638,
+                "currentDefenderAngularTravel": 6.3355965874513025,
+                "maximumDefenderDisplacement": 20.01982450257215,
+                "maximumDefenderRotation": 3.140937031765068
+              },
+              "path": {
+                "travel": 7623.027912418317,
+                "objectiveChanges": 425,
+                "replans": 23,
+                "blockedTicks": 1942
+              },
+              "separation": {
+                "start": 35.98468988694195,
+                "minimum": 11.452156768150294,
+                "mean": 22.440158276609218,
+                "end": 20.763246546808855,
+                "net": -15.221443340133087,
+                "withinEnvelopeTicks": 101266
+              },
+              "defender": {
+                "translated": 73471,
+                "rejected": 36751,
+                "pinnedTicks": 36751,
+                "shots": 2700
+              },
+              "rngDraws": 5848
+            }
+          }
+        ],
+        "terrains": [
+          {
+            "terrain": "OPEN",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 84604,
+                "RIGHT": 119,
+                "REAR": 0,
+                "LEFT": 88
+              },
+              "opportunities": {
+                "FRONT": 444,
+                "RIGHT": 9,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "attacks": {
+                "FRONT": 1776,
+                "RIGHT": 36,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "hits": {
+                "FRONT": 1289,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 13
+              },
+              "damage": {
+                "FRONT": 7734,
+                "RIGHT": 144,
+                "REAR": 0,
+                "LEFT": 78
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 4.3125,
+                "median": 0,
+                "p90": 13.600000000000009,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 1704,
+                "completed": 73,
+                "invalidated": 1589,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 1563,
+                  "DEFENDER_DISPLACED": 18,
+                  "NO_PROGRESS": 8
+                },
+                "waypointsCreated": 6816,
+                "waypointsReached": 307,
+                "waypointsSkipped": 6329,
+                "attemptTicks": 84837,
+                "stalledTicks": 7046,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 6.613727350895668,
+                "currentDefenderAngularTravel": 5.886029896224605,
+                "maximumDefenderDisplacement": 20.01982450257215,
+                "maximumDefenderRotation": 3.1399856986581938
+              },
+              "path": {
+                "travel": 6620.2984399958905,
+                "objectiveChanges": 360,
+                "replans": 0,
+                "blockedTicks": 65
+              },
+              "separation": {
+                "start": 59.077247666996605,
+                "minimum": 13.514805528078186,
+                "mean": 29.835449201270567,
+                "end": 19.195940946868838,
+                "net": -39.88130672012777,
+                "withinEnvelopeTicks": 63345
+              },
+              "defender": {
+                "translated": 58644,
+                "rejected": 26167,
+                "pinnedTicks": 26167,
+                "shots": 1824
+              },
+              "rngDraws": 3988
+            }
+          },
+          {
+            "terrain": "OBSTACLE_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 86297,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 525,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2100,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1629,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9774,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 175,
+                "completed": 24,
+                "invalidated": 103,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 97,
+                  "DEFENDER_DISPLACED": 6
+                },
+                "waypointsCreated": 700,
+                "waypointsReached": 265,
+                "waypointsSkipped": 310,
+                "attemptTicks": 86303,
+                "stalledTicks": 5271,
+                "longestStall": 68,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 9.63573380726732,
+                "currentDefenderAngularTravel": 8.339813900393,
+                "maximumDefenderDisplacement": 20.004200938608328,
+                "maximumDefenderRotation": 3.1412106469992658
+              },
+              "path": {
+                "travel": 6909.543085449336,
+                "objectiveChanges": 316,
+                "replans": 6,
+                "blockedTicks": 1334
+              },
+              "separation": {
+                "start": 30,
+                "minimum": 7.107868124244159,
+                "mean": 17.364392065750163,
+                "end": 15.784198885275435,
+                "net": -14.21580111472457,
+                "withinEnvelopeTicks": 86297
+              },
+              "defender": {
+                "translated": 54511,
+                "rejected": 31786,
+                "pinnedTicks": 31786,
+                "shots": 2100
+              },
+              "rngDraws": 4536
+            }
+          },
+          {
+            "terrain": "BOUNDARY_ADJACENT",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 73977,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 504,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2016,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1560,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 9360,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 12492,
+                "completed": 30,
+                "invalidated": 12423,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 12333,
+                  "NO_PROGRESS": 90
+                },
+                "waypointsCreated": 49968,
+                "waypointsReached": 174,
+                "waypointsSkipped": 49614,
+                "attemptTicks": 74067,
+                "stalledTicks": 37914,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 4.101412279682681,
+                "currentDefenderAngularTravel": 4.022019562490173,
+                "maximumDefenderDisplacement": 8.338339565974497,
+                "maximumDefenderRotation": 3.1363582372174665
+              },
+              "path": {
+                "travel": 2907.225,
+                "objectiveChanges": 186,
+                "replans": 0,
+                "blockedTicks": 84
+              },
+              "separation": {
+                "start": 26.20000000000002,
+                "minimum": 14.224590562279678,
+                "mean": 22.89949852616949,
+                "end": 29.98154742542293,
+                "net": 3.7815474254229318,
+                "withinEnvelopeTicks": 72768
+              },
+              "defender": {
+                "translated": 46218,
+                "rejected": 27759,
+                "pinnedTicks": 27759,
+                "shots": 2016
+              },
+              "rngDraws": 4368
+            }
+          },
+          {
+            "terrain": "CONGESTION",
+            "summary": {
+              "runs": 48,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 85716,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "opportunities": {
+                "FRONT": 567,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "attacks": {
+                "FRONT": 2268,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "hits": {
+                "FRONT": 1766,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "damage": {
+                "FRONT": 10596,
+                "RIGHT": 0,
+                "REAR": 0,
+                "LEFT": 0
+              },
+              "timeToSide": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 810,
+                "completed": 78,
+                "invalidated": 684,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 672,
+                  "NO_PROGRESS": 3,
+                  "DEFENDER_DISPLACED": 9
+                },
+                "waypointsCreated": 3240,
+                "waypointsReached": 393,
+                "waypointsSkipped": 2751,
+                "attemptTicks": 85728,
+                "stalledTicks": 10154,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 8.783523670177502,
+                "currentDefenderAngularTravel": 7.329970902137095,
+                "maximumDefenderDisplacement": 20.00673891896612,
+                "maximumDefenderRotation": 3.140937031765068
+              },
+              "path": {
+                "travel": 6462.816926262042,
+                "objectiveChanges": 444,
+                "replans": 62,
+                "blockedTicks": 4278
+              },
+              "separation": {
+                "start": 24,
+                "minimum": 11.07661484480541,
+                "mean": 17.112310440322467,
+                "end": 17.829408643483386,
+                "net": -6.17059135651661,
+                "withinEnvelopeTicks": 85716
+              },
+              "defender": {
+                "translated": 63543,
+                "rejected": 22173,
+                "pinnedTicks": 22173,
+                "shots": 2268
+              },
+              "rngDraws": 4872
+            }
+          }
+        ],
+        "flanks": [
+          {
+            "flank": "CW",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 165030,
+                "RIGHT": 94,
+                "REAR": 0,
+                "LEFT": 72
+              },
+              "opportunities": {
+                "FRONT": 1026,
+                "RIGHT": 6,
+                "REAR": 0,
+                "LEFT": 3
+              },
+              "attacks": {
+                "FRONT": 4104,
+                "RIGHT": 24,
+                "REAR": 0,
+                "LEFT": 12
+              },
+              "hits": {
+                "FRONT": 3136,
+                "RIGHT": 16,
+                "REAR": 0,
+                "LEFT": 9
+              },
+              "damage": {
+                "FRONT": 18816,
+                "RIGHT": 96,
+                "REAR": 0,
+                "LEFT": 54
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 1.7291666666666667,
+                "median": 0,
+                "p90": 4,
+                "maximum": 33
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 7807,
+                "completed": 117,
+                "invalidated": 7604,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 7537,
+                  "NO_PROGRESS": 52,
+                  "DEFENDER_DISPLACED": 15
+                },
+                "waypointsCreated": 31228,
+                "waypointsReached": 629,
+                "waypointsSkipped": 30312,
+                "attemptTicks": 165263,
+                "stalledTicks": 26757,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 7.441965727101878,
+                "currentDefenderAngularTravel": 6.669789133967838,
+                "maximumDefenderDisplacement": 20.01982450257215,
+                "maximumDefenderRotation": 3.1388961106326594
+              },
+              "path": {
+                "travel": 11901.688331574633,
+                "objectiveChanges": 708,
+                "replans": 54,
+                "blockedTicks": 3681
+              },
+              "separation": {
+                "start": 33.803894450932404,
+                "minimum": 12.370426846863426,
+                "mean": 21.774968289900386,
+                "end": 22.139682860863,
+                "net": -11.664211590069414,
+                "withinEnvelopeTicks": 154096
+              },
+              "defender": {
+                "translated": 112811,
+                "rejected": 52385,
+                "pinnedTicks": 52385,
+                "shots": 4136
+              },
+              "rngDraws": 8948
+            }
+          },
+          {
+            "flank": "CCW",
+            "summary": {
+              "runs": 96,
+              "meaningfulSideRate": 0,
+              "meaningfulRearRate": 0,
+              "sectorTicks": {
+                "FRONT": 165564,
+                "RIGHT": 25,
+                "REAR": 0,
+                "LEFT": 16
+              },
+              "opportunities": {
+                "FRONT": 1014,
+                "RIGHT": 3,
+                "REAR": 0,
+                "LEFT": 1
+              },
+              "attacks": {
+                "FRONT": 4056,
+                "RIGHT": 12,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "hits": {
+                "FRONT": 3108,
+                "RIGHT": 8,
+                "REAR": 0,
+                "LEFT": 4
+              },
+              "damage": {
+                "FRONT": 18648,
+                "RIGHT": 48,
+                "REAR": 0,
+                "LEFT": 24
+              },
+              "timeToSide": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "timeToRear": {
+                "mean": null,
+                "median": null,
+                "p90": null,
+                "maximum": null
+              },
+              "longestSide": {
+                "mean": 0.4270833333333333,
+                "median": 0,
+                "p90": 0,
+                "maximum": 15
+              },
+              "longestRear": {
+                "mean": 0,
+                "median": 0,
+                "p90": 0,
+                "maximum": 0
+              },
+              "arc": {
+                "created": 7374,
+                "completed": 88,
+                "invalidated": 7195,
+                "invalidations": {
+                  "INVALID_WAYPOINTS": 7128,
+                  "NO_PROGRESS": 49,
+                  "DEFENDER_DISPLACED": 18
+                },
+                "waypointsCreated": 29496,
+                "waypointsReached": 510,
+                "waypointsSkipped": 28692,
+                "attemptTicks": 165672,
+                "stalledTicks": 33628,
+                "longestStall": 300,
+                "pathFailures": 0,
+                "originalCenterAngularTravel": 7.125232826909696,
+                "currentDefenderAngularTravel": 6.119127996654601,
+                "maximumDefenderDisplacement": 20.017026460705402,
+                "maximumDefenderRotation": 3.1412106469992658
+              },
+              "path": {
+                "travel": 10998.195120132641,
+                "objectiveChanges": 598,
+                "replans": 14,
+                "blockedTicks": 2080
+              },
+              "separation": {
+                "start": 35.83472938256589,
+                "minimum": 10.591512682840298,
+                "mean": 21.830856826855946,
+                "end": 19.255865089662304,
+                "net": -16.57886429290361,
+                "withinEnvelopeTicks": 154030
+              },
+              "defender": {
+                "translated": 110105,
+                "rejected": 55500,
+                "pinnedTicks": 55500,
+                "shots": 4072
+              },
+              "rngDraws": 8816
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "6ac78600c03a8fd22f7fe80ba2e8bf8370d27b9c25c65e7198a7332ecb546ac6",
+      "specs": [
+        {
+          "seed": "0000000010a00000",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "light",
+          "defenderTurn": "assault",
+          "terrain": "OPEN",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a002f0",
+          "controller": "CENTER",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010a005e0",
+          "controller": "CENTER",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a008d0",
+          "controller": "CENTER",
+          "reverseRatio": 0.4,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "BOUNDARY_ADJACENT",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010a00bc0",
+          "controller": "CENTER",
+          "reverseRatio": 0.5,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "BOUNDARY_ADJACENT",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a00eb0",
+          "controller": "STAGE10F_ANGULAR",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010a011a0",
+          "controller": "STAGE10F_ANGULAR",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OBSTACLE_ADJACENT",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a01490",
+          "controller": "STAGE10F_ANGULAR",
+          "reverseRatio": 0.4,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OPEN",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010a01780",
+          "controller": "STAGE10F_ANGULAR",
+          "reverseRatio": 0.5,
+          "attackerSpeed": "assault",
+          "defenderTurn": "light",
+          "terrain": "OPEN",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a01a70",
+          "controller": "PERSISTENT_ARC",
+          "reverseRatio": 0,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010a01d60",
+          "controller": "PERSISTENT_ARC",
+          "reverseRatio": 0.25,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "CONGESTION",
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a02050",
+          "controller": "PERSISTENT_ARC",
+          "reverseRatio": 0.4,
+          "attackerSpeed": "assault",
+          "defenderTurn": "medium",
+          "terrain": "BOUNDARY_ADJACENT",
+          "flank": "CCW"
+        }
+      ]
+    },
+    "strongest": {
+      "spec": {
+        "seed": "0000000010a01980",
+        "controller": "PERSISTENT_ARC",
+        "reverseRatio": 0,
+        "attackerSpeed": "assault",
+        "defenderTurn": "assault",
+        "terrain": "OPEN",
+        "flank": "CW"
+      },
+      "eventHash": "a6446f97f60c021de75d51cb45684ff8726ae8b1a2a91795bc0c256cae4aeba7",
+      "stateHash": "11750f410afc50a717bd0e224b7133304256125106804acaf7f0892667bba4c4"
+    },
+    "weakest": {
+      "spec": {
+        "seed": "0000000010a01b40",
+        "controller": "PERSISTENT_ARC",
+        "reverseRatio": 0.25,
+        "attackerSpeed": "light",
+        "defenderTurn": "assault",
+        "terrain": "BOUNDARY_ADJACENT",
+        "flank": "CW"
+      },
+      "eventHash": "7ebf6be8e83bac1893f1137cb34c70e3ea236118c383dc308a09d022ee212671",
+      "stateHash": "34188b42e30d429a00a2873af8efc5c9c3607ddc047ae871511b332bbfda3894"
+    }
+  }
+}

@@ -40,6 +40,8 @@ Stage 10E remains diagnostic and tests a minimum reverse-aware execution contrac
 
 Stage 10F compares the existing center-chasing control with diagnostic angular and current-velocity intercept objectives against the unchanged Stage 10E reverse executor. Across 576 controlled runs, the simple experimental controllers generated some angular motion but no meaningful flanks and were frequently stalled by moving-objective geometry; this negative result points to further controller research rather than production reverse integration.
 
+Stage 10G freezes four 45-degree world-space arc waypoints around the defender's observed pose and retains each objective until arrival or bounded invalidation. Stalled ticks fall substantially versus Stage 10F, but positive-reverse arcs are frequently invalidated by arena legality as the defender moves toward terrain. The controller does not yet execute reliably enough to support tactical conclusions or production integration.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -83,6 +85,7 @@ npm run analyze:stage10c
 npm run analyze:stage10d
 npm run analyze:stage10e
 npm run analyze:stage10f
+npm run analyze:stage10g
 ```
 
 ## Deterministic replay contract

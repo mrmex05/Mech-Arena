@@ -42,6 +42,8 @@ Stage 10E again preserves production control `0adf6525636af2934baf8eea9cfb45d71a
 
 Stage 10F preserves the same production control. Its 576 diagnostic runs produce analysis hash `a051cb44300c4318b6d0f4189f616e58f929fe83e8e7ae7b836d6a05abf32cb1` and representative repeat hash `68533c15498a652a74812b31fd10992054a633fca7c9620c39978f49242980a5`. Center/angular/intercept objective generation, side selection, interception, congestion setup, and analysis consume zero RNG; only ordinary production spawn and weapon draws remain.
 
+Stage 10G preserves production control `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. Its 576 diagnostic runs produce analysis hash `b9d8039a4a4492b4244434aba8f928a624786a620a36601a9c1eb0dd27e47c6e` and representative repeat hash `6ac78600c03a8fd22f7fe80ba2e8bf8370d27b9c25c65e7198a7332ecb546ac6`. Frozen arc creation, persistence, invalidation, waypoint progression, and analysis consume zero RNG.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

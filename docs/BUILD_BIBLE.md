@@ -44,6 +44,8 @@ Stage 10E tests a smaller production-design contract without changing production
 
 Stage 10F keeps that reverse executor unchanged and compares center chasing with 30-degree angular-lead and bounded current-velocity intercept objectives. Light speed creates more angle than Assault speed under the same controller, but neither experimental objective produces meaningful flank access in the full cohort. Moving-objective stalls, terrain sensitivity, and directional asymmetry prevent attributing the result solely to reverse physics. Production adoption is not approved.
 
+Stage 10G replaces the moving carrot with four frozen world-space points at 45-degree spacing and 15-unit radius. Persistence reduces stalled ticks from Stage 10F's 198,068 angular-control ticks to 60,385, but only 1,139 of 60,724 generated points are reached; 14,665 arcs encounter invalid waypoint geometry, dominated by boundary relationships. The experimental route still fails to execute reliably, so zero meaningful flanks are not evidence that reverse defense is physically unflankable.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

@@ -5,6 +5,7 @@
 | Reverse locomotion feasibility | DIAGNOSTIC | Stage 10D tests experiment-local backward translation; production movement remains forward-only. |
 | Reverse-aware locomotion design | DIAGNOSTIC | Stage 10E separates facing from signed reverse travel and tests bounded clearance recovery; production movement/AI remain reverse-unaware. |
 | Angular attacker isolation | DIAGNOSTIC | Stage 10F compares center/angular/intercept objectives against Stage 10E reverse with speed, terrain, direction, and congestion controls; no production controller. |
+| Persistent-arc flanking isolation | DIAGNOSTIC | Stage 10G freezes world-space arc points and measures progression/staleness; execution remains terrain-invalidated, with no production policy. |
 
 This registry prevents planned or historical ideas from being mistaken for implementation authority.
 

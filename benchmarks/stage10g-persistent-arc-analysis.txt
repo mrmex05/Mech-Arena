@@ -1,0 +1,16 @@
+Stage 10G — Persistent-Arc Flanking / Reverse-Defense Capability
+Analysis hash: b9d8039a4a4492b4244434aba8f928a624786a620a36601a9c1eb0dd27e47c6e
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 576
+
+CENTER: side 2.1%; rear 1.0%; side ticks 4056; rear ticks 722; stalled 7506; waypoint reach 0/0
+STAGE10F_ANGULAR: side 0.0%; rear 0.0%; side ticks 247; rear ticks 0; stalled 198068; waypoint reach 0/0
+PERSISTENT_ARC: side 0.0%; rear 0.0%; side ticks 207; rear ticks 0; stalled 60385; waypoint reach 1139/60724
+
+ARC 0%: side 0.0%; rear 0.0%; reached 404/672; invalidated 31; net -20.82
+ARC 25%: side 0.0%; rear 0.0%; reached 288/17204; invalidated 4209; net -15.53
+ARC 40%: side 0.0%; rear 0.0%; reached 245/20796; invalidated 5114; net -10.16
+ARC 50%: side 0.0%; rear 0.0%; reached 202/22052; invalidated 5445; net -9.98
+
+Repeat hash: 6ac78600c03a8fd22f7fe80ba2e8bf8370d27b9c25c65e7198a7332ecb546ac6
+Diagnostic evidence only; no production reverse or flanking policy is implemented.

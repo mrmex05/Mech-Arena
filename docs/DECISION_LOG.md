@@ -164,3 +164,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10E could not distinguish mechanical flank denial from controller limitations.
 - **Status:** IMPLEMENTED as diagnostic evidence only.
 - **Consequences:** Light speed increases angular generation relative to Assault speed, but the tested experimental controllers produce no meaningful flanks and show substantial moving-objective stalls. More bounded controller research is required before production reverse integration; gameplay identity remains unchanged.
+
+## Stage 10G: persistent arcs remain experimentally non-executable
+
+- **Decision:** Test four frozen world-space waypoints at 45-degree spacing without altering production navigation or Stage 10E reverse.
+- **Reason:** Stage 10F's continuously recomputed angular destinations were not a fair mechanical flanking test.
+- **Status:** IMPLEMENTED as diagnostic evidence only.
+- **Consequences:** Persistence reduces stalled exposure, but arena-invalid waypoints dominate positive-reverse cells and waypoint reach remains too low for tactical interpretation. Production integration remains deferred; gameplay identity is unchanged.
