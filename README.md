@@ -46,6 +46,8 @@ Stage 10H prevalidates 15-degree angular candidates and every connection with ex
 
 Stage 10I is an opt-in experiment that applies one capability-driven facing-aware policy to both duel participants. It selects frontal engagement, a short prevalidated angular route, bounded Stage 10E facing defense, or recovery from copied own/perceived geometry only. The bounded report demonstrates capability-dependent choices without enabling the policy in production Balanced AI.
 
+Stage 10J diagnoses Stage 10I observationally. Per-tick presentation and turn-authority traces show the explicit defender remained FRONT throughout every sampled facing-defense episode; Stage 10I's apparent defender-loss result came from attributing the first participant's own facing streak to the defender. Production and Stage 10I behavior remain unchanged pending a bounded diagnostic-classification correction.
+
 This repository contains the headless deterministic combat simulator used to answer whether eight autonomous mechs can produce readable, varied, tactically coherent, and entertaining free-for-all battles. It is not the livestream product and has no renderer.
 
 ## Current milestone
@@ -92,6 +94,7 @@ npm run analyze:stage10f
 npm run analyze:stage10g
 npm run analyze:stage10h
 npm run analyze:stage10i
+npm run analyze:stage10j
 ```
 
 ## Deterministic replay contract

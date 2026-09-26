@@ -132,7 +132,16 @@ function stateHash(match: any) { return canonicalSha256({ tick: match.tick, phas
 
 export interface Stage10iResult { readonly spec: Stage10iSpec; readonly ticks: number; readonly combatants: readonly ActorDiagnostic[]; readonly counterplay: "ATTACKER_WINS_ANGLE" | "DEFENDER_DENIES_ANGLE" | "TERRAIN_DENIES_ROUTE" | "ATTACKER_ABANDONS" | "DEFENDER_LOSES_PRESENTATION" | "AMBIGUOUS"; readonly rngDraws: number; readonly eventHash: string; readonly stateHash: string; }
 
-export function runStage10i(spec: Stage10iSpec): Stage10iResult {
+export interface Stage10iObservation {
+  readonly tick: number; readonly localTick: number; readonly actorIndex: 0 | 1; readonly mode: Stage10iMode; readonly modeSince: number;
+  readonly actorPosition: Vector2; readonly actorFacing: number; readonly actorVelocity: Vector2; readonly targetPosition: Vector2; readonly targetFacing: number; readonly targetVelocity: Vector2;
+  readonly presentationSector: ArmorFacing; readonly presentationError: number; readonly distance: number; readonly los: boolean; readonly availableTurnRate: number;
+  readonly objective?: Vector2; readonly routePoint?: Vector2; readonly routeIndex?: number; readonly routeLength?: number; readonly routeAge?: number; readonly routeCenter?: Vector2;
+  readonly reverseDisplacement: number; readonly reverseReason?: string; readonly navigationBlockedTicks: number; readonly navigationReplans: number;
+}
+export type Stage10iObserver = (sample: Readonly<Stage10iObservation>) => void;
+
+export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): Stage10iResult {
   const match = initializeMatch(configuration(spec), spec.terrain === "CONGESTION" ? 4 : 2, 8, true);
   while (match.phase !== MatchPhase.ACTIVE) stepMatch(match, { fireControlMode: "NONE" });
   const actors = match.combatants.filter(c => c.configuration.buildDefinitionId.startsWith("stage10i:combatant"));
@@ -142,7 +151,7 @@ export function runStage10i(spec: Stage10iSpec): Stage10iResult {
   const ds = [diagnostic(), diagnostic()], routes: (RouteState | undefined)[] = [undefined, undefined], previous = [{ ...first.position! }, { ...second.position! }];
   let seen = match.events.length, ticks = 0;
   for (let localTick = 0; localTick < EXPERIMENT_ACTIVE_TICKS && first.lifecycle === "ACTIVE" && second.lifecycle === "ACTIVE"; localTick++) {
-    match.tick++; ticks++; const pair: [CombatantState, CombatantState][] = [[first, second], [second, first]];
+    match.tick++; ticks++; const pair: [CombatantState, CombatantState][] = [[first, second], [second, first]], reverseSteps: ({ displacement: number; reason?: string } | undefined)[] = [undefined, undefined];
     for (let i = 0; i < 2; i++) {
       const [actor, target] = pair[i]!, d = ds[i]!; let route = routes[i];
       const sector = classifyAttackFacing(target.position!, target.facingRadians!, actor.position!, actor.position!);
@@ -169,11 +178,12 @@ export function runStage10i(spec: Stage10iSpec): Stage10iResult {
     for (let i = 0; i < 2; i++) {
       const [actor, target] = pair[i]!, d = ds[i]!, moved = distance(previous[i]!, actor.position!); d.travel += moved; previous[i] = { ...actor.position! }; const route = routes[i];
       if (route) { route.noProgress = moved < 1e-6 ? route.noProgress + 1 : 0; route.previousPosition = { ...actor.position! }; const point = route.points[route.index]!; if (distance(actor.position!, point) <= MOVEMENT_CONFIG.waypointTolerance) { route.index++; delete actor.navigation; if (route.index >= route.points.length) { d.routesCompleted++; routes[i] = undefined; d.mode = "ENGAGE_FRONTALLY"; d.modeSince = match.tick; } } }
-      if (d.mode === "FACING_DEFENSE" && hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!)) { delete actor.navigation; const rr = stepExperimentalReverse(match, actor, target, spec.reverseRatio); d.reverseTicks++; d.reverseDistance += rr.displacement; if (rr.displacement === 0 && spec.reverseRatio > 0) d.reverseRejected++; }
+      if (d.mode === "FACING_DEFENSE" && hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!)) { delete actor.navigation; const rr = stepExperimentalReverse(match, actor, target, spec.reverseRatio); reverseSteps[i] = { displacement: rr.displacement, reason: rr.reason }; d.reverseTicks++; d.reverseDistance += rr.displacement; if (rr.displacement === 0 && spec.reverseRatio > 0) d.reverseRejected++; }
       d.modeTicks[d.mode]++; d.heatIntegral += actor.heat.current;
       const incomingFace = classifyAttackFacing(actor.position!, actor.facingRadians!, target.position!, target.position!); d.facingTicks[incomingFace]++;
       if (incomingFace === "REAR") { d.rearRun++; d.sideRun = 0; if (d.timeToRear === undefined) d.timeToRear = localTick; } else if (incomingFace === "LEFT" || incomingFace === "RIGHT") { d.sideRun++; d.rearRun = 0; if (d.timeToSide === undefined) d.timeToSide = localTick; } else { d.sideRun = d.rearRun = 0; }
       d.longestSide = Math.max(d.longestSide, d.sideRun); d.longestRear = Math.max(d.longestRear, d.rearRun);
+      if (observer) { const active = routes[i], bearing = Math.atan2(target.position!.y - actor.position!.y, target.position!.x - actor.position!.x); observer(Object.freeze({ tick: match.tick, localTick, actorIndex: i as 0 | 1, mode: d.mode, modeSince: d.modeSince, actorPosition: Object.freeze({ ...actor.position! }), actorFacing: actor.facingRadians!, actorVelocity: Object.freeze({ ...(actor.velocity ?? { x: 0, y: 0 }) }), targetPosition: Object.freeze({ ...target.position! }), targetFacing: target.facingRadians!, targetVelocity: Object.freeze({ ...(target.velocity ?? { x: 0, y: 0 }) }), presentationSector: incomingFace, presentationError: Math.abs(normalizeAngleRadians(bearing - actor.facingRadians!)), distance: distance(actor.position!, target.position!), los: hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!), availableTurnRate: actor.configuration.chassis.relativeTurnRate * MOVEMENT_CONFIG.turnRadiansPerSecondPerRelativePoint, ...(actor.navigation ? { objective: Object.freeze({ ...actor.navigation.objective }), navigationBlockedTicks: actor.navigation.diagnostics.blockedTicks, navigationReplans: actor.navigation.diagnostics.replans } : { navigationBlockedTicks: 0, navigationReplans: 0 }), ...(active ? { routePoint: Object.freeze({ ...active.points[active.index]! }), routeIndex: active.index, routeLength: active.points.length, routeAge: match.tick - active.createdTick, routeCenter: Object.freeze({ ...active.center }) } : {}), reverseDisplacement: reverseSteps[i]?.displacement ?? 0, ...(reverseSteps[i]?.reason ? { reverseReason: reverseSteps[i]!.reason } : {}) })); }
     }
     stepThermal(match); const before = new Set(match.attacks.map((x: any) => x.id)); const intents = gatherFiringIntents(match, [...requests(first, second), ...requests(second, first)]); commitFiringIntents(match, intents);
     for (const attack of match.attacks.filter((x: any) => !before.has(x.id))) { const ai = attack.attackerId === first.id ? 0 : 1, ti = ai === 0 ? 1 : 0, face = classifyAttackFacing(pair[ti]![0].position!, pair[ti]![0].facingRadians!, attack.origin, attack.origin); ds[ai]!.shotsByMode[ds[ai]!.mode]++; ds[ti]!.incomingAttacks[face]++; }

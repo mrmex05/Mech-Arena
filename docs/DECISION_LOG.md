@@ -185,3 +185,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10H established route feasibility but did not test voluntary attacker/defender counterplay from identical decision logic.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** Mobile specimens select angular movement and slow front-armor-favored specimens select facing defense without label branches. The evidence is not approval to integrate or tune production AI.
+
+## Stage 10J: separate physical facing defense from counterplay attribution
+
+- **Decision:** Observe unchanged Stage 10I runs and reconstruct defense episodes, turn authority, latency, translation, terrain rejection, and ordinary-closing controls.
+- **Reason:** Stage 10I reported no clean defender denial despite activating facing defense.
+- **Status:** IMPLEMENTED as diagnostic evidence only.
+- **Consequences:** Defenders presented FRONT for every sampled defense tick; the apparent loss classification used the first participant's own presentation streak. A future bounded stage may correct only diagnostic ownership and re-run classification before considering any tactical change.

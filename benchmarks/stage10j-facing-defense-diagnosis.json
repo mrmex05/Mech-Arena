@@ -1,0 +1,1421 @@
+{
+  "analysisHash": "5b3d143cd91531172594b39dcde6ce0bcb3f4bc11ed96ec2523bd718469f0072",
+  "deterministic": {
+    "schemaVersion": "stage10j-facing-defense-diagnosis-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 128,
+      "matchups": [
+        [
+          "light",
+          "assault"
+        ],
+        [
+          "medium",
+          "assault"
+        ],
+        [
+          "light",
+          "light"
+        ],
+        [
+          "assault",
+          "assault"
+        ]
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ],
+      "observationalOnly": true
+    },
+    "overall": {
+      "runs": 128,
+      "episodes": 128,
+      "presentationErrorRadians": {
+        "mean": 0.0005372043884584434,
+        "median": 0,
+        "p90": 0.0010530263062300093,
+        "maximum": 0.3863704778219059
+      },
+      "presentationTicks": {
+        "within15": 103581,
+        "within30": 103620,
+        "within45": 103620,
+        "over90": 0,
+        "front": 103620,
+        "side": 0,
+        "rear": 0
+      },
+      "turnAuthority": {
+        "trackable": 103391,
+        "untrackable": 229,
+        "longestUntrackable": 38,
+        "sideBeganUntrackable": 0
+      },
+      "reaction": {
+        "mean": 0,
+        "median": 0,
+        "sideLatency": 0,
+        "rearLatency": 0
+      },
+      "motion": {
+        "reverseDistance": 1377.4674999999854,
+        "reverseTicks": 70448,
+        "reverseRejected": 11188,
+        "displacement": 1451.7410560188473,
+        "toward": -1432.322177775984,
+        "lateral": -14.441109873418215,
+        "distanceChange": 641.1036785925103,
+        "errorChange": 0.9264883019510108
+      },
+      "classification": {
+        "TURN_RATE_LIMITED": {
+          "primary": 0,
+          "evidence": 0
+        },
+        "REACTION_LATE": {
+          "primary": 0,
+          "evidence": 0
+        },
+        "OBJECTIVE_GEOMETRY": {
+          "primary": 0,
+          "evidence": 0
+        },
+        "REVERSE_TRANSLATION": {
+          "primary": 0,
+          "evidence": 0
+        },
+        "MOVEMENT_FACING_COUPLING": {
+          "primary": 0,
+          "evidence": 0
+        },
+        "ATTACKER_ROUTE_ADVANTAGE": {
+          "primary": 0,
+          "evidence": 0
+        },
+        "STATIC_GEOMETRY_LIMITED": {
+          "primary": 18,
+          "evidence": 18
+        },
+        "BOUNDARY_LIMITED": {
+          "primary": 11,
+          "evidence": 11
+        },
+        "NAVIGATION_EXECUTION": {
+          "primary": 30,
+          "evidence": 30
+        },
+        "COMBINED_OR_AMBIGUOUS": {
+          "primary": 69,
+          "evidence": 0
+        }
+      },
+      "closing": {
+        "frontRate": 0.9489539930555552,
+        "rearRate": 0,
+        "rotation": 10.406080675883468
+      },
+      "stage10i": {
+        "defenderLoses": 64,
+        "denies": 0,
+        "ambiguous": 32
+      }
+    },
+    "matchups": [
+      {
+        "matchup": "light-vs-assault",
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0017754971077016896,
+            "median": 0,
+            "p90": 0.0013431324721700833,
+            "maximum": 0.3863704778219059
+          },
+          "presentationTicks": {
+            "within15": 22386,
+            "within30": 22425,
+            "within45": 22425,
+            "over90": 0,
+            "front": 22425,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 22276,
+            "untrackable": 149,
+            "longestUntrackable": 38,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 299.77749999999867,
+            "reverseTicks": 15824,
+            "reverseRejected": 529,
+            "displacement": 347.59755061014243,
+            "toward": -339.2154084944202,
+            "lateral": -8.335457117847943,
+            "distanceChange": -370.910299427016,
+            "errorChange": 0.6721389413531682
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 4,
+              "evidence": 4
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 2,
+              "evidence": 2
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 7,
+              "evidence": 7
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 19,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.8942361111111111,
+            "rearRate": 0,
+            "rotation": 10.772826868063625
+          },
+          "stage10i": {
+            "defenderLoses": 32,
+            "denies": 0,
+            "ambiguous": 0
+          }
+        }
+      },
+      {
+        "matchup": "medium-vs-assault",
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0003732642425952826,
+            "median": 0,
+            "p90": 0.0013041360154756993,
+            "maximum": 0.1055167374059156
+          },
+          "presentationTicks": {
+            "within15": 20985,
+            "within30": 20985,
+            "within45": 20985,
+            "over90": 0,
+            "front": 20985,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 20905,
+            "untrackable": 80,
+            "longestUntrackable": 26,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 284.1524999999991,
+            "reverseTicks": 15091,
+            "reverseRejected": 602,
+            "displacement": 311.5260054087186,
+            "toward": -300.4960841163195,
+            "lateral": -6.157416564589603,
+            "distanceChange": -331.821643871761,
+            "errorChange": 0.25434936059784263
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 6,
+              "evidence": 6
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 3,
+              "evidence": 3
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 7,
+              "evidence": 7
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 16,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9469270833333332,
+            "rearRate": 0,
+            "rotation": 9.342317981578077
+          },
+          "stage10i": {
+            "defenderLoses": 32,
+            "denies": 0,
+            "ambiguous": 0
+          }
+        }
+      },
+      {
+        "matchup": "light-vs-light",
+        "summary": {
+          "runs": 32,
+          "episodes": 0,
+          "presentationErrorRadians": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "presentationTicks": {
+            "within15": 0,
+            "within30": 0,
+            "within45": 0,
+            "over90": 0,
+            "front": 0,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 0,
+            "untrackable": 0,
+            "longestUntrackable": 0,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 0,
+            "reverseTicks": 0,
+            "reverseRejected": 0,
+            "displacement": 0,
+            "toward": 0,
+            "lateral": 0,
+            "distanceChange": 0,
+            "errorChange": 0
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 0,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9687152777777779,
+            "rearRate": 0,
+            "rotation": 11.328586403743829
+          },
+          "stage10i": {
+            "defenderLoses": 0,
+            "denies": 0,
+            "ambiguous": 0
+          }
+        }
+      },
+      {
+        "matchup": "assault-vs-assault",
+        "summary": {
+          "runs": 32,
+          "episodes": 64,
+          "presentationErrorRadians": {
+            "mean": 2.810176840069265e-8,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0.00018809989200363475
+          },
+          "presentationTicks": {
+            "within15": 60210,
+            "within30": 60210,
+            "within45": 60210,
+            "over90": 0,
+            "front": 60210,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 60210,
+            "untrackable": 0,
+            "longestUntrackable": 0,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 793.5374999999874,
+            "reverseTicks": 39533,
+            "reverseRejected": 10057,
+            "displacement": 792.6174999999868,
+            "toward": -792.6106851652447,
+            "lateral": 0.0517638090193297,
+            "distanceChange": 1343.8356218912875,
+            "errorChange": 0
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 8,
+              "evidence": 8
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 6,
+              "evidence": 6
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 16,
+              "evidence": 16
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 34,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9859375,
+            "rearRate": 0,
+            "rotation": 10.180591450148368
+          },
+          "stage10i": {
+            "defenderLoses": 0,
+            "denies": 0,
+            "ambiguous": 32
+          }
+        }
+      }
+    ],
+    "terrains": [
+      {
+        "terrain": "OPEN",
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 9.728121547511767e-10,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0.00005603398011366778
+          },
+          "presentationTicks": {
+            "within15": 30480,
+            "within30": 30480,
+            "within45": 30480,
+            "over90": 0,
+            "front": 30480,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 30480,
+            "untrackable": 0,
+            "longestUntrackable": 0,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 467.8874999999938,
+            "reverseTicks": 23646,
+            "reverseRejected": 954,
+            "displacement": 467.4274999999974,
+            "toward": -467.4268185165231,
+            "lateral": 0.005176380902047079,
+            "distanceChange": 442.33561237502136,
+            "errorChange": 0
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 8,
+              "evidence": 8
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 24,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9397048611111113,
+            "rearRate": 0,
+            "rotation": 10.277648540751043
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      },
+      {
+        "terrain": "OBSTACLE_ADJACENT",
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.000499426392517275,
+            "median": 0,
+            "p90": 0.001306945944373688,
+            "maximum": 0.10101432534852783
+          },
+          "presentationTicks": {
+            "within15": 18795,
+            "within30": 18795,
+            "within45": 18795,
+            "over90": 0,
+            "front": 18795,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 18795,
+            "untrackable": 0,
+            "longestUntrackable": 0,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 168.65499999999994,
+            "reverseTicks": 9050,
+            "reverseRejected": 5491,
+            "displacement": 168.19499999999655,
+            "toward": -160.33594967034733,
+            "lateral": 0.029764190186765287,
+            "distanceChange": -47.81936555918567,
+            "errorChange": 0.9246909959256282
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 18,
+              "evidence": 18
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 8,
+              "evidence": 8
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 6,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9588888888888889,
+            "rearRate": 0,
+            "rotation": 9.447103889973524
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      },
+      {
+        "terrain": "BOUNDARY_ADJACENT",
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0016493901885043438,
+            "median": 0,
+            "p90": 0.0015866767744103076,
+            "maximum": 0.3863704778219059
+          },
+          "presentationTicks": {
+            "within15": 25251,
+            "within30": 25290,
+            "within45": 25290,
+            "over90": 0,
+            "front": 25290,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 25061,
+            "untrackable": 229,
+            "longestUntrackable": 38,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 298.3874999999981,
+            "reverseTicks": 15486,
+            "reverseRejected": 3879,
+            "displacement": 393.6961312178391,
+            "toward": -383.6012723872324,
+            "lateral": -14.660739585332754,
+            "distanceChange": -76.18457293108406,
+            "errorChange": 0.001797306025382639
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 11,
+              "evidence": 11
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 6,
+              "evidence": 6
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 15,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9277256944444444,
+            "rearRate": 0,
+            "rotation": 9.604490376972617
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      },
+      {
+        "terrain": "CONGESTION",
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0
+          },
+          "presentationTicks": {
+            "within15": 29055,
+            "within30": 29055,
+            "within45": 29055,
+            "over90": 0,
+            "front": 29055,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 29055,
+            "untrackable": 0,
+            "longestUntrackable": 0,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 442.53749999999314,
+            "reverseTicks": 22266,
+            "reverseRejected": 864,
+            "displacement": 422.4224248010149,
+            "toward": -420.95813720188164,
+            "lateral": 0.1846891408257254,
+            "distanceChange": 322.7720047077585,
+            "errorChange": 0
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 8,
+              "evidence": 8
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 24,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9694965277777778,
+            "rearRate": 0,
+            "rotation": 12.295079895836722
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      }
+    ],
+    "ratios": [
+      {
+        "ratio": 0,
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0005094852341730779,
+            "median": 0,
+            "p90": 0,
+            "maximum": 0.27985442078458433
+          },
+          "presentationTicks": {
+            "within15": 21868,
+            "within30": 21870,
+            "within45": 21870,
+            "over90": 0,
+            "front": 21870,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 21751,
+            "untrackable": 119,
+            "longestUntrackable": 38,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 0,
+            "reverseTicks": 0,
+            "reverseRejected": 0,
+            "displacement": 8.996276739533059,
+            "toward": -8.996276739533059,
+            "lateral": 1.1347630483830096e-9,
+            "distanceChange": -230.35301268137192,
+            "errorChange": 0.14758355731322048
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 30,
+              "evidence": 30
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 2,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9607465277777779,
+            "rearRate": 0,
+            "rotation": 10.57834944829288
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      },
+      {
+        "ratio": 0.25,
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0012025132277245177,
+            "median": 0,
+            "p90": 0.0006813364889215024,
+            "maximum": 0.3863704778219059
+          },
+          "presentationTicks": {
+            "within15": 23558,
+            "within30": 23595,
+            "within45": 23595,
+            "over90": 0,
+            "front": 23595,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 23503,
+            "untrackable": 92,
+            "longestUntrackable": 34,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 267.73749999999956,
+            "reverseTicks": 21419,
+            "reverseRejected": 2134,
+            "displacement": 278.5295654101538,
+            "toward": -275.7108013427453,
+            "lateral": -3.133960602854452,
+            "distanceChange": 68.20258671237555,
+            "errorChange": 0.29929124324621803
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 4,
+              "evidence": 4
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 4,
+              "evidence": 4
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 24,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9289930555555557,
+            "rearRate": 0,
+            "rotation": 11.368347888016507
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      },
+      {
+        "ratio": 0.4,
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0001754289575634112,
+            "median": 0,
+            "p90": 0.0010872125036686955,
+            "maximum": 0.08870324110362837
+          },
+          "presentationTicks": {
+            "within15": 26205,
+            "within30": 26205,
+            "within45": 26205,
+            "over90": 0,
+            "front": 26205,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 26205,
+            "untrackable": 0,
+            "longestUntrackable": 0,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 463.9799999999938,
+            "reverseTicks": 23199,
+            "reverseRejected": 2976,
+            "displacement": 495.7123828873922,
+            "toward": -489.49228161148034,
+            "lateral": -4.06644245338371,
+            "distanceChange": 193.00421101542685,
+            "errorChange": 0.2116990477294003
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 7,
+              "evidence": 7
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 2,
+              "evidence": 2
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 23,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.9490104166666669,
+            "rearRate": 0,
+            "rotation": 9.322847339127632
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      },
+      {
+        "ratio": 0.5,
+        "summary": {
+          "runs": 32,
+          "episodes": 32,
+          "presentationErrorRadians": {
+            "mean": 0.0002613901343727668,
+            "median": 0,
+            "p90": 0.0013419240806327437,
+            "maximum": 0.08003431268545924
+          },
+          "presentationTicks": {
+            "within15": 31950,
+            "within30": 31950,
+            "within45": 31950,
+            "over90": 0,
+            "front": 31950,
+            "side": 0,
+            "rear": 0
+          },
+          "turnAuthority": {
+            "trackable": 31932,
+            "untrackable": 18,
+            "longestUntrackable": 11,
+            "sideBeganUntrackable": 0
+          },
+          "reaction": {
+            "mean": 0,
+            "median": 0,
+            "sideLatency": 0,
+            "rearLatency": 0
+          },
+          "motion": {
+            "reverseDistance": 645.7499999999915,
+            "reverseTicks": 25830,
+            "reverseRejected": 6078,
+            "displacement": 668.5028309817687,
+            "toward": -658.1228180822256,
+            "lateral": -7.240706818314814,
+            "distanceChange": 610.2498935460798,
+            "errorChange": 0.26791445366217204
+          },
+          "classification": {
+            "TURN_RATE_LIMITED": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REACTION_LATE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "OBJECTIVE_GEOMETRY": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "REVERSE_TRANSLATION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "MOVEMENT_FACING_COUPLING": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "ATTACKER_ROUTE_ADVANTAGE": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "STATIC_GEOMETRY_LIMITED": {
+              "primary": 7,
+              "evidence": 7
+            },
+            "BOUNDARY_LIMITED": {
+              "primary": 5,
+              "evidence": 5
+            },
+            "NAVIGATION_EXECUTION": {
+              "primary": 0,
+              "evidence": 0
+            },
+            "COMBINED_OR_AMBIGUOUS": {
+              "primary": 20,
+              "evidence": 0
+            }
+          },
+          "closing": {
+            "frontRate": 0.957065972222222,
+            "rearRate": 0,
+            "rotation": 10.354778028096888
+          },
+          "stage10i": {
+            "defenderLoses": 16,
+            "denies": 0,
+            "ambiguous": 8
+          }
+        }
+      }
+    ],
+    "representatives": [
+      {
+        "spec": {
+          "seed": "0000000010a0000c",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OBSTACLE_ADJACENT",
+          "reverseRatio": 0.4,
+          "flank": "CW"
+        },
+        "episode": {
+          "actorIndex": 1,
+          "startTick": 62,
+          "endTick": 466,
+          "duration": 405,
+          "meanError": 0.0017160590976180654,
+          "medianError": 0,
+          "p90Error": 0.0010900224325666842,
+          "maximumError": 0.08870324110362837,
+          "within15": 405,
+          "within30": 405,
+          "within45": 405,
+          "over90": 0,
+          "frontTicks": 405,
+          "sideTicks": 0,
+          "rearTicks": 0,
+          "trackableTicks": 405,
+          "untrackableTicks": 0,
+          "longestUntrackable": 0,
+          "sideBeganUntrackable": false,
+          "reactionLatency": 0,
+          "reverseDistance": 6.419999999999951,
+          "reverseTicks": 321,
+          "reverseRejected": 72,
+          "displacement": 6.400000000000008,
+          "toward": -5.756334212431327,
+          "lateral": 1.7370006928168356,
+          "distanceChange": -13.141510365355488,
+          "errorChange": 0.08870324110362837,
+          "classification": "STATIC_GEOMETRY_LIMITED",
+          "secondary": [
+            "STATIC_GEOMETRY_LIMITED"
+          ]
+        }
+      },
+      {
+        "spec": {
+          "seed": "0000000010a00002",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CW"
+        },
+        "episode": {
+          "actorIndex": 1,
+          "startTick": 62,
+          "endTick": 886,
+          "duration": 825,
+          "meanError": 0,
+          "medianError": 0,
+          "p90Error": 0,
+          "maximumError": 0,
+          "within15": 825,
+          "within30": 825,
+          "within45": 825,
+          "over90": 0,
+          "frontTicks": 825,
+          "sideTicks": 0,
+          "rearTicks": 0,
+          "trackableTicks": 825,
+          "untrackableTicks": 0,
+          "longestUntrackable": 0,
+          "sideBeganUntrackable": false,
+          "reactionLatency": 0,
+          "reverseDistance": 10.312499999999948,
+          "reverseTicks": 825,
+          "reverseRejected": 0,
+          "displacement": 10.300000000000031,
+          "toward": -10.300000000000031,
+          "lateral": 2.3850335633889247e-14,
+          "distanceChange": -8.465415081627908,
+          "errorChange": 0,
+          "classification": "COMBINED_OR_AMBIGUOUS",
+          "secondary": []
+        }
+      }
+    ],
+    "repeat": {
+      "hash": "b7d88a6cfabf1beea73ab9dbdebbcc3c77c5867bcf82240d4c193da0172d16cd",
+      "specs": [
+        {
+          "seed": "0000000010a00000",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a00001",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW"
+        },
+        {
+          "seed": "0000000010a00002",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CW"
+        },
+        {
+          "seed": "0000000010a00003",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CCW"
+        }
+      ]
+    }
+  }
+}

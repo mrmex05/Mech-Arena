@@ -50,6 +50,8 @@ Stage 10H constructs a connected subsequence from twelve 15-degree radius-15 can
 
 Stage 10I applies one experiment-only tactical state machine to both participants. Choices derive from speed capability, current geometry, own directional armor, route feasibility, and perceived target pose; chassis/build labels and enemy armor health are excluded. Short Stage 10H routes and Stage 10E reverse execution are reused with production firing and heat active. This establishes bounded capability-dependent interaction, not permission for normal FFA integration.
 
+Stage 10J observes the unchanged experiment and finds that explicit facing defense physically held front presentation; Stage 10I's defender-loss label was based on the wrong participant's presentation streak. This closes the physical-failure question for the tested sample but does not approve production integration or a tactical correction.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

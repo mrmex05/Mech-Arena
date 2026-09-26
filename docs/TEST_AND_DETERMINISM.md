@@ -48,6 +48,8 @@ Stage 10H preserves the same production control. Its 76 diagnostic runs produce 
 
 Stage 10I preserves production control `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. Its opt-in policy evaluation, commitment, short-route staleness, and reverse selection consume zero RNG. Only production initialization and weapon launches draw. Stage 10I report/repeat hashes are diagnostic identities; production Balanced AI has no Stage 10I integration.
 
+Stage 10J attaches an optional frozen read-only observer to identical Stage 10I execution. Tests compare observed and unobserved Stage 10I result hashes, events, state, decisions, and RNG. Episode construction, turn-rate counterfactuals, motion decomposition, and failure classification consume zero RNG and have a separate diagnostic analysis hash.
+
 ## Compatibility contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version/content, normalized combatant configuration, relevant content/rules identity, seed, and authoritative inputs, the simulator must reproduce the same canonical gameplay event stream and final state.

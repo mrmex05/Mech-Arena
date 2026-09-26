@@ -1,0 +1,23 @@
+Stage 10J — Facing-Defense Failure Causal Diagnosis
+Analysis hash: 5b3d143cd91531172594b39dcde6ce0bcb3f4bc11ed96ec2523bd718469f0072
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 128; defense episodes: 128
+Presentation error mean 0.0°, P90 0.1°
+Turn trackable 103391; untrackable 229; side began untrackable 0
+Reaction mean 0.0 ticks; side latency 0.0 ticks
+Explicit defense front/side/rear: 103620/0/0
+Ordinary closing front 94.9%; rear 0.0%
+Classifications: {"TURN_RATE_LIMITED":{"primary":0,"evidence":0},"REACTION_LATE":{"primary":0,"evidence":0},"OBJECTIVE_GEOMETRY":{"primary":0,"evidence":0},"REVERSE_TRANSLATION":{"primary":0,"evidence":0},"MOVEMENT_FACING_COUPLING":{"primary":0,"evidence":0},"ATTACKER_ROUTE_ADVANTAGE":{"primary":0,"evidence":0},"STATIC_GEOMETRY_LIMITED":{"primary":18,"evidence":18},"BOUNDARY_LIMITED":{"primary":11,"evidence":11},"NAVIGATION_EXECUTION":{"primary":30,"evidence":30},"COMBINED_OR_AMBIGUOUS":{"primary":69,"evidence":0}}
+
+light-vs-assault: error 0.1°; trackable 22276; untrackable 149; front/side/rear 22425/0/0
+medium-vs-assault: error 0.0°; trackable 20905; untrackable 80; front/side/rear 20985/0/0
+light-vs-light: error 0.0°; trackable 0; untrackable 0; front/side/rear 0/0/0
+assault-vs-assault: error 0.0°; trackable 60210; untrackable 0; front/side/rear 60210/0/0
+
+OPEN: reverse rejected 954; untrackable 0; side/rear 0/0
+OBSTACLE_ADJACENT: reverse rejected 5491; untrackable 0; side/rear 0/0
+BOUNDARY_ADJACENT: reverse rejected 3879; untrackable 229; side/rear 0/0
+CONGESTION: reverse rejected 864; untrackable 0; side/rear 0/0
+
+Repeat hash: b7d88a6cfabf1beea73ab9dbdebbcc3c77c5867bcf82240d4c193da0172d16cd
+Diagnostic only; no production or Stage 10I behavior changed.
