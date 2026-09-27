@@ -1,0 +1,1501 @@
+{
+  "analysisHash": "c35d4863f10056e4b356fd9917c889e7fb54ae43cd85859202fd935e377d3d99",
+  "deterministic": {
+    "schemaVersion": "stage10n-valid-angular-challenge-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 256,
+      "matchups": [
+        [
+          "light",
+          "assault"
+        ],
+        [
+          "medium",
+          "assault"
+        ],
+        [
+          "assault",
+          "assault"
+        ],
+        [
+          "light",
+          "light"
+        ]
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ],
+      "routes": [
+        "EXISTING_STAGE10I_ROUTE",
+        "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+      ]
+    },
+    "routes": [
+      {
+        "route": "EXISTING_STAGE10I_ROUTE",
+        "summary": {
+          "runs": 128,
+          "validChallenges": 96,
+          "completion": 50,
+          "classifications": {
+            "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+            "TERRAIN_DENIES_ROUTE": 24,
+            "DEFENDER_DENIES_VALID_ANGLE": 8,
+            "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 88,
+            "ATTACKER_CREATES_SIDE_WINDOW": 0,
+            "ATTACKER_CREATES_REAR_WINDOW": 0,
+            "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+            "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "AMBIGUOUS": 0
+          },
+          "route": {
+            "meanAngular": 8.357016772869937,
+            "meanDemand": 0.36672495848666214,
+            "peakDemand": 172.3729913045884,
+            "deficitTicks": 88,
+            "waypointsReached": 294
+          },
+          "presentation": {
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0,
+            "windows15": 0,
+            "windows30": 0
+          },
+          "movement": {
+            "desired": 1485.3066666666666,
+            "actual": 1128.8518462651646,
+            "usefulRatio": 0.7600126435832542,
+            "stationary": 3062,
+            "rotating": 10961,
+            "rejected": 2936
+          },
+          "exploitation": {
+            "attacks": 20,
+            "hits": 13,
+            "armor": 78,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+        "summary": {
+          "runs": 128,
+          "validChallenges": 96,
+          "completion": 48,
+          "classifications": {
+            "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+            "TERRAIN_DENIES_ROUTE": 24,
+            "DEFENDER_DENIES_VALID_ANGLE": 9,
+            "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 87,
+            "ATTACKER_CREATES_SIDE_WINDOW": 0,
+            "ATTACKER_CREATES_REAR_WINDOW": 0,
+            "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+            "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "AMBIGUOUS": 0
+          },
+          "route": {
+            "meanAngular": 12.755692565719524,
+            "meanDemand": 0.7116197782048136,
+            "peakDemand": 184.76298954915444,
+            "deficitTicks": 1741,
+            "waypointsReached": 656
+          },
+          "presentation": {
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0,
+            "windows15": 0,
+            "windows30": 0
+          },
+          "movement": {
+            "desired": 1427.7833333333335,
+            "actual": 1052.190902631929,
+            "usefulRatio": 0.7369401771734242,
+            "stationary": 3337,
+            "rotating": 10277,
+            "rejected": 3165
+          },
+          "exploitation": {
+            "attacks": 92,
+            "hits": 55,
+            "armor": 330,
+            "structure": 0
+          }
+        }
+      }
+    ],
+    "matchups": [
+      {
+        "matchup": "light-vs-assault",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 32,
+              "completion": 24,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 4,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 28,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 10.403142676188901,
+                "meanDemand": 0.44490327095607735,
+                "peakDemand": 75.19568764947653,
+                "deficitTicks": 11,
+                "waypointsReached": 122
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 449.42999999999995,
+                "actual": 380.1053251229296,
+                "usefulRatio": 0.8457497833320643,
+                "stationary": 252,
+                "rotating": 5326,
+                "rejected": 180
+              },
+              "exploitation": {
+                "attacks": 20,
+                "hits": 13,
+                "armor": 78,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 32,
+              "completion": 24,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 5,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 27,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 11.582109178329272,
+                "meanDemand": 0.507150279611175,
+                "peakDemand": 65.29031517383825,
+                "deficitTicks": 13,
+                "waypointsReached": 315
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 433.73666666666657,
+                "actual": 358.03154559918715,
+                "usefulRatio": 0.8254583324732839,
+                "stationary": 234,
+                "rotating": 5104,
+                "rejected": 140
+              },
+              "exploitation": {
+                "attacks": 84,
+                "hits": 52,
+                "armor": 312,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "medium-vs-assault",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 32,
+              "completion": 26,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 4,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 28,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 8.934584793748249,
+                "meanDemand": 0.37142284315952145,
+                "peakDemand": 69.97424100316032,
+                "deficitTicks": 9,
+                "waypointsReached": 128
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 405.69666666666666,
+                "actual": 332.0015211422454,
+                "usefulRatio": 0.8183491470858656,
+                "stationary": 386,
+                "rotating": 5631,
+                "rejected": 330
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 32,
+              "completion": 24,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 4,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 28,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 11.842273457698928,
+                "meanDemand": 0.4697668054766903,
+                "peakDemand": 106.44842805088774,
+                "deficitTicks": 12,
+                "waypointsReached": 301
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 412.16666666666663,
+                "actual": 316.4343570327485,
+                "usefulRatio": 0.767733983904768,
+                "stationary": 451,
+                "rotating": 5072,
+                "rejected": 373
+              },
+              "exploitation": {
+                "attacks": 8,
+                "hits": 3,
+                "armor": 18,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "assault-vs-assault",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 0,
+              "completion": 0,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+                "TERRAIN_DENIES_ROUTE": 24,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 0,
+                "meanDemand": 0,
+                "peakDemand": 0,
+                "deficitTicks": 0,
+                "waypointsReached": 0
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 630.1800000000001,
+                "actual": 416.7449999999899,
+                "usefulRatio": 0.6613110539845597,
+                "stationary": 2424,
+                "rotating": 4,
+                "rejected": 2426
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 0,
+              "completion": 0,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+                "TERRAIN_DENIES_ROUTE": 24,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 0,
+                "meanDemand": 0,
+                "peakDemand": 0,
+                "deficitTicks": 0,
+                "waypointsReached": 0
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 581.88,
+                "actual": 377.72499999999354,
+                "usefulRatio": 0.6491458720010888,
+                "stationary": 2652,
+                "rotating": 101,
+                "rejected": 2652
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "light-vs-light",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 32,
+              "completion": 0,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 32,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 14.090339621542588,
+                "meanDemand": 0.6505737198310502,
+                "peakDemand": 172.3729913045884,
+                "deficitTicks": 68,
+                "waypointsReached": 44
+              },
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "stationary": 0,
+                "rotating": 0,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 32,
+              "completion": 0,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 32,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 27.59838762684989,
+                "meanDemand": 1.8695620277313902,
+                "peakDemand": 184.76298954915444,
+                "deficitTicks": 1716,
+                "waypointsReached": 40
+              },
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "stationary": 0,
+                "rotating": 0,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "terrains": [
+      {
+        "terrain": "OPEN",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 16,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 24,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 9.859735550528681,
+                "meanDemand": 0.3639700029284599,
+                "peakDemand": 108.38436877887858,
+                "deficitTicks": 20,
+                "waypointsReached": 80
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 470.2566666666666,
+                "actual": 340.4874999999981,
+                "usefulRatio": 0.7240460883063818,
+                "stationary": 486,
+                "rotating": 3149,
+                "rejected": 486
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 16,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+                "TERRAIN_DENIES_ROUTE": 0,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 24,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 16.23044315660848,
+                "meanDemand": 0.6962385125612799,
+                "peakDemand": 164.0356461849197,
+                "deficitTicks": 258,
+                "waypointsReached": 200
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 417.13333333333327,
+                "actual": 301.80499999999586,
+                "usefulRatio": 0.7235216557455552,
+                "stationary": 428,
+                "rotating": 2730,
+                "rejected": 428
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 11,
+                "armor": 66,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "OBSTACLE_ADJACENT",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 2,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 8,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 24,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 4.80539964489747,
+                "meanDemand": 0.30069200298971543,
+                "peakDemand": 68.13847937100121,
+                "deficitTicks": 32,
+                "waypointsReached": 66
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 243.42,
+                "actual": 138.63999999999612,
+                "usefulRatio": 0.5695505710294805,
+                "stationary": 1974,
+                "rotating": 2250,
+                "rejected": 1868
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 0,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 8,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 24,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 3.7403320674649767,
+                "meanDemand": 0.7175260826348674,
+                "peakDemand": 4.135993069792896,
+                "deficitTicks": 1152,
+                "waypointsReached": 108
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 227.78666666666666,
+                "actual": 121.41499999999871,
+                "usefulRatio": 0.5330206626082828,
+                "stationary": 2198,
+                "rotating": 2253,
+                "rejected": 2050
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "BOUNDARY_ADJACENT",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 16,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 8,
+                "DEFENDER_DENIES_VALID_ANGLE": 8,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 16,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 9.716059264027928,
+                "meanDemand": 0.4668237252635659,
+                "peakDemand": 172.3729913045884,
+                "deficitTicks": 32,
+                "waypointsReached": 72
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 360.66333333333336,
+                "actual": 366.45490928028374,
+                "usefulRatio": 1.016058122386391,
+                "stationary": 388,
+                "rotating": 2871,
+                "rejected": 368
+              },
+              "exploitation": {
+                "attacks": 20,
+                "hits": 13,
+                "armor": 78,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 16,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 8,
+                "DEFENDER_DENIES_VALID_ANGLE": 9,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 15,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 16.09434858387796,
+                "meanDemand": 0.7665312107628639,
+                "peakDemand": 176.22389999852368,
+                "deficitTicks": 106,
+                "waypointsReached": 144
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 353.1233333333333,
+                "actual": 330.7866314060208,
+                "usefulRatio": 0.936745324313566,
+                "stationary": 439,
+                "rotating": 2799,
+                "rejected": 415
+              },
+              "exploitation": {
+                "attacks": 8,
+                "hits": 6,
+                "armor": 36,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "CONGESTION",
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 16,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 8,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 24,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 9.046872632025664,
+                "meanDemand": 0.3354141027649073,
+                "peakDemand": 13.32296186386646,
+                "deficitTicks": 4,
+                "waypointsReached": 76
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 410.96666666666664,
+                "actual": 283.269436984887,
+                "usefulRatio": 0.689275943673178,
+                "stationary": 214,
+                "rotating": 2691,
+                "rejected": 214
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 16,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 0,
+                "TERRAIN_DENIES_ROUTE": 8,
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 24,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 14.957646454926673,
+                "meanDemand": 0.6661833068602444,
+                "peakDemand": 184.76298954915444,
+                "deficitTicks": 225,
+                "waypointsReached": 204
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 429.73999999999995,
+                "actual": 298.1842712259139,
+                "usefulRatio": 0.6938713436634103,
+                "stationary": 272,
+                "rotating": 2495,
+                "rejected": 272
+              },
+              "exploitation": {
+                "attacks": 68,
+                "hits": 38,
+                "armor": 228,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "ratios": [
+      {
+        "ratio": 0,
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 14,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 8.693761147499027,
+                "meanDemand": 0.375101722011409,
+                "peakDemand": 172.3729913045884,
+                "deficitTicks": 17,
+                "waypointsReached": 75
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 8.996276739533059,
+                "usefulRatio": 1,
+                "stationary": 0,
+                "rotating": 9956,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 20,
+                "hits": 13,
+                "armor": 78,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 13.358437689084198,
+                "meanDemand": 0.7250760456939235,
+                "peakDemand": 184.76298954915444,
+                "deficitTicks": 432,
+                "waypointsReached": 172
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 8.759949998268654,
+                "usefulRatio": 1,
+                "stationary": 0,
+                "rotating": 9367,
+                "rejected": 0
+              },
+              "exploitation": {
+                "attacks": 28,
+                "hits": 16,
+                "armor": 96,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.25,
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 8.275890663027521,
+                "meanDemand": 0.3581236342967164,
+                "peakDemand": 172.3729913045884,
+                "deficitTicks": 24,
+                "waypointsReached": 73
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 283.4333333333333,
+                "actual": 221.76203190478734,
+                "usefulRatio": 0.7824133784715537,
+                "stationary": 127,
+                "rotating": 343,
+                "rejected": 78
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 3,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 21,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 12.720661753341677,
+                "meanDemand": 0.7129979519529482,
+                "peakDemand": 184.76298954915444,
+                "deficitTicks": 434,
+                "waypointsReached": 164
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 269.6166666666667,
+                "actual": 202.25586905329936,
+                "usefulRatio": 0.7501608544969995,
+                "stationary": 487,
+                "rotating": 266,
+                "rejected": 426
+              },
+              "exploitation": {
+                "attacks": 40,
+                "hits": 25,
+                "armor": 150,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.4,
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 8.205290313443475,
+                "meanDemand": 0.36651221002305656,
+                "peakDemand": 172.3729913045884,
+                "deficitTicks": 23,
+                "waypointsReached": 73
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 516.7733333333334,
+                "actual": 402.5434907746891,
+                "usefulRatio": 0.7789556171139294,
+                "stationary": 1262,
+                "rotating": 279,
+                "rejected": 1226
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 12.578428195345062,
+                "meanDemand": 0.7083904953450905,
+                "peakDemand": 184.76298954915444,
+                "deficitTicks": 437,
+                "waypointsReached": 160
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 486.13333333333327,
+                "actual": 376.0085631814662,
+                "usefulRatio": 0.7734679714374648,
+                "stationary": 964,
+                "rotating": 308,
+                "rejected": 912
+              },
+              "exploitation": {
+                "attacks": 12,
+                "hits": 8,
+                "armor": 48,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.5,
+        "routes": [
+          {
+            "route": "EXISTING_STAGE10I_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 8.253124967509724,
+                "meanDemand": 0.36716226761546644,
+                "peakDemand": 172.3729913045884,
+                "deficitTicks": 24,
+                "waypointsReached": 73
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 685.1,
+                "actual": 495.5500468461555,
+                "usefulRatio": 0.7233251304133054,
+                "stationary": 1673,
+                "rotating": 383,
+                "rejected": 1632
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "route": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+            "summary": {
+              "runs": 32,
+              "validChallenges": 24,
+              "completion": 12,
+              "classifications": {
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 2,
+                "TERRAIN_DENIES_ROUTE": 6,
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 22,
+                "ATTACKER_CREATES_SIDE_WINDOW": 0,
+                "ATTACKER_CREATES_REAR_WINDOW": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "AMBIGUOUS": 0
+              },
+              "route": {
+                "meanAngular": 12.365242625107152,
+                "meanDemand": 0.7000146198272931,
+                "peakDemand": 184.76298954915444,
+                "deficitTicks": 438,
+                "waypointsReached": 160
+              },
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0
+              },
+              "movement": {
+                "desired": 672.0333333333333,
+                "actual": 465.166520398895,
+                "usefulRatio": 0.6921777497131516,
+                "stationary": 1886,
+                "rotating": 336,
+                "rejected": 1827
+              },
+              "exploitation": {
+                "attacks": 12,
+                "hits": 6,
+                "armor": 36,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "63239add7f4a9b7721b25ffc6bcb32cd86c6bac0916c0d585ac4af1718420294",
+      "specs": [
+        {
+          "seed": "0000000010e00001",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e00003",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e00005",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e00007",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CCW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e00009",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e0000b",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CCW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e0000d",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.5,
+          "flank": "CW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010e0000f",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.5,
+          "flank": "CCW",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        }
+      ]
+    }
+  }
+}

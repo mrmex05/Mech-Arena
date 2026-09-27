@@ -27,6 +27,7 @@ export type Stage10iTerrain = "OPEN" | "OBSTACLE_ADJACENT" | "BOUNDARY_ADJACENT"
 export type Stage10iFlank = "CW" | "CCW";
 export type Stage10iDefenseModel = "CURRENT_STAGE10E" | "ORDINARY_MOVEMENT_COUPLED" | "TURN_LIMITED_TRANSLATION_COUPLED" | "PHYSICALLY_CONSTRAINED_FACING_DEFENSE";
 export type Stage10mDefenseAction = "FACING_HOLD" | "BACKPEDAL" | "TURN_REPOSITION" | "FACING_RECOVERY";
+export type Stage10nRouteSource = "EXISTING_STAGE10I_ROUTE" | "PRECONSTRUCTED_VALID_ANGULAR_ROUTE";
 
 export const STAGE10I_POLICY = Object.freeze({
   decisionIntervalTicks: 15,
@@ -92,6 +93,7 @@ export interface Stage10iSpec {
   readonly terrain: Stage10iTerrain;
   readonly flank: Stage10iFlank;
   readonly defenseModel?: Stage10iDefenseModel;
+  readonly routeSource?: Stage10nRouteSource;
 }
 
 interface RouteState { route: ValidatedRoute; points: readonly Vector2[]; index: number; createdTick: number; center: Vector2; targetFacing: number; previousPosition: Vector2; noProgress: number; }
@@ -126,9 +128,9 @@ function place(spec: Stage10iSpec, first: CombatantState, second: CombatantState
 }
 const requests = (a: CombatantState, b: CombatantState) => a.weaponGroups.map(g => ({ attackerId: a.id, targetId: b.id, weaponGroupId: g.id }));
 const routeCost = (r: ValidatedRoute) => r.candidates.filter(x => x.pathValid).reduce((s, x) => s + x.pathLength, 0);
-function makeRoute(match: any, actor: CombatantState, target: CombatantState, flank: Stage10iFlank, tick: number): RouteState | undefined {
+function makeRoute(match: any, actor: CombatantState, target: CombatantState, flank: Stage10iFlank, tick: number,routeSource:Stage10nRouteSource="EXISTING_STAGE10I_ROUTE"): RouteState | undefined {
   const route = constructValidatedRoute(match.configuration.arena, actor.position!, actor.configuration.chassis.collisionRadius, target.position!, target.facingRadians!, flank);
-  const points = route.waypoints.slice(0, STAGE10I_POLICY.shortRoutePoints);
+  const points = routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?route.waypoints:route.waypoints.slice(0, STAGE10I_POLICY.shortRoutePoints);
   return route.constructible && points.length >= 3 ? { route, points, index: 0, createdTick: tick, center: { ...target.position! }, targetFacing: target.facingRadians!, previousPosition: { ...actor.position! }, noProgress: 0 } : undefined;
 }
 function stateHash(match: any) { return canonicalSha256({ tick: match.tick, phase: match.phase, combatants: match.combatants, attacks: match.attacks, projectiles: match.projectiles, rngState: match.rngState, rngDrawCount: match.rngDrawCount }); }
@@ -162,7 +164,7 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
       const sector = classifyAttackFacing(target.position!, target.facingRadians!, actor.position!, actor.position!);
       const visible = hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!);
       if (localTick % STAGE10I_POLICY.decisionIntervalTicks === 0) {
-        if (!route && visible) { route = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick); if (route) d.routesConstructed++; }
+        if (!route && visible) { route = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick,spec.routeSource); if (route) d.routesConstructed++; }
         const commitmentRemaining = Math.max(0, STAGE10I_POLICY.minimumCommitmentTicks - (match.tick - d.modeSince)), previousMode = d.mode;
         const decision = evaluateStage10iPolicy({ hasPerceivedTarget: visible || route !== undefined, distanceToTarget: visible ? distance(actor.position!, target.position!) : Infinity, ownMaximumSpeed: maximumSpeed(actor), currentSector: sector, routeAvailable: route !== undefined, routeCost: route ? routeCost(route.route) : Infinity, routeLength: route?.points.length ?? 0, ownFrontArmor: actor.armorSections.FRONT, ownRearArmor: actor.armorSections.REAR, commitmentRemaining, currentMode: d.mode });
         d.decisionTrace.push({ tick: match.tick, previousMode, mode: decision.mode, reason: decision.reason, perceivedTarget: visible || route !== undefined, targetRelativeSector: sector, routeAvailable: route !== undefined, routeCost: route ? routeCost(route.route) : null, routeLength: route?.points.length ?? 0, reverseSelected: decision.mode === "FACING_DEFENSE" && spec.reverseRatio > 0, reverseRatio: spec.reverseRatio, ...(route?.route.failure ? { terrainRejection: route.route.failure } : {}), commitmentRemaining });
@@ -172,8 +174,8 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
       }
       route = routes[i];
       if (d.mode === "ANGULAR_ATTACK" && route) {
-        const stale = stage10iRouteStaleness({ centerDisplacement: visible ? distance(route.center, target.position!) : 0, targetRotation: visible ? Math.abs(normalizeAngleRadians(target.facingRadians! - route.targetFacing)) : 0, ageTicks: match.tick - route.createdTick, noProgressTicks: route.noProgress, routeValid: route.index < route.points.length });
-        if (stale) { d.routesRegenerated++; d.regenerationReasons[stale] = (d.regenerationReasons[stale] ?? 0) + 1; delete actor.navigation; routes[i] = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick); if (routes[i]) d.routesConstructed++; else { d.routeFailures++; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } }
+        const stale = stage10iRouteStaleness({ centerDisplacement: spec.routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?0:visible ? distance(route.center, target.position!) : 0, targetRotation: spec.routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?0:visible ? Math.abs(normalizeAngleRadians(target.facingRadians! - route.targetFacing)) : 0, ageTicks: spec.routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?0:match.tick - route.createdTick, noProgressTicks: route.noProgress, routeValid: route.index < route.points.length });
+        if (stale) { d.routesRegenerated++; d.regenerationReasons[stale] = (d.regenerationReasons[stale] ?? 0) + 1; delete actor.navigation; routes[i] = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick,spec.routeSource); if (routes[i]) d.routesConstructed++; else { d.routeFailures++; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } }
         const active = routes[i]; if (active) { const point = active.points[active.index]!; if (!actor.navigation || distance(actor.navigation.objective, point) > 1e-9) { if (!setMovementObjective(match, actor.id, point)) { d.routeFailures++; routes[i] = undefined; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } } }
       } else if (d.mode === "ENGAGE_FRONTALLY") setMovementObjective(match, actor.id, { ...target.position! });
       else if(d.mode==="FACING_DEFENSE"&&defenseModel==="ORDINARY_MOVEMENT_COUPLED")setMovementObjective(match,actor.id,{...target.position!});

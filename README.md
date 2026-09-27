@@ -100,6 +100,7 @@ npm run analyze:stage10j
 npm run analyze:stage10k
 npm run analyze:stage10l
 npm run analyze:stage10m
+npm run analyze:stage10n
 ```
 
 ## Deterministic replay contract

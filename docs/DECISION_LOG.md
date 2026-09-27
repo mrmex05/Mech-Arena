@@ -213,3 +213,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10L compared two extremes but did not measure a physically constrained intermediate defense.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** The controller preserved FRONT but delivered only 75.5% of desired backpedal distance overall; no transition openings appeared, and attacker-route failure remained dominant. Production integration and tuning remain unapproved.
+
+## Stage 10N: isolate a prevalidated angular challenge
+
+- **Decision:** Freeze Stage 10M defense and compare the existing Stage 10I route with the complete prevalidated, defender-relative Stage 10H waypoint sequence.
+- **Reason:** Stage 10M could not interpret most cells because angular delivery failed its provisional gate.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** The preconstructed route increased angular travel but not valid-challenge or completion rate. Light/Medium challenges were valid in every tested cell; the defender retained FRONT while losing additional useful displacement. Production integration remains unapproved.

@@ -163,6 +163,8 @@ Stage 10L tests deterministic angular-demand calculation, presentation threshold
 
 Stage 10M adds tests for repeated constrained-controller cells, bounded backward displacement, absence of teleport-scale movement, role-safe defender ownership, route-validity evidence, symmetric controls, and exact production isolation. Controller transitions and analysis consume no RNG; attack RNG remains authoritative.
 
+Stage 10N tests preconstructed-route repetition, observer non-interference, defender-relative ownership, physically traversed waypoint evidence, CW/CCW controls, explicit existing-route comparison, and exact production-control preservation. Route construction and analysis consume zero RNG.
+
 The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
 
 The tied-target fixture uses seed `0123456789abcdef`, consumes exactly one target tie draw (`7` to `8`), selects `combatant-02`, and verifies event hash `3b83891a8006e0f0d4afebdd9bdf9c4576230d344c206eccc4e3f322bde9a957` and final-state hash `5057cc9e636e042c53dfd76131b683fcdff42bc8b53fa0508715cb3cf0956763`.

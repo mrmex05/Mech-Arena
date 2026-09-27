@@ -58,6 +58,8 @@ Stage 10L performs that investigation diagnostically. The Stage 10E executor may
 
 Stage 10M tests an intermediate controller without production integration. Backpedal is bounded to the experimental 0/25/40/50-percent controls and occurs only after facing recovery; rotation otherwise costs translation. Persistent rejected reverse attempts trigger one short ordinary forward-coupled reposition, after which facing must be recovered again. The bounded cohort preserved front presentation at measurable displacement cost, but attacker-route failures prevent a general counterplay conclusion.
 
+Stage 10N freezes that defender and supplies either the existing Stage 10I route or the complete prevalidated Stage 10H angular sequence. A valid challenge requires constructed/path-valid execution plus meaningful route progress or angular travel and sustained angular demand. In central Light/Medium-vs-Assault cells both sources qualified consistently; the longer preconstructed route increased demand and positional cost without producing side/rear exposure.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?
