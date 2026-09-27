@@ -206,3 +206,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Correct Stage 10K ownership showed perfect front presentation, leaving controller privilege versus raw turn authority unresolved.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** Ordinary closing movement also preserves front presentation; forcing travel away through ordinary forward-only navigation exposes rear armor because movement heading owns facing. This demonstrates a real authority difference, but not a healthy production retreat policy. Further production integration remains unapproved.
+
+## Stage 10M: test constrained facing preservation with explicit movement cost
+
+- **Decision:** Add a diagnostic controller that translates backward only while sufficiently aligned, otherwise rotates stationary, and uses a bounded forward-coupled reposition only after persistent geometry rejection.
+- **Reason:** Stage 10L compared two extremes but did not measure a physically constrained intermediate defense.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** The controller preserved FRONT but delivered only 75.5% of desired backpedal distance overall; no transition openings appeared, and attacker-route failure remained dominant. Production integration and tuning remain unapproved.

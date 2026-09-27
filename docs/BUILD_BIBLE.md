@@ -56,6 +56,8 @@ Stage 10K corrects that reporting ownership without changing the policy. Angular
 
 Stage 10L performs that investigation diagnostically. The Stage 10E executor may rotate toward its target at the chassis turn limit while applying signed reverse translation, so facing and travel heading are independent; rotation has no angular acceleration or inertia. Ordinary production movement instead turns facing toward the path direction and translates forward. Stage 10L retains the same physical turn rates while comparing exact Stage 10E behavior, ordinary closing, and a target-opposed forward-translation counterfactual. The counterfactual exposes movement/facing coupling costs but is not a proposed production controller.
 
+Stage 10M tests an intermediate controller without production integration. Backpedal is bounded to the experimental 0/25/40/50-percent controls and occurs only after facing recovery; rotation otherwise costs translation. Persistent rejected reverse attempts trigger one short ordinary forward-coupled reposition, after which facing must be recovered again. The bounded cohort preserved front presentation at measurable displacement cost, but attacker-route failures prevent a general counterplay conclusion.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

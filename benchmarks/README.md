@@ -38,3 +38,5 @@ Files in this directory are historical measurement artifacts, not design authori
 `stage10k-corrected-counterplay.*` re-runs the original 160-duel Stage 10I cohort with role-safe experimental attribution. The Stage 10I artifact is retained as historical evidence with a known ownership defect.
 
 `stage10l-facing-authority.*` is the diagnostic-only facing-authority isolation. It compares the frozen Stage 10E reverse executor with ordinary production movement coupling and a forward-translation-away counterfactual, while preserving production turn rates, navigation, firing, terrain, and the Stage 10B production control. These alternatives are not production AI or approved movement behavior.
+
+`stage10m-physically-constrained-facing.*` adds an experiment-only defender that alternates stationary turn-limited facing recovery, aligned bounded backpedal, and a short production-coupled reposition only after persistent reverse rejection. It measures route validity, positional cost, transitions, and directional exploitation without approving the controller for production.

@@ -77,6 +77,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Facing-defense causal diagnosis | DIAGNOSTIC | Stage 10J read-only episode/turn/latency analysis; no behavior or tuning change. |
 | Role-safe counterplay attribution | DIAGNOSTIC | Stage 10K corrected Stage 10I reporting ownership; historical evidence retained. |
 | Facing-authority/coupling isolation | DIAGNOSTIC | Stage 10L compares experimental reverse-facing authority with production-coupled movement; no production integration. |
+| Physically constrained facing defense | DIAGNOSTIC | Stage 10M experiment-only hold/backpedal/reposition controller and positional-cost analysis. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |
 | Bounties | FUTURE | Rewards only; cannot influence targeting. |

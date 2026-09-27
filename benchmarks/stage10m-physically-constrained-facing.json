@@ -1,0 +1,3159 @@
+{
+  "analysisHash": "21a3999745a4d9a7cd7692dba9888e31fd7222f551d28a00fe18e079f76ab40f",
+  "deterministic": {
+    "schemaVersion": "stage10m-physically-constrained-facing-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 512,
+      "matchups": [
+        [
+          "light",
+          "assault"
+        ],
+        [
+          "medium",
+          "assault"
+        ],
+        [
+          "light",
+          "light"
+        ],
+        [
+          "assault",
+          "assault"
+        ]
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ],
+      "models": [
+        "CURRENT_STAGE10E",
+        "ORDINARY_MOVEMENT_COUPLED",
+        "TURN_LIMITED_TRANSLATION_COUPLED",
+        "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+      ]
+    },
+    "models": [
+      {
+        "model": "CURRENT_STAGE10E",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_DENIES_VALID_ANGLE": 44,
+            "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+            "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+            "TERRAIN_CONSTRAINS_DEFENSE": 6,
+            "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 78,
+            "AMBIGUOUS": 0
+          },
+          "routeValid": 50,
+          "presentation": {
+            "ticks": 78855,
+            "front": 78855,
+            "side": 0,
+            "rear": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0
+          },
+          "exposure": {
+            "atLeast30": 0,
+            "atLeast60": 0
+          },
+          "turn": {
+            "deficitTicks": 265,
+            "peakRequested": 2.356840827438056,
+            "longestDeficit": 38
+          },
+          "movement": {
+            "desired": 0,
+            "actual": 1163.113017190136,
+            "usefulRatio": 1,
+            "forward": 0,
+            "backward": 1143.057410681434,
+            "stationaryDesired": 0,
+            "rotatingStationary": 11167,
+            "rejected": 7477
+          },
+          "transitions": {
+            "total": 0,
+            "exposureNear": 0
+          },
+          "exploitation": {
+            "attacks": 4,
+            "hits": 2,
+            "armor": 12,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "model": "ORDINARY_MOVEMENT_COUPLED",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_DENIES_VALID_ANGLE": 41,
+            "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+            "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+            "TERRAIN_CONSTRAINS_DEFENSE": 0,
+            "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 87,
+            "AMBIGUOUS": 0
+          },
+          "routeValid": 41,
+          "presentation": {
+            "ticks": 88920,
+            "front": 88920,
+            "side": 0,
+            "rear": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0
+          },
+          "exposure": {
+            "atLeast30": 0,
+            "atLeast60": 0
+          },
+          "turn": {
+            "deficitTicks": 1112,
+            "peakRequested": 2.7462199184607528,
+            "longestDeficit": 49
+          },
+          "movement": {
+            "desired": 0,
+            "actual": 3948.175842538324,
+            "usefulRatio": 1,
+            "forward": 2855.628447161179,
+            "backward": 6.145273932909861,
+            "stationaryDesired": 0,
+            "rotatingStationary": 0,
+            "rejected": 0
+          },
+          "transitions": {
+            "total": 0,
+            "exposureNear": 0
+          },
+          "exploitation": {
+            "attacks": 16,
+            "hits": 9,
+            "armor": 54,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_DENIES_VALID_ANGLE": 0,
+            "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+            "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+            "DEFENDER_LOSES_PRESENTATION": 27,
+            "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+            "TERRAIN_CONSTRAINS_DEFENSE": 0,
+            "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 101,
+            "AMBIGUOUS": 0
+          },
+          "routeValid": 27,
+          "presentation": {
+            "ticks": 165975,
+            "front": 13772,
+            "side": 18359,
+            "rear": 133844,
+            "frontPercent": 0.08297635186021991,
+            "sidePercent": 0.11061304413315258,
+            "rearPercent": 0.8064106040066275,
+            "longestSide": 308,
+            "longestRear": 1760
+          },
+          "exposure": {
+            "atLeast30": 96,
+            "atLeast60": 96
+          },
+          "turn": {
+            "deficitTicks": 1324,
+            "peakRequested": 2.0830562310170464,
+            "longestDeficit": 67
+          },
+          "movement": {
+            "desired": 0,
+            "actual": 5390.733472807061,
+            "usefulRatio": 1,
+            "forward": 4477.761227322001,
+            "backward": 65.6309878234975,
+            "stationaryDesired": 0,
+            "rotatingStationary": 6836,
+            "rejected": 0
+          },
+          "transitions": {
+            "total": 0,
+            "exposureNear": 0
+          },
+          "exploitation": {
+            "attacks": 3328,
+            "hits": 2076,
+            "armor": 9870,
+            "structure": 2586
+          }
+        }
+      },
+      {
+        "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+        "summary": {
+          "runs": 128,
+          "classifications": {
+            "DEFENDER_DENIES_VALID_ANGLE": 19,
+            "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 29,
+            "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+            "DEFENDER_LOSES_PRESENTATION": 0,
+            "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+            "TERRAIN_CONSTRAINS_DEFENSE": 2,
+            "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 78,
+            "AMBIGUOUS": 0
+          },
+          "routeValid": 50,
+          "presentation": {
+            "ticks": 74655,
+            "front": 74655,
+            "side": 0,
+            "rear": 0,
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0
+          },
+          "exposure": {
+            "atLeast30": 0,
+            "atLeast60": 0
+          },
+          "turn": {
+            "deficitTicks": 227,
+            "peakRequested": 2.657340112230173,
+            "longestDeficit": 46
+          },
+          "movement": {
+            "desired": 1431.6366666666663,
+            "actual": 1080.7247550584516,
+            "usefulRatio": 0.7548875913989712,
+            "forward": 0,
+            "backward": 1061.9269339485334,
+            "stationaryDesired": 3565,
+            "rotatingStationary": 10333,
+            "rejected": 3451
+          },
+          "transitions": {
+            "total": 432,
+            "exposureNear": 0
+          },
+          "exploitation": {
+            "attacks": 0,
+            "hits": 0,
+            "armor": 0,
+            "structure": 0
+          }
+        }
+      }
+    ],
+    "matchups": [
+      {
+        "matchup": "light-vs-assault",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 21,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 3,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 24,
+              "presentation": {
+                "ticks": 23250,
+                "front": 23250,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 185,
+                "peakRequested": 2.356840827438056,
+                "longestDeficit": 38
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 395.7669152367097,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 386.96009279061053,
+                "stationaryDesired": 0,
+                "rotatingStationary": 5650,
+                "rejected": 674
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 28,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 4,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 28,
+              "presentation": {
+                "ticks": 28035,
+                "front": 28035,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 856,
+                "peakRequested": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1391.7681130043486,
+                "usefulRatio": 1,
+                "forward": 1258.2231565913246,
+                "backward": 2.415703576656002,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 17,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 15,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 17,
+              "presentation": {
+                "ticks": 54285,
+                "front": 7548,
+                "side": 12229,
+                "rear": 34508,
+                "frontPercent": 0.13904393478861565,
+                "sidePercent": 0.22527401676337847,
+                "rearPercent": 0.6356820484480059,
+                "longestSide": 308,
+                "longestRear": 1708
+              },
+              "exposure": {
+                "atLeast30": 32,
+                "atLeast60": 32
+              },
+              "turn": {
+                "deficitTicks": 1124,
+                "peakRequested": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 2112.1314710564266,
+                "usefulRatio": 1,
+                "forward": 1556.4973029099517,
+                "backward": 65.6309878234975,
+                "stationaryDesired": 0,
+                "rotatingStationary": 3472,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 1168,
+                "hits": 680,
+                "armor": 3568,
+                "structure": 512
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 9,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 14,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 1,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 8,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 24,
+              "presentation": {
+                "ticks": 20985,
+                "front": 20985,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 133,
+                "peakRequested": 2.657340112230173,
+                "longestDeficit": 46
+              },
+              "movement": {
+                "desired": 402.12999999999994,
+                "actual": 364.902297575074,
+                "usefulRatio": 0.9074237126677295,
+                "forward": 0,
+                "backward": 357.01485453840024,
+                "stationaryDesired": 221,
+                "rotatingStationary": 4838,
+                "rejected": 150
+              },
+              "transitions": {
+                "total": 58,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "medium-vs-assault",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 23,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 3,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 6,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 26,
+              "presentation": {
+                "ticks": 21690,
+                "front": 21690,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 80,
+                "peakRequested": 1.6825781876885415,
+                "longestDeficit": 26
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 325.0311019534249,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 313.78717346057607,
+                "stationaryDesired": 0,
+                "rotatingStationary": 5509,
+                "rejected": 602
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 13,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 19,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 13,
+              "presentation": {
+                "ticks": 28830,
+                "front": 28830,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 256,
+                "peakRequested": 2.2408555052295043,
+                "longestDeficit": 18
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1425.595818983595,
+                "usefulRatio": 1,
+                "forward": 1231.5491428970572,
+                "backward": 3.7280009516846424,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 9,
+                "armor": 54,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 10,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 22,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 10,
+              "presentation": {
+                "ticks": 54090,
+                "front": 5808,
+                "side": 5266,
+                "rear": 43016,
+                "frontPercent": 0.10737659456461453,
+                "sidePercent": 0.09735625808837123,
+                "rearPercent": 0.7952671473470142,
+                "longestSide": 152,
+                "longestRear": 1706
+              },
+              "exposure": {
+                "atLeast30": 32,
+                "atLeast60": 32
+              },
+              "turn": {
+                "deficitTicks": 200,
+                "peakRequested": 1.848310016881669,
+                "longestDeficit": 32
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 2186.1872330788065,
+                "usefulRatio": 1,
+                "forward": 1853.51973642913,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 2276,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 1200,
+                "hits": 764,
+                "armor": 3586,
+                "structure": 998
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 15,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 1,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 6,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 26,
+              "presentation": {
+                "ticks": 21540,
+                "front": 21540,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 94,
+                "peakRequested": 1.6824945483705633,
+                "longestDeficit": 28
+              },
+              "movement": {
+                "desired": 407.03000000000003,
+                "actual": 311.3524574833845,
+                "usefulRatio": 0.7649373694405437,
+                "forward": 0,
+                "backward": 300.4458275692486,
+                "stationaryDesired": 405,
+                "rotatingStationary": 5466,
+                "rejected": 360
+              },
+              "transitions": {
+                "total": 96,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "light-vs-light",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forward": 0,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forward": 0,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forward": 0,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 0,
+                "front": 0,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forward": 0,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "assault-vs-assault",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 33915,
+                "front": 33915,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.06289669366271511,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 442.31500000000085,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 442.3101444302471,
+                "stationaryDesired": 0,
+                "rotatingStationary": 8,
+                "rejected": 6201
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 2,
+                "armor": 12,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 32055,
+                "front": 32055,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 1.022603650505829,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1130.8119105503813,
+                "usefulRatio": 1,
+                "forward": 365.8561476727968,
+                "backward": 0.0015694045692158896,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 57600,
+                "front": 416,
+                "side": 864,
+                "rear": 56320,
+                "frontPercent": 0.007222222222222222,
+                "sidePercent": 0.015,
+                "rearPercent": 0.9777777777777777,
+                "longestSide": 27,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 32,
+                "atLeast60": 32
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.5054640318687476,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1092.4147686718209,
+                "usefulRatio": 1,
+                "forward": 1067.7441879829182,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1088,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 960,
+                "hits": 632,
+                "armor": 2716,
+                "structure": 1076
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 32130,
+                "front": 32130,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.23433666509451,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 622.4766666666667,
+                "actual": 404.4699999999932,
+                "usefulRatio": 0.6497753597189612,
+                "forward": 0,
+                "backward": 404.46625184088504,
+                "stationaryDesired": 2939,
+                "rotatingStationary": 29,
+                "rejected": 2941
+              },
+              "transitions": {
+                "total": 278,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "terrains": [
+      {
+        "terrain": "OPEN",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 16,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 22875,
+                "front": 22875,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.5771552373005306,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 342.5925000000031,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 342.5911370330547,
+                "stationaryDesired": 0,
+                "rotatingStationary": 2638,
+                "rejected": 1044
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 8,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 8,
+              "presentation": {
+                "ticks": 22560,
+                "front": 22560,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 41,
+                "peakRequested": 1.754480761689159,
+                "longestDeficit": 1
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1011.1832449956585,
+                "usefulRatio": 1,
+                "forward": 770.0409138479852,
+                "backward": 0.36212733081833653,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 9,
+                "armor": 54,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 32,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 0,
+              "presentation": {
+                "ticks": 43200,
+                "front": 640,
+                "side": 1272,
+                "rear": 41288,
+                "frontPercent": 0.014814814814814815,
+                "sidePercent": 0.029444444444444443,
+                "rearPercent": 0.9557407407407408,
+                "longestSide": 70,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 1.3015061457398502,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1508.2114417090577,
+                "usefulRatio": 1,
+                "forward": 1426.4435799317039,
+                "backward": 0,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1688,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 800,
+                "hits": 478,
+                "armor": 2100,
+                "structure": 768
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 4,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 12,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 20775,
+                "front": 20775,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.5789643583106496,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 424.3066666666667,
+                "actual": 306.0249999999998,
+                "usefulRatio": 0.7212354272067368,
+                "forward": 0,
+                "backward": 306.02431851652557,
+                "stationaryDesired": 486,
+                "rotatingStationary": 2638,
+                "rejected": 486
+              },
+              "transitions": {
+                "total": 45,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "OBSTACLE_ADJACENT",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 30,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 2,
+              "presentation": {
+                "ticks": 13935,
+                "front": 13935,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.7776487457182668,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 138.62249999999835,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 130.76609041881173,
+                "stationaryDesired": 0,
+                "rotatingStationary": 2516,
+                "rejected": 3050
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 8,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 8,
+              "presentation": {
+                "ticks": 21000,
+                "front": 21000,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 391,
+                "peakRequested": 2.156644520114348,
+                "longestDeficit": 32
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 930.6075142365936,
+                "usefulRatio": 1,
+                "forward": 673.1194217589316,
+                "backward": 2.2937817448850595,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 8,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 8,
+              "presentation": {
+                "ticks": 43200,
+                "front": 3900,
+                "side": 8252,
+                "rear": 31048,
+                "frontPercent": 0.09027777777777778,
+                "sidePercent": 0.19101851851851853,
+                "rearPercent": 0.7187037037037037,
+                "longestSide": 285,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 144,
+                "peakRequested": 2.0830562310170464,
+                "longestDeficit": 9
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1324.3714993099975,
+                "usefulRatio": 1,
+                "forward": 1069.3806716130232,
+                "backward": 33.50082391273382,
+                "stationaryDesired": 0,
+                "rotatingStationary": 2644,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 992,
+                "hits": 659,
+                "armor": 3160,
+                "structure": 794
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 30,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 2,
+              "presentation": {
+                "ticks": 13740,
+                "front": 13740,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.7776487457182668,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 220.66333333333333,
+                "actual": 125.66499999999802,
+                "usefulRatio": 0.5694874544932613,
+                "forward": 0,
+                "backward": 117.58658253506391,
+                "stationaryDesired": 1917,
+                "rotatingStationary": 2251,
+                "rejected": 1811
+              },
+              "transitions": {
+                "total": 162,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "BOUNDARY_ADJACENT",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 6,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 20865,
+                "front": 20865,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 265,
+                "peakRequested": 2.356840827438056,
+                "longestDeficit": 38
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 404.9328287747338,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 394.2346749396157,
+                "stationaryDesired": 0,
+                "rotatingStationary": 2773,
+                "rejected": 2429
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 9,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 23,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 9,
+              "presentation": {
+                "ticks": 23175,
+                "front": 23175,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 226,
+                "peakRequested": 1.9660806624514748,
+                "longestDeficit": 18
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1022.163749528856,
+                "usefulRatio": 1,
+                "forward": 743.761323442367,
+                "backward": 1.7250048325382694,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 7,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 25,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 7,
+              "presentation": {
+                "ticks": 36375,
+                "front": 8076,
+                "side": 6655,
+                "rear": 21644,
+                "frontPercent": 0.22202061855670102,
+                "sidePercent": 0.1829553264604811,
+                "rearPercent": 0.5950240549828179,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 72,
+                "peakRequested": 2.068121711643549,
+                "longestDeficit": 8
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1093.6744568157605,
+                "usefulRatio": 1,
+                "forward": 938.6790482428146,
+                "backward": 20.05185935949659,
+                "stationaryDesired": 0,
+                "rotatingStationary": 816,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 496,
+                "hits": 315,
+                "armor": 1862,
+                "structure": 28
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 9,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 5,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 2,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 20160,
+                "front": 20160,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 227,
+                "peakRequested": 2.657340112230173,
+                "longestDeficit": 46
+              },
+              "movement": {
+                "desired": 379.28333333333336,
+                "actual": 373.85786871358715,
+                "usefulRatio": 0.9856954837111758,
+                "forward": 0,
+                "backward": 364.57911831422564,
+                "stationaryDesired": 734,
+                "rotatingStationary": 3082,
+                "rejected": 726
+              },
+              "transitions": {
+                "total": 183,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "CONGESTION",
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 16,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 21180,
+                "front": 21180,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.5991962865606126,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 276.96518841540023,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 275.4655082899515,
+                "stationaryDesired": 0,
+                "rotatingStationary": 3240,
+                "rejected": 954
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 2,
+                "armor": 12,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 16,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 22185,
+                "front": 22185,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 454,
+                "peakRequested": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 984.2213337772172,
+                "usefulRatio": 1,
+                "forward": 668.7067881118945,
+                "backward": 1.7643600246681936,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 12,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 43200,
+                "front": 1156,
+                "side": 2180,
+                "rear": 39864,
+                "frontPercent": 0.02675925925925926,
+                "sidePercent": 0.050462962962962966,
+                "rearPercent": 0.9227777777777778,
+                "longestSide": 228,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 1108,
+                "peakRequested": 1.7753155172166046,
+                "longestDeficit": 67
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1464.4760749722398,
+                "usefulRatio": 1,
+                "forward": 1043.2579275344585,
+                "backward": 12.078304551267117,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1688,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 1040,
+                "hits": 624,
+                "armor": 2748,
+                "structure": 996
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 4,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 12,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 16,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 16,
+              "presentation": {
+                "ticks": 19980,
+                "front": 19980,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 0.5991962865606126,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 407.3833333333333,
+                "actual": 275.17688634486683,
+                "usefulRatio": 0.6754740899518067,
+                "forward": 0,
+                "backward": 273.73691458271867,
+                "stationaryDesired": 428,
+                "rotatingStationary": 2362,
+                "rejected": 428
+              },
+              "transitions": {
+                "total": 42,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "ratios": [
+      {
+        "ratio": 0,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 14,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 18,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 14,
+              "presentation": {
+                "ticks": 17145,
+                "front": 17145,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 131,
+                "peakRequested": 2.0830205573276572,
+                "longestDeficit": 38
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 8.996276739533059,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 8.993577891810578,
+                "stationaryDesired": 0,
+                "rotatingStationary": 10276,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 22,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 10,
+              "presentation": {
+                "ticks": 22335,
+                "front": 22335,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 273,
+                "peakRequested": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 993.4888597832089,
+                "usefulRatio": 1,
+                "forward": 722.729667380945,
+                "backward": 1.1639474107185983,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 3,
+                "armor": 18,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 7,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 25,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 7,
+              "presentation": {
+                "ticks": 41445,
+                "front": 3419,
+                "side": 4565,
+                "rear": 33461,
+                "frontPercent": 0.08249487272288575,
+                "sidePercent": 0.110145976595488,
+                "rearPercent": 0.8073591506816262,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 331,
+                "peakRequested": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1350.0599520427872,
+                "usefulRatio": 1,
+                "forward": 1121.3643804133683,
+                "backward": 16.40774695587438,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1709,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 507,
+                "armor": 2448,
+                "structure": 594
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 14,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 18,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 14,
+              "presentation": {
+                "ticks": 16575,
+                "front": 16575,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 119,
+                "peakRequested": 2.0830205573276572,
+                "longestDeficit": 38
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 8.996276739533059,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 8.993577891810578,
+                "stationaryDesired": 0,
+                "rotatingStationary": 9419,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 18,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.25,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 2,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 17550,
+                "front": 17550,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 92,
+                "peakRequested": 2.356840827438056,
+                "longestDeficit": 34
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 206.68189834048184,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 203.80682648474743,
+                "stationaryDesired": 0,
+                "rotatingStationary": 65,
+                "rejected": 1845
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 11,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 21,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 11,
+              "presentation": {
+                "ticks": 22680,
+                "front": 22680,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 309,
+                "peakRequested": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1009.5062756139097,
+                "usefulRatio": 1,
+                "forward": 733.0929333566513,
+                "backward": 2.434397317858631,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 4,
+                "armor": 24,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 6,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 26,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 6,
+              "presentation": {
+                "ticks": 41640,
+                "front": 3527,
+                "side": 4652,
+                "rear": 33461,
+                "frontPercent": 0.08470220941402498,
+                "sidePercent": 0.11171950048030739,
+                "rearPercent": 0.8035782901056676,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 331,
+                "peakRequested": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1333.0536166786917,
+                "usefulRatio": 1,
+                "forward": 1106.1680860818938,
+                "backward": 16.40774695587438,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1709,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 520,
+                "armor": 2434,
+                "structure": 686
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 9,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 1,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 16605,
+                "front": 16605,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 97,
+                "peakRequested": 2.657340112230173,
+                "longestDeficit": 46
+              },
+              "movement": {
+                "desired": 261.15,
+                "actual": 197.8730155718284,
+                "usefulRatio": 0.7576987002559005,
+                "forward": 0,
+                "backward": 195.19424963759562,
+                "stationaryDesired": 701,
+                "rotatingStationary": 295,
+                "rejected": 664
+              },
+              "transitions": {
+                "total": 133,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.4,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 2,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 22545,
+                "front": 22545,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 24,
+                "peakRequested": 2.083168112961822,
+                "longestDeficit": 13
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 453.3042475139658,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 446.45262840789513,
+                "stationaryDesired": 0,
+                "rotatingStationary": 399,
+                "rejected": 2522
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 2,
+                "armor": 12,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 22,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 10,
+              "presentation": {
+                "ticks": 21765,
+                "front": 21765,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 255,
+                "peakRequested": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 961.4312626454042,
+                "usefulRatio": 1,
+                "forward": 688.0312328117029,
+                "backward": 1.2627958181976582,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 8,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 24,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 8,
+              "presentation": {
+                "ticks": 41250,
+                "front": 3299,
+                "side": 4490,
+                "rear": 33461,
+                "frontPercent": 0.07997575757575758,
+                "sidePercent": 0.10884848484848485,
+                "rearPercent": 0.8111757575757576,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 331,
+                "peakRequested": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1357.5599520427872,
+                "usefulRatio": 1,
+                "forward": 1128.8643804133685,
+                "backward": 16.40774695587438,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1709,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 523,
+                "armor": 2516,
+                "structure": 622
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 2,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 10,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 18525,
+                "front": 18525,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 0,
+                "peakRequested": 1.2649688033280881,
+                "longestDeficit": 0
+              },
+              "movement": {
+                "desired": 467.3866666666667,
+                "actual": 358.01349408881265,
+                "usefulRatio": 0.7659899599663647,
+                "forward": 0,
+                "backward": 351.869186367577,
+                "stationaryDesired": 1075,
+                "rotatingStationary": 279,
+                "rejected": 1040
+              },
+              "transitions": {
+                "total": 100,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.5,
+        "models": [
+          {
+            "model": "CURRENT_STAGE10E",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 2,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 21615,
+                "front": 21615,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 18,
+                "peakRequested": 1.98741895333292,
+                "longestDeficit": 11
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 494.130594596155,
+                "usefulRatio": 1,
+                "forward": 0,
+                "backward": 483.8043778969806,
+                "stationaryDesired": 0,
+                "rotatingStationary": 427,
+                "rejected": 3110
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "ORDINARY_MOVEMENT_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 10,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 22,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 10,
+              "presentation": {
+                "ticks": 22140,
+                "front": 22140,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 275,
+                "peakRequested": 2.7462199184607528,
+                "longestDeficit": 49
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 983.7494444958019,
+                "usefulRatio": 1,
+                "forward": 711.774613611879,
+                "backward": 1.284133386134972,
+                "stationaryDesired": 0,
+                "rotatingStationary": 0,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 4,
+                "hits": 2,
+                "armor": 12,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "model": "TURN_LIMITED_TRANSLATION_COUPLED",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 0,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 0,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 6,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 0,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 26,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 6,
+              "presentation": {
+                "ticks": 41640,
+                "front": 3527,
+                "side": 4652,
+                "rear": 33461,
+                "frontPercent": 0.08470220941402498,
+                "sidePercent": 0.11171950048030739,
+                "rearPercent": 0.8035782901056676,
+                "longestSide": 308,
+                "longestRear": 1760
+              },
+              "exposure": {
+                "atLeast30": 24,
+                "atLeast60": 24
+              },
+              "turn": {
+                "deficitTicks": 331,
+                "peakRequested": 2.0830562310170464,
+                "longestDeficit": 67
+              },
+              "movement": {
+                "desired": 0,
+                "actual": 1350.0599520427872,
+                "usefulRatio": 1,
+                "forward": 1121.3643804133683,
+                "backward": 16.40774695587438,
+                "stationaryDesired": 0,
+                "rotatingStationary": 1709,
+                "rejected": 0
+              },
+              "transitions": {
+                "total": 0,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 832,
+                "hits": 526,
+                "armor": 2472,
+                "structure": 684
+              }
+            }
+          },
+          {
+            "model": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+            "summary": {
+              "runs": 32,
+              "classifications": {
+                "DEFENDER_DENIES_VALID_ANGLE": 1,
+                "DEFENDER_PRESERVES_FACING_AT_POSITIONAL_COST": 10,
+                "ATTACKER_WINS_TRANSITION_WINDOW": 0,
+                "DEFENDER_LOSES_PRESENTATION": 0,
+                "ATTACKER_FAILS_TO_EXPLOIT_OPENING": 0,
+                "TERRAIN_CONSTRAINS_DEFENSE": 1,
+                "ATTACKER_ROUTE_FAILED_BEFORE_TEST": 20,
+                "AMBIGUOUS": 0
+              },
+              "routeValid": 12,
+              "presentation": {
+                "ticks": 22950,
+                "front": 22950,
+                "side": 0,
+                "rear": 0,
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0
+              },
+              "exposure": {
+                "atLeast30": 0,
+                "atLeast60": 0
+              },
+              "turn": {
+                "deficitTicks": 11,
+                "peakRequested": 1.6660897522769602,
+                "longestDeficit": 11
+              },
+              "movement": {
+                "desired": 703.0999999999999,
+                "actual": 515.8419686582777,
+                "usefulRatio": 0.7336679969538867,
+                "forward": 0,
+                "backward": 505.8699200515506,
+                "stationaryDesired": 1789,
+                "rotatingStationary": 340,
+                "rejected": 1747
+              },
+              "transitions": {
+                "total": 181,
+                "exposureNear": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "40ebdcddadbdbe8fb9eda9f093acbe1fee1bccbb7024d0007874d4c878b91efb",
+      "specs": [
+        {
+          "seed": "0000000010d00003",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d00007",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d0000b",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d0000f",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.25,
+          "flank": "CCW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d00013",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d00017",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.4,
+          "flank": "CCW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d0001b",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.5,
+          "flank": "CW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        },
+        {
+          "seed": "0000000010d0001f",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0.5,
+          "flank": "CCW",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE"
+        }
+      ]
+    }
+  }
+}
