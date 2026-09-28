@@ -60,6 +60,8 @@ Stage 10M tests an intermediate controller without production integration. Backp
 
 Stage 10N freezes that defender and supplies either the existing Stage 10I route or the complete prevalidated Stage 10H angular sequence. A valid challenge requires constructed/path-valid execution plus meaningful route progress or angular travel and sustained angular demand. In central Light/Medium-vs-Assault cells both sources qualified consistently; the longer preconstructed route increased demand and positional cost without producing side/rear exposure.
 
+Stage 10O replays the preconstructed route against three recovery authorities. Stationary recovery and explicit opportunity accounting are deliberately behavior-identical controls. Production-coupled reposition removes the direct facing action and uses ordinary forward-coupled navigation only. In valid Light-Assault cells it creates sustained side/rear windows but sacrifices substantially more movement, demonstrating that recovery authority—not raw turn rate alone—materially controls presentation.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

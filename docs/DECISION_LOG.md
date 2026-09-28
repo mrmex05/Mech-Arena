@@ -220,3 +220,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10M could not interpret most cells because angular delivery failed its provisional gate.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** The preconstructed route increased angular travel but not valid-challenge or completion rate. Light/Medium challenges were valid in every tested cell; the defender retained FRONT while losing additional useful displacement. Production integration remains unapproved.
+
+## Stage 10O: isolate stationary facing-recovery authority
+
+- **Decision:** Replay paired Stage 10N challenges under frozen stationary recovery, identical explicit opportunity accounting, and ordinary production-coupled reposition-only recovery.
+- **Reason:** Stage 10N could not distinguish physical turn capability from the controller's separate stationary recovery action.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** Stationary controls retained 100% FRONT at 80.3% useful movement. Coupled reposition produced sustained side/rear exposure and 28.9% useful movement in valid Light-Assault cells. The stationary action is materially stronger, while the coupled counterfactual is too severe to approve as production policy.

@@ -1,0 +1,17 @@
+Stage 10O — Facing-Recovery Authority Isolation
+Analysis hash: a27b25f2a4e3bc249a79463e660e2c0f92a690399bf713c73ab49632c809775c
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 288
+
+PRIMARY LIGHT VS ASSAULT
+CURRENT_STATIONARY_RECOVERY: valid 32/32; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 80.3%; forfeited 113.8; stationary recovery 5650; deficits 528; attacks/hits/armor 92/58/348.0
+TRANSLATION_OPPORTUNITY_COST_RECOVERY: valid 32/32; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 80.3%; forfeited 113.8; stationary recovery 5650; deficits 528; attacks/hits/armor 92/58/348.0
+PRODUCTION_COUPLED_REPOSITION_ONLY: valid 12/32; FRONT 47.4%; SIDE 24.8%; REAR 27.8%; windows 15/30/60 35/35/23; useful 28.9%; forfeited 701.2; stationary recovery 0; deficits 14542; attacks/hits/armor 212/120/720.0
+
+ALL CONTROLS
+CURRENT_STATIONARY_RECOVERY: FRONT 100.0%; SIDE 0.0%; REAR 0.0%; useful 77.4%
+TRANSLATION_OPPORTUNITY_COST_RECOVERY: FRONT 100.0%; SIDE 0.0%; REAR 0.0%; useful 77.4%
+PRODUCTION_COUPLED_REPOSITION_ONLY: FRONT 58.0%; SIDE 23.2%; REAR 18.9%; useful 19.6%
+
+Repeat hash: 5631917fa49e4958ff6360259d33a5995bd132b45c403ce5fa6bab1c069902b3
+Experimental only; production gameplay and identity unchanged.

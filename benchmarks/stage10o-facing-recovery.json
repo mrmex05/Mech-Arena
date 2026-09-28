@@ -1,0 +1,1741 @@
+{
+  "analysisHash": "a27b25f2a4e3bc249a79463e660e2c0f92a690399bf713c73ab49632c809775c",
+  "deterministic": {
+    "schemaVersion": "stage10o-facing-recovery-v1",
+    "productionControlHash": "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67",
+    "design": {
+      "runs": 288,
+      "matchups": [
+        [
+          "light",
+          "assault"
+        ],
+        [
+          "medium",
+          "assault"
+        ],
+        [
+          "assault",
+          "assault"
+        ]
+      ],
+      "terrains": [
+        "OPEN",
+        "OBSTACLE_ADJACENT",
+        "BOUNDARY_ADJACENT",
+        "CONGESTION"
+      ],
+      "ratios": [
+        0,
+        0.25,
+        0.4,
+        0.5
+      ],
+      "flanks": [
+        "CW",
+        "CCW"
+      ],
+      "recoveryModes": [
+        "CURRENT_STATIONARY_RECOVERY",
+        "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+        "PRODUCTION_COUPLED_REPOSITION_ONLY"
+      ]
+    },
+    "recovery": [
+      {
+        "mode": "CURRENT_STATIONARY_RECOVERY",
+        "summary": {
+          "runs": 96,
+          "valid": 64,
+          "presentation": {
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0,
+            "windows15": 0,
+            "windows30": 0,
+            "windows60": 0
+          },
+          "movement": {
+            "available": 862.45,
+            "actual": 667.2691828644143,
+            "usefulRatio": 0.7736902810185105,
+            "forfeited": 235.63271736545238,
+            "forward": 0,
+            "reverse": 651.3177206279119,
+            "stationary": 11723,
+            "stationaryRecovery": 11125,
+            "reposition": 300,
+            "rejected": 470
+          },
+          "turn": {
+            "requested": 332.4928641756424,
+            "actual": 234.90112208594024,
+            "deficitTicks": 939
+          },
+          "exploitation": {
+            "attacks": 104,
+            "hits": 64,
+            "armor": 384,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+        "summary": {
+          "runs": 96,
+          "valid": 64,
+          "presentation": {
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0,
+            "windows15": 0,
+            "windows30": 0,
+            "windows60": 0
+          },
+          "movement": {
+            "available": 862.45,
+            "actual": 667.2691828644143,
+            "usefulRatio": 0.7736902810185105,
+            "forfeited": 235.63271736545238,
+            "forward": 0,
+            "reverse": 651.3177206279119,
+            "stationary": 11723,
+            "stationaryRecovery": 11125,
+            "reposition": 300,
+            "rejected": 470
+          },
+          "turn": {
+            "requested": 332.4928641756424,
+            "actual": 234.90112208594024,
+            "deficitTicks": 939
+          },
+          "exploitation": {
+            "attacks": 104,
+            "hits": 64,
+            "armor": 384,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+        "summary": {
+          "runs": 96,
+          "valid": 20,
+          "presentation": {
+            "frontPercent": 0.5795965153599266,
+            "sidePercent": 0.23168271435121504,
+            "rearPercent": 0.1887207702888583,
+            "longestSide": 274,
+            "longestRear": 335,
+            "windows15": 55,
+            "windows30": 55,
+            "windows60": 33
+          },
+          "movement": {
+            "available": 1454,
+            "actual": 284.83480334755086,
+            "usefulRatio": 0.19589738882224955,
+            "forfeited": 1169.1651966524491,
+            "forward": 216.15053970695004,
+            "reverse": 18.321890760467628,
+            "stationary": 16058,
+            "stationaryRecovery": 0,
+            "reposition": 5732,
+            "rejected": 0
+          },
+          "turn": {
+            "requested": 23026.022184423364,
+            "actual": 99.27899170769513,
+            "deficitTicks": 21378
+          },
+          "exploitation": {
+            "attacks": 236,
+            "hits": 132,
+            "armor": 792,
+            "structure": 0
+          }
+        }
+      }
+    ],
+    "primary": [
+      {
+        "mode": "CURRENT_STATIONARY_RECOVERY",
+        "summary": {
+          "runs": 32,
+          "valid": 32,
+          "presentation": {
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0,
+            "windows15": 0,
+            "windows30": 0,
+            "windows60": 0
+          },
+          "movement": {
+            "available": 433.25,
+            "actual": 347.95059816470405,
+            "usefulRatio": 0.8031173644886418,
+            "forfeited": 113.7743443575505,
+            "forward": 0,
+            "reverse": 341.13163676774144,
+            "stationary": 5853,
+            "stationaryRecovery": 5650,
+            "reposition": 120,
+            "rejected": 140
+          },
+          "turn": {
+            "requested": 202.98041195160476,
+            "actual": 132.00427829151323,
+            "deficitTicks": 528
+          },
+          "exploitation": {
+            "attacks": 92,
+            "hits": 58,
+            "armor": 348,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+        "summary": {
+          "runs": 32,
+          "valid": 32,
+          "presentation": {
+            "frontPercent": 1,
+            "sidePercent": 0,
+            "rearPercent": 0,
+            "longestSide": 0,
+            "longestRear": 0,
+            "windows15": 0,
+            "windows30": 0,
+            "windows60": 0
+          },
+          "movement": {
+            "available": 433.25,
+            "actual": 347.95059816470405,
+            "usefulRatio": 0.8031173644886418,
+            "forfeited": 113.7743443575505,
+            "forward": 0,
+            "reverse": 341.13163676774144,
+            "stationary": 5853,
+            "stationaryRecovery": 5650,
+            "reposition": 120,
+            "rejected": 140
+          },
+          "turn": {
+            "requested": 202.98041195160476,
+            "actual": 132.00427829151323,
+            "deficitTicks": 528
+          },
+          "exploitation": {
+            "attacks": 92,
+            "hits": 58,
+            "armor": 348,
+            "structure": 0
+          }
+        }
+      },
+      {
+        "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+        "summary": {
+          "runs": 32,
+          "valid": 12,
+          "presentation": {
+            "frontPercent": 0.47376605814739686,
+            "sidePercent": 0.24793779580797837,
+            "rearPercent": 0.27829614604462477,
+            "longestSide": 274,
+            "longestRear": 335,
+            "windows15": 35,
+            "windows30": 35,
+            "windows60": 23
+          },
+          "movement": {
+            "available": 986,
+            "actual": 284.83480334755086,
+            "usefulRatio": 0.288879110900153,
+            "forfeited": 701.1651966524491,
+            "forward": 216.15053970695004,
+            "reverse": 18.321890760467628,
+            "stationary": 9046,
+            "stationaryRecovery": 0,
+            "reposition": 5732,
+            "rejected": 0
+          },
+          "turn": {
+            "requested": 19432.71458968997,
+            "actual": 99.27899170769513,
+            "deficitTicks": 14542
+          },
+          "exploitation": {
+            "attacks": 212,
+            "hits": 120,
+            "armor": 720,
+            "structure": 0
+          }
+        }
+      }
+    ],
+    "matchups": [
+      {
+        "matchup": "light-vs-assault",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 32,
+              "valid": 32,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 433.25,
+                "actual": 347.95059816470405,
+                "usefulRatio": 0.8031173644886418,
+                "forfeited": 113.7743443575505,
+                "forward": 0,
+                "reverse": 341.13163676774144,
+                "stationary": 5853,
+                "stationaryRecovery": 5650,
+                "reposition": 120,
+                "rejected": 140
+              },
+              "turn": {
+                "requested": 202.98041195160476,
+                "actual": 132.00427829151323,
+                "deficitTicks": 528
+              },
+              "exploitation": {
+                "attacks": 92,
+                "hits": 58,
+                "armor": 348,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 32,
+              "valid": 32,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 433.25,
+                "actual": 347.95059816470405,
+                "usefulRatio": 0.8031173644886418,
+                "forfeited": 113.7743443575505,
+                "forward": 0,
+                "reverse": 341.13163676774144,
+                "stationary": 5853,
+                "stationaryRecovery": 5650,
+                "reposition": 120,
+                "rejected": 140
+              },
+              "turn": {
+                "requested": 202.98041195160476,
+                "actual": 132.00427829151323,
+                "deficitTicks": 528
+              },
+              "exploitation": {
+                "attacks": 92,
+                "hits": 58,
+                "armor": 348,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 32,
+              "valid": 12,
+              "presentation": {
+                "frontPercent": 0.47376605814739686,
+                "sidePercent": 0.24793779580797837,
+                "rearPercent": 0.27829614604462477,
+                "longestSide": 274,
+                "longestRear": 335,
+                "windows15": 35,
+                "windows30": 35,
+                "windows60": 23
+              },
+              "movement": {
+                "available": 986,
+                "actual": 284.83480334755086,
+                "usefulRatio": 0.288879110900153,
+                "forfeited": 701.1651966524491,
+                "forward": 216.15053970695004,
+                "reverse": 18.321890760467628,
+                "stationary": 9046,
+                "stationaryRecovery": 0,
+                "reposition": 5732,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 19432.71458968997,
+                "actual": 99.27899170769513,
+                "deficitTicks": 14542
+              },
+              "exploitation": {
+                "attacks": 212,
+                "hits": 120,
+                "armor": 720,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "medium-vs-assault",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 32,
+              "valid": 32,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 429.2,
+                "actual": 319.3185846997104,
+                "usefulRatio": 0.7439855188716459,
+                "forfeited": 121.85837300790182,
+                "forward": 0,
+                "reverse": 310.18608386017047,
+                "stationary": 5870,
+                "stationaryRecovery": 5475,
+                "reposition": 180,
+                "rejected": 330
+              },
+              "turn": {
+                "requested": 129.51245222403765,
+                "actual": 102.89684379442701,
+                "deficitTicks": 411
+              },
+              "exploitation": {
+                "attacks": 12,
+                "hits": 6,
+                "armor": 36,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 32,
+              "valid": 32,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 429.2,
+                "actual": 319.3185846997104,
+                "usefulRatio": 0.7439855188716459,
+                "forfeited": 121.85837300790182,
+                "forward": 0,
+                "reverse": 310.18608386017047,
+                "stationary": 5870,
+                "stationaryRecovery": 5475,
+                "reposition": 180,
+                "rejected": 330
+              },
+              "turn": {
+                "requested": 129.51245222403765,
+                "actual": 102.89684379442701,
+                "deficitTicks": 411
+              },
+              "exploitation": {
+                "attacks": 12,
+                "hits": 6,
+                "armor": 36,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 32,
+              "valid": 8,
+              "presentation": {
+                "frontPercent": 0.8025641025641026,
+                "sidePercent": 0.19743589743589743,
+                "rearPercent": 0,
+                "longestSide": 104,
+                "longestRear": 0,
+                "windows15": 20,
+                "windows30": 20,
+                "windows60": 10
+              },
+              "movement": {
+                "available": 468,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 468,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 7012,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 3593.3075947333923,
+                "actual": 0,
+                "deficitTicks": 6836
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 12,
+                "armor": 72,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "matchup": "assault-vs-assault",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 32,
+              "valid": 0,
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 0,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 0,
+                "actual": 0,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 32,
+              "valid": 0,
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 0,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 0,
+                "actual": 0,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 32,
+              "valid": 0,
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 0,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 0,
+                "actual": 0,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "terrains": [
+      {
+        "terrain": "OPEN",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 240.7,
+                "actual": 180.19499999999954,
+                "usefulRatio": 0.7486289987536333,
+                "forfeited": 60.50500000000048,
+                "forward": 0,
+                "reverse": 180.19499999999954,
+                "stationary": 2580,
+                "stationaryRecovery": 2576,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 73.11910086326492,
+                "actual": 73.06962314052357,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 8,
+                "hits": 7,
+                "armor": 42,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 240.7,
+                "actual": 180.19499999999954,
+                "usefulRatio": 0.7486289987536333,
+                "forfeited": 60.50500000000048,
+                "forward": 0,
+                "reverse": 180.19499999999954,
+                "stationary": 2580,
+                "stationaryRecovery": 2576,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 73.11910086326492,
+                "actual": 73.06962314052357,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 8,
+                "hits": 7,
+                "armor": 42,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 0,
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 0,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 0,
+                "actual": 0,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "OBSTACLE_ADJACENT",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 135.7,
+                "actual": 80.26500000000009,
+                "usefulRatio": 0.5914885777450265,
+                "forfeited": 55.434999999999924,
+                "forward": 0,
+                "reverse": 71.97438815027232,
+                "stationary": 2840,
+                "stationaryRecovery": 1936,
+                "reposition": 300,
+                "rejected": 456
+              },
+              "turn": {
+                "requested": 61.61970015706331,
+                "actual": 29.523595407399988,
+                "deficitTicks": 414
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 135.7,
+                "actual": 80.26500000000009,
+                "usefulRatio": 0.5914885777450265,
+                "forfeited": 55.434999999999924,
+                "forward": 0,
+                "reverse": 71.97438815027232,
+                "stationary": 2840,
+                "stationaryRecovery": 1936,
+                "reposition": 300,
+                "rejected": 456
+              },
+              "turn": {
+                "requested": 61.61970015706331,
+                "actual": 29.523595407399988,
+                "deficitTicks": 414
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 12,
+              "presentation": {
+                "frontPercent": 0.49558404558404556,
+                "sidePercent": 0.21125356125356126,
+                "rearPercent": 0.2931623931623932,
+                "longestSide": 274,
+                "longestRear": 335,
+                "windows15": 30,
+                "windows30": 30,
+                "windows60": 8
+              },
+              "movement": {
+                "available": 936,
+                "actual": 284.83480334755086,
+                "usefulRatio": 0.30431068733712696,
+                "forfeited": 651.1651966524491,
+                "forward": 216.15053970695004,
+                "reverse": 18.321890760467628,
+                "stationary": 8296,
+                "stationaryRecovery": 0,
+                "reposition": 5732,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 18713.229227299184,
+                "actual": 99.27899170769513,
+                "deficitTicks": 13748
+              },
+              "exploitation": {
+                "attacks": 184,
+                "hits": 97,
+                "armor": 582,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "BOUNDARY_ADJACENT",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 260.15,
+                "actual": 256.67068397153895,
+                "usefulRatio": 0.9866257311994578,
+                "forfeited": 43.93121625832778,
+                "forward": 0,
+                "reverse": 250.25490564129555,
+                "stationary": 3187,
+                "stationaryRecovery": 3497,
+                "reposition": 0,
+                "rejected": 14
+              },
+              "turn": {
+                "requested": 131.87976709689627,
+                "actual": 66.4336074795988,
+                "deficitTicks": 525
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 9,
+                "armor": 54,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 260.15,
+                "actual": 256.67068397153895,
+                "usefulRatio": 0.9866257311994578,
+                "forfeited": 43.93121625832778,
+                "forward": 0,
+                "reverse": 250.25490564129555,
+                "stationary": 3187,
+                "stationaryRecovery": 3497,
+                "reposition": 0,
+                "rejected": 14
+              },
+              "turn": {
+                "requested": 131.87976709689627,
+                "actual": 66.4336074795988,
+                "deficitTicks": 525
+              },
+              "exploitation": {
+                "attacks": 16,
+                "hits": 9,
+                "armor": 54,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 8,
+              "presentation": {
+                "frontPercent": 0.7314028314028314,
+                "sidePercent": 0.2685971685971686,
+                "rearPercent": 0,
+                "longestSide": 104,
+                "longestRear": 0,
+                "windows15": 25,
+                "windows30": 25,
+                "windows60": 25
+              },
+              "movement": {
+                "available": 518,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 518,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 7762,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 4312.79295712418,
+                "actual": 0,
+                "deficitTicks": 7630
+              },
+              "exploitation": {
+                "attacks": 52,
+                "hits": 35,
+                "armor": 210,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "terrain": "CONGESTION",
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 225.89999999999998,
+                "actual": 150.13849889287584,
+                "usefulRatio": 0.6646237224120224,
+                "forfeited": 75.76150110712415,
+                "forward": 0,
+                "reverse": 148.89342683634445,
+                "stationary": 3116,
+                "stationaryRecovery": 3116,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 65.87429605841794,
+                "actual": 65.87429605841793,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 80,
+                "hits": 48,
+                "armor": 288,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 225.89999999999998,
+                "actual": 150.13849889287584,
+                "usefulRatio": 0.6646237224120224,
+                "forfeited": 75.76150110712415,
+                "forward": 0,
+                "reverse": 148.89342683634445,
+                "stationary": 3116,
+                "stationaryRecovery": 3116,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 65.87429605841794,
+                "actual": 65.87429605841793,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 80,
+                "hits": 48,
+                "armor": 288,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 0,
+              "presentation": {
+                "frontPercent": 0,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 0,
+                "usefulRatio": 0,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 0,
+                "stationary": 0,
+                "stationaryRecovery": 0,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 0,
+                "actual": 0,
+                "deficitTicks": 0
+              },
+              "exploitation": {
+                "attacks": 0,
+                "hits": 0,
+                "armor": 0,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "ratios": [
+      {
+        "ratio": 0,
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 8.759949998268654,
+                "usefulRatio": 1,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 8.757268600951997,
+                "stationary": 10262,
+                "stationaryRecovery": 10484,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 104.15753617361088,
+                "actual": 68.10106724683968,
+                "deficitTicks": 283
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 14,
+                "armor": 84,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 0,
+                "actual": 8.759949998268654,
+                "usefulRatio": 1,
+                "forfeited": 0,
+                "forward": 0,
+                "reverse": 8.757268600951997,
+                "stationary": 10262,
+                "stationaryRecovery": 10484,
+                "reposition": 0,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 104.15753617361088,
+                "actual": 68.10106724683968,
+                "deficitTicks": 283
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 14,
+                "armor": 84,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 5,
+              "presentation": {
+                "frontPercent": 0.6006802721088436,
+                "sidePercent": 0.22431972789115645,
+                "rearPercent": 0.175,
+                "longestSide": 274,
+                "longestRear": 335,
+                "windows15": 15,
+                "windows30": 15,
+                "windows60": 8
+              },
+              "movement": {
+                "available": 392,
+                "actual": 71.20870083688772,
+                "usefulRatio": 0.18165484907369314,
+                "forfeited": 320.7912991631123,
+                "forward": 54.03763492673751,
+                "reverse": 4.580472690116907,
+                "stationary": 4442,
+                "stationaryRecovery": 0,
+                "reposition": 1433,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 5987.15941299246,
+                "actual": 24.81974792692378,
+                "deficitTicks": 5772
+              },
+              "exploitation": {
+                "attacks": 64,
+                "hits": 31,
+                "armor": 186,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.25,
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 186.25,
+                "actual": 140.10586905330155,
+                "usefulRatio": 0.7522462767962499,
+                "forfeited": 46.237994086225676,
+                "forward": 0,
+                "reverse": 137.94149081984926,
+                "stationary": 341,
+                "stationaryRecovery": 337,
+                "reposition": 0,
+                "rejected": 68
+              },
+              "turn": {
+                "requested": 92.61804361117906,
+                "actual": 64.69602688926747,
+                "deficitTicks": 196
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 12,
+                "armor": 72,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 186.25,
+                "actual": 140.10586905330155,
+                "usefulRatio": 0.7522462767962499,
+                "forfeited": 46.237994086225676,
+                "forward": 0,
+                "reverse": 137.94149081984926,
+                "stationary": 341,
+                "stationaryRecovery": 337,
+                "reposition": 0,
+                "rejected": 68
+              },
+              "turn": {
+                "requested": 92.61804361117906,
+                "actual": 64.69602688926747,
+                "deficitTicks": 196
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 12,
+                "armor": 72,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 5,
+              "presentation": {
+                "frontPercent": 0.5785649409627611,
+                "sidePercent": 0.23451407811080835,
+                "rearPercent": 0.18692098092643053,
+                "longestSide": 274,
+                "longestRear": 335,
+                "windows15": 14,
+                "windows30": 14,
+                "windows60": 9
+              },
+              "movement": {
+                "available": 367,
+                "actual": 71.20870083688772,
+                "usefulRatio": 0.19402915759369949,
+                "forfeited": 295.7912991631123,
+                "forward": 54.03763492673751,
+                "reverse": 4.580472690116907,
+                "stationary": 4067,
+                "stationaryRecovery": 0,
+                "reposition": 1433,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 5790.183596391053,
+                "actual": 24.81974792692378,
+                "deficitTicks": 5397
+              },
+              "exploitation": {
+                "attacks": 56,
+                "hits": 33,
+                "armor": 198,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.4,
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 297.2,
+                "actual": 227.8901157469784,
+                "usefulRatio": 0.7667904298350553,
+                "forfeited": 82.79746705468118,
+                "forward": 0,
+                "reverse": 222.202127790013,
+                "stationary": 541,
+                "stationaryRecovery": 177,
+                "reposition": 120,
+                "rejected": 192
+              },
+              "turn": {
+                "requested": 68.60985258614512,
+                "actual": 53.20960692528716,
+                "deficitTicks": 211
+              },
+              "exploitation": {
+                "attacks": 32,
+                "hits": 22,
+                "armor": 132,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 297.2,
+                "actual": 227.8901157469784,
+                "usefulRatio": 0.7667904298350553,
+                "forfeited": 82.79746705468118,
+                "forward": 0,
+                "reverse": 222.202127790013,
+                "stationary": 541,
+                "stationaryRecovery": 177,
+                "reposition": 120,
+                "rejected": 192
+              },
+              "turn": {
+                "requested": 68.60985258614512,
+                "actual": 53.20960692528716,
+                "deficitTicks": 211
+              },
+              "exploitation": {
+                "attacks": 32,
+                "hits": 22,
+                "armor": 132,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 5,
+              "presentation": {
+                "frontPercent": 0.5538011695906433,
+                "sidePercent": 0.24561403508771928,
+                "rearPercent": 0.20058479532163742,
+                "longestSide": 274,
+                "longestRear": 335,
+                "windows15": 13,
+                "windows30": 13,
+                "windows60": 9
+              },
+              "movement": {
+                "available": 342,
+                "actual": 71.20870083688772,
+                "usefulRatio": 0.2082125755464553,
+                "forfeited": 270.7912991631123,
+                "forward": 54.03763492673751,
+                "reverse": 4.580472690116907,
+                "stationary": 3692,
+                "stationaryRecovery": 0,
+                "reposition": 1433,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 5606.25799071495,
+                "actual": 24.81974792692378,
+                "deficitTicks": 5022
+              },
+              "exploitation": {
+                "attacks": 52,
+                "hits": 32,
+                "armor": 192,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      },
+      {
+        "ratio": 0.5,
+        "recovery": [
+          {
+            "mode": "CURRENT_STATIONARY_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 379,
+                "actual": 290.51324806586587,
+                "usefulRatio": 0.7665257204904112,
+                "forfeited": 106.59725622454543,
+                "forward": 0,
+                "reverse": 282.4168334170976,
+                "stationary": 579,
+                "stationaryRecovery": 127,
+                "reposition": 180,
+                "rejected": 210
+              },
+              "turn": {
+                "requested": 67.10743180470736,
+                "actual": 48.894421024546,
+                "deficitTicks": 249
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 16,
+                "armor": 96,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+            "summary": {
+              "runs": 24,
+              "valid": 16,
+              "presentation": {
+                "frontPercent": 1,
+                "sidePercent": 0,
+                "rearPercent": 0,
+                "longestSide": 0,
+                "longestRear": 0,
+                "windows15": 0,
+                "windows30": 0,
+                "windows60": 0
+              },
+              "movement": {
+                "available": 379,
+                "actual": 290.51324806586587,
+                "usefulRatio": 0.7665257204904112,
+                "forfeited": 106.59725622454543,
+                "forward": 0,
+                "reverse": 282.4168334170976,
+                "stationary": 579,
+                "stationaryRecovery": 127,
+                "reposition": 180,
+                "rejected": 210
+              },
+              "turn": {
+                "requested": 67.10743180470736,
+                "actual": 48.894421024546,
+                "deficitTicks": 249
+              },
+              "exploitation": {
+                "attacks": 24,
+                "hits": 16,
+                "armor": 96,
+                "structure": 0
+              }
+            }
+          },
+          {
+            "mode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+            "summary": {
+              "runs": 24,
+              "valid": 5,
+              "presentation": {
+                "frontPercent": 0.582247403210576,
+                "sidePercent": 0.22341831916902738,
+                "rearPercent": 0.1943342776203966,
+                "longestSide": 274,
+                "longestRear": 335,
+                "windows15": 13,
+                "windows30": 13,
+                "windows60": 7
+              },
+              "movement": {
+                "available": 353,
+                "actual": 71.20870083688772,
+                "usefulRatio": 0.201724364977019,
+                "forfeited": 281.7912991631123,
+                "forward": 54.03763492673751,
+                "reverse": 4.580472690116907,
+                "stationary": 3857,
+                "stationaryRecovery": 0,
+                "reposition": 1433,
+                "rejected": 0
+              },
+              "turn": {
+                "requested": 5642.421184324903,
+                "actual": 24.81974792692378,
+                "deficitTicks": 5187
+              },
+              "exploitation": {
+                "attacks": 64,
+                "hits": 36,
+                "armor": 216,
+                "structure": 0
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "repeat": {
+      "hash": "5631917fa49e4958ff6360259d33a5995bd132b45c403ce5fa6bab1c069902b3",
+      "specs": [
+        {
+          "seed": "0000000010f00000",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW",
+          "recoveryMode": "CURRENT_STATIONARY_RECOVERY",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+        },
+        {
+          "seed": "0000000010f00000",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW",
+          "recoveryMode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+        },
+        {
+          "seed": "0000000010f00000",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CW",
+          "recoveryMode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+        },
+        {
+          "seed": "0000000010f00001",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW",
+          "recoveryMode": "CURRENT_STATIONARY_RECOVERY",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+        },
+        {
+          "seed": "0000000010f00001",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW",
+          "recoveryMode": "TRANSLATION_OPPORTUNITY_COST_RECOVERY",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+        },
+        {
+          "seed": "0000000010f00001",
+          "firstCapability": "light",
+          "secondCapability": "assault",
+          "terrain": "OPEN",
+          "reverseRatio": 0,
+          "flank": "CCW",
+          "recoveryMode": "PRODUCTION_COUPLED_REPOSITION_ONLY",
+          "defenseModel": "PHYSICALLY_CONSTRAINED_FACING_DEFENSE",
+          "routeSource": "PRECONSTRUCTED_VALID_ANGULAR_ROUTE"
+        }
+      ]
+    }
+  }
+}
