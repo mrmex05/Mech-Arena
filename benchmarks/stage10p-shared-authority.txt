@@ -1,0 +1,57 @@
+Stage 10P — Shared Turn/Translation Authority
+Analysis hash: 459755234b299597e369a31ecc1f5d86fecf63e8ce508c92565dd67023441a21
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67 (reproduced)
+Runs: 384
+Rule: rotationFraction=min(1,abs(facingError)/availableTurn); translationFraction=1-rotationFraction
+Qualification: frozen route constructed, path-valid, and at least three intended waypoints; legacy realized-interaction validity remains separately reported.
+
+PRIMARY LIGHT VS ASSAULT — CHALLENGE-QUALIFIED
+CURRENT_STATIONARY_RECOVERY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 80.8%; attacks/hits/armor/structure 92/50/300.0/0.0
+TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 80.8%; attacks/hits/armor/structure 92/50/300.0/0.0
+SHARED_TURN_TRANSLATION_AUTHORITY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 61.4%; attacks/hits/armor/structure 136/72/432.0/0.0
+PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 12/32; qualified 32/32; both 12; challenge-only 20; FRONT 15.5%; SIDE 11.7%; REAR 72.8%; windows 15/30/60 55/55/42; useful 57.8%; attacks/hits/armor/structure 1072/643/3094.0/764.0
+
+SHARED-AUTHORITY ACTION BUDGET — PRIMARY
+samples 21794; turn opportunity/used 508.527/134.879; translation opportunity/used/forfeited 320.958/232.897/88.061; rotation-dominated/translation-dominated/split/zero/near-full 552/20728/514/396/4217; max combined 1.000000
+
+MATCHUPS — CHALLENGE-QUALIFIED
+light-vs-assault
+  CURRENT_STATIONARY_RECOVERY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 80.8%; attacks/hits/armor/structure 92/50/300.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 80.8%; attacks/hits/armor/structure 92/50/300.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 61.4%; attacks/hits/armor/structure 136/72/432.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 12/32; qualified 32/32; both 12; challenge-only 20; FRONT 15.5%; SIDE 11.7%; REAR 72.8%; windows 15/30/60 55/55/42; useful 57.8%; attacks/hits/armor/structure 1072/643/3094.0/764.0
+medium-vs-assault
+  CURRENT_STATIONARY_RECOVERY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 75.9%; attacks/hits/armor/structure 32/25/150.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 75.9%; attacks/hits/armor/structure 32/25/150.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 32/32; qualified 32/32; both 32; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 65.5%; attacks/hits/armor/structure 0/0/0.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 8/32; qualified 32/32; both 8; challenge-only 24; FRONT 15.9%; SIDE 10.5%; REAR 73.6%; windows 15/30/60 43/43/33; useful 57.7%; attacks/hits/armor/structure 1032/632/2956.0/836.0
+assault-vs-assault
+  CURRENT_STATIONARY_RECOVERY: legacy 0/32; qualified 0/32; both 0; challenge-only 0; FRONT 0.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 0.0%; attacks/hits/armor/structure 0/0/0.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 0/32; qualified 0/32; both 0; challenge-only 0; FRONT 0.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 0.0%; attacks/hits/armor/structure 0/0/0.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 0/32; qualified 0/32; both 0; challenge-only 0; FRONT 0.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 0.0%; attacks/hits/armor/structure 0/0/0.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 0/32; qualified 0/32; both 0; challenge-only 0; FRONT 0.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 0.0%; attacks/hits/armor/structure 0/0/0.0/0.0
+
+TERRAINS — CHALLENGE-QUALIFIED
+OPEN
+  CURRENT_STATIONARY_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 74.9%; attacks/hits/armor/structure 16/9/54.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 74.9%; attacks/hits/armor/structure 16/9/54.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 55.5%; attacks/hits/armor/structure 44/27/162.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 0/24; qualified 16/24; both 0; challenge-only 16; FRONT 1.9%; SIDE 3.7%; REAR 94.5%; windows 15/30/60 16/16/16; useful 71.0%; attacks/hits/armor/structure 704/428/1792.0/776.0
+OBSTACLE_ADJACENT
+  CURRENT_STATIONARY_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 59.1%; attacks/hits/armor/structure 0/0/0.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 59.1%; attacks/hits/armor/structure 0/0/0.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 49.8%; attacks/hits/armor/structure 0/0/0.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 12/24; qualified 16/24; both 12; challenge-only 4; FRONT 37.6%; SIDE 25.1%; REAR 37.3%; windows 15/30/60 35/35/12; useful 39.2%; attacks/hits/armor/structure 328/201/1206.0/0.0
+BOUNDARY_ADJACENT
+  CURRENT_STATIONARY_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 104.4%; attacks/hits/armor/structure 24/17/102.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 104.4%; attacks/hits/armor/structure 24/17/102.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 87.8%; attacks/hits/armor/structure 16/7/42.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 8/24; qualified 16/24; both 8; challenge-only 8; FRONT 31.2%; SIDE 17.2%; REAR 51.6%; windows 15/30/60 31/31/31; useful 41.3%; attacks/hits/armor/structure 368/227/1260.0/102.0
+CONGESTION
+  CURRENT_STATIONARY_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 66.8%; attacks/hits/armor/structure 84/49/294.0/0.0
+  TRANSLATION_OPPORTUNITY_COST_RECOVERY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 66.8%; attacks/hits/armor/structure 84/49/294.0/0.0
+  SHARED_TURN_TRANSLATION_AUTHORITY: legacy 16/24; qualified 16/24; both 16; challenge-only 0; FRONT 100.0%; SIDE 0.0%; REAR 0.0%; windows 15/30/60 0/0/0; useful 54.1%; attacks/hits/armor/structure 76/38/228.0/0.0
+  PRODUCTION_COUPLED_REPOSITION_ONLY: legacy 0/24; qualified 16/24; both 0; challenge-only 16; FRONT 1.9%; SIDE 3.7%; REAR 94.5%; windows 15/30/60 16/16/16; useful 70.4%; attacks/hits/armor/structure 704/419/1792.0/722.0
+
+Representative repeated-subset hash: 4a6913ad3e9a1d7be15f523c744ed51370deef66a1dd82d7f2c67325d87647a5
+Experimental only; production gameplay and identity unchanged.

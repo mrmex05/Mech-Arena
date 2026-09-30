@@ -62,6 +62,8 @@ Stage 10N freezes that defender and supplies either the existing Stage 10I route
 
 Stage 10O replays the preconstructed route against three recovery authorities. Stationary recovery and explicit opportunity accounting are deliberately behavior-identical controls. Production-coupled reposition removes the direct facing action and uses ordinary forward-coupled navigation only. In valid Light-Assault cells it creates sustained side/rear windows but sacrifices substantially more movement, demonstrating that recovery authority—not raw turn rate alone—materially controls presentation.
 
+Stage 10P is diagnostic only. It adds a shared finite action budget in which the fraction of one tick's normal turn used leaves only the complementary fraction of bounded translation. Across the frozen paired cohort, this intermediate controller retained 100% FRONT in every challenge-qualified Light-Assault cell while realizing 61.4% useful movement, versus 80.8% for stationary recovery and 57.8% for production coupling. It therefore measured positional cost without producing an exploitable directional opening; no production policy or tuning changed.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

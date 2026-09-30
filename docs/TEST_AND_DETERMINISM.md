@@ -167,6 +167,8 @@ Stage 10N tests preconstructed-route repetition, observer non-interference, defe
 
 Stage 10O tests all recovery identities, exact behavioral equivalence of stationary and opportunity-accounted controls under paired seeds, absence of stationary facing actions in the coupled control, deterministic defender-relative exposure windows, observer non-interference, and production isolation. Analysis uses only valid-challenge cells and adds no RNG.
 
+Stage 10P tests all four recovery identities, frozen-control equivalence, finite shared-budget accounting, authoritative chassis speed/turn caps, absence of snap/full-turn-plus-full-translation behavior, dual legacy/challenge qualification, defender-relative exposure windows, repeatability, observer non-interference, and production isolation. The 384-run artifact has analysis hash `459755234b299597e369a31ecc1f5d86fecf63e8ce508c92565dd67023441a21`; its production-control hash remains `0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67`. The experiment adds zero RNG draws.
+
 The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
 
 The tied-target fixture uses seed `0123456789abcdef`, consumes exactly one target tie draw (`7` to `8`), selects `combatant-02`, and verifies event hash `3b83891a8006e0f0d4afebdd9bdf9c4576230d344c206eccc4e3f322bde9a957` and final-state hash `5057cc9e636e042c53dfd76131b683fcdff42bc8b53fa0508715cb3cf0956763`.

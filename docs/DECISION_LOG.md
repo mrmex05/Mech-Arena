@@ -227,3 +227,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10N could not distinguish physical turn capability from the controller's separate stationary recovery action.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** Stationary controls retained 100% FRONT at 80.3% useful movement. Coupled reposition produced sustained side/rear exposure and 28.9% useful movement in valid Light-Assault cells. The stationary action is materially stronger, while the coupled counterfactual is too severe to approve as production policy.
+
+## Stage 10P: share finite turn and translation opportunity
+
+- **Decision:** Add one experiment-only recovery condition where turn and bounded translation consume complementary fractions of a single per-tick budget; preserve all Stage 10O controls and report both the legacy validity gate and a frozen-route qualification.
+- **Reason:** Stage 10O compared independent stationary facing with forward-coupled travel-away, leaving the bounded middle ground unmeasured and its validity gate response-dependent.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** Shared authority retained 100% FRONT in all 32 challenge-qualified primary cells while reducing useful movement to 61.4%. It created no SIDE/REAR windows for unchanged combat to exploit. The new qualification restored paired denominator visibility without redefining the legacy gate. Production integration remains unapproved.
