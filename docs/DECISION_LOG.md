@@ -234,3 +234,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10O compared independent stationary facing with forward-coupled travel-away, leaving the bounded middle ground unmeasured and its validity gate response-dependent.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** Shared authority retained 100% FRONT in all 32 challenge-qualified primary cells while reducing useful movement to 61.4%. It created no SIDE/REAR windows for unchanged combat to exploit. The new qualification restored paired denominator visibility without redefining the legacy gate. Production integration remains unapproved.
+
+## Stage 10Q: test an angular-demand radius ladder
+
+- **Decision:** Hold chassis capabilities and Stage 10P shared authority fixed while varying only experiment-local route radius from 4 to 16 units; qualify delivered demand independently of presentation.
+- **Reason:** Stage 10P did not establish whether its challenge exceeded the defender's physical facing capacity.
+- **Status:** IMPLEMENTED as experimental evidence only.
+- **Consequences:** Route construction succeeded for all Light cells, but only 8/48 Light cells delivered the requested demand while shared defense was concurrently active, all at radius 16. Those cells retained 100% FRONT and paid 35.2 of 111.4 units of shared-budget translation opportunity. Higher-demand route-valid cells failed the realized-rate qualification, so the current harness cannot resolve the strongest Light-versus-Assault physical relationship. No production decision is approved.

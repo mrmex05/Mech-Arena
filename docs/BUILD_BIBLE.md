@@ -64,6 +64,8 @@ Stage 10O replays the preconstructed route against three recovery authorities. S
 
 Stage 10P is diagnostic only. It adds a shared finite action budget in which the fraction of one tick's normal turn used leaves only the complementary fraction of bounded translation. Across the frozen paired cohort, this intermediate controller retained 100% FRONT in every challenge-qualified Light-Assault cell while realizing 61.4% useful movement, versus 80.8% for stationary recovery and 57.8% for production coupling. It therefore measured positional cost without producing an exploitable directional opening; no production policy or tuning changed.
 
+Stage 10Q varies only experiment-local orbit radius over 4, 5, 6, 8, 12, and 16 units. The Light's theoretical angular demand spans 1.875 to 0.469 rad/s against the unchanged 1.4-rad/s Assault turn capacity. Delivery requires concurrent angular-attack/facing-defense observation for at least 60 ticks, at least 90 degrees of travel, and mean realized rate at least half the requested theoretical rate. Only the radius-16 Light challenges consistently delivered under that definition; every delivered cell retained 100% FRONT while forfeiting translation. Higher requested demands were route-valid but not realized strongly enough while shared defense remained active, so the maximum physical relationship remains unresolved rather than proven unflankable.
+
 ## Purpose
 
 The simulator exists to answer one vertical-slice question: can eight autonomous mechs produce readable, varied, tactically coherent, and entertaining free-for-all battles using chassis characteristics, equipment loadouts, positioning, weapon groups, heat, movement-based accuracy and evasion, and one generic Balanced AI?

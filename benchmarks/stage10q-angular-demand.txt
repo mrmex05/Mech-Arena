@@ -1,0 +1,36 @@
+Stage 10Q — Angular-Demand Threshold Experiment
+Analysis hash: 9af34d1da205788e3b7d58082a446900cc112a919c02551efc8667cab840cda8
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67
+Representative repeat: a86501a09380d7dc94fdb551a5f82d44a2db85bf0b4162a7c10106a6c13df5be
+Runs: 144
+
+LIGHT VS ASSAULT — RADIUS LADDER
+radius 4: delivered 0/8; demand 1.875 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 5: delivered 0/8; demand 1.500 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 6: delivered 0/8; demand 1.250 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 8: delivered 0/8; demand 0.938 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 12: delivered 0/8; demand 0.625 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 16: delivered 8/8; demand 0.469 rad/s; realized mean/P90/max-useful 0.396/0.523/2.627; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 76.2/35.2; exposure attacks/hits/damage 0/0/0.0
+
+CONTROL MATCHUPS
+radius 4 Medium: delivered 0/8; demand 1.500 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 4 Assault: delivered 0/8; demand 0.750 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 5 Medium: delivered 0/8; demand 1.200 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 5 Assault: delivered 0/8; demand 0.600 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 6 Medium: delivered 0/8; demand 1.000 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 6 Assault: delivered 0/8; demand 0.500 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 8 Medium: delivered 0/8; demand 0.750 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 8 Assault: delivered 0/8; demand 0.375 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 12 Medium: delivered 5/8; demand 0.500 rad/s; realized mean/P90/max-useful 0.325/0.459/1.529; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 41.9/21.0; exposure attacks/hits/damage 0/0/0.0
+radius 12 Assault: delivered 0/8; demand 0.250 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+radius 16 Medium: delivered 7/8; demand 0.375 rad/s; realized mean/P90/max-useful 0.294/0.356/1.538; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 69.1/26.1; exposure attacks/hits/damage 0/0/0.0
+radius 16 Assault: delivered 0/8; demand 0.188 rad/s; realized mean/P90/max-useful 0.000/0.000/0.000; FRONT/SIDE/REAR 0.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 0.0/0.0; exposure attacks/hits/damage 0/0/0.0
+
+LIGHT TERRAIN
+OPEN: delivered 2/12; demand 1.109 rad/s; realized mean/P90/max-useful 0.416/0.480/0.561; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 23.3/9.7; exposure attacks/hits/damage 0/0/0.0
+OBSTACLE_ADJACENT: delivered 2/12; demand 1.109 rad/s; realized mean/P90/max-useful 0.263/0.423/0.653; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 11.1/7.4; exposure attacks/hits/damage 0/0/0.0
+BOUNDARY_ADJACENT: delivered 2/12; demand 1.109 rad/s; realized mean/P90/max-useful 0.498/0.731/2.627; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 23.4/10.7; exposure attacks/hits/damage 0/0/0.0
+CONGESTION: delivered 2/12; demand 1.109 rad/s; realized mean/P90/max-useful 0.406/0.458/0.483; FRONT/SIDE/REAR 100.0/0.0/0.0%; windows 15/30/60 0/0/0; translation used/forfeited 18.4/7.4; exposure attacks/hits/damage 0/0/0.0
+
+Crossover radii (lowest demand first): {"any":null,"atLeast15":null,"atLeast30":null,"atLeast60":null,"attack":null,"hit":null,"damage":null}
+Experimental only; invalid/undelivered cells are excluded from presentation conclusions.

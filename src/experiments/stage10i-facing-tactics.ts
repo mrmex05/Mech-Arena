@@ -15,6 +15,7 @@ import type { CombatantState } from "../domain/combatant.js";
 import { asId } from "../domain/ids.js";
 import { MatchPhase, type MatchConfiguration } from "../domain/match.js";
 import type { Vector2 } from "../domain/vector.js";
+import type { GameEvent } from "../domain/event.js";
 import { createStage10bConfiguration, EXPERIMENT_ACTIVE_TICKS, MEANINGFUL_FLANK_TICKS, STAGE10B_SPEEDS, STAGE10B_TURNS } from "./stage10b-flanking.js";
 import { stepExperimentalReverse,stepExperimentalSharedAuthority,type SharedAuthorityStepResult } from "./stage10e-reverse-navigation.js";
 import { constructValidatedRoute, type ValidatedRoute } from "./stage10h-route-validity.js";
@@ -96,6 +97,8 @@ export interface Stage10iSpec {
   readonly defenseModel?: Stage10iDefenseModel;
   readonly routeSource?: Stage10nRouteSource;
   readonly recoveryMode?: Stage10oRecoveryMode;
+  /** Experiment-only route geometry override; omitted by every historical and production caller. */
+  readonly experimentalOrbitRadius?: number;
 }
 
 interface RouteState { route: ValidatedRoute; points: readonly Vector2[]; index: number; createdTick: number; center: Vector2; targetFacing: number; previousPosition: Vector2; noProgress: number; }
@@ -130,8 +133,8 @@ function place(spec: Stage10iSpec, first: CombatantState, second: CombatantState
 }
 const requests = (a: CombatantState, b: CombatantState) => a.weaponGroups.map(g => ({ attackerId: a.id, targetId: b.id, weaponGroupId: g.id }));
 const routeCost = (r: ValidatedRoute) => r.candidates.filter(x => x.pathValid).reduce((s, x) => s + x.pathLength, 0);
-function makeRoute(match: any, actor: CombatantState, target: CombatantState, flank: Stage10iFlank, tick: number,routeSource:Stage10nRouteSource="EXISTING_STAGE10I_ROUTE"): RouteState | undefined {
-  const route = constructValidatedRoute(match.configuration.arena, actor.position!, actor.configuration.chassis.collisionRadius, target.position!, target.facingRadians!, flank);
+function makeRoute(match: any, actor: CombatantState, target: CombatantState, flank: Stage10iFlank, tick: number,routeSource:Stage10nRouteSource="EXISTING_STAGE10I_ROUTE",orbitRadius?:number): RouteState | undefined {
+  const route = constructValidatedRoute(match.configuration.arena, actor.position!, actor.configuration.chassis.collisionRadius, target.position!, target.facingRadians!, flank,orbitRadius);
   const points = routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?route.waypoints:route.waypoints.slice(0, STAGE10I_POLICY.shortRoutePoints);
   return route.constructible && points.length >= 3 ? { route, points, index: 0, createdTick: tick, center: { ...target.position! }, targetFacing: target.facingRadians!, previousPosition: { ...actor.position! }, noProgress: 0 } : undefined;
 }
@@ -149,8 +152,10 @@ export interface Stage10iObservation {
   readonly sharedAuthority?: Readonly<Pick<SharedAuthorityStepResult,"rotationFraction"|"translationFraction"|"availableTurn"|"actualTurn"|"availableTranslation"|"forfeitedTranslation">>;
 }
 export type Stage10iObserver = (sample: Readonly<Stage10iObservation>) => void;
+export interface Stage10iEventObservation { readonly event: GameEvent<unknown>; readonly attackerIndex?:0|1; readonly targetIndex?:0|1; readonly targetPresentationSector?:ArmorFacing; readonly targetNonFrontRun:number; }
+export type Stage10iEventObserver=(sample:Readonly<Stage10iEventObservation>)=>void;
 
-export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): Stage10iResult {
+export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver,eventObserver?:Stage10iEventObserver): Stage10iResult {
   const match = initializeMatch(configuration(spec), spec.terrain === "CONGESTION" ? 4 : 2, 8, true);
   while (match.phase !== MatchPhase.ACTIVE) stepMatch(match, { fireControlMode: "NONE" });
   const actors = match.combatants.filter(c => c.configuration.buildDefinitionId.startsWith("stage10i:combatant"));
@@ -168,7 +173,7 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
       const sector = classifyAttackFacing(target.position!, target.facingRadians!, actor.position!, actor.position!);
       const visible = hasDirectLineOfSight(match.configuration.arena, actor.position!, target.position!);
       if (localTick % STAGE10I_POLICY.decisionIntervalTicks === 0) {
-        if (!route && visible) { route = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick,spec.routeSource); if (route) d.routesConstructed++; }
+        if (!route && visible) { route = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick,spec.routeSource,spec.experimentalOrbitRadius); if (route) d.routesConstructed++; }
         const commitmentRemaining = Math.max(0, STAGE10I_POLICY.minimumCommitmentTicks - (match.tick - d.modeSince)), previousMode = d.mode;
         const decision = evaluateStage10iPolicy({ hasPerceivedTarget: visible || route !== undefined, distanceToTarget: visible ? distance(actor.position!, target.position!) : Infinity, ownMaximumSpeed: maximumSpeed(actor), currentSector: sector, routeAvailable: route !== undefined, routeCost: route ? routeCost(route.route) : Infinity, routeLength: route?.points.length ?? 0, ownFrontArmor: actor.armorSections.FRONT, ownRearArmor: actor.armorSections.REAR, commitmentRemaining, currentMode: d.mode });
         d.decisionTrace.push({ tick: match.tick, previousMode, mode: decision.mode, reason: decision.reason, perceivedTarget: visible || route !== undefined, targetRelativeSector: sector, routeAvailable: route !== undefined, routeCost: route ? routeCost(route.route) : null, routeLength: route?.points.length ?? 0, reverseSelected: decision.mode === "FACING_DEFENSE" && spec.reverseRatio > 0, reverseRatio: spec.reverseRatio, ...(route?.route.failure ? { terrainRejection: route.route.failure } : {}), commitmentRemaining });
@@ -179,7 +184,7 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
       route = routes[i];
       if (d.mode === "ANGULAR_ATTACK" && route) {
         const stale = stage10iRouteStaleness({ centerDisplacement: spec.routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?0:visible ? distance(route.center, target.position!) : 0, targetRotation: spec.routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?0:visible ? Math.abs(normalizeAngleRadians(target.facingRadians! - route.targetFacing)) : 0, ageTicks: spec.routeSource==="PRECONSTRUCTED_VALID_ANGULAR_ROUTE"?0:match.tick - route.createdTick, noProgressTicks: route.noProgress, routeValid: route.index < route.points.length });
-        if (stale) { d.routesRegenerated++; d.regenerationReasons[stale] = (d.regenerationReasons[stale] ?? 0) + 1; delete actor.navigation; routes[i] = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick,spec.routeSource); if (routes[i]) d.routesConstructed++; else { d.routeFailures++; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } }
+        if (stale) { d.routesRegenerated++; d.regenerationReasons[stale] = (d.regenerationReasons[stale] ?? 0) + 1; delete actor.navigation; routes[i] = makeRoute(match, actor, target, i === 0 ? spec.flank : spec.flank === "CW" ? "CCW" : "CW", match.tick,spec.routeSource,spec.experimentalOrbitRadius); if (routes[i]) d.routesConstructed++; else { d.routeFailures++; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } }
         const active = routes[i]; if (active) { const point = active.points[active.index]!; if (!actor.navigation || distance(actor.navigation.objective, point) > 1e-9) { if (!setMovementObjective(match, actor.id, point)) { d.routeFailures++; routes[i] = undefined; d.mode = "RECOVER_REASSESS"; d.modeSince = match.tick; } } }
       } else if (d.mode === "ENGAGE_FRONTALLY") setMovementObjective(match, actor.id, { ...target.position! });
       else if(d.mode==="FACING_DEFENSE"&&defenseModel==="ORDINARY_MOVEMENT_COUPLED")setMovementObjective(match,actor.id,{...target.position!});
@@ -204,7 +209,7 @@ export function runStage10i(spec: Stage10iSpec, observer?: Stage10iObserver): St
     stepThermal(match); const before = new Set(match.attacks.map((x: any) => x.id)); const intents = gatherFiringIntents(match, [...requests(first, second), ...requests(second, first)]); commitFiringIntents(match, intents);
     for (const attack of match.attacks.filter((x: any) => !before.has(x.id))) { const ai = attack.attackerId === first.id ? 0 : 1, ti = ai === 0 ? 1 : 0, face = classifyAttackFacing(pair[ti]![0].position!, pair[ti]![0].facingRadians!, attack.origin, attack.origin); ds[ai]!.shotsByMode[ds[ai]!.mode]++; ds[ti]!.incomingAttacks[face]++; }
     advanceAndResolveAttacks(match); finalizeCombatOutcome(match);
-    for (const event of match.events.slice(seen)) { const p = event.payload as any; const ai = p.attackerId === first.id ? 0 : p.attackerId === second.id ? 1 : -1, ti = p.targetId === first.id ? 0 : p.targetId === second.id ? 1 : -1; if (event.type === "ATTACK_HIT" && ai >= 0) { ds[ai]!.hitsByMode[ds[ai]!.mode]++; if (ti >= 0) ds[ti]!.incomingHits[p.facing as ArmorFacing]++; } if ((event.type === "ARMOR_DAMAGED" || event.type === "STRUCTURE_DAMAGED") && ai >= 0) { ds[ai]!.damageByMode[ds[ai]!.mode] += p.amountApplied; if (ti >= 0) (event.type === "ARMOR_DAMAGED" ? ds[ti]!.incomingArmorDamage : ds[ti]!.incomingStructureDamage)[p.facing as ArmorFacing] += p.amountApplied; } } seen = match.events.length;
+    for (const event of match.events.slice(seen)) { const p = event.payload as any; const ai = p.attackerId === first.id ? 0 : p.attackerId === second.id ? 1 : -1, ti = p.targetId === first.id ? 0 : p.targetId === second.id ? 1 : -1; if (event.type === "ATTACK_HIT" && ai >= 0) { ds[ai]!.hitsByMode[ds[ai]!.mode]++; if (ti >= 0) ds[ti]!.incomingHits[p.facing as ArmorFacing]++; } if ((event.type === "ARMOR_DAMAGED" || event.type === "STRUCTURE_DAMAGED") && ai >= 0) { ds[ai]!.damageByMode[ds[ai]!.mode] += p.amountApplied; if (ti >= 0) (event.type === "ARMOR_DAMAGED" ? ds[ti]!.incomingArmorDamage : ds[ti]!.incomingStructureDamage)[p.facing as ArmorFacing] += p.amountApplied; }if(eventObserver){const target=ti>=0?ds[ti]:undefined,sector=ti>=0?classifyAttackFacing(pair[ti]![0].position!,pair[ti]![0].facingRadians!,pair[ai>=0?ai:ti]![0].position!,pair[ai>=0?ai:ti]![0].position!):undefined;eventObserver(Object.freeze({event,...(ai>=0?{attackerIndex:ai as 0|1}:{}),...(ti>=0?{targetIndex:ti as 0|1}:{}),...(sector?{targetPresentationSector:sector}:{}),targetNonFrontRun:target?.mode==="FACING_DEFENSE"?Math.max(target.sideRun,target.rearRun):0}));}} seen = match.events.length;
   }
   const a = ds[0]!, b = ds[1]!, routeDenied = a.angularAttempts === 0 && (a.reasons.ROUTE_UNAVAILABLE ?? 0) > 0, won = a.longestSide >= MEANINGFUL_FLANK_TICKS || a.longestRear >= MEANINGFUL_FLANK_TICKS, defended = b.modeTicks.FACING_DEFENSE > 0;
   const counterplay = routeDenied ? "TERRAIN_DENIES_ROUTE" : won && defended ? "DEFENDER_LOSES_PRESENTATION" : won ? "ATTACKER_WINS_ANGLE" : a.routesRegenerated > 0 && a.routesCompleted === 0 ? "ATTACKER_ABANDONS" : defended && a.angularAttempts > 0 ? "DEFENDER_DENIES_ANGLE" : "AMBIGUOUS";
