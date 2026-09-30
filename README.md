@@ -104,7 +104,10 @@ npm run analyze:stage10n
 npm run analyze:stage10o
 npm run analyze:stage10p
 npm run analyze:stage10q
+npm run analyze:stage10r
 ```
+
+Stage 10R is the final diagnostic-only movement/facing evidence package. It replays the frozen Stage 10Q cells and measures radial/tangential motion, radius maintenance, turn demand, waypoint progress, frozen-route-center displacement, tactical exits, and sustained angular-rate thresholds. It does not add an orbit controller or change production gameplay.
 
 ## Deterministic replay contract
 

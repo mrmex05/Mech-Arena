@@ -192,6 +192,8 @@ Future telemetry observes events/snapshots without changing simulation state. Fu
 
 Passing unit tests is necessary but not sufficient. The simulator freezes only when eight autonomous mechs reliably finish deterministic FFA battles; behavior, heat, mobility, range control, targeting, and build identity are coherent; pathological stuck/dogpile/flicker states are absent; most normal battles are reasonably near the 60-120 second target; headless batches and replayable telemetry diagnose failures; and controlled visual review supports the intended experience. Then, and only then, create `MECH_SIM_V01_BASELINE` and stop adding simulator scope.
 
+Stage 10R is the final planned diagnostic movement/facing evidence package, not production authority. The unchanged Stage 10Q route and shared defense are observed to determine executable Light angular capability. The analysis must not be interpreted as approval for reverse, strafe, orbit, speed/turn tuning, or AI integration.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

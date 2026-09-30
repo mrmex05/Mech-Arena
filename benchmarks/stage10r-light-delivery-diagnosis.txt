@@ -1,0 +1,18 @@
+Stage 10R — Light Angular-Challenge Delivery Diagnosis
+Analysis hash: eb13fb628c0495c34f621836f0babb289a13b632233e664740b3d962c9fb9420
+Production control: 0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67
+Representative repeat: ae9ec2929b62a122ff7ea882bb9d1a811117f8ee63d9b8625098c116459873b4
+Runs: 52 (48 Light; 4 Medium control)
+
+LIGHT CAPABILITY ENVELOPE
+radius 4: all terrain delivered 0/8; angular mean 0.239; sustained 15/30/60/120 1.40/0.75/0.25/0.00 rad/s; tangential efficiency 25.9%; radius-band 1.6%; turn-limited 5085; waypoint transitions 15; route regenerations 0; tactical exits 6 | open delivered 0/2; angular mean 0.090; sustained 15/30/60/120 0.00/0.00/0.00/0.00 rad/s; tangential efficiency 13.3%; radius-band 0.0%; turn-limited 1361; waypoint transitions 11; route regenerations 0; tactical exits 2
+radius 5: all terrain delivered 0/8; angular mean 0.227; sustained 15/30/60/120 1.00/0.50/0.00/0.00 rad/s; tangential efficiency 27.5%; radius-band 2.0%; turn-limited 4745; waypoint transitions 28; route regenerations 0; tactical exits 7 | open delivered 0/2; angular mean 0.127; sustained 15/30/60/120 0.50/0.50/0.00/0.00 rad/s; tangential efficiency 16.9%; radius-band 0.0%; turn-limited 1155; waypoint transitions 15; route regenerations 0; tactical exits 2
+radius 6: all terrain delivered 0/8; angular mean 0.175; sustained 15/30/60/120 0.75/0.75/0.00/0.00 rad/s; tangential efficiency 22.8%; radius-band 0.0%; turn-limited 4773; waypoint transitions 34; route regenerations 0; tactical exits 9 | open delivered 0/2; angular mean 0.126; sustained 15/30/60/120 0.75/0.75/0.00/0.00 rad/s; tangential efficiency 19.6%; radius-band 0.0%; turn-limited 1546; waypoint transitions 16; route regenerations 0; tactical exits 2
+radius 8: all terrain delivered 0/8; angular mean 0.153; sustained 15/30/60/120 0.50/0.50/0.00/0.00 rad/s; tangential efficiency 24.1%; radius-band 0.4%; turn-limited 4532; waypoint transitions 44; route regenerations 0; tactical exits 12 | open delivered 0/2; angular mean 0.131; sustained 15/30/60/120 0.50/0.25/0.00/0.00 rad/s; tangential efficiency 22.9%; radius-band 0.0%; turn-limited 1210; waypoint transitions 14; route regenerations 0; tactical exits 2
+radius 12: all terrain delivered 0/8; angular mean 0.188; sustained 15/30/60/120 0.50/0.50/0.25/0.25 rad/s; tangential efficiency 37.2%; radius-band 6.6%; turn-limited 3636; waypoint transitions 48; route regenerations 0; tactical exits 11 | open delivered 0/2; angular mean 0.148; sustained 15/30/60/120 0.25/0.25/0.00/0.00 rad/s; tangential efficiency 33.5%; radius-band 1.9%; turn-limited 1092; waypoint transitions 12; route regenerations 0; tactical exits 3
+radius 16: all terrain delivered 8/8; angular mean 0.377; sustained 15/30/60/120 1.75/1.75/0.50/0.25 rad/s; tangential efficiency 77.6%; radius-band 47.0%; turn-limited 1037; waypoint transitions 100; route regenerations 7; tactical exits 22 | open delivered 2/2; angular mean 0.415; sustained 15/30/60/120 0.50/0.50/0.50/0.25 rad/s; tangential efficiency 91.5%; radius-band 63.3%; turn-limited 238; waypoint transitions 37; route regenerations 2; tactical exits 8
+
+MEDIUM OPEN R12/R16 CONTROL: delivered 4/4; angular mean 0.331; sustained 15/30/60/120 0.50/0.50/0.25/0.25 rad/s; tangential efficiency 82.9%; radius-band 32.1%; turn-limited 541; waypoint transitions 63; route regenerations 4; tactical exits 9
+
+Causal categories are multi-label observational attribution; route centers remain frozen in the Stage 10N/Q preconstructed route.
+No production behavior, identity, RNG, event, or telemetry contract changed.

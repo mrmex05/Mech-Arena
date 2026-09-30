@@ -241,3 +241,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stage 10P did not establish whether its challenge exceeded the defender's physical facing capacity.
 - **Status:** IMPLEMENTED as experimental evidence only.
 - **Consequences:** Route construction succeeded for all Light cells, but only 8/48 Light cells delivered the requested demand while shared defense was concurrently active, all at radius 16. Those cells retained 100% FRONT and paid 35.2 of 111.4 units of shared-budget translation opportunity. Higher-demand route-valid cells failed the realized-rate qualification, so the current harness cannot resolve the strongest Light-versus-Assault physical relationship. No production decision is approved.
+
+## Stage 10R: diagnose Light angular-challenge delivery
+
+- **Decision:** Freeze the Stage 10Q route and Stage 10P defense, then add read-only execution analysis for radial/tangential velocity, radius maintenance, turn-limited movement, waypoint transitions, route-center displacement, tactical exits, and sustained angular-rate thresholds.
+- **Reason:** Geometrically valid close-radius routes did not deliver their requested demand, so theoretical speed/radius was not evidence of executable capability.
+- **Status:** IMPLEMENTED as diagnostic evidence only.
+- **Consequences:** Smaller requested radii did not increase sustained delivery. Close cells spent little time near the requested radius and combined turn-limited forward locomotion, radial correction, frozen-center/defender separation, waypoint execution, and tactical exits. No production movement or balance decision is implemented.

@@ -82,6 +82,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Facing-recovery authority isolation | DIAGNOSTIC | Stage 10O paired recovery-mode controls; no production integration. |
 | Shared turn/translation authority | DIAGNOSTIC | Stage 10P finite-budget controller and dual validity analysis; no production integration. |
 | Angular-demand threshold isolation | DIAGNOSTIC | Stage 10Q orbit-radius ladder with delivered-demand qualification; no production integration. |
+| Light angular-delivery diagnosis | DIAGNOSTIC | Stage 10R read-only radial/tangential, radius, turn, waypoint, route-motion, and sustained-demand analysis; no new controller. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |
 | Bounties | FUTURE | Rewards only; cannot influence targeting. |
