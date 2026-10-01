@@ -255,3 +255,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Stages 8–10 separate path correctness, mobility, route feasibility, facing authority, and delivered angular pressure sufficiently to select architecture without further movement experiments.
 - **Status:** IMPLEMENTED; SEPARATE BASELINE CERTIFICATION/TAG PENDING.
 - **Consequences:** Production now contains clean generic tactical policy, copied perceived facing, reachable finite angular candidates, and shared turn/translation authority. Stage 10 modules remain experiment-only. Reverse, strafe, pilot skill, flank bonuses, balance tuning, and perfect orbit remain deferred/rejected. The Combat Baseline tag still waits for its separate certification stage.
+
+## Combat Baseline v0.1 certification
+
+- **Decision:** Certify the frozen production movement/facing contract after correcting progress detection that treated deliberate facing-authority cost as route-solvable blockage. Preserve collision rejection and all balance values.
+- **Evidence:** The repeated 1,000-seed hash is `ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481`: 958 victories, 42 zero-survivor finishes, no hard timeout, and no pathfinding failure. Progress deficits fell from 517,388 diagnostic ticks to 12,335; replans fell from 4,265 to 30, all changed-route and followed by useful progress; equivalent replans fell to zero. Forty corrected sparse scenarios completed without timeout.
+- **Sparse-timeout finding:** The integration harness removed participants before deployment, after which authoritative activation restored them. The reported sparse timeouts therefore came from a mislabeled harness setup, not a production-reachable deadlock. Participant removal now occurs after activation and before the first active gameplay tick.
+- **Consequences:** Simulator identity is `0.1.0-combat-baseline-v01`; rules identity is `mech-rules-v0.1-combat-baseline-v01`; the normalized rules hash remains unchanged because no configuration or tuning changed. Renderer foundation work is authorized after the certification tag.

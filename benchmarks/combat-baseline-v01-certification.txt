@@ -1,0 +1,32 @@
+Combat Baseline v0.1 Certification
+
+100-seed hash: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+1,000-seed hash: ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481
+Independent repeat: ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481
+Diagnostic hash: 6631bc2041ed2a7a28b5af0299a92e1124f3d0e6ec25a9e66101708d3b43d34f
+Sparse hash: ae92eae6059f8e82d5cfb2383f96479115a9ed170ef0884b1c3e488ed98f456c
+
+Outcomes: 958 victories, 42 zero-survivor, 0 timeout
+Duration: mean 24.83s, median 23.36s, P90 35.32s, P95 44.00s, max 112.55s
+Path failures: 0
+
+Progress-deficit ticks: 12335
+Attribution: {"PHYSICAL_OR_CLEARANCE":7606,"OTHER_INSUFFICIENT_PROGRESS":1340,"ANGULAR_POSITIONING":2201,"RECOVER_REASSESS":416,"FACING_AUTHORITY_SACRIFICE":766,"FACING_PRESERVATION":6}
+Replans: 30; equivalent 0; changed 30; useful-after 30
+Facing translation forfeited: 24003.834
+Actual translation: 150024.942
+Requested movement ticks: 3004353
+Pathologies: {"equivalentReplanChains":0,"zeroDisplacementOver180":391,"rapidModeSwitches":147,"angularRecoverLoops":40,"facingRecoverLoops":429}
+
+Mode ticks: {"FRONTAL_ENGAGEMENT":1518321,"ANGULAR_POSITIONING":444164,"FACING_PRESERVATION":2128399,"RECOVER_REASSESS":1243068}
+Mode transitions: 25511; rapid: 147
+Angular attempts: 2864; recoveries: 9900
+Presentation: {"FRONT":3631129,"LEFT":403350,"RIGHT":405667,"REAR":31096}
+Combat: {"volleys":68203,"attacks":260966,"hits":156597,"armorDamage":388664.06666666665,"structureDamage":270724.66666666674,"destructions":0}
+
+Sparse corrected runs: 40; timeouts 0; classification HARNESS_ARTIFACT
+Performance: 276.26 matches/min with observer enabled
+Gates: typecheck PASS; full suite 293/293; determinism 9/9; Math.random 1/1; build PASS; diff check PASS
+
+Decision: PASS
+Renderer handoff: authorized after tag; simulation remains authoritative.

@@ -194,7 +194,7 @@ Passing unit tests is necessary but not sufficient. The simulator freezes only w
 
 Stage 10R is the final diagnostic movement/facing evidence package. Production facing integration subsequently implemented the frozen contract without reverse, strafe, orbit, speed/turn tuning, or balance changes. The same generic policy operates across builds; navigation remains authoritative and facing correction forfeits translation through finite shared opportunity.
 
-The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Directional armor, unequal chassis mobility, forward-coupled locomotion, capability-driven angular intent, and physically costly facing defense are implemented. Stage 10P's concept was reimplemented at production AI/movement boundaries; experimental controllers remain isolated. Reverse, strafe, perfect orbit, pilot skill, flank bonuses, and balance tuning remain deferred or rejected. No baseline tag exists until the separate certification stage passes.
+The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Directional armor, unequal chassis mobility, forward-coupled locomotion, capability-driven angular intent, and physically costly facing defense are implemented and certified. Stage 10P's concept was reimplemented at production AI/movement boundaries; experimental controllers remain isolated. Certification corrected progress detection so intentional facing-authority sacrifice and facing-directed static rejection do not masquerade as route-solvable blockage. Reverse, strafe, perfect orbit, pilot skill, flank bonuses, and balance tuning remain deferred or rejected.
 
 ## Deferred product systems
 

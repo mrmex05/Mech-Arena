@@ -124,4 +124,8 @@ The visual combat sandbox may begin after production movement/facing integration
 - stable combat pipeline; and
 - passed baseline certification.
 
-At that point create/tag **Combat Baseline v0.1**. Do not create the tag during this decision freeze. Final balance, pilot skill, progression, livestream integration, persistence, and accounts are not prerequisites for renderer work.
+Certification passed under the dedicated certification stage and authorizes the canonical `combat-baseline-v0.1` tag. Final balance, pilot skill, progression, livestream integration, persistence, and accounts are not prerequisites for renderer work.
+
+## Certification record
+
+The authoritative record is `benchmarks/combat-baseline-v01-certification.{json,txt}`. The corrected 100-seed hash is `c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf`; two independent 1,000-seed runs reproduce `ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481`. No balance value changed. Certification found and corrected progress accounting that conflated physical facing cost with replan-worthy blockage; it also proved prior sparse timeouts were a harness setup artifact.

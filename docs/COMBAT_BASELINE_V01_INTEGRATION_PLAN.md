@@ -147,3 +147,9 @@ The integration is authoritative gameplay behavior and should advance the simula
 - Renderer, art production, accounts, progression, persistence, economy, or livestream integration.
 - Balance conclusions or required win rates.
 - Creation of the Combat Baseline v0.1 tag before certification passes.
+
+## Certification completion
+
+The bounded integration is certified. The final simulator/rules identities are `0.1.0-combat-baseline-v01` and `mech-rules-v0.1-combat-baseline-v01`; the normalized rules configuration hash remains `4baaa26047c3326b9c0d0e3d9de8bb6d7318d40ef40938f909742637c84b30e8`. The certification correction changes only authoritative progress/replan behavior: deliberate shared-authority translation sacrifice no longer accumulates false blockage, and static rejection caused by facing/path divergence no longer requests an equivalent route that cannot resolve it. Navigation and collision remain authoritative.
+
+The repeated 1,000-seed cohort hash is `ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481`; it has no hard timeout, no pathfinding failure, no equivalent-route replan, and 30 changed-route replans that all restore useful progress. The plan is complete; subsequent work begins with the visual combat sandbox/renderer foundation and must consume authoritative simulation output.
