@@ -17,7 +17,7 @@ test("positioning approaches, retreats, and uses remembered position", () => {
   const actor = match.combatants[0]!; const target = match.combatants[1]!;
   placePair(actor, target, 60);
   actor.ai.currentTargetId = target.id;
-  actor.ai.targetMemories = [{ targetId: target.id, lastKnownPosition: { ...target.position! }, lastKnownVelocity: { x: 0, y: 0 }, lastVisibleTick: match.tick, expiresTick: match.tick + 120 }];
+  actor.ai.targetMemories = [{ targetId: target.id, lastKnownPosition: { ...target.position! }, lastKnownVelocity: { x: 0, y: 0 }, lastKnownFacingRadians: target.facingRadians ?? 0, lastVisibleTick: match.tick, expiresTick: match.tick + 120 }];
   stepBalancedPositioning(match, new Set([actor.id]));
   assert.equal(actor.ai.positioningMode, "APPROACH");
   const objective = { ...actor.ai.movementObjective! };

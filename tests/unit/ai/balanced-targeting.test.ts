@@ -65,7 +65,7 @@ test("loadout utility is mathematical expectation and independent of chassis lab
 test("unreachable remembered position has zero accessibility without mutating navigation", () => {
   const match = controlled(2); const observer = match.combatants[0]!;
   observer.position = { x: -15, y: 0 };
-  const memory: TargetMemory = { targetId: match.combatants[1]!.id, lastKnownPosition: { x: 0, y: 0 }, lastKnownVelocity: { x: 0, y: 0 }, lastVisibleTick: match.tick - 1, expiresTick: match.tick + 10 };
+  const memory: TargetMemory = { targetId: match.combatants[1]!.id, lastKnownPosition: { x: 0, y: 0 }, lastKnownVelocity: { x: 0, y: 0 }, lastKnownFacingRadians: 0, lastVisibleTick: match.tick - 1, expiresTick: match.tick + 10 };
   const score = scoreKnownTarget(match, observer, memory);
   assert.equal(score.accessibility, 0);
   assert.equal(observer.navigation, undefined);
@@ -77,11 +77,13 @@ test("Balanced targeting source contains no chassis or benchmark policy branches
     assert.equal(source.includes(forbidden), false, forbidden);
   }
   assert.deepEqual(Object.keys(BALANCED_AI_CONFIG).sort(), [
-    "accessibilityWeight", "commitmentSeconds", "decisionIntervalSeconds", "envelopeSampleStepWorldUnits",
-    "hotMaximumFiringChance", "hotMinimumFiringChance", "incomingThreatBonus", "loadoutUtilityWeight",
+    "accessibilityWeight", "angularAdvantageWeight", "angularCandidateOffsetsRadians", "angularLosWeight",
+    "angularPathEfficiencyWeight", "commitmentSeconds", "decisionIntervalSeconds", "envelopeSampleStepWorldUnits",
+    "facingPreservationArmorDeficitFraction", "hotMaximumFiringChance", "hotMinimumFiringChance", "incomingThreatBonus", "loadoutUtilityWeight",
     "objectiveChangeToleranceWorldUnits", "positioningAngularOffsetsRadians", "preferredEnvelopeUtilityFraction",
-    "recentAttackEvidenceSeconds", "scoreTieEpsilon", "searchPointPolicyVersion", "targetMemorySeconds",
-    "targetSwitchMargin", "threatCooldownSeconds", "threatDistance", "threatUrgencyMargin",
-    "travelEfficiencyWeight",
+    "recentAttackEvidenceSeconds", "scoreTieEpsilon", "searchPointPolicyVersion",
+    "tacticalCommitmentSeconds", "tacticalNoProgressTicks", "tacticalStaleSeconds",
+    "tacticalTargetDisplacementWorldUnits", "tacticalTargetFacingChangeRadians", "targetMemorySeconds",
+    "targetSwitchMargin", "threatCooldownSeconds", "threatDistance", "threatUrgencyMargin", "travelEfficiencyWeight",
   ]);
 });

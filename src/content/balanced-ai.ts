@@ -19,6 +19,16 @@ export interface BalancedAiConfiguration {
   readonly hotMinimumFiringChance: number;
   readonly hotMaximumFiringChance: number;
   readonly searchPointPolicyVersion: "arena-spawns-v1";
+  readonly tacticalCommitmentSeconds: number;
+  readonly tacticalStaleSeconds: number;
+  readonly tacticalTargetDisplacementWorldUnits: number;
+  readonly tacticalTargetFacingChangeRadians: number;
+  readonly tacticalNoProgressTicks: number;
+  readonly angularCandidateOffsetsRadians: readonly number[];
+  readonly angularAdvantageWeight: number;
+  readonly angularLosWeight: number;
+  readonly angularPathEfficiencyWeight: number;
+  readonly facingPreservationArmorDeficitFraction: number;
 }
 
 export const BALANCED_AI_CONFIG: BalancedAiConfiguration = Object.freeze({
@@ -42,4 +52,14 @@ export const BALANCED_AI_CONFIG: BalancedAiConfiguration = Object.freeze({
   hotMinimumFiringChance: 0.35,
   hotMaximumFiringChance: 0.55,
   searchPointPolicyVersion: "arena-spawns-v1",
+  tacticalCommitmentSeconds: 1,
+  tacticalStaleSeconds: 3,
+  tacticalTargetDisplacementWorldUnits: 4,
+  tacticalTargetFacingChangeRadians: Math.PI / 6,
+  tacticalNoProgressTicks: 60,
+  angularCandidateOffsetsRadians: Object.freeze([Math.PI / 2, -Math.PI / 2, 3 * Math.PI / 4, -3 * Math.PI / 4]),
+  angularAdvantageWeight: 0.3,
+  angularLosWeight: 0.35,
+  angularPathEfficiencyWeight: 0.35,
+  facingPreservationArmorDeficitFraction: 0.15,
 });

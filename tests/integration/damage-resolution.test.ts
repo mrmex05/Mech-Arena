@@ -219,6 +219,6 @@ test("scripted eight-combatant production firing reaches deterministic combat vi
   assert.equal(first.finalHash, second.finalHash);
   assert.equal(first.match.tick, 1520);
   assert.equal(first.match.rngDrawCount, 21);
-  assert.equal(first.eventHash, "35e6b33d09e304e7c544bf4963decab44458b78b9701854d64fae50f11b7ba0f");
-  assert.equal(first.finalHash, "44fe88b420aaab968386007164ed177e340d1bddaa95e0d3de62d00cce23aaee");
+  assert.equal(first.eventHash, "bd4a6bb2783153b7e4ac243010c578baf68665ade5c22fb3d368403f85e9db32");
+  assert.equal(first.finalHash, "b6135f6a1867fd23008e837c0d4643cdb358bc0eb918c203133c4dd1c7fadf12");
 });

@@ -192,9 +192,9 @@ Future telemetry observes events/snapshots without changing simulation state. Fu
 
 Passing unit tests is necessary but not sufficient. The simulator freezes only when eight autonomous mechs reliably finish deterministic FFA battles; behavior, heat, mobility, range control, targeting, and build identity are coherent; pathological stuck/dogpile/flicker states are absent; most normal battles are reasonably near the 60-120 second target; headless batches and replayable telemetry diagnose failures; and controlled visual review supports the intended experience. Then, and only then, create `MECH_SIM_V01_BASELINE` and stop adding simulator scope.
 
-Stage 10R is the final planned diagnostic movement/facing evidence package, not production authority. The unchanged Stage 10Q route and shared defense are observed to determine executable Light angular capability. The analysis must not be interpreted as approval for reverse, strafe, orbit, speed/turn tuning, or AI integration.
+Stage 10R is the final diagnostic movement/facing evidence package. Production facing integration subsequently implemented the frozen contract without reverse, strafe, orbit, speed/turn tuning, or balance changes. The same generic policy operates across builds; navigation remains authoritative and facing correction forfeits translation through finite shared opportunity.
 
-The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Directional armor, unequal chassis mobility, forward-coupled locomotion, capability-driven angular intent, and physically costly facing defense are accepted design. The Stage 10P finite shared-opportunity concept must be reimplemented cleanly at production AI/movement boundaries; experimental controllers remain isolated. Reverse, strafe, perfect orbit, pilot skill, flank bonuses, and balance tuning remain deferred or rejected. No baseline tag exists until integration and certification pass.
+The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Directional armor, unequal chassis mobility, forward-coupled locomotion, capability-driven angular intent, and physically costly facing defense are implemented. Stage 10P's concept was reimplemented at production AI/movement boundaries; experimental controllers remain isolated. Reverse, strafe, perfect orbit, pilot skill, flank bonuses, and balance tuning remain deferred or rejected. No baseline tag exists until the separate certification stage passes.
 
 ## Deferred product systems
 
@@ -202,4 +202,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 
 ## Deterministic configuration identity
 
-Simulator and rules version labels identify Stage 8D; diagnostic content remains Stage 5B. The normalized rules configuration hash remains `e9d3b74d3dd26db166c0539cf47d09625c0ea3a73605a2653427e6cfede07574` because no tuning/configuration value changed. Events remain `mech-events-v5`.
+Simulator identity is `0.1.0-combat-baseline-facing`; rules identity is `mech-rules-v0.1-combat-baseline-facing`. Diagnostic content, arena, RNG, replay, telemetry, and event schemas retain their established identities because their contracts did not change. New tactical configuration participates explicitly in the normalized rules hash. Historical hashes remain evidence for their historical identities.

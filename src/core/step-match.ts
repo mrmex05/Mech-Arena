@@ -12,6 +12,7 @@ import { stepBalancedTargeting } from "../ai/balanced-targeting.js";
 import { stepBalancedPositioning } from "../ai/balanced-positioning.js";
 import { gatherBalancedFiringIntents } from "../ai/balanced-fire-control.js";
 import { stepBalancedSearch } from "../ai/balanced-search.js";
+import { stepBalancedTactics } from "../ai/balanced-tactics.js";
 import { finalizeTelemetry, samplePostResolutionTelemetry } from "../telemetry/accumulator.js";
 
 export const APPROVED_FUTURE_TICK_PHASES = Object.freeze([
@@ -89,6 +90,7 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
   const tacticalIds = new Set(match.combatants.filter((item) => item.lifecycle === "ACTIVE" && match.tick >= item.ai.nextDecisionTick).map((item) => item.id));
   stepBalancedTargeting(match);
   if (mode === "BALANCED_AUTONOMOUS") {
+    stepBalancedTactics(match, tacticalIds);
     stepBalancedSearch(match, tacticalIds);
     stepBalancedPositioning(match, tacticalIds);
   }

@@ -69,6 +69,10 @@ Rear exposure should emerge from geometry and circumstance: target fixation or s
 
 The Stage 10P formula is evidence for this design direction, not frozen production code or necessarily the final production allocation formula.
 
+### Production integration status
+
+The subsequent production stage implemented a clean finite shared-opportunity resolver. Tactical facing intent is resolved in `arena/movement.ts`; normalized rotation demand consumes the same per-tick authority that would otherwise permit forward translation. Chassis turn rate and speed remain hard bounds, navigation/collision remain authoritative, and ordinary movement without tactical facing intent retains its prior contract. This status note does not retroactively alter the frozen decision or Stage 10 evidence.
+
 ## Balanced tactical contract
 
 The future production tactical layer should express concepts equivalent to:
@@ -106,7 +110,7 @@ Directional armor is expected to be more tactically expressive in multi-attacker
 | Stage 10R observer/analyzer | **C — diagnostic only** | It is read-only evidence and may support later validation, not runtime decisions. |
 | Stage 10J/K corrected role attribution | **D — historical/diagnostic** | Preserve as provenance for correct analysis ownership; no runtime role system is implied. |
 
-No Stage 10 experimental module is currently imported by production runtime code.
+No Stage 10 experimental module is currently imported by production runtime code. Production integration preserved that boundary: Stage 10P was reused as a concept, while Stage 10H/I informed stable candidates and tactical lifecycles without code promotion.
 
 ## Renderer handoff
 
@@ -121,4 +125,3 @@ The visual combat sandbox may begin after production movement/facing integration
 - passed baseline certification.
 
 At that point create/tag **Combat Baseline v0.1**. Do not create the tag during this decision freeze. Final balance, pilot skill, progression, livestream integration, persistence, and accounts are not prerequisites for renderer work.
-

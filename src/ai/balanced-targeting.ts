@@ -62,6 +62,7 @@ function updatePerception(match: MatchState, observer: CombatantState, refreshVi
         targetId: enemy.id,
         lastKnownPosition: { ...enemy.position },
         lastKnownVelocity: { ...(enemy.velocity ?? { x: 0, y: 0 }) },
+        lastKnownFacingRadians: enemy.facingRadians ?? 0,
         lastVisibleTick: match.tick,
         expiresTick: match.tick + duration,
       };

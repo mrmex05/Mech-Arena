@@ -18,7 +18,9 @@ import { normalizeArenaDefinition } from "../arena/normalization.js";
 import { hashArenaDefinition } from "../arena/arena-hash.js";
 
 export const STAGE10B_SCHEMA = "stage10b-flanking-analysis-v1" as const;
-export const STAGE10B_CONTROL_HASH = "0adf6525636af2934baf8eea9cfb45d71a9562fe5dca098000e3db75e11cbb67";
+// Current production control. Historical Stage 10 artifacts retain the earlier
+// directional-only control hash in their committed reports.
+export const STAGE10B_CONTROL_HASH = "3c846be32413b75976362555fcbe8610c15d29e321b00741485872c54769826b";
 export const STAGE10B_SPEEDS = Object.freeze([{ id: "assault", value: 4 }, { id: "medium", value: 8 }, { id: "light", value: 10 }] as const);
 export const STAGE10B_TURNS = Object.freeze([{ id: "assault", value: 4 }, { id: "medium", value: 8 }, { id: "light", value: 10 }] as const);
 export const STAGE10B_TRANSITIONS = Object.freeze([

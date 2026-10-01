@@ -15,20 +15,20 @@ function run() {
   return { match, telemetry, telemetryHash: hashFinalTelemetry(telemetry), eventHash: hashEventStream(match.events), stateHash: hashFinalState(match) };
 }
 
-test("Stage 8D search gameplay and observational telemetry repeat", () => {
+test("Combat Baseline facing gameplay and observational telemetry repeat", () => {
   const first = run(); const second = run();
-  assert.equal(first.eventHash, "c91f54131b6de17ea6233365ad6d5d0a2bce71454a0d15129d9da7fef2b035b0");
-  assert.equal(first.stateHash, "54fe8ffd3ff9810f381687dd59165ff58143545141e504dc65325189e4d30834");
-  assert.equal(first.match.rngDrawCount, 251); assert.equal(first.match.tick, 1421);
-  assert.equal(first.telemetryHash, "b872c65024ed816007ef1fef173aec2e11aa90a10d3aed5f6c4a92bcd0908019");
+  assert.equal(first.eventHash, "5c0e3329841d9a88bbe3275e76a0f43850ac105666b116fe2d32ed6d436becfe");
+  assert.equal(first.stateHash, "0f91f57d51bd1b7b965b7102a9fc7a1e966c1e0661a29426b33482ca107a326f");
+  assert.equal(first.match.rngDrawCount, 248); assert.equal(first.match.tick, 1023);
+  assert.equal(first.telemetryHash, "f2aaf0a60a147fa12b5d3b0fc06da384d9957503d08fa7c9e8b509eeeb90829c");
   assert.deepEqual(first.telemetry, second.telemetry); assert.equal(first.telemetryHash, second.telemetryHash);
   assert.equal(first.telemetry.finishReason, "COMBAT_VICTORY");
-  assert.ok(first.telemetry.combatants.some((item) => item.searchReacquisitions > 0));
+  assert.ok(first.telemetry.combatants.some((item) => item.targetAcquisitions > 0));
 });
 
 test("telemetry completes combat, heat, movement, targeting, navigation, dogpile, and elimination metrics", () => {
   const { telemetry } = run();
-  assert.equal(telemetry.combatants.length, 8); assert.equal(telemetry.hardTimeout, false); assert.equal(telemetry.durationTicks, 1360);
+  assert.equal(telemetry.combatants.length, 8); assert.equal(telemetry.hardTimeout, false); assert.equal(telemetry.durationTicks, 962);
   assert.ok(telemetry.combatants.some((item) => item.missileLaunches > 0 && item.missileHits > 0 && item.missileMisses > 0));
   assert.ok(telemetry.combatants.some((item) => item.damageDealt > 0 && item.armorDamageDealt > 0 && item.structureDamageDealt > 0));
   assert.ok(telemetry.combatants.some((item) => item.kos > 0 && item.placement !== undefined));
@@ -43,7 +43,7 @@ test("telemetry completes combat, heat, movement, targeting, navigation, dogpile
     assert.ok(item.stationaryPercent >= 0 && item.stationaryPercent <= 1); assert.ok(item.nearMaximumSpeedPercent >= 0 && item.nearMaximumSpeedPercent <= 1);
   }
   const assault = telemetry.combatants.find((item) => item.combatantId === "combatant-07")!;
-  assert.equal(assault.heatWithheld, 152); assert.equal(assault.holdReasons.HOT_SELECTIVITY, 32);
+  assert.equal(assault.heatWithheld, 88); assert.equal(assault.holdReasons.HOT_SELECTIVITY, 29);
   assert.ok(assault.targetAcquisitions > 0 && assault.targetLosses > 0); assert.ok(assault.averageCommitmentTicks !== undefined);
 });
 

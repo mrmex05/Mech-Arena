@@ -1,0 +1,23 @@
+import { writeFileSync } from "node:fs";
+import { performance } from "node:perf_hooks";
+import { runStandardBatch } from "../headless/batch-runner.js";
+import { aggregateBatch } from "../reporting/aggregate.js";
+import { experimentalMatchConfiguration, facingResultsHash, FACING_INTEGRATION_REPORT_SCHEMA, observeFacingMatch } from "../reporting/facing-integration.js";
+import { VERSION_IDENTITIES } from "../content/versions.js";
+
+const seeds = Array.from({ length: 8 }, (_, index) => (0xc0b00000n + BigInt(index)).toString(16).padStart(16, "0"));
+const pairings = [["light-skirmisher", "assault-brawler"], ["medium-generalist", "assault-brawler"], ["light-skirmisher", "light-skirmisher"], ["assault-brawler", "assault-brawler"]] as const;
+const scenarios = pairings.flatMap((builds) => seeds.map((seed) => observeFacingMatch(experimentalMatchConfiguration(seed, builds), 2)));
+const multi = seeds.map((seed) => observeFacingMatch(experimentalMatchConfiguration(seed, ["light-skirmisher", "medium-generalist", "assault-brawler"]), 3));
+const started = performance.now();
+const prefix = runStandardBatch({ count: 100, startSeed: "0000000000000000" });
+const validation = runStandardBatch({ count: 1000, startSeed: "0000000000000000" });
+const elapsedSeconds = (performance.now() - started) / 1000;
+const aggregate = aggregateBatch(validation.matches);
+const deterministic = { schema: FACING_INTEGRATION_REPORT_SCHEMA, versions: VERSION_IDENTITIES, prefixHash: prefix.deterministicHash, validationHash: validation.deterministicHash, scenarios, multiAttacker: multi, scenarioHash: facingResultsHash([...scenarios, ...multi]) };
+const report = { deterministic, performance: { elapsedSeconds, matchesPerMinute: 1100 / elapsedSeconds * 60 }, validation: aggregate };
+writeFileSync("benchmarks/combat-baseline-v01-facing-integration.json", `${JSON.stringify(report, null, 2)}\n`);
+const modeTotals = Object.fromEntries(Object.keys(scenarios[0]!.modeTicks).map((mode) => [mode, [...scenarios, ...multi].reduce((sum, row) => sum + row.modeTicks[mode as keyof typeof row.modeTicks], 0)]));
+const text = `Combat Baseline v0.1 Production Facing Integration\n\nIdentity\n- simulator: ${VERSION_IDENTITIES.simulatorVersion}\n- rules: ${VERSION_IDENTITIES.rulesVersion}\n- 100-seed hash: ${prefix.deterministicHash}\n- 1000-seed hash: ${validation.deterministicHash}\n- certification scenario hash: ${deterministic.scenarioHash}\n\nValidation\n- matches: ${aggregate.matchCount}\n- combat victories: ${aggregate.outcomes.combatVictory}\n- zero survivors: ${aggregate.outcomes.zeroSurvivor}\n- hard timeouts: ${aggregate.outcomes.hardTimeout}\n- pathfinding failures: ${aggregate.builds.reduce((sum, build) => sum + build.pathFailures, 0)}\n- mean duration: ${aggregate.durations.mean.toFixed(2)} seconds\n- matches/minute: ${report.performance.matchesPerMinute.toFixed(2)}\n\nCertification scenarios\n- paired 1v1 runs: ${scenarios.length}\n- multi-attacker runs: ${multi.length}\n- mode ticks: ${JSON.stringify(modeTotals)}\n- angular attempts: ${[...scenarios, ...multi].reduce((sum, row) => sum + row.angularAttempts, 0)}\n- recoveries: ${[...scenarios, ...multi].reduce((sum, row) => sum + row.recoveries, 0)}\n- attacks while maneuvering: ${[...scenarios, ...multi].reduce((sum, row) => sum + row.attacksWhileManeuvering, 0)}\n- hits while maneuvering: ${[...scenarios, ...multi].reduce((sum, row) => sum + row.hitsWhileManeuvering, 0)}\n- scenario path failures: ${[...scenarios, ...multi].reduce((sum, row) => sum + row.pathFailures, 0)}\n\nNotes\n- Production combat, heat, damage, directional armor, collision, and navigation remain authoritative.\n- Certification observation is read-only and excluded from gameplay identity.\n- Historical Stage 8-10 artifacts were not modified.\n`;
+writeFileSync("benchmarks/combat-baseline-v01-facing-integration.txt", text);
+console.log(text);

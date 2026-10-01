@@ -253,5 +253,5 @@ This log records durable approved decisions. It summarizes authority; it does no
 
 - **Decision:** Close Stage 10 research and approve directional armor, unequal chassis mobility, forward-oriented locomotion, generic capability-driven angular positioning, and physically costly facing preservation as the production integration contract. Turning and translation must share finite opportunity when tactical facing is exercised.
 - **Reason:** Stages 8–10 separate path correctness, mobility, route feasibility, facing authority, and delivered angular pressure sufficiently to select architecture without further movement experiments.
-- **Status:** APPROVED DESIGN; IMPLEMENTATION PENDING.
-- **Consequences:** Stage 10P is a concept source, not production-ready code. Stage 10H/I concepts require clean production implementations. Reverse, strafe, pilot skill, flank bonuses, balance tuning, and perfect orbit remain outside the next stage. The Combat Baseline tag waits for integration and certification.
+- **Status:** IMPLEMENTED; SEPARATE BASELINE CERTIFICATION/TAG PENDING.
+- **Consequences:** Production now contains clean generic tactical policy, copied perceived facing, reachable finite angular candidates, and shared turn/translation authority. Stage 10 modules remain experiment-only. Reverse, strafe, pilot skill, flank bonuses, balance tuning, and perfect orbit remain deferred/rejected. The Combat Baseline tag still waits for its separate certification stage.

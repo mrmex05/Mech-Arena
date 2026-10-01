@@ -48,11 +48,11 @@ test("identical synthetic inputs produce identical canonical events and state", 
   assert.equal(hashFinalState(first), hashFinalState(second));
   assert.equal(
     hashEventStream(first.events),
-    "a0dadfd15bfabf8e366f9ced41dd8338db7e7900e817ef07b641d314b1d76705",
+    "abd1e687eb47d82f4047f45dfc7ddfc6c9e8093a7e32a682b82f39904d3049c0",
   );
   assert.equal(
     hashFinalState(first),
-    "2bd87c5bf54c3b5ec7889c668379f7fcc5a517f61b5ae98c6aca30b6da8c6eb2",
+    "fb848b979b731645bd567c24a3fe5b827838fdb69c44cd3f5b0c86c8ab49dfd5",
   );
   assert.equal(first.rngDrawCount, 7);
   assert.equal(second.rngDrawCount, 7);

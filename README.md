@@ -111,7 +111,13 @@ npm run analyze:stage10r
 
 Stage 10R is the final diagnostic-only movement/facing evidence package. It replays the frozen Stage 10Q cells and measures radial/tangential motion, radius maintenance, turn demand, waypoint progress, frozen-route-center displacement, tactical exits, and sustained angular-rate thresholds. It does not add an orbit controller or change production gameplay.
 
-The Stage 10 movement/facing research program is now closed. The Combat Baseline v0.1 decision freezes the approved contract, and its bounded production integration plan defines the next authorized implementation stage. Facing-aware tactics and shared turn/translation authority are not yet production features.
+The Stage 10 movement/facing research program is now closed. The Combat Baseline v0.1 decision freezes the approved contract, and its bounded production integration plan defines the next authorized implementation stage.
+
+## Combat Baseline v0.1 production-facing integration
+
+The frozen contract is implemented under simulator identity `0.1.0-combat-baseline-facing` and rules identity `mech-rules-v0.1-combat-baseline-facing`. Balanced AI uses one generic deterministic policy with frontal engagement, reachable angular positioning, facing preservation, and recover/reassess modes. Target facing is copied through ordinary perception/memory; hidden live target state is not a policy input. Navigation still owns legal translation, while movement charges tactical facing correction and forward translation against one finite tick opportunity. No reverse, strafe, perfect orbit, flank modifier, pilot skill, or balance tuning was added.
+
+Certification evidence is stored in `benchmarks/combat-baseline-v01-facing-integration.{json,txt}`. The 100-seed control hash is `3c846be32413b75976362555fcbe8610c15d29e321b00741485872c54769826b`; the 1,000-seed validation hash is `ad2563ef2eb76368678be3da1d07ae095f864b439207b2f1ea943702e8d1a4a3`. Historical Stage 8-10 artifacts remain unchanged.
 
 ## Deterministic replay contract
 

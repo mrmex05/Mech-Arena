@@ -1,0 +1,32 @@
+Combat Baseline v0.1 Production Facing Integration
+
+Identity
+- simulator: 0.1.0-combat-baseline-facing
+- rules: mech-rules-v0.1-combat-baseline-facing
+- 100-seed hash: 3c846be32413b75976362555fcbe8610c15d29e321b00741485872c54769826b
+- 1000-seed hash: ad2563ef2eb76368678be3da1d07ae095f864b439207b2f1ea943702e8d1a4a3
+- certification scenario hash: e547b62b6daaa4009ea82698ca08941a74a0db86cb913f9a1c078c504c8ed59d
+
+Validation
+- matches: 1000
+- combat victories: 958
+- zero survivors: 42
+- hard timeouts: 0
+- pathfinding failures: 0
+- mean duration: 24.83 seconds
+- matches/minute: 322.33
+
+Certification scenarios
+- paired 1v1 runs: 32
+- multi-attacker runs: 8
+- mode ticks: {"FRONTAL_ENGAGEMENT":57010,"ANGULAR_POSITIONING":20356,"FACING_PRESERVATION":95186,"RECOVER_REASSESS":125161}
+- angular attempts: 122
+- recoveries: 71
+- attacks while maneuvering: 2359
+- hits while maneuvering: 5815
+- scenario path failures: 0
+
+Notes
+- Production combat, heat, damage, directional armor, collision, and navigation remain authoritative.
+- Certification observation is read-only and excluded from gameplay identity.
+- Historical Stage 8-10 artifacts were not modified.

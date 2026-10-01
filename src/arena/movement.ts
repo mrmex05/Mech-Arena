@@ -33,6 +33,34 @@ export function turnToward(from: number, to: number, maximumDelta: number): numb
   return normalizeAngleRadians(from + delta);
 }
 
+export interface SharedAuthorityResolution {
+  readonly facing: number;
+  readonly rotationFraction: number;
+  readonly translationFraction: number;
+  readonly rotationUsed: number;
+  readonly translationBudget: number;
+}
+
+/** Production facing intent shares one normalized tick opportunity with forward translation. */
+export function resolveSharedAuthority(
+  facing: number,
+  facingIntent: number,
+  rotationOpportunity: number,
+  translationOpportunity: number,
+): SharedAuthorityResolution {
+  const error = Math.abs(shortestSignedAngleDifference(facing, facingIntent));
+  const rotationFraction = rotationOpportunity > 0 ? Math.min(1, error / rotationOpportunity) : 0;
+  const nextFacing = turnToward(facing, facingIntent, rotationOpportunity);
+  const translationFraction = 1 - rotationFraction;
+  return Object.freeze({
+    facing: nextFacing,
+    rotationFraction,
+    translationFraction,
+    rotationUsed: Math.abs(shortestSignedAngleDifference(facing, nextFacing)),
+    translationBudget: translationOpportunity * translationFraction,
+  });
+}
+
 /** A non-final waypoint may be accepted early only when its following segment is executable from the actual position. */
 export function canAdvanceToNextWaypoint(
   arena: ArenaDefinition,
@@ -87,15 +115,34 @@ interface Proposal {
   readonly start: Vector2;
   position: MutableVector2;
   facing: number;
+  authority?: {
+    readonly rotationOpportunity: number;
+    readonly rotationUsed: number;
+    readonly translationOpportunity: number;
+    readonly translationBudgetAvailable: number;
+  };
 }
 
 function propose(match: MatchState, combatant: CombatantState): Proposal {
   const start = { ...combatant.position! };
   let facing = combatant.facingRadians ?? 0;
+  let authority: Proposal["authority"];
+  if (combatant.ai.facingIntentRadians !== undefined) {
+    const rotationOpportunity = turnRate(combatant) / match.configuration.rules.tickRate;
+    const translationOpportunity = maximumSpeed(combatant) / match.configuration.rules.tickRate;
+    const shared = resolveSharedAuthority(facing, combatant.ai.facingIntentRadians, rotationOpportunity, translationOpportunity);
+    authority = {
+      rotationOpportunity,
+      rotationUsed: shared.rotationUsed,
+      translationOpportunity,
+      translationBudgetAvailable: shared.translationBudget,
+    };
+    facing = shared.facing;
+  }
   const navigation = combatant.navigation;
-  if (navigation?.status !== "MOVING") return { combatant, start, position: { ...start }, facing };
+  if (navigation?.status !== "MOVING") return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
   const waypoint = navigation.path[navigation.waypointIndex];
-  if (waypoint === undefined) return { combatant, start, position: { ...start }, facing };
+  if (waypoint === undefined) return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
   const deltaX = waypoint.x - start.x;
   const deltaY = waypoint.y - start.y;
   const waypointDistance = Math.hypot(deltaX, deltaY);
@@ -106,19 +153,19 @@ function propose(match: MatchState, combatant: CombatantState): Proposal {
       combatant.configuration.chassis.collisionRadius);
   const stopTolerance = isFinalWaypoint ? MOVEMENT_CONFIG.arrivalTolerance :
     mayAdvanceEarly ? MOVEMENT_CONFIG.waypointTolerance : GEOMETRY_EPSILON;
-  if (waypointDistance <= stopTolerance) return { combatant, start, position: { ...start }, facing };
+  if (waypointDistance <= stopTolerance) return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
   const desired = Math.atan2(deltaY, deltaX);
-  facing = turnToward(facing, desired, turnRate(combatant) / match.configuration.rules.tickRate);
+  if (authority === undefined) facing = turnToward(facing, desired, turnRate(combatant) / match.configuration.rules.tickRate);
   const headingError = Math.abs(shortestSignedAngleDifference(facing, desired));
-  if (headingError > MOVEMENT_CONFIG.headingMoveThresholdRadians) return { combatant, start, position: { ...start }, facing };
-  const step = Math.min(maximumSpeed(combatant) / match.configuration.rules.tickRate, waypointDistance);
+  if (headingError > MOVEMENT_CONFIG.headingMoveThresholdRadians) return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
+  const step = Math.min(authority?.translationBudgetAvailable ?? maximumSpeed(combatant) / match.configuration.rules.tickRate, waypointDistance);
   const position = { x: start.x + Math.cos(facing) * step, y: start.y + Math.sin(facing) * step };
   const radius = combatant.configuration.chassis.collisionRadius;
   if (!positionValidForRadius(match.configuration.arena, position, radius) ||
       !segmentClearForRadius(match.configuration.arena, start, position, radius)) {
-    return { combatant, start, position: { ...start }, facing };
+    return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
   }
-  return { combatant, start, position, facing };
+  return { combatant, start, position, facing, ...(authority ? { authority } : {}) };
 }
 
 function pairFallbackDirection(left: CombatantState, right: CombatantState): Vector2 {
@@ -297,6 +344,17 @@ export function stepMovement(match: MatchState): void {
       x: (proposal.position.x - start.x) * match.configuration.rules.tickRate,
       y: (proposal.position.y - start.y) * match.configuration.rules.tickRate,
     };
+    if (proposal.authority !== undefined) {
+      const d = combatant.ai.movementAuthority, actual = distance(start, proposal.position);
+      d.samples += 1;
+      d.rotationOpportunity += proposal.authority.rotationOpportunity;
+      d.rotationUsed += proposal.authority.rotationUsed;
+      d.translationOpportunity += proposal.authority.translationOpportunity;
+      d.translationBudgetAvailable += proposal.authority.translationBudgetAvailable;
+      d.translationUsed += actual;
+      d.translationForfeitedByFacing += proposal.authority.translationOpportunity - proposal.authority.translationBudgetAvailable;
+      if (actual <= GEOMETRY_EPSILON) d.zeroTranslationFacingTicks += 1;
+    }
   }
   for (const proposal of proposals) updateNavigation(match, proposal);
 }

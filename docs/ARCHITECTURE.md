@@ -220,3 +220,7 @@ Stage 10R adds no controller. Its analyzer invokes the unchanged Stage 10Q and S
 ## Approved next production boundary
 
 The Combat Baseline v0.1 decision assigns tactical-mode selection to a generic Balanced policy, translation-objective generation to positioning, path legality to navigation, and finite facing/translation resolution to movement. Combat remains a downstream consumer of resolved geometry. Production integration must not import Stage 10 controllers: only their generic concepts may be reimplemented behind these ownership boundaries. Perception supplies copied target facing subject to existing LOS/memory rules; experiment observers and live opponent state are forbidden policy inputs.
+
+### Implemented production-facing boundary
+
+`ai/balanced-tactics.ts` owns pure tactical selection and stable angular candidates from copied perception. `ai/balanced-positioning.ts` converts the committed tactical objective into an ordinary navigation request. Navigation continues to own paths and clearance. `arena/movement.ts` resolves optional facing intent and forward translation through finite shared authority. `core/step-match.ts` invokes tactical evaluation on the established AI schedule before positioning and fire-control gathering. Reporting samples copied post-step state and never feeds results back into simulation. Production runtime has no dependency on Stage 10 experiment modules.

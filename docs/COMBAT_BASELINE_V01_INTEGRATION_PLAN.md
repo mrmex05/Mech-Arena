@@ -103,6 +103,19 @@ When facing and translation conflict, movement computes the authoritative angula
 
 Certification has no desired win-rate target.
 
+## Implementation outcome
+
+Completed under simulator `0.1.0-combat-baseline-facing` / rules `mech-rules-v0.1-combat-baseline-facing`:
+
+- copied perceived target facing in ordinary target memory;
+- generic deterministic tactical modes and bounded commitment/staleness;
+- a finite, stable set of reachable angular candidates rather than an orbit;
+- voluntary facing intent and finite shared turn/translation resolution;
+- navigation-owned objectives, clearance, collision, and Stage 8D waypoint behavior;
+- read-only facing certification reporting.
+
+The complete suite passes 289 tests. The official 100-seed hash is `3c846be32413b75976362555fcbe8610c15d29e321b00741485872c54769826b`; the 1,000-seed hash is `ad2563ef2eb76368678be3da1d07ae095f864b439207b2f1ea943702e8d1a4a3`. The large cohort produced 958 combat victories, 42 zero-survivor finishes, no hard timeouts, and no pathfinding failures. Certification is evidence for mechanics and stability, not balance approval.
+
 ## Determinism safeguards
 
 - Tactical evaluation remains scheduled on integer ticks in stable combatant-ID order.
@@ -134,4 +147,3 @@ The integration is authoritative gameplay behavior and should advance the simula
 - Renderer, art production, accounts, progression, persistence, economy, or livestream integration.
 - Balance conclusions or required win rates.
 - Creation of the Combat Baseline v0.1 tag before certification passes.
-

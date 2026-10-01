@@ -7,8 +7,42 @@ export interface TargetMemory {
   readonly targetId: CombatantId;
   lastKnownPosition: Vector2;
   lastKnownVelocity: Vector2;
+  lastKnownFacingRadians: number;
   lastVisibleTick: number;
   expiresTick: number;
+}
+
+export type BalancedTacticalMode =
+  | "FRONTAL_ENGAGEMENT"
+  | "ANGULAR_POSITIONING"
+  | "FACING_PRESERVATION"
+  | "RECOVER_REASSESS";
+
+export interface BalancedTacticalState {
+  mode: BalancedTacticalMode;
+  modeSinceTick: number;
+  commitmentUntilTick: number;
+  targetId?: CombatantId;
+  targetSnapshotPosition?: Vector2;
+  targetSnapshotFacingRadians?: number;
+  angularObjective?: Vector2;
+  lastProgressPosition?: Vector2;
+  noProgressTicks: number;
+  transitionCount: number;
+  angularAttempts: number;
+  angularFailures: number;
+  reassessments: number;
+}
+
+export interface MovementAuthorityDiagnostics {
+  samples: number;
+  rotationOpportunity: number;
+  rotationUsed: number;
+  translationOpportunity: number;
+  translationBudgetAvailable: number;
+  translationUsed: number;
+  translationForfeitedByFacing: number;
+  zeroTranslationFacingTicks: number;
 }
 
 export interface IncomingThreatEvidence {
@@ -39,6 +73,9 @@ export interface BalancedAiState {
   positioningMode?: "APPROACH" | "RETREAT" | "HOLD";
   lastPositioningTick?: number;
   fireControlDiagnostics?: FireControlDiagnostic[];
+  tactical: BalancedTacticalState;
+  facingIntentRadians?: number;
+  movementAuthority: MovementAuthorityDiagnostics;
   search?: {
     readonly startedTick: number;
     objectiveCursor: number;

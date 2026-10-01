@@ -30,6 +30,16 @@ export function normalizeBalancedAiConfiguration(input: BalancedAiConfiguration)
     hotMinimumFiringChance: input.hotMinimumFiringChance,
     hotMaximumFiringChance: input.hotMaximumFiringChance,
     searchPointPolicyVersion: input.searchPointPolicyVersion,
+    tacticalCommitmentSeconds: input.tacticalCommitmentSeconds,
+    tacticalStaleSeconds: input.tacticalStaleSeconds,
+    tacticalTargetDisplacementWorldUnits: input.tacticalTargetDisplacementWorldUnits,
+    tacticalTargetFacingChangeRadians: input.tacticalTargetFacingChangeRadians,
+    tacticalNoProgressTicks: input.tacticalNoProgressTicks,
+    angularCandidateOffsetsRadians: [...input.angularCandidateOffsetsRadians],
+    angularAdvantageWeight: input.angularAdvantageWeight,
+    angularLosWeight: input.angularLosWeight,
+    angularPathEfficiencyWeight: input.angularPathEfficiencyWeight,
+    facingPreservationArmorDeficitFraction: input.facingPreservationArmorDeficitFraction,
   };
 }
 

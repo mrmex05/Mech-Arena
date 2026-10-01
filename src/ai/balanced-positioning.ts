@@ -27,6 +27,24 @@ export function stepBalancedPositioning(match: MatchState, tacticalIds: Readonly
     combatant.ai.engagementEnvelope = envelope;
     combatant.ai.lastPositioningTick = match.tick;
     const currentDistance = distance(combatant.position, memory.lastKnownPosition);
+    if (combatant.ai.tactical.mode === "ANGULAR_POSITIONING" && combatant.ai.tactical.angularObjective !== undefined) {
+      const objective = combatant.ai.tactical.angularObjective;
+      if (!positionValidForRadius(match.configuration.arena, objective, combatant.configuration.chassis.collisionRadius) ||
+          findPath(match.configuration.arena, combatant.position, objective, combatant.configuration.chassis.collisionRadius) === undefined) {
+        combatant.ai.tactical.angularFailures += 1;
+        combatant.ai.tactical.reassessments += 1;
+        combatant.ai.tactical.mode = "RECOVER_REASSESS";
+        combatant.ai.tactical.modeSinceTick = match.tick;
+        delete combatant.ai.tactical.angularObjective;
+        delete combatant.ai.facingIntentRadians;
+      } else {
+        combatant.ai.positioningMode = "HOLD";
+        if (combatant.ai.movementObjective === undefined || distance(combatant.ai.movementObjective, objective) > BALANCED_AI_CONFIG.objectiveChangeToleranceWorldUnits) {
+          if (setMovementObjective(match, combatant.id, objective)) combatant.ai.movementObjective = { ...objective };
+        }
+        continue;
+      }
+    }
     const mode = currentDistance > envelope.preferredMaximum ? "APPROACH" :
       currentDistance < envelope.preferredMinimum ? "RETREAT" : "HOLD";
     combatant.ai.positioningMode = mode;

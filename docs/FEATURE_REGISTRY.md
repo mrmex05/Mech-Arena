@@ -73,7 +73,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Crafting/upgrading | FUTURE | Outside v0.1. |
 | Pilot progression/skills/injuries | FUTURE | Pilot modifier remains zero in v0.1. |
 | Production doctrines | FUTURE | Balanced only in v0.1; future doctrines alter decisions, not hidden stats. |
-| Facing-aware tactical policy | EXPERIMENTAL | Stage 10I opt-in generic state machine only; normal Balanced AI remains facing-unaware. |
+| Facing-aware tactical policy | IMPLEMENTED / PROVISIONAL | Production Balanced AI has generic frontal, angular, facing-preservation, and recovery modes using copied perception. Stage 10I remains historical experiment evidence. |
 | Facing-defense causal diagnosis | DIAGNOSTIC | Stage 10J read-only episode/turn/latency analysis; no behavior or tuning change. |
 | Role-safe counterplay attribution | DIAGNOSTIC | Stage 10K corrected Stage 10I reporting ownership; historical evidence retained. |
 | Facing-authority/coupling isolation | DIAGNOSTIC | Stage 10L compares experimental reverse-facing authority with production-coupled movement; no production integration. |
@@ -83,8 +83,8 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Shared turn/translation authority | DIAGNOSTIC | Stage 10P finite-budget controller and dual validity analysis; no production integration. |
 | Angular-demand threshold isolation | DIAGNOSTIC | Stage 10Q orbit-radius ladder with delivered-demand qualification; no production integration. |
 | Light angular-delivery diagnosis | DIAGNOSTIC | Stage 10R read-only radial/tangential, radius, turn, waypoint, route-motion, and sustained-demand analysis; no new controller. |
-| Combat Baseline v0.1 movement/facing contract | APPROVED DESIGN | Stage 10 research closed; production integration is planned but not implemented. |
-| Production facing-aware Balanced tactics | PLANNED | Next bounded integration stage; generic capability-driven policy with finite shared turn/translation opportunity. |
+| Combat Baseline v0.1 movement/facing contract | IMPLEMENTED / CERTIFICATION PENDING | Production integration passed focused, regression, 100-seed, and 1,000-seed validation; tag remains pending. |
+| Production facing-aware Balanced tactics | IMPLEMENTED / PROVISIONAL | Generic capability-driven policy with finite shared turn/translation opportunity; no reverse, strafe, orbit, or label branches. |
 | Production reverse/strafe | DEFERRED | Not part of Combat Baseline v0.1 integration. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |
