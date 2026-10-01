@@ -115,6 +115,7 @@ interface Proposal {
   readonly start: Vector2;
   position: MutableVector2;
   facing: number;
+  progressExpected: boolean;
   authority?: {
     readonly rotationOpportunity: number;
     readonly rotationUsed: number;
@@ -140,9 +141,9 @@ function propose(match: MatchState, combatant: CombatantState): Proposal {
     facing = shared.facing;
   }
   const navigation = combatant.navigation;
-  if (navigation?.status !== "MOVING") return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
+  if (navigation?.status !== "MOVING") return { combatant, start, position: { ...start }, facing, progressExpected: false, ...(authority ? { authority } : {}) };
   const waypoint = navigation.path[navigation.waypointIndex];
-  if (waypoint === undefined) return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
+  if (waypoint === undefined) return { combatant, start, position: { ...start }, facing, progressExpected: false, ...(authority ? { authority } : {}) };
   const deltaX = waypoint.x - start.x;
   const deltaY = waypoint.y - start.y;
   const waypointDistance = Math.hypot(deltaX, deltaY);
@@ -153,19 +154,24 @@ function propose(match: MatchState, combatant: CombatantState): Proposal {
       combatant.configuration.chassis.collisionRadius);
   const stopTolerance = isFinalWaypoint ? MOVEMENT_CONFIG.arrivalTolerance :
     mayAdvanceEarly ? MOVEMENT_CONFIG.waypointTolerance : GEOMETRY_EPSILON;
-  if (waypointDistance <= stopTolerance) return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
+  if (waypointDistance <= stopTolerance) return { combatant, start, position: { ...start }, facing, progressExpected: false, ...(authority ? { authority } : {}) };
   const desired = Math.atan2(deltaY, deltaX);
   if (authority === undefined) facing = turnToward(facing, desired, turnRate(combatant) / match.configuration.rules.tickRate);
   const headingError = Math.abs(shortestSignedAngleDifference(facing, desired));
-  if (headingError > MOVEMENT_CONFIG.headingMoveThresholdRadians) return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
+  if (headingError > MOVEMENT_CONFIG.headingMoveThresholdRadians) return { combatant, start, position: { ...start }, facing, progressExpected: false, ...(authority ? { authority } : {}) };
   const step = Math.min(authority?.translationBudgetAvailable ?? maximumSpeed(combatant) / match.configuration.rules.tickRate, waypointDistance);
+  if (step < MOVEMENT_CONFIG.blockedProgressEpsilon) return { combatant, start, position: { ...start }, facing, progressExpected: false, ...(authority ? { authority } : {}) };
   const position = { x: start.x + Math.cos(facing) * step, y: start.y + Math.sin(facing) * step };
   const radius = combatant.configuration.chassis.collisionRadius;
   if (!positionValidForRadius(match.configuration.arena, position, radius) ||
       !segmentClearForRadius(match.configuration.arena, start, position, radius)) {
-    return { combatant, start, position: { ...start }, facing, ...(authority ? { authority } : {}) };
+    // A facing-directed forward step can disagree with the path segment even
+    // though the navigation route itself is valid. Clearance still rejects
+    // that physical step, but regenerating the identical route cannot resolve
+    // the facing/path conflict and must not be treated as path blockage.
+    return { combatant, start, position: { ...start }, facing, progressExpected: authority === undefined, ...(authority ? { authority } : {}) };
   }
-  return { combatant, start, position, facing, ...(authority ? { authority } : {}) };
+  return { combatant, start, position, facing, progressExpected: true, ...(authority ? { authority } : {}) };
 }
 
 function pairFallbackDirection(left: CombatantState, right: CombatantState): Vector2 {
@@ -316,7 +322,7 @@ function updateNavigation(match: MatchState, proposal: Proposal): void {
   const currentDistance = distance(combatant.position!, waypoint);
   const previous = navigation.previousWaypointDistance ?? currentDistance;
   const requested = distanceSquared(combatant.position!, navigation.objective) > MOVEMENT_CONFIG.arrivalTolerance ** 2;
-  if (requested && previous - currentDistance < MOVEMENT_CONFIG.blockedProgressEpsilon) {
+  if (requested && proposal.progressExpected && previous - currentDistance < MOVEMENT_CONFIG.blockedProgressEpsilon) {
     navigation.consecutiveBlockedTicks += 1;
     navigation.diagnostics.blockedTicks += 1;
   } else {

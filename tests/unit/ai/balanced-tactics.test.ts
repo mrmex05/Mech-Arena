@@ -22,7 +22,7 @@ test("angular candidates use copied perception and not hidden live target state"
   const match = activeMatch(); suspendTargeting(match); const actor = match.combatants[0]!, target = match.combatants[1]!;
   placePair(actor, target, 20); target.facingRadians = .5; const memory = memoryFor(actor, target);
   const before = angularCandidates(match, actor, memory);
-  target.position = { x: 35, y: 30 }; target.facingRadians = -2; target.armorSections.FRONT = 0; target.heat.current = target.heat.capacity;
+  target.position = { x: 35, y: 30 }; target.facingRadians = -2; target.armorSections.FRONT = 0; target.structure = 1; target.heat.current = target.heat.capacity; target.ai.currentTargetId = actor.id; target.ai.movementObjective = {x:1,y:2}; target.ai.fireControlDiagnostics = [{tick:1,weaponGroupId:"hidden",decision:"HOLD",reason:"hidden",withheldDueToHeat:false}];
   assert.deepEqual(angularCandidates(match, actor, memory), before);
 });
 
@@ -47,6 +47,16 @@ test("production movement charges facing correction without snap strafe reverse 
   const aligned = run(0), correcting = run(Math.PI / 2);
   assert.ok(aligned.moved <= maximumSpeed(aligned.actor) / aligned.tickRate + 1e-12); assert.ok(correcting.moved < aligned.moved);
   assert.ok(Math.abs(correcting.actor.facingRadians!) <= turnRate(correcting.actor) / correcting.tickRate + 1e-12); assert.equal(correcting.actor.position!.y, -40);
+});
+
+test("facing-authority sacrifice is not misreported as physical blockage or replanned", () => {
+  const match = activeMatch(); suspendTargeting(match); const actor = match.combatants[0]!;
+  actor.position = { x: -40, y: -40 }; actor.facingRadians = 0; actor.ai.facingIntentRadians = Math.PI / 2;
+  assert.equal(setMovementObjective(match, actor.id, { x: -30, y: -40 }), true);
+  for (let tick = 0; tick < 90; tick += 1) stepMovement(match);
+  assert.equal(actor.navigation?.diagnostics.blockedTicks, 0);
+  assert.equal(actor.navigation?.diagnostics.replans, 0);
+  assert.ok(actor.ai.movementAuthority.translationForfeitedByFacing > 0);
 });
 
 test("production tactical source has no chassis build id or experimental imports", () => {

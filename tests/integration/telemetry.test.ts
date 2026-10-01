@@ -17,10 +17,10 @@ function run() {
 
 test("Combat Baseline facing gameplay and observational telemetry repeat", () => {
   const first = run(); const second = run();
-  assert.equal(first.eventHash, "5c0e3329841d9a88bbe3275e76a0f43850ac105666b116fe2d32ed6d436becfe");
-  assert.equal(first.stateHash, "0f91f57d51bd1b7b965b7102a9fc7a1e966c1e0661a29426b33482ca107a326f");
+  assert.equal(first.eventHash, "ad3f320c894db0b8b6fa8726b0ea29906d37c995c2218f676a5a3a5b4689fd5b");
+  assert.equal(first.stateHash, "d92de9fef1e78b372fbdf001bc47cee69d8cccbf2c3c0be8ff3451d3b450a0e6");
   assert.equal(first.match.rngDrawCount, 248); assert.equal(first.match.tick, 1023);
-  assert.equal(first.telemetryHash, "f2aaf0a60a147fa12b5d3b0fc06da384d9957503d08fa7c9e8b509eeeb90829c");
+  assert.equal(first.telemetryHash, "ebc0d2e3cbb446d61a16fbea18144a77a2436d026c3097ba362126426b48c6f7");
   assert.deepEqual(first.telemetry, second.telemetry); assert.equal(first.telemetryHash, second.telemetryHash);
   assert.equal(first.telemetry.finishReason, "COMBAT_VICTORY");
   assert.ok(first.telemetry.combatants.some((item) => item.targetAcquisitions > 0));

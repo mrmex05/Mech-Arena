@@ -52,13 +52,19 @@ export function experimentalMatchConfiguration(seed: string, buildIds: readonly 
 
 export function observeFacingMatch(configuration: MatchConfiguration, participantCount = configuration.combatants.length): FacingObservedResult {
   const match = initializeMatch(configuration);
+  // The production configuration contract requires eight combatants. Sparse
+  // certification is therefore an explicitly non-production fixture: allow
+  // deployment to initialize normally, then remove non-participants before
+  // the first active gameplay tick. Removing them before deployment is wrong
+  // because activateAllCombatants would authoritatively reactivate them.
+  while (match.phase !== MatchPhase.ACTIVE) stepMatch(match, { fireControlMode: "BALANCED_AUTONOMOUS" });
   for (const combatant of match.combatants.slice(participantCount)) combatant.lifecycle = "DESTROYED";
   const modeTicks = Object.fromEntries(MODES.map((mode) => [mode, 0])) as Record<BalancedTacticalMode, number>;
   const presentations = { FRONT: 0, SIDE: 0, REAR: 0 };
   const damage = { FRONT: 0, LEFT: 0, RIGHT: 0, REAR: 0 };
   const priorModes = new Map<string, BalancedTacticalMode>();
   let transitions = 0, angularAttempts = 0, recoveries = 0, availableTranslation = 0, actualTranslation = 0, availableTurn = 0, actualTurn = 0, attacks = 0, hits = 0, cursor = 0;
-  while (match.phase !== MatchPhase.FINISHED) {
+  while ((match.phase as MatchPhase) !== MatchPhase.FINISHED) {
     stepMatch(match, { fireControlMode: "BALANCED_AUTONOMOUS" });
     for (const combatant of match.combatants) {
       if (combatant.lifecycle !== "ACTIVE" || combatant.position === undefined || combatant.facingRadians === undefined) continue;

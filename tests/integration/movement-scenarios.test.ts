@@ -113,7 +113,7 @@ test("invalid objective fails deterministically with no teleport", () => {
   assert.equal(match.events.at(-1)?.type, "PATHFINDING_FAILED");
 });
 
-test("blocked progress triggers deterministic tick-based replanning", () => {
+test("zero translation capability does not masquerade as replan-worthy blockage", () => {
   const match = activeMatch(); const [mover] = isolate(match);
   mover!.position = { x: -50, y: 35 }; mover!.facingRadians = 0;
   (mover!.configuration.chassis as { relativeSpeed: number }).relativeSpeed = 0;
@@ -121,7 +121,7 @@ test("blocked progress triggers deterministic tick-based replanning", () => {
   advance(match, MOVEMENT_CONFIG.blockedReplanTicks - 1);
   assert.equal(mover!.navigation?.diagnostics.replans, 0);
   advance(match, 1);
-  assert.equal(mover!.navigation?.diagnostics.replans, 1);
-  assert.equal(mover!.navigation?.diagnostics.recoveryAttempts, 1);
+  assert.equal(mover!.navigation?.diagnostics.replans, 0);
+  assert.equal(mover!.navigation?.diagnostics.recoveryAttempts, 0);
   assert.deepEqual(mover!.position, { x: -50, y: 35 });
 });
