@@ -66,3 +66,7 @@ For each exploration, provide:
 - Source files and exported previews separately.
 
 Do not request simulation changes merely to accommodate an exploratory asset. Raise the constraint for architecture/art review first.
+
+## Combat Baseline v0.1 renderer gate
+
+Production renderer work begins only after the approved movement/facing contract, directional armor, and generic tactical AI are integrated; deterministic certification passes; major movement/tactical loops are absent; and the combat pipeline remains stable. That certification—not final balance—authorizes the `Combat Baseline v0.1` tag and visual sandbox handoff. Pilot skill, progression, livestream integration, persistence, and accounts are not renderer prerequisites.

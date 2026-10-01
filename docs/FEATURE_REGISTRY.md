@@ -83,6 +83,9 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Shared turn/translation authority | DIAGNOSTIC | Stage 10P finite-budget controller and dual validity analysis; no production integration. |
 | Angular-demand threshold isolation | DIAGNOSTIC | Stage 10Q orbit-radius ladder with delivered-demand qualification; no production integration. |
 | Light angular-delivery diagnosis | DIAGNOSTIC | Stage 10R read-only radial/tangential, radius, turn, waypoint, route-motion, and sustained-demand analysis; no new controller. |
+| Combat Baseline v0.1 movement/facing contract | APPROVED DESIGN | Stage 10 research closed; production integration is planned but not implemented. |
+| Production facing-aware Balanced tactics | PLANNED | Next bounded integration stage; generic capability-driven policy with finite shared turn/translation opportunity. |
+| Production reverse/strafe | DEFERRED | Not part of Combat Baseline v0.1 integration. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |
 | Bounties | FUTURE | Rewards only; cannot influence targeting. |

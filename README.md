@@ -68,6 +68,8 @@ The permanent repository is `D:\GarageGamingLive\mech-combat-simulator`.
 - [Feature registry](docs/FEATURE_REGISTRY.md)
 - [Contributor workflow](docs/CONTRIBUTOR_WORKFLOW.md)
 - [Test and determinism contract](docs/TEST_AND_DETERMINISM.md)
+- [Combat Baseline v0.1 movement/facing decision](docs/COMBAT_BASELINE_V01_DECISION.md)
+- [Combat Baseline v0.1 production integration plan](docs/COMBAT_BASELINE_V01_INTEGRATION_PLAN.md)
 - [Art handoff](docs/ART_HANDOFF.md)
 - [Task handoffs](docs/handoffs/README.md)
 
@@ -108,6 +110,8 @@ npm run analyze:stage10r
 ```
 
 Stage 10R is the final diagnostic-only movement/facing evidence package. It replays the frozen Stage 10Q cells and measures radial/tangential motion, radius maintenance, turn demand, waypoint progress, frozen-route-center displacement, tactical exits, and sustained angular-rate thresholds. It does not add an orbit controller or change production gameplay.
+
+The Stage 10 movement/facing research program is now closed. The Combat Baseline v0.1 decision freezes the approved contract, and its bounded production integration plan defines the next authorized implementation stage. Facing-aware tactics and shared turn/translation authority are not yet production features.
 
 ## Deterministic replay contract
 

@@ -194,6 +194,8 @@ Passing unit tests is necessary but not sufficient. The simulator freezes only w
 
 Stage 10R is the final planned diagnostic movement/facing evidence package, not production authority. The unchanged Stage 10Q route and shared defense are observed to determine executable Light angular capability. The analysis must not be interpreted as approval for reverse, strafe, orbit, speed/turn tuning, or AI integration.
 
+The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Directional armor, unequal chassis mobility, forward-coupled locomotion, capability-driven angular intent, and physically costly facing defense are accepted design. The Stage 10P finite shared-opportunity concept must be reimplemented cleanly at production AI/movement boundaries; experimental controllers remain isolated. Reverse, strafe, perfect orbit, pilot skill, flank bonuses, and balance tuning remain deferred or rejected. No baseline tag exists until integration and certification pass.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

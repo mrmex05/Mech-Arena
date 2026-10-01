@@ -248,3 +248,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Reason:** Geometrically valid close-radius routes did not deliver their requested demand, so theoretical speed/radius was not evidence of executable capability.
 - **Status:** IMPLEMENTED as diagnostic evidence only.
 - **Consequences:** Smaller requested radii did not increase sustained delivery. Close cells spent little time near the requested radius and combined turn-limited forward locomotion, radial correction, frozen-center/defender separation, waypoint execution, and tactical exits. No production movement or balance decision is implemented.
+
+## Combat Baseline v0.1 movement/facing freeze
+
+- **Decision:** Close Stage 10 research and approve directional armor, unequal chassis mobility, forward-oriented locomotion, generic capability-driven angular positioning, and physically costly facing preservation as the production integration contract. Turning and translation must share finite opportunity when tactical facing is exercised.
+- **Reason:** Stages 8–10 separate path correctness, mobility, route feasibility, facing authority, and delivered angular pressure sufficiently to select architecture without further movement experiments.
+- **Status:** APPROVED DESIGN; IMPLEMENTATION PENDING.
+- **Consequences:** Stage 10P is a concept source, not production-ready code. Stage 10H/I concepts require clean production implementations. Reverse, strafe, pilot skill, flank bonuses, balance tuning, and perfect orbit remain outside the next stage. The Combat Baseline tag waits for integration and certification.
