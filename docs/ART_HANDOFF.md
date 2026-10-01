@@ -70,3 +70,5 @@ Do not request simulation changes merely to accommodate an exploratory asset. Ra
 ## Combat Baseline v0.1 renderer gate
 
 The approved movement/facing contract, directional armor, and generic tactical AI are integrated and deterministically certified. Major movement/tactical loops are absent and the combat pipeline remains stable, so the `combat-baseline-v0.1` tag authorizes visual combat sandbox/renderer foundation work. The renderer must consume authoritative simulation output and must not become gameplay authority. Final balance, pilot skill, initiative, progression, livestream integration, persistence, and accounts are not renderer prerequisites.
+
+Stage 11A now provides the primitive replacement seam: continuous authoritative position/facing and collision radius enter `render-snapshot-v1`, while Canvas draws a temporary numbered body, nose, health, armor-sector ring, and wreck mark. Future art should replace these drawing functions without changing simulation state, snapshot semantics, continuous-facing physics, or collision geometry.

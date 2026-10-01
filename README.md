@@ -70,6 +70,7 @@ The permanent repository is `D:\GarageGamingLive\mech-combat-simulator`.
 - [Test and determinism contract](docs/TEST_AND_DETERMINISM.md)
 - [Combat Baseline v0.1 movement/facing decision](docs/COMBAT_BASELINE_V01_DECISION.md)
 - [Combat Baseline v0.1 production integration plan](docs/COMBAT_BASELINE_V01_INTEGRATION_PLAN.md)
+- [Stage 11A renderer foundation](docs/STAGE11A_RENDERER_FOUNDATION.md)
 - [Art handoff](docs/ART_HANDOFF.md)
 - [Task handoffs](docs/handoffs/README.md)
 
@@ -118,6 +119,10 @@ The Stage 10 movement/facing research program is now closed. The Combat Baseline
 The frozen contract is certified under simulator identity `0.1.0-combat-baseline-v01` and rules identity `mech-rules-v0.1-combat-baseline-v01`. Balanced AI uses one generic deterministic policy with frontal engagement, reachable angular positioning, facing preservation, and recover/reassess modes. Target facing is copied through ordinary perception/memory; hidden live target state is not a policy input. Navigation still owns legal translation, while movement charges tactical facing correction and forward translation against one finite tick opportunity. No reverse, strafe, perfect orbit, flank modifier, pilot skill, or balance tuning was added.
 
 Integration evidence is stored in `benchmarks/combat-baseline-v01-facing-integration.{json,txt}` and final certification evidence in `benchmarks/combat-baseline-v01-certification.{json,txt}`. Certification corrected one implementation defect: deliberate shared-authority facing cost and facing-directed static rejection were being treated as route-solvable blockage, producing false progress deficits and equivalent replans. The corrected 100-seed hash is `c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf`; the repeated 1,000-seed hash is `ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481`. The cohort produced 958 victories, 42 zero-survivor finishes, no timeout, no pathfinding failure, 30 changed-route useful replans, and zero equivalent replans. Historical Stage 8-10 artifacts remain unchanged.
+
+## Visual combat sandbox
+
+Run `npm run sandbox`, then open `http://127.0.0.1:4173`. The dependency-free Canvas sandbox watches a live authoritative match through copied `render-snapshot-v1` frames. It provides smooth visual interpolation, Solaris geometry, numbered facing markers, directional-armor inspection, combat effects, tactical/path debug overlays, camera controls, seed/restart controls, and fixed-tick playback speeds without granting presentation code gameplay authority.
 
 ## Deterministic replay contract
 

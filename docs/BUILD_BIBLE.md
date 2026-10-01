@@ -196,6 +196,8 @@ Stage 10R is the final diagnostic movement/facing evidence package. Production f
 
 The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Directional armor, unequal chassis mobility, forward-coupled locomotion, capability-driven angular intent, and physically costly facing defense are implemented and certified. Stage 10P's concept was reimplemented at production AI/movement boundaries; experimental controllers remain isolated. Certification corrected progress detection so intentional facing-authority sacrifice and facing-directed static rejection do not masquerade as route-solvable blockage. Reverse, strafe, perfect orbit, pilot skill, flank bonuses, and balance tuning remain deferred or rejected.
 
+Stage 11A is the first visual milestone. Its browser-native Canvas sandbox is observational: simulation stepping remains fixed-tick and authoritative in the host, while copied snapshots/events drive interpolation, camera, primitive combatants, directional-armor debug sectors, and temporary combat effects. Presentation must never select targets, resolve hits, move combatants, consume gameplay RNG, or write interpolated state back.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

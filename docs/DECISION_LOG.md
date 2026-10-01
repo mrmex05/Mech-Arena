@@ -262,3 +262,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Evidence:** The repeated 1,000-seed hash is `ea59769d9da96c7a3dbaad365d58213c8eb520a583d6d49deac369ae767af481`: 958 victories, 42 zero-survivor finishes, no hard timeout, and no pathfinding failure. Progress deficits fell from 517,388 diagnostic ticks to 12,335; replans fell from 4,265 to 30, all changed-route and followed by useful progress; equivalent replans fell to zero. Forty corrected sparse scenarios completed without timeout.
 - **Sparse-timeout finding:** The integration harness removed participants before deployment, after which authoritative activation restored them. The reported sparse timeouts therefore came from a mislabeled harness setup, not a production-reachable deadlock. Participant removal now occurs after activation and before the first active gameplay tick.
 - **Consequences:** Simulator identity is `0.1.0-combat-baseline-v01`; rules identity is `mech-rules-v0.1-combat-baseline-v01`; the normalized rules hash remains unchanged because no configuration or tuning changed. Renderer foundation work is authorized after the certification tag.
+
+## Stage 11A renderer foundation
+
+- **Decision:** Use dependency-free HTML Canvas 2D behind a serialized, frozen `render-snapshot-v1` and event adapter hosted by Node.
+- **Reason:** Eight-combatant diagnostic rendering needs no engine dependency; keeping Node-only simulation outside the browser creates a clean live/replay/spectator boundary.
+- **Consequences:** Canvas primitives are replaceable by sprites later. Visual interpolation, camera, effects, selection, and playback scheduling remain non-authoritative. No gameplay identity or combat hash changes.

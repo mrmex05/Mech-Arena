@@ -2,6 +2,14 @@ import { normalizeAngleRadians } from "../arena/geometry.js";
 import type { ArmorFacing, DirectionalArmor, DirectionalArmorDistribution } from "../domain/armor.js";
 import type { Vector2 } from "../domain/vector.js";
 
+/** Presentation-safe debug geometry matching classifyAttackFacing's half-open sectors. */
+export const ARMOR_SECTOR_ARCS = Object.freeze([
+  Object.freeze({ facing: "FRONT" as const, start: -Math.PI / 4, end: Math.PI / 4 }),
+  Object.freeze({ facing: "LEFT" as const, start: Math.PI / 4, end: 3 * Math.PI / 4 }),
+  Object.freeze({ facing: "REAR" as const, start: 3 * Math.PI / 4, end: 5 * Math.PI / 4 }),
+  Object.freeze({ facing: "RIGHT" as const, start: 5 * Math.PI / 4, end: 7 * Math.PI / 4 }),
+]);
+
 export function distributeArmor(total: number, distribution: DirectionalArmorDistribution): DirectionalArmor {
   if (!Number.isFinite(total) || total < 0) throw new Error("Total armor must be finite and non-negative");
   const values = Object.values(distribution);
