@@ -52,3 +52,5 @@ Files in this directory are historical measurement artifacts, not design authori
 `stage10r-light-delivery-diagnosis.*` replays all 48 Stage 10Q Light cells plus four bounded Medium controls. It decomposes actual velocity into defender-relative radial and tangential components, measures radius stability and sustained angular thresholds, and attributes delivery loss without changing the frozen route, shared defense, combat, or production identity.
 
 Stage 10R closes the movement/facing experiment sequence. The resulting production decision and integration plan live under `docs/`; these benchmark artifacts remain immutable evidence and are not themselves runtime requirements.
+
+`stage11a5-ffa-ecology-audit.*` is the observational certified-baseline 1,000-seed FFA audit. It adds copied per-tick target-attention, selected-target presentation, tactical occupancy, directional windows, interaction attribution, and metric-selected replay seeds while preserving the certified gameplay control. It is ecology evidence, not balance authority.

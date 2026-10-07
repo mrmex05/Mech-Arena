@@ -1,0 +1,28 @@
+Stage 11A.5 — Certified FFA Ecology Audit
+Control hash: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Cohort/analysis hash: f159c19d7b736f2b3bfa0204a688fef73b71f4efa4640c2a0eb203803ff72254
+Repeat hash: f159c19d7b736f2b3bfa0204a688fef73b71f4efa4640c2a0eb203803ff72254
+Seeds: 0000000000000000-00000000000003e7 (1000)
+Primary runtime: 216.81s; independent repeat total 434.01s; 276.74 matches/min
+Outcomes: 958 victories, 42 zero-survivor, 0 timeouts
+
+Build outcomes:
+  assault-brawler: wins 665/2000 (33.25%), placement 2.29, survival 21.64s, KOs 3995, damage 297817.6, accuracy 58.37%, selected 1577208 ticks, concurrent 0.696
+  heavy-fire-support: wins 166/2000 (8.30%), placement 4.20, survival 10.82s, KOs 1335, damage 142379.5, accuracy 56.40%, selected 1075249 ticks, concurrent 1.146
+  light-skirmisher: wins 5/2000 (0.25%), placement 6.83, survival 2.88s, KOs 261, damage 71395.6, accuracy 77.57%, selected 249242 ticks, concurrent 0.819
+  medium-generalist: wins 122/2000 (6.10%), placement 4.68, survival 9.11s, KOs 1451, damage 147796.1, accuracy 70.15%, selected 720793 ticks, concurrent 0.802
+
+Representative seeds:
+  assaultDominant: 0000000000000004
+  assaultEarlyElimination: 000000000000006e
+  lightHighPlacement: 0000000000000034
+  mediumHighPlacement: 000000000000000b
+  heavyHighPlacement: 0000000000000019
+  multiAttackerPressure: 0000000000000010
+  rearExposure: 0000000000000239
+  longest: 0000000000000045
+  median: 00000000000000c1
+
+Classification: A + C + E — benchmark asymmetry and mobility/facing behavior combine; normalized target ecology contributes but is not the sole cause. Results are observational; no balance or gameplay change is approved.
+Future-only topics recorded: acceleration/braking/inertia/reverse; MASC/stealth/evasion; arena ecology; non-destructive ownership, damage-linked salvage, repair, research and crafting.
+See JSON for catalog, directional presentation, heat, mobility, attention, full FFA interaction matrix, deterministic match evidence, and limitations.

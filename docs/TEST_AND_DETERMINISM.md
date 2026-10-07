@@ -177,6 +177,8 @@ The Combat Baseline v0.1 decision freeze changed documentation only. Production 
 
 Stage 11A presentation tests prove copied/frozen snapshot conversion, exact directional-armor mapping, destroyed-state and event mapping, interpolation endpoints, shortest wrapped facing interpolation, zero RNG use, no authoritative mutation, and same-seed host completion identity. Presentation additions do not advance simulator, rules, content, arena, RNG, event, replay, or telemetry identity.
 
+Stage 11A.5 tests build/placement normalization, target-attention and interaction attribution, directional presentation, deterministic representative-seed selection, independent analysis repetition, and exact observed-versus-unobserved event/final-state/telemetry/RNG identity. The runner refuses to continue unless the certified 100-seed hash remains `c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf`.
+
 The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
 
 The tied-target fixture uses seed `0123456789abcdef`, consumes exactly one target tie draw (`7` to `8`), selects `combatant-02`, and verifies event hash `3b83891a8006e0f0d4afebdd9bdf9c4576230d344c206eccc4e3f322bde9a957` and final-state hash `5057cc9e636e042c53dfd76131b683fcdff42bc8b53fa0508715cb3cf0956763`.

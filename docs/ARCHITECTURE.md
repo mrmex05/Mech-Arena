@@ -225,6 +225,8 @@ Certification preserves those ownership boundaries. Movement now records insuffi
 
 Stage 11A adds a one-way presentation boundary: authoritative `MatchState` and events are copied into frozen `render-snapshot-v1`/render-event records, serialized by a small sandbox host, and consumed by a browser Canvas client. Interpolation, camera state, effects, selection, and playback wall-clock controls exist only on the presentation side. The browser never imports or receives mutation-capable simulation state. The same frame contract can later be supplied by live local simulation, recorded replay data, or a remote spectator transport.
 
+Stage 11A.5 adds a separate one-way diagnostic observer under `src/diagnostics`. It initializes and steps the ordinary standard match, copies post-step ecology evidence, and finalizes through the ordinary headless result. Aggregate/report code receives copied results only; production AI, events, telemetry schemas, replay identity, and rendering remain independent of the observer.
+
 ### Implemented production-facing boundary
 
 `ai/balanced-tactics.ts` owns pure tactical selection and stable angular candidates from copied perception. `ai/balanced-positioning.ts` converts the committed tactical objective into an ordinary navigation request. Navigation continues to own paths and clearance. `arena/movement.ts` resolves optional facing intent and forward translation through finite shared authority. `core/step-match.ts` invokes tactical evaluation on the established AI schedule before positioning and fire-control gathering. Reporting samples copied post-step state and never feeds results back into simulation. Production runtime has no dependency on Stage 10 experiment modules.

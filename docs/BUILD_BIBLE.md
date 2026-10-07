@@ -198,6 +198,8 @@ The Combat Baseline v0.1 movement/facing decision closes Stage 10 research. Dire
 
 Stage 11A is the first visual milestone. Its browser-native Canvas sandbox is observational: simulation stepping remains fixed-tick and authoritative in the host, while copied snapshots/events drive interpolation, camera, primitive combatants, directional-armor debug sectors, and temporary combat effects. Presentation must never select targets, resolve hits, move combatants, consume gameplay RNG, or write interpolated state back.
 
+Stage 11A.5 audits the unchanged certified eight-combatant FFA ecology. Its diagnostic observer copies target attention, selected-target-relative armor presentation, tactical modes, movement-authority cost, and event interactions. Findings are empirical evidence only: they do not lock desired win rates or authorize balance changes.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

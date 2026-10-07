@@ -124,6 +124,10 @@ Integration evidence is stored in `benchmarks/combat-baseline-v01-facing-integra
 
 Run `npm run sandbox`, then open `http://127.0.0.1:4173`. The dependency-free Canvas sandbox watches a live authoritative match through copied `render-snapshot-v1` frames. It provides smooth visual interpolation, Solaris geometry, numbered facing markers, directional-armor inspection, combat effects, tactical/path debug overlays, camera controls, seed/restart controls, and fixed-tick playback speeds without granting presentation code gameplay authority.
 
+## Certified FFA ecology audit
+
+Run `npm run audit:stage11a5` to reproduce the observational 1,000-seed audit and its independent repeat. The certified 100-seed control remains exact. Stage 11A.5 records build outcomes, physical/loadout differences, heat, directional presentation, mobility, target attention, FFA build interactions, and deterministic renderer replay seeds without changing gameplay. See `docs/STAGE11A5_FFA_ECOLOGY_AUDIT.md` and `benchmarks/stage11a5-ffa-ecology-audit.{json,txt}`.
+
 ## Deterministic replay contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version, normalized combatant configuration, content version/hash, and 64-bit hexadecimal seed, the simulator must reproduce the same canonical gameplay event stream and canonical final state.

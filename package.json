@@ -44,7 +44,8 @@
     "analyze:stage10r": "npm run build && node dist/src/tools/run-stage10r.js",
     "certify:facing-integration": "npm run build && node dist/src/tools/run-facing-integration.js",
     "certify:combat-baseline": "npm run build && node dist/src/tools/run-combat-baseline-certification.js",
-    "sandbox": "npm run build && node dist/src/tools/run-sandbox.js"
+    "sandbox": "npm run build && node dist/src/tools/run-sandbox.js",
+    "audit:stage11a5": "npm run build && node dist/src/tools/run-stage11a5.js"
   },
   "devDependencies": {
     "@types/node": "24.5.2",

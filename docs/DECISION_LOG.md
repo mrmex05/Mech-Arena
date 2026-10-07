@@ -268,3 +268,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** Use dependency-free HTML Canvas 2D behind a serialized, frozen `render-snapshot-v1` and event adapter hosted by Node.
 - **Reason:** Eight-combatant diagnostic rendering needs no engine dependency; keeping Node-only simulation outside the browser creates a clean live/replay/spectator boundary.
 - **Consequences:** Canvas primitives are replaceable by sprites later. Visual interpolation, camera, effects, selection, and playback scheduling remain non-authoritative. No gameplay identity or combat hash changes.
+
+## Stage 11A.5 certified FFA ecology audit
+
+- **Decision:** Measure the unchanged certified standard FFA across 1,000 consecutive seeds with an observational ecology adapter; do not tune from sandbox impressions.
+- **Evidence:** Assault won 665/2,000 appearances and combined 200 durability, the highest nominal damage opportunity, 87.96% selected-target FRONT presentation, longest survival, and lowest incoming damage/live second. Its normalized concurrent attention was lowest, while Heavy's was highest. No timeout or pathfinding failure occurred. Independent 1,000-seed runs reproduce analysis hash `f159c19d7b736f2b3bfa0204a688fef73b71f4efa4640c2a0eb203803ff72254`.
+- **Classification:** A + C + E. Benchmark asymmetry and mobility/facing behavior combine; target ecology is associated but not isolated as the primary cause.
+- **Consequences:** Preserve current gameplay and record representative seeds. Any future balance or causal intervention requires a separately authorized controlled stage.
