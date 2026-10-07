@@ -225,6 +225,8 @@ Certification preserves those ownership boundaries. Movement now records insuffi
 
 Stage 11A adds a one-way presentation boundary: authoritative `MatchState` and events are copied into frozen `render-snapshot-v1`/render-event records, serialized by a small sandbox host, and consumed by a browser Canvas client. Interpolation, camera state, effects, selection, and playback wall-clock controls exist only on the presentation side. The browser never imports or receives mutation-capable simulation state. The same frame contract can later be supplied by live local simulation, recorded replay data, or a remote spectator transport.
 
+Stage 11B realizes that source seam. `SandboxMatchHost` exposes the same immutable frame shape from a LIVE source (authoritative stepping plus copied capture) or a REPLAY source (`render-replay-v1` copied frames with no simulation). Directional asset descriptors, PNG validation, discrete facing selection, anchors, and presentation scale live under `src/presentation`; production simulation does not import them. Replay JSON contains presentation-safe copies and identity metadata, never mutable `MatchState`.
+
 Stage 11A.5 adds a separate one-way diagnostic observer under `src/diagnostics`. It initializes and steps the ordinary standard match, copies post-step ecology evidence, and finalizes through the ordinary headless result. Aggregate/report code receives copied results only; production AI, events, telemetry schemas, replay identity, and rendering remain independent of the observer.
 
 ### Implemented production-facing boundary

@@ -200,6 +200,8 @@ Stage 11A is the first visual milestone. Its browser-native Canvas sandbox is ob
 
 Stage 11A.5 audits the unchanged certified eight-combatant FFA ecology. Its diagnostic observer copies target attention, selected-target-relative armor presentation, tactical modes, movement-authority cost, and event interactions. Findings are empirical evidence only: they do not lock desired win rates or authorize balance changes.
 
+Stage 11B locks only an initial presentation interchange: separate transparent 96×96 PNGs for N/NE/E/SE/S/SW/W/NW, stable centered anchors, primitive fallback, and versioned `render-replay-v1` copied streams. Sprite scale remains distinct from collision geometry. LIVE and REPLAY are interchangeable renderer inputs; neither asset nor replay code is gameplay authority.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

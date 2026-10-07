@@ -54,3 +54,5 @@ Files in this directory are historical measurement artifacts, not design authori
 Stage 10R closes the movement/facing experiment sequence. The resulting production decision and integration plan live under `docs/`; these benchmark artifacts remain immutable evidence and are not themselves runtime requirements.
 
 `stage11a5-ffa-ecology-audit.*` is the observational certified-baseline 1,000-seed FFA audit. It adds copied per-tick target-attention, selected-target presentation, tactical occupancy, directional windows, interaction attribution, and metric-selected replay seeds while preserving the certified gameplay control. It is ecology evidence, not balance authority.
+
+Stage 11B does not commit large generated replay fixtures. `npm run replay:record -- <seed> <output.json>` records any Stage 11A.5 representative seed as inspectable `render-replay-v1` JSON; tests verify the format and stream fidelity with bounded in-memory fixtures.

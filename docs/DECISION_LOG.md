@@ -275,3 +275,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Evidence:** Assault won 665/2,000 appearances and combined 200 durability, the highest nominal damage opportunity, 87.96% selected-target FRONT presentation, longest survival, and lowest incoming damage/live second. Its normalized concurrent attention was lowest, while Heavy's was highest. No timeout or pathfinding failure occurred. Independent 1,000-seed runs reproduce analysis hash `f159c19d7b736f2b3bfa0204a688fef73b71f4efa4640c2a0eb203803ff72254`.
 - **Classification:** A + C + E. Benchmark asymmetry and mobility/facing behavior combine; target ecology is associated but not isolated as the primary cause.
 - **Consequences:** Preserve current gameplay and record representative seeds. Any future balance or causal intervention requires a separately authorized controlled stage.
+
+## Stage 11B renderer asset and replay input foundation
+
+- **Decision:** Support eight separate 96×96 transparent directional PNGs and a versioned JSON presentation replay through one LIVE/REPLAY frame interface.
+- **Reason:** The Canvas sandbox needs a non-programmer-friendly art path and deterministic recorded input without coupling rendering to mutable simulation state.
+- **Consequences:** Missing or invalid assets visibly fall back to primitives; continuous authoritative facing remains unchanged; replay capture is copied and observational; playback runs no gameplay simulation. Atlases, animation, arbitrary timeline seeking, remote spectators, and final art remain deferred.

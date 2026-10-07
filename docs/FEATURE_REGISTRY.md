@@ -61,8 +61,9 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Full telemetry/outliers | IMPLEMENTED | Event-derived and sampled combat, heat, movement, targeting, search, spawn, and outlier metrics. |
 | Headless match stepping | IMPLEMENTED | Autonomous CPU-speed match execution without rendering or real-time waits. |
 | Headless batches/reports | IMPLEMENTED | Deterministic sequential batches, aggregate JSON/text reports, and replay evidence. |
-| Renderer/replay viewer | FOUNDATION IMPLEMENTED | Stage 11A supplies a live Canvas sandbox and replay-compatible frame seam; complete recorded replay viewer remains deferred. |
+| Renderer/replay viewer | FOUNDATION IMPLEMENTED | Stage 11A supplies Canvas rendering; Stage 11B adds versioned recorded presentation-stream capture/playback through the same LIVE/REPLAY source seam. |
 | Visual combat sandbox foundation | IMPLEMENTED | Stage 11A dependency-free Canvas viewer consumes frozen render snapshots/events with interpolation, controls, arena/facing/armor/combat debug visuals, and replay/spectator seams. Final art and full replay remain deferred. |
+| Directional mech asset foundation | IMPLEMENTED | Stage 11B supports separate N/NE/E/SE/S/SW/W/NW 96×96 transparent PNGs, stable anchors/scales, validation, preview, render-mode selection, and primitive fallback. Animation/atlases/final art remain deferred. |
 | Production art/animation/camera/sound | DEFERRED | No presentation implementation. |
 | Accounts and guest identity | DEFERRED | Must never influence combat. |
 | Guest claiming | FUTURE | Broader product only. |
