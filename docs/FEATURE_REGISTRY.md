@@ -89,6 +89,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Combat Baseline v0.1 movement/facing contract | CERTIFIED | Generic facing tactics, directional armor, finite shared authority, navigation ownership, information boundaries, and deterministic cohorts passed certification. |
 | Production facing-aware Balanced tactics | IMPLEMENTED / PROVISIONAL | Generic capability-driven policy with finite shared turn/translation opportunity; no reverse, strafe, orbit, or label branches. |
 | Certified FFA ecology audit | OBSERVATIONAL | Stage 11A.5 1,000-seed build, heat, presentation, movement, attention, interaction, and replay-seed evidence; no gameplay or balance change. |
+| Optional 2.5D arena presentation | EXPERIMENTAL / PRESENTATION | Stage 11D Canvas oblique ground, cosmetic blocker prisms, upright directional billboards, stable depth, orbit, and common LIVE/REPLAY input; no elevation or gameplay change. |
 | Production reverse/strafe | DEFERRED | Not part of Combat Baseline v0.1 integration. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |

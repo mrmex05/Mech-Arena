@@ -183,6 +183,8 @@ Stage 11B tests every directional angle sector and exact boundary/wrap behavior,
 
 Stage 11C tests replay ordering/bounds/essential structure, indexed exact and nearest tick selection, first/final clamping, forward/backward/repeated seeking, previous/current restoration, destruction-marker alignment, deterministic transient-event reconstruction, live/replay separation, camera-follow missing-selection behavior, and existing asset fallback. The certified 100-seed test remains authoritative; presentation navigation cannot update gameplay state or consume gameplay RNG.
 
+Stage 11D tests pure X/Y-to-ground projection, cosmetic height, camera-relative selection of all eight sprite frames, yaw wrap, stable far-to-near depth order, and unchanged copied snapshot identity across view calculations. The optional view adds no RNG and does not change replay capture, events, state, or the certified cohort hash.
+
 The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
 
 The tied-target fixture uses seed `0123456789abcdef`, consumes exactly one target tie draw (`7` to `8`), selects `combatant-02`, and verifies event hash `3b83891a8006e0f0d4afebdd9bdf9c4576230d344c206eccc4e3f322bde9a957` and final-state hash `5057cc9e636e042c53dfd76131b683fcdff42bc8b53fa0508715cb3cf0956763`.

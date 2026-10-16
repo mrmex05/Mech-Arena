@@ -287,3 +287,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** Retain `render-replay-v1` and build an in-memory tick/frame index with native range scrubbing, destruction markers, copied-state camera follow, and a deterministic 0.5-second recorded-event effect rebuild after seeking.
 - **Reason:** Practical combat inspection requires backward/forward navigation without re-simulation or stale visual state.
 - **Consequences:** Replay tick lookup is logarithmic, ordinary playback remains indexed, corrupt ordering/bounds/structure fail before indexing, and all controls remain presentation-only. Compression, dense event markers, remote storage, and spectator networking remain deferred.
+
+## Stage 11D 2.5D arena feasibility
+
+- **Decision:** Add an optional dependency-free Canvas oblique renderer beside the unchanged tactical renderer and classify the result **CONDITIONAL GO**.
+- **Reason:** Copied X/Y snapshots already contain sufficient position, facing, geometry, and event facts to test upright billboard sprites, arena depth, dimensional obstacles, and spectator movement without simulation conversion.
+- **Consequences:** Both views share LIVE/REPLAY input. Cosmetic height has no gameplay meaning. Final adoption remains conditional on upright production-sprite anchor validation and phone profiling with final art; WebGL, elevation, and final camera work remain deferred.

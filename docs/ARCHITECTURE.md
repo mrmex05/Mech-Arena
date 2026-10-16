@@ -229,6 +229,8 @@ Stage 11B realizes that source seam. `SandboxMatchHost` exposes the same immutab
 
 Stage 11C adds a presentation-only `ReplayIndex`: strictly ordered ticks are binary searched for nearest-frame seeking, while a compact destruction-marker list avoids per-frame scans during normal playback. Seeks replace the renderer's previous/current pair and rebuild a bounded recorded-event effect window. Camera follow derives pan only from the currently rendered copied snapshot. None of these outputs flow back to simulation.
 
+Stage 11D adds a second renderer over that unchanged boundary. Pure oblique projection maps simulation X/Y to a cosmetic ground plane; camera-relative sprite selection and stable painter depth are presentation calculations. Obstacle prisms retain authoritative base footprints but their visual height has no collision, LOS, or elevation meaning. Tactical and 2.5D views share LIVE/REPLAY frames and events.
+
 Stage 11A.5 adds a separate one-way diagnostic observer under `src/diagnostics`. It initializes and steps the ordinary standard match, copies post-step ecology evidence, and finalizes through the ordinary headless result. Aggregate/report code receives copied results only; production AI, events, telemetry schemas, replay identity, and rendering remain independent of the observer.
 
 ### Implemented production-facing boundary

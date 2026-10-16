@@ -130,6 +130,8 @@ Stage 11B adds separate 96×96 directional PNG assets and `render-replay-v1` inp
 
 Stage 11C adds validated replay indexing, arbitrary recorded-frame/tick seeking, a draggable timeline, destruction markers, selected-combatant camera follow, and deterministic seek-safe effect rebuilding. These controls consume recorded presentation data only and do not rerun combat.
 
+Stage 11D adds an optional dependency-free **2.5D Arena** view beside **2D Tactical**. Both consume the same LIVE/REPLAY copied frames; camera-relative upright sprites, cosmetic blocker prisms, depth ordering, orbit, and follow never alter simulation. See `docs/STAGE11D_2_5D_ARENA_FEASIBILITY.md`.
+
 ## Certified FFA ecology audit
 
 Run `npm run audit:stage11a5` to reproduce the observational 1,000-seed audit and its independent repeat. The certified 100-seed control remains exact. Stage 11A.5 records build outcomes, physical/loadout differences, heat, directional presentation, mobility, target attention, FFA build interactions, and deterministic renderer replay seeds without changing gameplay. See `docs/STAGE11A5_FFA_ECOLOGY_AUDIT.md` and `benchmarks/stage11a5-ffa-ecology-audit.{json,txt}`.
