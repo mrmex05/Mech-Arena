@@ -202,6 +202,8 @@ Stage 11A.5 audits the unchanged certified eight-combatant FFA ecology. Its diag
 
 Stage 11B locks only an initial presentation interchange: separate transparent 96×96 PNGs for N/NE/E/SE/S/SW/W/NW, stable centered anchors, primitive fallback, and versioned `render-replay-v1` copied streams. Sprite scale remains distinct from collision geometry. LIVE and REPLAY are interchangeable renderer inputs; neither asset nor replay code is gameplay authority.
 
+Stage 11C keeps `render-replay-v1` intact and makes its recorded frames inspectable through validated indexing, deterministic seeking, timeline scrubbing, major-event markers, camera follow, and bounded effect reconstruction. Seeking is presentation navigation, never simulation re-execution.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

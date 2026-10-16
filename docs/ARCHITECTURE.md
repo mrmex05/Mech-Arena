@@ -227,6 +227,8 @@ Stage 11A adds a one-way presentation boundary: authoritative `MatchState` and e
 
 Stage 11B realizes that source seam. `SandboxMatchHost` exposes the same immutable frame shape from a LIVE source (authoritative stepping plus copied capture) or a REPLAY source (`render-replay-v1` copied frames with no simulation). Directional asset descriptors, PNG validation, discrete facing selection, anchors, and presentation scale live under `src/presentation`; production simulation does not import them. Replay JSON contains presentation-safe copies and identity metadata, never mutable `MatchState`.
 
+Stage 11C adds a presentation-only `ReplayIndex`: strictly ordered ticks are binary searched for nearest-frame seeking, while a compact destruction-marker list avoids per-frame scans during normal playback. Seeks replace the renderer's previous/current pair and rebuild a bounded recorded-event effect window. Camera follow derives pan only from the currently rendered copied snapshot. None of these outputs flow back to simulation.
+
 Stage 11A.5 adds a separate one-way diagnostic observer under `src/diagnostics`. It initializes and steps the ordinary standard match, copies post-step ecology evidence, and finalizes through the ordinary headless result. Aggregate/report code receives copied results only; production AI, events, telemetry schemas, replay identity, and rendering remain independent of the observer.
 
 ### Implemented production-facing boundary

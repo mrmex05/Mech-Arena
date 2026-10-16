@@ -72,6 +72,7 @@ The permanent repository is `D:\GarageGamingLive\mech-combat-simulator`.
 - [Combat Baseline v0.1 production integration plan](docs/COMBAT_BASELINE_V01_INTEGRATION_PLAN.md)
 - [Stage 11A renderer foundation](docs/STAGE11A_RENDERER_FOUNDATION.md)
 - [Stage 11B asset and replay foundation](docs/STAGE11B_RENDERER_ASSET_REPLAY_FOUNDATION.md)
+- [Stage 11C replay timeline and visual inspection](docs/STAGE11C_REPLAY_TIMELINE_VISUAL_INSPECTION.md)
 - [Art handoff](docs/ART_HANDOFF.md)
 - [Task handoffs](docs/handoffs/README.md)
 
@@ -126,6 +127,8 @@ Integration evidence is stored in `benchmarks/combat-baseline-v01-facing-integra
 Run `npm run sandbox`, then open `http://127.0.0.1:4173`. The dependency-free Canvas sandbox watches a live authoritative match through copied `render-snapshot-v1` frames. It provides smooth visual interpolation, Solaris geometry, numbered facing markers, directional-armor inspection, combat effects, tactical/path debug overlays, camera controls, seed/restart controls, and fixed-tick playback speeds without granting presentation code gameplay authority.
 
 Stage 11B adds separate 96×96 directional PNG assets and `render-replay-v1` input behind the same renderer frame contract. Run `npm run assets:validate` to inspect asset sets, or `npm run replay:record -- <16-hex-seed> <output.json>` to record a local presentation replay. Auto rendering falls back to Stage 11A primitives whenever art is absent or invalid.
+
+Stage 11C adds validated replay indexing, arbitrary recorded-frame/tick seeking, a draggable timeline, destruction markers, selected-combatant camera follow, and deterministic seek-safe effect rebuilding. These controls consume recorded presentation data only and do not rerun combat.
 
 ## Certified FFA ecology audit
 

@@ -281,3 +281,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** Support eight separate 96×96 transparent directional PNGs and a versioned JSON presentation replay through one LIVE/REPLAY frame interface.
 - **Reason:** The Canvas sandbox needs a non-programmer-friendly art path and deterministic recorded input without coupling rendering to mutable simulation state.
 - **Consequences:** Missing or invalid assets visibly fall back to primitives; continuous authoritative facing remains unchanged; replay capture is copied and observational; playback runs no gameplay simulation. Atlases, animation, arbitrary timeline seeking, remote spectators, and final art remain deferred.
+
+## Stage 11C replay timeline and visual inspection
+
+- **Decision:** Retain `render-replay-v1` and build an in-memory tick/frame index with native range scrubbing, destruction markers, copied-state camera follow, and a deterministic 0.5-second recorded-event effect rebuild after seeking.
+- **Reason:** Practical combat inspection requires backward/forward navigation without re-simulation or stale visual state.
+- **Consequences:** Replay tick lookup is logarithmic, ordinary playback remains indexed, corrupt ordering/bounds/structure fail before indexing, and all controls remain presentation-only. Compression, dense event markers, remote storage, and spectator networking remain deferred.
