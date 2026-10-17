@@ -305,3 +305,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** Treat the 0.25-second onset as explained, not a telemetry artifact; make no production change.
 - **Evidence:** In both 40-seed cells, first fire/hit/damage occurs exactly at the first scheduled AI decision. Wide separation cuts LOS and legal pairs but leaves all 320 participant appearances exposed to at least one legal attacker. Every first-damage pair was legal at activation, and all first damage came from instant Medium Lasers.
 - **Consequences:** Remaining LOS plus weapon reach and deterministic decision/event timing dominate onset. A future audit may attribute simultaneous opening-volley concentration and elimination, without changing targeting or combat.
+
+## Stage 12C opening-volley lethality attribution
+
+- **Decision:** preserve production unchanged. Define the opening volley as attacks launched from first fire through the tick before the next AI decision, then follow those attacks to resolution.
+- **Evidence:** wide separation reduces opening volume and early deaths, while single-attacker Heavy Energy + Medium Laser or four-Medium-Laser sequences can still consume a Light's 22 durability at the first decision. Multi-attacker pressure contributes but is not necessary.
+- **Not decided:** no targeting, damage, durability, weapon, spawn, or timing change is authorized; observational association does not establish concentration as the causal balance lever.

@@ -210,6 +210,8 @@ Stage 12A is a bounded experimental pacing diagnosis. Copied 50%-damage and wide
 
 Stage 12B establishes that first damage at 0.25 seconds is the exact first autonomous decision tick. The wide layout reduces opening LOS/legal-pair counts but leaves every combatant with a legal incoming attacker; instant Medium Laser hits can resolve in the selection tick. This is diagnostic evidence only and approves no production change.
 
+Stage 12C establishes that first-decision fire contains 36 physical weapon launches / 92 individual attacks in baseline and 32 / 68 in wide separation. Opening damage is sometimes multi-attacker concentrated, but a single attacker can exhaust a Light's 22 total durability at tick 76. This evidence is observational and approves no production change.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

@@ -1,0 +1,34 @@
+Stage 12C — Opening Volley Concentration & Lethality Attribution
+Certified control: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Analysis / repeat: bcd3e400f11f2d8f471a78bf3306e053ed52f7a38476d6a5496310fc1b5ba51d / bcd3e400f11f2d8f471a78bf3306e053ed52f7a38476d6a5496310fc1b5ba51d
+Seeds: 0000000000000000–0000000000000027 (40 per variant)
+
+Opening volley: launches from the first fire tick through the tick before the next AI decision; all those attacks are followed to resolution.
+Same-tick means identical authoritative tick; event sequence defines ordering.
+
+BASELINE: physical weapon launches/match 36.000, individual attacks/match 92.000, hits/match 58.950, damage/match 216.668, maximum target share 26.1%
+  Early eliminations (<5 s): 106; multi-attacker 25; same-tick multi-attacker 3; lethal opening-volley attack 71
+  assault-brawler: damage 32.174, unique attackers 1.087, multi-damaging-attacker 18.8%, early eliminations 1, before 2u movement 1
+  heavy-fire-support: damage 27.858, unique attackers 0.912, multi-damaging-attacker 0.0%, early eliminations 14, before 2u movement 13
+  light-skirmisher: damage 17.620, unique attackers 0.988, multi-damaging-attacker 10.0%, early eliminations 58, before 2u movement 55
+  medium-generalist: damage 30.682, unique attackers 1.012, multi-damaging-attacker 20.0%, early eliminations 33, before 2u movement 33
+  autocannon: 320 attacks, 225 hits, 2448.000 actual damage
+  heavy-energy: 80 attacks, 44 hits, 825.000 actual damage
+  lrm-launcher: 1600 attacks, 928 hits, 839.733 actual damage
+  medium-laser: 720 attacks, 608 hits, 3576.000 actual damage
+  srm-launcher: 960 attacks, 553 hits, 978.000 actual damage
+  Representative: high damage 0000000000000014; high concentration 0000000000000019
+
+WIDE_SEPARATION: physical weapon launches/match 32.000, individual attacks/match 68.000, hits/match 46.025, damage/match 190.050, maximum target share 32.2%
+  Early eliminations (<5 s): 88; multi-attacker 43; same-tick multi-attacker 8; lethal opening-volley attack 39
+  assault-brawler: damage 28.648, unique attackers 1.137, multi-damaging-attacker 41.3%, early eliminations 1, before 2u movement 0
+  heavy-fire-support: damage 24.700, unique attackers 0.988, multi-damaging-attacker 33.8%, early eliminations 11, before 2u movement 11
+  light-skirmisher: damage 14.032, unique attackers 0.900, multi-damaging-attacker 20.0%, early eliminations 47, before 2u movement 38
+  medium-generalist: damage 27.645, unique attackers 0.975, multi-damaging-attacker 33.8%, early eliminations 29, before 2u movement 29
+  autocannon: 320 attacks, 252 hits, 2638.000 actual damage
+  heavy-energy: 80 attacks, 56 hits, 1077.000 actual damage
+  lrm-launcher: 1600 attacks, 1040 hits, 1056.000 actual damage
+  medium-laser: 720 attacks, 493 hits, 2831.000 actual damage
+  Representative: high damage 0000000000000012; high concentration 0000000000000022
+
+Interpretation and limitations: docs/STAGE12C_OPENING_VOLLEY_LETHALITY_AUDIT.md

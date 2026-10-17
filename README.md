@@ -142,6 +142,8 @@ Run `npm run analyze:stage12a` for the bounded 40-seed paired baseline, half-dam
 
 Run `npm run audit:stage12b` for the paired opening-geometry audit. Stage 12B proves that 0.25 seconds is the exact first scheduled AI decision, not a reporting floor: both layouts retain legal LOS/range pairs and instant Medium Laser damage resolves on that tick. See `docs/STAGE12B_OPENING_ENGAGEMENT_GEOMETRY_AUDIT.md`.
 
+Run `npm run audit:stage12c` for the paired opening-volley attribution audit. Stage 12C follows first-decision launches through resolution, separates physical launches from missile attacks, and retains exact ordered damage/elimination traces without changing gameplay. See `docs/STAGE12C_OPENING_VOLLEY_LETHALITY_AUDIT.md`.
+
 ## Deterministic replay contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version, normalized combatant configuration, content version/hash, and 64-bit hexadecimal seed, the simulator must reproduce the same canonical gameplay event stream and canonical final state.

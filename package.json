@@ -48,6 +48,7 @@
     "audit:stage11a5": "npm run build && node dist/src/tools/run-stage11a5.js",
     "analyze:stage12a": "npm run build && node dist/src/tools/run-stage12a.js",
     "audit:stage12b": "npm run build && node dist/src/tools/run-stage12b.js",
+    "audit:stage12c": "npm run build && node dist/src/tools/run-stage12c.js",
     "assets:validate": "npm run build && node dist/src/tools/validate-mech-assets.js",
     "replay:record": "npm run build && node dist/src/tools/record-render-replay.js"
   },

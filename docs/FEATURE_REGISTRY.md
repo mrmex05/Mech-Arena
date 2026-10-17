@@ -92,6 +92,7 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Optional 2.5D arena presentation | EXPERIMENTAL / PRESENTATION | Stage 11D Canvas oblique ground, cosmetic blocker prisms, upright directional billboards, stable depth, orbit, and common LIVE/REPLAY input; no elevation or gameplay change. |
 | Combat pacing/tactical opportunity audit | EXPERIMENTAL / DIAGNOSTIC | Stage 12A paired 40-seed baseline, half-damage, and wide-separation cells; controls are isolated from production and support a MIXED pacing plus capability/policy diagnosis. |
 | Opening engagement geometry audit | EXPERIMENTAL / DIAGNOSTIC | Stage 12B activation geometry and authoritative event traces explain the exact 0.25-second damage onset without changing production. |
+| Opening-volley lethality attribution | EXPERIMENTAL / DIAGNOSTIC | Stage 12C joins authoritative launches, resolutions, directional damage, and deaths to explain early lethality without changing production. |
 | Production reverse/strafe | DEFERRED | Not part of Combat Baseline v0.1 integration. |
 | Teams/duos/team doctrines | FUTURE | FFA only in v0.1. |
 | Predictions/bets | FUTURE | Spectator system; cannot influence combat. |

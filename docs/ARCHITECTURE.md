@@ -237,6 +237,8 @@ Stage 12A adds explicit experiment-only match configurations under `src/experime
 
 Stage 12B reads activation geometry through the existing LOS helper and pure weapon-group evaluator, then records authoritative event facts as they are emitted. It deliberately separates hard reach, LOS, legal eligibility, selected targets, firing, hits, positive damage, and elimination. The observer never creates firing intents or resolves combat.
 
+Stage 12C derives an immutable attribution report from authoritative attacks/events after normal simulation. Opening membership is based on launch tick, while damage resolution is joined by attack ID. Exact tick/sequence order, armor facing, armor/structure application, and lethal ownership remain authoritative facts; the observer performs no combat calculation and consumes no RNG.
+
 ### Implemented production-facing boundary
 
 `ai/balanced-tactics.ts` owns pure tactical selection and stable angular candidates from copied perception. `ai/balanced-positioning.ts` converts the committed tactical objective into an ordinary navigation request. Navigation continues to own paths and clearance. `arena/movement.ts` resolves optional facing intent and forward translation through finite shared authority. `core/step-match.ts` invokes tactical evaluation on the established AI schedule before positioning and fire-control gathering. Reporting samples copied post-step state and never feeds results back into simulation. Production runtime has no dependency on Stage 10 experiment modules.
