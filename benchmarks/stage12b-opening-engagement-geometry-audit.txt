@@ -1,0 +1,22 @@
+Stage 12B — Opening Engagement Geometry Audit
+Certified control: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Analysis/repeat: d4f63c6071c464d4a10b4c438feea7f8f0f97e2816861e4a64796d459c36cba4 / d4f63c6071c464d4a10b4c438feea7f8f0f97e2816861e4a64796d459c36cba4
+Seeds: 0000000000000000-0000000000000027 (40 per variant)
+
+BASELINE: mean pair distance 76.999, minimum 22.204, LOS 1920/2240, range 1356/2240, legal 1040/2240
+  first fire/hit/damage/elimination mean: 0.250 / 0.250 / 0.250 / 0.757 seconds
+  first damage opening-eligible: 40/40; representatives earliest 0000000000000000, latest 0000000000000000
+  assault-brawler: legal incoming 3.150, LOS incoming 6.000, in-range incoming 4.225, exposed 100.0%
+  heavy-fire-support: legal incoming 3.025, LOS incoming 6.000, in-range incoming 4.125, exposed 100.0%
+  light-skirmisher: legal incoming 3.525, LOS incoming 6.000, in-range incoming 4.375, exposed 100.0%
+  medium-generalist: legal incoming 3.300, LOS incoming 6.000, in-range incoming 4.225, exposed 100.0%
+
+WIDE_SEPARATION: mean pair distance 75.331, minimum 40.000, LOS 960/2240, range 1515/2240, legal 712/2240
+  first fire/hit/damage/elimination mean: 0.250 / 0.250 / 0.250 / 1.388 seconds
+  first damage opening-eligible: 40/40; representatives earliest 0000000000000000, latest 0000000000000000
+  assault-brawler: legal incoming 2.250, LOS incoming 2.900, in-range incoming 4.875, exposed 100.0%
+  heavy-fire-support: legal incoming 2.100, LOS incoming 2.900, in-range incoming 4.700, exposed 100.0%
+  light-skirmisher: legal incoming 2.237, LOS incoming 2.950, in-range incoming 4.787, exposed 100.0%
+  medium-generalist: legal incoming 2.313, LOS incoming 3.250, in-range incoming 4.575, exposed 100.0%
+
+Conclusion and causal interpretation: docs/STAGE12B_OPENING_ENGAGEMENT_GEOMETRY_AUDIT.md

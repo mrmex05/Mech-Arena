@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { aggregateStage12b,openingGeometry,runStage12bMatch } from "../../src/diagnostics/stage12b-opening-geometry.js";
+import { createStage12aConfiguration } from "../../src/experiments/stage12a-combat-pacing.js";
+import { initializeMatch } from "../../src/core/initialize-match.js";
+import { stepMatch } from "../../src/core/step-match.js";
+import { MatchPhase } from "../../src/domain/match.js";
+import { runHeadlessMatch } from "../../src/headless/single-match.js";
+
+test("opening inventory separates distance LOS range and authoritative eligibility",()=>{const match=initializeMatch(createStage12aConfiguration("0000000000000000","BASELINE"));while(match.phase!==MatchPhase.ACTIVE)stepMatch(match,{fireControlMode:"BALANCED_AUTONOMOUS"});const g=openingGeometry(match);assert.equal(g.combatants.length,8);assert.equal(g.pairs.length,56);assert.ok(g.pairs.every(p=>p.centerDistance>p.footprintSeparation&&typeof p.lineOfSight==="boolean"&&p.firingArcRule==="NOT_APPLICABLE"));assert.ok(g.pairs.some(p=>p.anyWeaponInHardRange&&!p.lineOfSight));});
+test("first fire hit damage and elimination remain distinctly ordered authoritative facts",()=>{const x=runStage12bMatch("0000000000000000","BASELINE"),t=x.diagnostic.trace;assert.ok(t.firstFire&&t.firstHit&&t.firstDamage&&t.firstElimination);assert.ok(t.firstFire.sequence<t.firstHit.sequence&&t.firstHit.sequence<t.firstDamage.sequence&&t.firstDamage.sequence<t.firstElimination.sequence);assert.equal(t.firstDamage.secondsAfterActivation,(t.firstDamage.tick-x.diagnostic.activationTick)/60);});
+test("observer repeats and matches unobserved authoritative event state and RNG evidence",()=>{for(const variant of ["BASELINE","WIDE_SEPARATION"] as const){const seed="0000000000000002",a=runStage12bMatch(seed,variant),b=runStage12bMatch(seed,variant),plain=runHeadlessMatch(seed,createStage12aConfiguration(seed,variant));assert.equal(a.gameplay.eventHash,b.gameplay.eventHash);assert.equal(a.gameplay.eventHash,plain.eventHash);assert.equal(a.gameplay.finalStateHash,plain.finalStateHash);assert.equal(a.gameplay.rngDrawCount,plain.rngDrawCount);assert.equal(a.diagnosticHash,b.diagnosticHash);}const matches=[runStage12bMatch("0000000000000001","BASELINE"),runStage12bMatch("0000000000000001","WIDE_SEPARATION")],a=aggregateStage12b(matches),b=aggregateStage12b(matches);assert.equal(a.analysisHash,b.analysisHash);});

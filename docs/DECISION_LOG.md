@@ -299,3 +299,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** Classify the bounded evidence as **MIXED**; do not rebalance production.
 - **Evidence:** Half damage increased mean duration from 26.98s to 42.17s and measured meaningful angular maneuvers from 13 to 71, but Light still had 50% sub-five-second eliminations and converted only 7/106 angular attempts. Wide separation increased maneuver evidence but left first damage at 0.25s. Assault remained the leading winner in all cells.
 - **Consequences:** Opening lethality materially limits opportunity, while existing physical/policy constraints remain. A target-concentration control was omitted because no policy-independent seam exists. Any next work must remain causal and bounded.
+
+## Stage 12B opening engagement geometry
+
+- **Decision:** Treat the 0.25-second onset as explained, not a telemetry artifact; make no production change.
+- **Evidence:** In both 40-seed cells, first fire/hit/damage occurs exactly at the first scheduled AI decision. Wide separation cuts LOS and legal pairs but leaves all 320 participant appearances exposed to at least one legal attacker. Every first-damage pair was legal at activation, and all first damage came from instant Medium Lasers.
+- **Consequences:** Remaining LOS plus weapon reach and deterministic decision/event timing dominate onset. A future audit may attribute simultaneous opening-volley concentration and elimination, without changing targeting or combat.
