@@ -136,6 +136,10 @@ Stage 11D adds an optional dependency-free **2.5D Arena** view beside **2D Tacti
 
 Run `npm run audit:stage11a5` to reproduce the observational 1,000-seed audit and its independent repeat. The certified 100-seed control remains exact. Stage 11A.5 records build outcomes, physical/loadout differences, heat, directional presentation, mobility, target attention, FFA build interactions, and deterministic renderer replay seeds without changing gameplay. See `docs/STAGE11A5_FFA_ECOLOGY_AUDIT.md` and `benchmarks/stage11a5-ffa-ecology-audit.{json,txt}`.
 
+## Stage 12A pacing experiment
+
+Run `npm run analyze:stage12a` for the bounded 40-seed paired baseline, half-damage, and wide-separation diagnostic. Stage 12A is experiment-only: it reproduces the certified control before running explicit copied configurations and concludes that pacing and tactical/physical opportunity are both limiting. See `docs/STAGE12A_COMBAT_PACING_TACTICAL_OPPORTUNITY.md` and `benchmarks/stage12a-combat-pacing-tactical-opportunity.{json,txt}`.
+
 ## Deterministic replay contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version, normalized combatant configuration, content version/hash, and 64-bit hexadecimal seed, the simulator must reproduce the same canonical gameplay event stream and canonical final state.

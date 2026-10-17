@@ -293,3 +293,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** Add an optional dependency-free Canvas oblique renderer beside the unchanged tactical renderer and classify the result **CONDITIONAL GO**.
 - **Reason:** Copied X/Y snapshots already contain sufficient position, facing, geometry, and event facts to test upright billboard sprites, arena depth, dimensional obstacles, and spectator movement without simulation conversion.
 - **Consequences:** Both views share LIVE/REPLAY input. Cosmetic height has no gameplay meaning. Final adoption remains conditional on upright production-sprite anchor validation and phone profiling with final art; WebGL, elevation, and final camera work remain deferred.
+
+## Stage 12A combat pacing and tactical opportunity
+
+- **Decision:** Classify the bounded evidence as **MIXED**; do not rebalance production.
+- **Evidence:** Half damage increased mean duration from 26.98s to 42.17s and measured meaningful angular maneuvers from 13 to 71, but Light still had 50% sub-five-second eliminations and converted only 7/106 angular attempts. Wide separation increased maneuver evidence but left first damage at 0.25s. Assault remained the leading winner in all cells.
+- **Consequences:** Opening lethality materially limits opportunity, while existing physical/policy constraints remain. A target-concentration control was omitted because no policy-independent seam exists. Any next work must remain causal and bounded.

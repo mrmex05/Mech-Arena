@@ -206,6 +206,8 @@ Stage 11C keeps `render-replay-v1` intact and makes its recorded frames inspecta
 
 Stage 11D keeps 2D Tactical and adds a selectable 2.5D presentation experiment. Its ground tilt, visual height, camera orbit, billboard direction, and depth order are non-authoritative. No gameplay elevation, new obstacle semantics, or art requirement is established.
 
+Stage 12A is a bounded experimental pacing diagnosis. Copied 50%-damage and wide-perimeter-spawn configurations are never production defaults. The evidence is MIXED: survival time unlocks measurable maneuver, but locomotion/policy and benchmark asymmetry still constrain who benefits. No balance value or arena change is approved.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.

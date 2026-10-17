@@ -1,0 +1,28 @@
+Stage 12A — Combat Pacing & Tactical Opportunity Experiment
+Certified 100-seed hash: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Seeds per cohort variant: 40; pilot: 5; total measured: 120
+Hashes: BASELINE cd7f3231adde26648248ab039baf67a4db0751d2d0ab3052244329e29d4a4667; HALF_DAMAGE d3d20204376028ce0acecf396d9b971f1e723b44623294c6c0c1cde6c3df1fba; WIDE_SEPARATION 37262f5fa3ee99256ba80c484b191fc907a63b78083c238d7eb842f716f99966
+
+Variant comparison:
+  BASELINE: duration 26.98s; first damage 0.25s; first elimination 0.76s; meaningful angular 13; repositionings 60; disengagements 39
+  HALF_DAMAGE: duration 42.17s; first damage 0.25s; first elimination 3.20s; meaningful angular 71; repositionings 188; disengagements 75
+  WIDE_SEPARATION: duration 25.05s; first damage 0.25s; first elimination 1.39s; meaningful angular 50; repositionings 122; disengagements 21
+
+Build summaries:
+BASELINE:
+  assault-brawler: wins 29/80, survival 23.76s (median 22.65), early 1.25%, decisions/min 115.04, angular 9/65, reposition 35, side/rear 13.08%
+  heavy-fire-support: wins 4/80, survival 10.45s (median 8.63), early 17.50%, decisions/min 133.27, angular 0/0, reposition 0, side/rear 27.24%
+  light-skirmisher: wins 0/80, survival 3.32s (median 0.63), early 72.50%, decisions/min 134.87, angular 4/33, reposition 25, side/rear 22.24%
+  medium-generalist: wins 5/80, survival 8.90s (median 6.25), early 41.25%, decisions/min 117.29, angular 0/0, reposition 0, side/rear 26.20%
+HALF_DAMAGE:
+  assault-brawler: wins 32/80, survival 38.80s (median 40.93), early 0.00%, decisions/min 144.90, angular 64/176, reposition 129, side/rear 10.16%
+  heavy-fire-support: wins 3/80, survival 22.62s (median 20.62), early 0.00%, decisions/min 179.54, angular 0/0, reposition 0, side/rear 30.59%
+  light-skirmisher: wins 0/80, survival 9.23s (median 5.57), early 50.00%, decisions/min 116.66, angular 7/106, reposition 59, side/rear 18.43%
+  medium-generalist: wins 4/80, survival 16.50s (median 12.44), early 1.25%, decisions/min 154.06, angular 0/0, reposition 0, side/rear 25.10%
+WIDE_SEPARATION:
+  assault-brawler: wins 26/80, survival 20.12s (median 18.88), early 1.25%, decisions/min 102.75, angular 36/87, reposition 56, side/rear 12.77%
+  heavy-fire-support: wins 6/80, survival 13.79s (median 10.25), early 13.75%, decisions/min 117.48, angular 0/0, reposition 0, side/rear 34.40%
+  light-skirmisher: wins 3/80, survival 5.32s (median 2.25), early 58.75%, decisions/min 106.25, angular 14/80, reposition 66, side/rear 8.92%
+  medium-generalist: wins 5/80, survival 8.68s (median 6.58), early 36.25%, decisions/min 128.62, angular 0/0, reposition 0, side/rear 31.59%
+
+Classification is finalized in STAGE12A_COMBAT_PACING_TACTICAL_OPPORTUNITY.md after review of these measurements.
