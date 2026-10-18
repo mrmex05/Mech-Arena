@@ -191,6 +191,8 @@ Stage 12B tests pairwise spawn geometry, distinct LOS/range/legal classification
 
 Stage 12C tests opening-window membership, multiple attacks on one target, exact same-tick sequence ordering, directional armor/structure attribution, lethal ownership, repeated aggregation, observer non-interference, and event/final-state/RNG identity. `npm run audit:stage12c` independently repeats the paired 40-seed-per-variant report and gates on the certified 100-seed hash.
 
+Stage 13A tests fixed-step acceleration and speed caps, braking without reversal, 90°/180° heading changes, normalized turn/translation authority, radius-aware obstacle rejection, blocked-speed reset, waypoint arrival, recovery, finite close-angular motion, trajectory repetition, and exact certified production reproduction. `npm run experiment:stage13a` emits deterministic JSON/text evidence without activating experimental mobility in production.
+
 The isolated Stage 5C scripted eight-mech fixture still uses seed `0000000000000008`, finishes at tick 1520 with `combatant-08` winning, and consumes 21 draws. Under Stage 6A identity its event hash is `721a28af02a5fcfd8222f0f64b947900e9b44ea973b83b6e5f7583725ec4a5c4` and final-state hash is `b2fc6bbfe0961d0675fed06f91988c4b88efb6c7c6724bd1021f910c441f87e7`.
 
 The tied-target fixture uses seed `0123456789abcdef`, consumes exactly one target tie draw (`7` to `8`), selects `combatant-02`, and verifies event hash `3b83891a8006e0f0d4afebdd9bdf9c4576230d344c206eccc4e3f322bde9a957` and final-state hash `5057cc9e636e042c53dfd76131b683fcdff42bc8b53fa0508715cb3cf0956763`.

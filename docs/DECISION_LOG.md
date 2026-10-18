@@ -311,3 +311,10 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Decision:** preserve production unchanged. Define the opening volley as attacks launched from first fire through the tick before the next AI decision, then follow those attacks to resolution.
 - **Evidence:** wide separation reduces opening volume and early deaths, while single-attacker Heavy Energy + Medium Laser or four-Medium-Laser sequences can still consume a Light's 22 durability at the first decision. Multi-attacker pressure contributes but is not necessary.
 - **Not decided:** no targeting, damage, durability, weapon, spawn, or timing change is authorized; observational association does not establish concentration as the causal balance lever.
+
+## Stage 13A experimental physical mobility
+
+- **Decision:** classify persistent forward speed with deterministic acceleration, braking, stopping, and turn-rate-limited direction change as technically viable in an isolated fixture harness.
+- **Evidence:** all four chassis complete straight, waypoint, recovery, and close-angular fixtures; physical rejection resets speed; combined shared authority stays at or below one; independent trajectory hashes match; certified production remains exact.
+- **Constraint discovered:** the unchanged shared-authority allocation produces stop-turn-accelerate behavior for heading errors larger than one tick of turn opportunity. Production integration requires a bounded navigation experiment, not silent promotion or parameter tuning.
+- **Not authorized:** no production mobility, AI, combat, identity, or balance change.

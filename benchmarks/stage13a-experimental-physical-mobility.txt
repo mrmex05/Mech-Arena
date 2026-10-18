@@ -1,0 +1,33 @@
+Stage 13A — Experimental Physical Mobility Foundation
+Certified control: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Analysis / repeat: 9a1574daf40609d17cfcf033bb45dd4c7fdfb9cb413eabe89e32c303e326ff8f / 9a1574daf40609d17cfcf033bb45dd4c7fdfb9cb413eabe89e32c303e326ff8f
+
+Provisional parameters (units/s²):
+  LIGHT: acceleration 15, braking 18
+  MEDIUM: acceleration 9, braking 12
+  HEAVY: acceleration 5, braking 7
+  ASSAULT: acceleration 2.5, braking 3
+
+Chassis acceleration / stopping:
+  LIGHT: production max 0.017s vs experimental 80% 0.400s; experimental stop 0.417s / 1.500u; max 7.50u/s
+  MEDIUM: production max 0.017s vs experimental 80% 0.533s; experimental stop 0.500s / 1.450u; max 6.00u/s
+  HEAVY: production max 0.017s vs experimental 80% 0.733s; experimental stop 0.650s / 1.409u; max 4.50u/s
+  ASSAULT: production max 0.017s vs experimental 80% 0.967s; experimental stop 1.000s / 1.475u; max 3.00u/s
+
+Heading changes:
+  LIGHT TURN_90: completion 0.433s (production reference 0.433s), experimental/production distance while turning 0.000/2.125u, authority max 1.000000
+  LIGHT TURN_180: completion 0.883s (production reference 0.883s), experimental/production distance while turning 0.000/2.125u, authority max 1.000000
+  MEDIUM TURN_90: completion 0.550s (production reference 0.550s), experimental/production distance while turning 0.000/2.000u, authority max 1.000000
+  MEDIUM TURN_180: completion 1.117s (production reference 1.117s), experimental/production distance while turning 0.000/2.100u, authority max 1.000000
+  HEAVY TURN_90: completion 0.733s (production reference 0.733s), experimental/production distance while turning 0.000/2.100u, authority max 1.000000
+  HEAVY TURN_180: completion 1.483s (production reference 1.483s), experimental/production distance while turning 0.000/2.100u, authority max 1.000000
+  ASSAULT TURN_90: completion 1.117s (production reference 1.117s), experimental/production distance while turning 0.000/2.050u, authority max 1.000000
+  ASSAULT TURN_180: completion 2.233s (production reference 2.233s), experimental/production distance while turning 0.000/2.050u, authority max 1.000000
+
+Navigation/clearance:
+  LIGHT: waypoint true; obstacle blocked 1 and speed 0; recovery true; angular true in 12.000s
+  MEDIUM: waypoint true; obstacle blocked 1 and speed 0; recovery true; angular true in 15.233s
+  HEAVY: waypoint true; obstacle blocked 1 and speed 0; recovery true; angular true in 20.317s
+  ASSAULT: waypoint true; obstacle blocked 1 and speed 0; recovery true; angular true in 30.317s
+
+Interpretation: docs/STAGE13A_EXPERIMENTAL_PHYSICAL_MOBILITY.md

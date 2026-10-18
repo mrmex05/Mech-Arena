@@ -144,6 +144,8 @@ Run `npm run audit:stage12b` for the paired opening-geometry audit. Stage 12B pr
 
 Run `npm run audit:stage12c` for the paired opening-volley attribution audit. Stage 12C follows first-decision launches through resolution, separates physical launches from missile attacks, and retains exact ordered damage/elimination traces without changing gameplay. See `docs/STAGE12C_OPENING_VOLLEY_LETHALITY_AUDIT.md`.
 
+Run `npm run experiment:stage13a` for the isolated physical-mobility fixtures. Stage 13A adds experiment-only persistent forward speed, acceleration, braking, stopping, and turn commitment while reusing production capability ceilings and clearance checks. It does not activate the model in production. See `docs/STAGE13A_EXPERIMENTAL_PHYSICAL_MOBILITY.md`.
+
 ## Deterministic replay contract
 
 Given the same simulator/rules version, compatible Node runtime major, arena version, normalized combatant configuration, content version/hash, and 64-bit hexadecimal seed, the simulator must reproduce the same canonical gameplay event stream and canonical final state.

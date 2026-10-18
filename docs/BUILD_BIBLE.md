@@ -212,6 +212,8 @@ Stage 12B establishes that first damage at 0.25 seconds is the exact first auton
 
 Stage 12C establishes that first-decision fire contains 36 physical weapon launches / 92 individual attacks in baseline and 32 / 68 in wide separation. Opening damage is sometimes multi-attacker concentrated, but a single attacker can exhaust a Light's 22 total durability at tick 76. This evidence is observational and approves no production change.
 
+Stage 13A provides an opt-in fixed-step physical-mobility foundation. Persistent forward speed accelerates and brakes under provisional class parameters while unchanged maximum speed, turn rate, collision radius, shared authority, and arena clearance remain binding. It is technically viable in fixtures but not production-approved; strict stop-turn behavior must be evaluated with real navigation before integration.
+
 ## Deferred product systems
 
 Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Garage, accounts, guests/claiming, persistence, economy, rarity, chassis collection, salvage/stealing, crafting, pilot progression/skills, production doctrines, teams/duos, predictions/bets, bounties, support equipment, AMS, target designation, ammunition, component damage, melee, knockdowns, injuries, elevation/cover, indirect fire, destructible terrain, production arenas/chassis/content, and final balance are outside the current milestone.
