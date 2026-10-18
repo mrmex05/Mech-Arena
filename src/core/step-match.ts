@@ -54,7 +54,10 @@ function activateAllCombatants(match: MatchState): void {
   }
 }
 
-export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
+export type MatchMovementStep = (match: MatchState) => void;
+
+/** Experimental harness seam. Production callers use stepMatch and its fixed production movement step. */
+export function stepMatchWithMovement(match: MatchState, input: MatchStepInput, movementStep: MatchMovementStep): void {
   if (match.phase === MatchPhase.FINISHED) {
     throw new Error("Cannot step a finished match");
   }
@@ -94,7 +97,7 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
     stepBalancedSearch(match, tacticalIds);
     stepBalancedPositioning(match, tacticalIds);
   }
-  stepMovement(match);
+  movementStep(match);
   stepThermal(match);
   if (mode !== "SCRIPTED" && (input.firingRequests?.length ?? 0) > 0) throw new Error("Firing requests require SCRIPTED mode");
   const intents = mode === "BALANCED_AUTONOMOUS" ? gatherBalancedFiringIntents(match) :
@@ -115,4 +118,8 @@ export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
     finishMatch(match, { reason: "HARD_TIMEOUT" });
     finalizeTelemetry(match);
   }
+}
+
+export function stepMatch(match: MatchState, input: MatchStepInput = {}): void {
+  stepMatchWithMovement(match, input, stepMovement);
 }

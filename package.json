@@ -50,6 +50,7 @@
     "audit:stage12b": "npm run build && node dist/src/tools/run-stage12b.js",
     "audit:stage12c": "npm run build && node dist/src/tools/run-stage12c.js",
     "experiment:stage13a": "npm run build && node dist/src/tools/run-stage13a.js",
+    "experiment:stage13b": "npm run build && node dist/src/tools/run-stage13b.js",
     "assets:validate": "npm run build && node dist/src/tools/validate-mech-assets.js",
     "replay:record": "npm run build && node dist/src/tools/record-render-replay.js"
   },

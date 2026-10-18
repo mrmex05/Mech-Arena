@@ -221,3 +221,4 @@ Renderer and production art, TikTok/Twitch/YouTube/OBS integrations, website/Gar
 ## Deterministic configuration identity
 
 Simulator identity is `0.1.0-combat-baseline-facing`; rules identity is `mech-rules-v0.1-combat-baseline-facing`. Diagnostic content, arena, RNG, replay, telemetry, and event schemas retain their established identities because their contracts did not change. New tactical configuration participates explicitly in the normalized rules hash. Historical hashes remain evidence for their historical identities.
+Stage 13B validates an opt-in adapter from ordinary navigation waypoints and copied tactical facing intent into unchanged Stage 13A mobility. Production `stepMatch` remains on production movement. Clearance-corner precision, blockage attribution, recovery, and live separation remain experimental; no parameter, gameplay rule, or identity is approved or changed.

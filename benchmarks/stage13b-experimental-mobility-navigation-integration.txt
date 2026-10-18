@@ -1,0 +1,21 @@
+Stage 13B — Experimental Mobility & Navigation Integration
+Certified control: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Cohort: 20 paired seeds / 40 matches
+Analysis / repeat: 9f1caa84e06af2b6a77f84083748b3b57fff18b78c2b5c2a01150f851a89751c / 9f1caa84e06af2b6a77f84083748b3b57fff18b78c2b5c2a01150f851a89751c
+Fixtures / repeat: bbc252c9ca8f4ec3a4744cd4a9dc687279835f3d4ca85e8f5d46e090d9faa106 / bbc252c9ca8f4ec3a4744cd4a9dc687279835f3d4ca85e8f5d46e090d9faa106
+
+Route fixtures:
+  STRAIGHT: LIGHT complete 13.733s, turn-only 0, blocked 0, replans 0; MEDIUM complete 17.233s, turn-only 0, blocked 0, replans 0; HEAVY complete 22.917s, turn-only 0, blocked 0, replans 0; ASSAULT complete 34.433s, turn-only 0, blocked 0, replans 0
+  RIGHT_ANGLE: LIGHT complete 8.400s, turn-only 26, blocked 0, replans 0; MEDIUM complete 10.533s, turn-only 33, blocked 0, replans 0; HEAVY complete 14.083s, turn-only 44, blocked 0, replans 0; ASSAULT complete 20.967s, turn-only 67, blocked 0, replans 0
+  REVERSAL: LIGHT complete 8.817s, turn-only 53, blocked 0, replans 1; MEDIUM complete 9.500s, turn-only 67, blocked 0, replans 1; HEAVY complete 10.733s, turn-only 89, blocked 0, replans 1; ASSAULT complete 13.133s, turn-only 134, blocked 0, replans 1
+  CENTRAL_DETOUR: LIGHT complete 14.700s, turn-only 9, blocked 0, replans 0; MEDIUM complete 18.450s, turn-only 12, blocked 0, replans 0; HEAVY complete 24.683s, turn-only 15, blocked 0, replans 0; ASSAULT complete 36.850s, turn-only 24, blocked 0, replans 0
+  NARROW_PASSAGE: LIGHT complete 4.400s, turn-only 0, blocked 0, replans 0; MEDIUM complete 5.600s, turn-only 0, blocked 0, replans 0; HEAVY complete 8.617s, turn-only 0, blocked 0, replans 0; ASSAULT complete 12.750s, turn-only 9, blocked 0, replans 0
+  BOUNDARY_APPROACH: LIGHT complete 7.733s, turn-only 0, blocked 0, replans 0; MEDIUM complete 9.733s, turn-only 0, blocked 0, replans 0; HEAVY complete 12.917s, turn-only 0, blocked 0, replans 0; ASSAULT complete 19.433s, turn-only 0, blocked 0, replans 0
+  OBSTACLE_RECOVERY: LIGHT complete 16.350s, turn-only 55, blocked 1, replans 1; MEDIUM complete 20.517s, turn-only 70, blocked 1, replans 1; HEAVY complete 27.533s, turn-only 93, blocked 1, replans 1; ASSAULT complete 41.167s, turn-only 142, blocked 1, replans 1
+  CLOSE_ANGULAR: LIGHT complete 8.900s, turn-only 82, blocked 0, replans 0; MEDIUM complete 11.283s, turn-only 104, blocked 0, replans 0; HEAVY complete 14.850s, turn-only 139, blocked 0, replans 0; ASSAULT complete 22.350s, turn-only 211, blocked 0, replans 0
+
+Closed-loop comparison:
+  PRODUCTION_CONTROL: duration 26.842s, victories 19, zero-survivor 1, timeout 0, turn-only 7182, stop-turn episodes 323, physical/facing/live rejection 38/0/0, replans 0, path failures 0, collision violations 0
+  EXPERIMENTAL_MOBILITY: duration 28.417s, victories 19, zero-survivor 1, timeout 0, turn-only 14279, stop-turn episodes 517, physical/facing/live rejection 214/214/0, replans 0, path failures 0, collision violations 0
+
+Interpretation: docs/STAGE13B_EXPERIMENTAL_MOBILITY_NAVIGATION_INTEGRATION.md

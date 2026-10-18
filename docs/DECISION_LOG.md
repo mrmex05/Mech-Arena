@@ -318,3 +318,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Evidence:** all four chassis complete straight, waypoint, recovery, and close-angular fixtures; physical rejection resets speed; combined shared authority stays at or below one; independent trajectory hashes match; certified production remains exact.
 - **Constraint discovered:** the unchanged shared-authority allocation produces stop-turn-accelerate behavior for heading errors larger than one tick of turn opportunity. Production integration requires a bounded navigation experiment, not silent promotion or parameter tuning.
 - **Not authorized:** no production mobility, AI, combat, identity, or balance change.
+## Stage 13B experimental mobility/navigation integration
+
+- **Decision:** Connect unchanged Stage 13A physics to real navigation only through an explicit experimental adapter.
+- **Evidence:** All 32 route/chassis fixtures completed; the paired 20-seed cohort had no timeout, path failure, accepted overlap, or authority violation. Analysis repeated at `9f1caa84e06af2b6a77f84083748b3b57fff18b78c2b5c2a01150f851a89751c`.
+- **Bounded correction:** Use epsilon arrival at a non-final clearance waypoint only until its following segment is radius-clear; Stage 13A's default tolerance and equations remain unchanged.
+- **Consequence:** Stage 13C is technically supportable as another opt-in experiment. Production promotion, tuning, and balance conclusions remain unauthorized.

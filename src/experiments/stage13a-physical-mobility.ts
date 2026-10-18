@@ -31,6 +31,8 @@ export interface ExperimentalMobilityState {
 export interface ExperimentalMobilityCommand {
   readonly objective?: Vector2;
   readonly facingIntentRadians?: number;
+  /** Adapter-specific waypoint precision; Stage 13A fixtures retain the 0.1 default. */
+  readonly arrivalTolerance?: number;
 }
 
 export interface ExperimentalMobilityStep {
@@ -63,19 +65,20 @@ export function stepExperimentalMobility(
 ): ExperimentalMobilityStep {
   if(!Number.isFinite(state.forwardSpeed)||state.forwardSpeed<0)throw new Error("Experimental forward speed must be finite and non-negative");
   if(!Number.isFinite(tickRate)||tickRate<=0)throw new Error("Experimental tick rate must be positive");
-  const parameters=STAGE13A_PARAMETERS[chassis.chassisClass],dt=1/tickRate,maxSpeed=chassis.relativeSpeed*MOVEMENT_CONFIG.speedUnitsPerRelativePoint,maxTurn=chassis.relativeTurnRate*MOVEMENT_CONFIG.turnRadiansPerSecondPerRelativePoint;
+  const parameters=STAGE13A_PARAMETERS[chassis.chassisClass],dt=1/tickRate,maxSpeed=chassis.relativeSpeed*MOVEMENT_CONFIG.speedUnitsPerRelativePoint,maxTurn=chassis.relativeTurnRate*MOVEMENT_CONFIG.turnRadiansPerSecondPerRelativePoint,arrivalTolerance=command.arrivalTolerance??0.1;
+  if(!Number.isFinite(arrivalTolerance)||arrivalTolerance<0)throw new Error("Experimental arrival tolerance must be finite and non-negative");
   const remaining=command.objective===undefined?Number.POSITIVE_INFINITY:distance(state.position,command.objective);
   const objectiveHeading=command.objective===undefined||remaining<=GEOMETRY_EPSILON?state.facingRadians:Math.atan2(command.objective.y-state.position.y,command.objective.x-state.position.x);
   const desiredHeading=command.facingIntentRadians??objectiveHeading,rotationOpportunity=maxTurn*dt,maximumTranslationOpportunity=maxSpeed*dt;
   const shared=resolveSharedAuthority(state.facingRadians,desiredHeading,rotationOpportunity,maximumTranslationOpportunity);
   const headingErrorBefore=Math.abs(shortestSignedAngleDifference(state.facingRadians,desiredHeading)),headingErrorAfter=Math.abs(shortestSignedAngleDifference(shared.facing,objectiveHeading));
-  const brakingDistance=state.forwardSpeed*state.forwardSpeed/(2*parameters.braking),stoppingForArrival=command.objective!==undefined&&remaining<=brakingDistance+0.1;
+  const brakingDistance=state.forwardSpeed*state.forwardSpeed/(2*parameters.braking),stoppingForArrival=command.objective!==undefined&&remaining<=brakingDistance+arrivalTolerance;
   const stoppingForHeading=command.objective!==undefined&&headingErrorAfter>Math.PI/3;
   const braking=command.objective===undefined||stoppingForArrival||stoppingForHeading;
   const targetSpeed=braking?0:maxSpeed;
   let nextSpeed=approach(state.forwardSpeed,targetSpeed,parameters.acceleration*dt,parameters.braking*dt);
   if(nextSpeed<=1e-12)nextSpeed=0;
-  const translationBudget=Math.min(shared.translationBudget,nextSpeed*dt,remaining),arrived=command.objective!==undefined&&remaining<=0.1;
+  const translationBudget=Math.min(shared.translationBudget,nextSpeed*dt,remaining),arrived=command.objective!==undefined&&remaining<=arrivalTolerance;
   if(arrived){nextSpeed=0;return{state:Object.freeze({position:Object.freeze({...state.position}),facingRadians:shared.facing,forwardSpeed:0}),desiredHeading,headingErrorBefore,headingErrorAfter,rotationOpportunity,rotationUsed:shared.rotationUsed,rotationFraction:shared.rotationFraction,translationFraction:shared.translationFraction,maximumTranslationOpportunity,translationBudget:0,translationUsed:0,braking:true,brakingDistance,blocked:false,arrived:true};}
   const candidate={x:state.position.x+Math.cos(shared.facing)*translationBudget,y:state.position.y+Math.sin(shared.facing)*translationBudget};
   const blocked=translationBudget>GEOMETRY_EPSILON&&(!positionValidForRadius(arena,candidate,chassis.collisionRadius)||!segmentClearForRadius(arena,state.position,candidate,chassis.collisionRadius));

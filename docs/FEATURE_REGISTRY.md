@@ -107,3 +107,4 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Indirect fire | DEFERRED | All v0.1 weapons require direct LOS. |
 | Destructible/random terrain | DEFERRED | Fixed static arena only. |
 | Production chassis/content/final balance | DEFERRED | Diagnostic content only until simulator behavior is proven. |
+| Mobility/navigation integration | EXPERIMENTAL | Stage 13B maps real waypoints and copied tactical facing intent into unchanged Stage 13A physics through an opt-in adapter; production movement remains unchanged. |
