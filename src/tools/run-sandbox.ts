@@ -1,11 +1,11 @@
 import { createReadStream, existsSync, readFileSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join } from "node:path";
-import { SandboxMatchHost } from "../presentation/sandbox-host.js";
+import { SandboxMatchHost, STAGE13D_DEFAULT_CONFIGURATION } from "../presentation/sandbox-host.js";
 import { serializeReplay } from "../presentation/replay.js";
 import { loadAssetManifest, validateAssetSet } from "../presentation/assets.js";
 
-const host=new SandboxMatchHost(process.argv[2]),port=Number(process.env.MECH_SANDBOX_PORT??4173);let accumulator=0,last=performance.now();
+const host=new SandboxMatchHost(process.argv[2],STAGE13D_DEFAULT_CONFIGURATION),port=Number(process.env.MECH_SANDBOX_PORT??4173);let accumulator=0,last=performance.now();
 setInterval(()=>{const now=performance.now();accumulator+=(now-last)/1000*host.playbackSpeed()*host.tickRate();last=now;const ticks=Math.min(host.tickRate()*4,Math.floor(accumulator));if(ticks>0){host.advance(ticks);accumulator-=ticks;}},16);
 const types:Record<string,string>={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".map":"application/json"};
 const assetRoot=join(process.cwd(),"assets"),manifest=loadAssetManifest(join(assetRoot,"mechs/manifest.json")),assetResponse={...manifest,validation:manifest.assets.map(a=>validateAssetSet(assetRoot,a))};

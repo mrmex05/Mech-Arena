@@ -1,10 +1,11 @@
 import { canonicalJson } from "../core/canonical-json.js";
 import { canonicalSha256 } from "../core/hashes.js";
 import type { RenderEvent, RenderSnapshot } from "./snapshot.js";
+import type { SandboxConfiguration } from "./sandbox-host.js";
 
 export const RENDER_REPLAY_VERSION = "render-replay-v1" as const;
 export interface RenderReplayFrame { readonly snapshot: RenderSnapshot; readonly events: readonly RenderEvent[]; }
-export interface RenderReplayV1 { readonly formatVersion: typeof RENDER_REPLAY_VERSION; readonly metadata: { readonly simulatorVersion: string; readonly rulesVersion: string; readonly rulesConfigurationHash: string; readonly seed: string; readonly arenaIdentity: string; readonly snapshotSchemaVersion: "render-snapshot-v1"; readonly tickRate: number; readonly startTick: number; readonly endTick: number; readonly result?: RenderSnapshot["finish"]; readonly combatants: readonly { id: string; buildId: string; assetId: string }[] }; readonly frames: readonly RenderReplayFrame[]; readonly streamHash: string; }
+export interface RenderReplayV1 { readonly formatVersion: typeof RENDER_REPLAY_VERSION; readonly metadata: { readonly simulatorVersion: string; readonly rulesVersion: string; readonly rulesConfigurationHash: string; readonly seed: string; readonly arenaIdentity: string; readonly sandboxConfiguration?: SandboxConfiguration; readonly snapshotSchemaVersion: "render-snapshot-v1"; readonly tickRate: number; readonly startTick: number; readonly endTick: number; readonly result?: RenderSnapshot["finish"]; readonly combatants: readonly { id: string; buildId: string; assetId: string }[] }; readonly frames: readonly RenderReplayFrame[]; readonly streamHash: string; }
 export type ReplayDraft = Omit<RenderReplayV1, "streamHash">;
 export interface ReplayMarker { readonly frameIndex: number; readonly tick: number; readonly type: "DESTROYED"; readonly label: string; readonly targetId?: string; }
 

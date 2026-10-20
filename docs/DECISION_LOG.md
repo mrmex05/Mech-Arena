@@ -330,3 +330,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Evidence:** All 28 largest-radius spawn routes connect. Across 20 paired seeds per cell, terrain reduced opening LOS from 85.7% to 28.6%, delayed mean first elimination from 0.486 s to 2.38–2.47 s, and reduced Light early elimination from 65–67.5% to 42.5–45%, with no timeout or pathfinding failure.
 - **Caution:** First damage remained 0.250 s, and experimental mobility substantially increased rotation-only/facing-rejection cost. Small-sample winner changes are descriptive.
 - **Consequence:** No production arena or mobility promotion. Future work may add bounded visual inspection of experimental configuration before any design decision.
+## Stage 13D — Experimental arena visual sandbox
+
+- Expose the four Stage 13C arena/mobility cells only through the local presentation host.
+- Default the browser evaluation launcher, but not production or the reusable host, to experimental arena plus experimental mobility.
+- Permit additive local presentation replay metadata for cell identity; do not change authoritative replay/event semantics.
+- Keep transient rejection causes unavailable when they are not authoritative events rather than inventing telemetry.
