@@ -108,3 +108,4 @@ This registry prevents planned or historical ideas from being mistaken for imple
 | Destructible/random terrain | DEFERRED | Fixed static arena only. |
 | Production chassis/content/final balance | DEFERRED | Diagnostic content only until simulator behavior is proven. |
 | Mobility/navigation integration | EXPERIMENTAL | Stage 13B maps real waypoints and copied tactical facing intent into unchanged Stage 13A physics through an opt-in adapter; production movement remains unchanged. |
+| Terrain/mobility arena comparison | EXPERIMENTAL | Stage 13C compares one solid-blocker arena across production and Stage 13A/13B mobility; production arena and movement remain unchanged. |

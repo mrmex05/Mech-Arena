@@ -1,0 +1,12 @@
+Stage 13C — Experimental Terrain Arena & Mobility Comparison
+Certified control: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Arena hash: ec45f9a0af341e891e335597173e73d7dd9c0d42b33b71afcaefa04b793f799e; largest-radius connected routes 28/28
+Seeds per cell: 20; total matches: 80
+Analysis / repeat: 11e8d5b07b7c2051882982c0adb0c80d8a770e0690bf45c0b787d69878807ad0 / 11e8d5b07b7c2051882982c0adb0c80d8a770e0690bf45c0b787d69878807ad0
+
+EXISTING_PRODUCTION: duration 26.842s; first damage/elimination 0.250/0.486s; opening LOS/legal 85.7/46.3%; exposed 160/160; Light early 26/40; maneuver/reposition 5/20; turn-only 7105; replans/path failures 1/0; collisions 0
+EXPERIMENTAL_PRODUCTION: duration 44.542s; first damage/elimination 0.250/2.384s; opening LOS/legal 28.6/25.9%; exposed 120/160; Light early 18/40; maneuver/reposition 7/34; turn-only 10992; replans/path failures 5/0; collisions 0
+EXISTING_EXPERIMENTAL: duration 28.417s; first damage/elimination 0.250/0.486s; opening LOS/legal 85.7/46.3%; exposed 160/160; Light early 27/40; maneuver/reposition 5/16; turn-only 14279; replans/path failures 0/0; collisions 0
+EXPERIMENTAL_EXPERIMENTAL: duration 45.269s; first damage/elimination 0.250/2.472s; opening LOS/legal 28.6/25.9%; exposed 120/160; Light early 17/40; maneuver/reposition 8/28; turn-only 21508; replans/path failures 0/0; collisions 0
+
+Interpretation: docs/STAGE13C_EXPERIMENTAL_TERRAIN_MOBILITY_ARENA.md

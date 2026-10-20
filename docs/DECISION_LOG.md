@@ -324,3 +324,9 @@ This log records durable approved decisions. It summarizes authority; it does no
 - **Evidence:** All 32 route/chassis fixtures completed; the paired 20-seed cohort had no timeout, path failure, accepted overlap, or authority violation. Analysis repeated at `9f1caa84e06af2b6a77f84083748b3b57fff18b78c2b5c2a01150f851a89751c`.
 - **Bounded correction:** Use epsilon arrival at a non-final clearance waypoint only until its following segment is radius-clear; Stage 13A's default tolerance and equations remain unchanged.
 - **Consequence:** Stage 13C is technically supportable as another opt-in experiment. Production promotion, tuning, and balance conclusions remain unauthorized.
+## Stage 13C experimental terrain/mobility comparison
+
+- **Decision:** Retain one Warhammer-inspired solid-blocker arena as opt-in evidence only.
+- **Evidence:** All 28 largest-radius spawn routes connect. Across 20 paired seeds per cell, terrain reduced opening LOS from 85.7% to 28.6%, delayed mean first elimination from 0.486 s to 2.38–2.47 s, and reduced Light early elimination from 65–67.5% to 42.5–45%, with no timeout or pathfinding failure.
+- **Caution:** First damage remained 0.250 s, and experimental mobility substantially increased rotation-only/facing-rejection cost. Small-sample winner changes are descriptive.
+- **Consequence:** No production arena or mobility promotion. Future work may add bounded visual inspection of experimental configuration before any design decision.

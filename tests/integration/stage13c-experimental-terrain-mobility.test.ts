@@ -1,0 +1,18 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import {hasDirectLineOfSight} from "../../src/arena/line-of-sight.js";
+import {findPath} from "../../src/arena/pathfinding.js";
+import {createStandardMatchConfiguration} from "../../src/content/standard-match.js";
+import {createStage13cConfiguration,runStage13cMatch,STAGE13C_ARENA,validateStage13cArena,type Stage13cCell} from "../../src/experiments/stage13c-terrain-mobility.js";
+import {runStandardBatch} from "../../src/headless/batch-runner.js";
+import {runHeadlessMatch} from "../../src/headless/single-match.js";
+
+const cells:readonly Stage13cCell[]=[{arena:"EXISTING",mobility:"PRODUCTION"},{arena:"EXPERIMENTAL",mobility:"PRODUCTION"},{arena:"EXISTING",mobility:"EXPERIMENTAL"},{arena:"EXPERIMENTAL",mobility:"EXPERIMENTAL"}];
+
+test("experimental arena is opt-in and default configuration is unchanged",()=>{const seed="0000000000000000",base=createStandardMatchConfiguration(seed),existing=createStage13cConfiguration(seed,"EXISTING"),experimental=createStage13cConfiguration(seed,"EXPERIMENTAL");assert.deepEqual(existing,base);assert.notEqual(experimental.arenaConfigurationHashSha256,base.arenaConfigurationHashSha256);assert.equal(experimental.rulesConfigurationHashSha256,base.rulesConfigurationHashSha256);assert.equal(experimental.versions.simulatorVersion,base.versions.simulatorVersion);assert.equal(experimental.versions.rulesVersion,base.versions.rulesVersion);});
+test("arena validates spawns and largest-radius connectivity",()=>{const v=validateStage13cArena();assert.equal(v.connected,28);assert.equal(v.pairs,28);assert.ok(v.routes.every(r=>r.connected));assert.equal(STAGE13C_ARENA.spawns.length,8);assert.equal(STAGE13C_ARENA.obstacles.length,10);});
+test("solid blocker footprints agree between LOS and radius-aware pathfinding",()=>{const west=STAGE13C_ARENA.spawns[0]!.position,east=STAGE13C_ARENA.spawns[4]!.position;assert.equal(hasDirectLineOfSight(STAGE13C_ARENA,west,east),false);const path=findPath(STAGE13C_ARENA,west,east,2.6);assert.ok(path!==undefined&&path.length>1);});
+test("experimental deployment provides partial rather than universal opening exposure",()=>{const r=runStage13cMatch("0000000000000000",{arena:"EXPERIMENTAL",mobility:"PRODUCTION"}),targets=new Set(r.diagnostic.openingPairs.filter(p=>p.legal).map(p=>p.targetId));assert.ok(targets.size>0);assert.ok(targets.size<8);});
+test("all four cells are deterministic and complete without experimental collision violation",()=>{for(const cell of cells){const a=runStage13cMatch("0000000000000001",cell),b=runStage13cMatch("0000000000000001",cell);assert.equal(a.diagnosticHash,b.diagnosticHash);assert.equal(a.gameplay.eventHash,b.gameplay.eventHash);assert.equal(a.gameplay.finalStateHash,b.gameplay.finalStateHash);assert.equal(a.gameplay.rngDrawCount,b.gameplay.rngDrawCount);assert.notEqual(a.gameplay.finishReason,"HARD_TIMEOUT");assert.equal(a.diagnostic.movement.collisionViolations,0);}});
+test("existing arena plus production mobility reproduces ordinary authoritative execution",()=>{const seed="0000000000000002",ordinary=runHeadlessMatch(seed),cell=runStage13cMatch(seed,{arena:"EXISTING",mobility:"PRODUCTION"}).gameplay;assert.equal(cell.eventHash,ordinary.eventHash);assert.equal(cell.finalStateHash,ordinary.finalStateHash);assert.equal(cell.telemetryHash,ordinary.telemetryHash);assert.equal(cell.rngDrawCount,ordinary.rngDrawCount);});
+test("certified production cohort remains exact",()=>{assert.equal(runStandardBatch({count:100,startSeed:"0000000000000000"}).deterministicHash,"c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf");});
