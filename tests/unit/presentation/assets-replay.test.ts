@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import {join} from "node:path";
 import test from "node:test";
-import {loadAssetManifest,validateAssetSet} from "../../../src/presentation/assets.js";
+import {loadAssetManifest,validateAssetSet,validateDescriptor} from "../../../src/presentation/assets.js";
 import {directionForFacing} from "../../../src/presentation/sprite-direction.js";
 import {deserializeReplay,finalizeReplay,ReplayIndex,serializeReplay} from "../../../src/presentation/replay.js";
 import {SandboxMatchHost} from "../../../src/presentation/sandbox-host.js";
@@ -12,7 +12,9 @@ import {finalizeHeadlessMatchResult} from "../../../src/headless/single-match.js
 
 test("eight-direction mapping uses explicit half-open boundaries and wraps",()=>{const p=Math.PI;assert.equal(directionForFacing(0),"e");assert.equal(directionForFacing(p/4),"ne");assert.equal(directionForFacing(p/2),"n");assert.equal(directionForFacing(3*p/4),"nw");assert.equal(directionForFacing(p),"w");assert.equal(directionForFacing(-3*p/4),"sw");assert.equal(directionForFacing(-p/2),"s");assert.equal(directionForFacing(-p/4),"se");assert.equal(directionForFacing(p/8-1e-12),"e");assert.equal(directionForFacing(p/8),"ne");assert.equal(directionForFacing(-p),"w");assert.equal(directionForFacing(p*3),"w");});
 
-test("asset validation distinguishes complete partial and missing sets with stable anchor",()=>{const root=join(process.cwd(),"assets"),manifest=loadAssetManifest(join(root,"mechs/manifest.json")),light=manifest.assets.find(x=>x.chassisId==="light")!,medium=manifest.assets.find(x=>x.chassisId==="medium")!;assert.equal(validateAssetSet(root,light).status,"COMPLETE");assert.equal(validateAssetSet(root,medium).status,"MISSING");const partial={...light,id:"partial",files:{n:light.files.n!}};assert.equal(validateAssetSet(root,partial).status,"PARTIAL");assert.deepEqual(light.anchor,{x:.5,y:.5});});
+test("asset validation accepts all placeholder sets and preserves distinct tactical and ground anchors",()=>{const root=join(process.cwd(),"assets"),manifest=loadAssetManifest(join(root,"mechs/manifest.json"));for(const asset of manifest.assets){assert.equal(validateAssetSet(root,asset).status,"COMPLETE");assert.deepEqual(asset.anchor,{x:.5,y:.5});assert.deepEqual(asset.groundCenter,{x:.5,y:91/96});}const light=manifest.assets.find(x=>x.chassisId==="light")!,partial={...light,id:"partial",files:{n:light.files.n!}};assert.equal(validateAssetSet(root,partial).status,"PARTIAL");});
+
+test("asset validation rejects an out-of-canvas 2.5D ground anchor",()=>{const root=join(process.cwd(),"assets"),light=loadAssetManifest(join(root,"mechs/manifest.json")).assets.find(x=>x.chassisId==="light")!;assert.deepEqual(validateDescriptor({...light,groundCenter:{x:.5,y:1.01}}),["groundCenter must be normalized within [0,1]"]);});
 
 test("render replay round trips deterministically and preserves presentation frames",()=>{const host=new SandboxMatchHost("0000000000000004");host.command("resume");while(host.authoritativeStateForTest().phase!==MatchPhase.FINISHED)host.advance(1);const replay=host.exportReplay(),text=serializeReplay(replay),decoded=deserializeReplay(text);assert.equal(decoded.streamHash,replay.streamHash);assert.deepEqual(decoded.frames,replay.frames);assert.equal(serializeReplay(decoded),text);assert.deepEqual(decoded.frames.at(-1)!.snapshot.finish,replay.metadata.result);});
 

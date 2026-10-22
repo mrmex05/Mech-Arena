@@ -128,6 +128,8 @@ Run `npm run sandbox`, then open `http://127.0.0.1:4173`. The dependency-free Ca
 
 Stage 11B adds separate 96×96 directional PNG assets and `render-replay-v1` input behind the same renderer frame contract. Run `npm run assets:validate` to inspect asset sets, or `npm run replay:record -- <16-hex-seed> <output.json>` to record a local presentation replay. Auto rendering falls back to Stage 11A primitives whenever art is absent or invalid.
 
+The four development chassis sets now use the supplied placeholder idle rotations. `scripts/import-placeholder-mech-art.ps1` reproducibly maps the source compass names to the manifest convention, preserves transparency, applies one scale, and aligns every 2.5D billboard to a shared foot baseline. See `docs/PLACEHOLDER_MECH_ART_INTEGRATION.md`.
+
 Stage 11C adds validated replay indexing, arbitrary recorded-frame/tick seeking, a draggable timeline, destruction markers, selected-combatant camera follow, and deterministic seek-safe effect rebuilding. These controls consume recorded presentation data only and do not rerun combat.
 
 Stage 11D adds an optional dependency-free **2.5D Arena** view beside **2D Tactical**. Both consume the same LIVE/REPLAY copied frames; camera-relative upright sprites, cosmetic blocker prisms, depth ordering, orbit, and follow never alter simulation. See `docs/STAGE11D_2_5D_ARENA_FEASIBILITY.md`.
