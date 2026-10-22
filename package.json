@@ -52,6 +52,7 @@
     "experiment:stage13a": "npm run build && node dist/src/tools/run-stage13a.js",
     "experiment:stage13b": "npm run build && node dist/src/tools/run-stage13b.js",
     "experiment:stage13c": "npm run build && node dist/src/tools/run-stage13c.js",
+    "experiment:stage13e": "npm run build && node dist/src/tools/run-stage13e.js",
     "assets:validate": "npm run build && node dist/src/tools/validate-mech-assets.js",
     "replay:record": "npm run build && node dist/src/tools/record-render-replay.js"
   },

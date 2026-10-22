@@ -1,0 +1,13 @@
+Stage 13E — Stage 13C Inner-Spawn Placement A/B
+Certified control: c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf
+Variant arena hash: 799cc326f19c65775fc498f27fa46cdf73b31390240bc31c544f155880c314ca
+Coordinates: spawn-03 (0, 40) -> (0, 24); spawn-07 (0, -40) -> (0, -24)
+Matched seeds: 15; matches: 30; seeds 0000000000000000, 0000000000000001, 0000000000000002, 0000000000000003, 0000000000000004, 0000000000000005, 0000000000000006, 0000000000000007, 0000000000000008, 0000000000000009, 000000000000000a, 000000000000000d, 0000000000000012, 0000000000000013, 0000000000000016
+Repeat hash: cafe083ee55373b3cbce7b9bf57068935926570241ba7f7db17a11ccebbee6d7 / cafe083ee55373b3cbce7b9bf57068935926570241ba7f7db17a11ccebbee6d7
+
+Original moved slots: legal attackers 2.000, damage 1/3/5s 40.200/59.649/82.669, first eliminations 8, survival 9.661s, wins 1, replans/path failures 3/0
+Inner moved slots: legal attackers 1.000, damage 1/3/5s 7.067/27.873/38.207, first eliminations 5, survival 15.908s, wins 3, replans/path failures 0/0
+Exposure: side 60->0; center/other 0->30; replacement flag true
+Representative seeds: 0000000000000012, 0000000000000003, 0000000000000002, 0000000000000000, 000000000000000d
+
+Not production-approved. See docs/STAGE13E_INNER_SPAWN_PLACEMENT.md.

@@ -19,7 +19,7 @@ import {mean,percentile} from "../reporting/statistics.js";
 import {stepStage13bExperimentalMovement,type Stage13bRuntime,finalizeStage13bEpisodes} from "./stage13b-mobility-navigation.js";
 
 export const STAGE13C_SCHEMA="stage13c-experimental-terrain-mobility-v1";
-export type Stage13cArena="EXISTING"|"EXPERIMENTAL";
+export type Stage13cArena="EXISTING"|"EXPERIMENTAL"|"INNER";
 export type Stage13cMobility="PRODUCTION"|"EXPERIMENTAL";
 export interface Stage13cCell{readonly arena:Stage13cArena;readonly mobility:Stage13cMobility;}
 
@@ -44,7 +44,14 @@ export const STAGE13C_ARENA:ArenaDefinition=normalizeArenaDefinition({
   ],
 });
 
-export function createStage13cConfiguration(seed:string,arena:Stage13cArena):MatchConfiguration{const base=createStandardMatchConfiguration(seed);if(arena==="EXISTING")return base;return{...base,versions:{...base.versions,arenaId:STAGE13C_ARENA.id,arenaVersion:STAGE13C_ARENA.version},arena:STAGE13C_ARENA,arenaConfigurationHashSha256:hashArenaDefinition(STAGE13C_ARENA),contentHashSha256:canonicalSha256({schema:STAGE13C_SCHEMA,productionContentHash:base.contentHashSha256,arena:STAGE13C_ARENA})};}
+/** Opt-in A/B variant: only the two center-edge spawn positions move across their screening buildings. */
+export const STAGE13C_INNER_SPAWN_ARENA:ArenaDefinition=normalizeArenaDefinition({
+  ...STAGE13C_ARENA,
+  id:asId<"ArenaId">("stage13c-warhammer-terrain-inner-spawns"),version:"stage13c-warhammer-terrain-inner-spawns-v1",
+  spawns:STAGE13C_ARENA.spawns.map(spawn=>spawn.id==="stage13c-spawn-03"?{...spawn,position:{x:0,y:24},facingRadians:-Math.PI/2}:spawn.id==="stage13c-spawn-07"?{...spawn,position:{x:0,y:-24},facingRadians:Math.PI/2}:spawn),
+});
+
+export function createStage13cConfiguration(seed:string,arena:Stage13cArena):MatchConfiguration{const base=createStandardMatchConfiguration(seed);if(arena==="EXISTING")return base;const selected=arena==="INNER"?STAGE13C_INNER_SPAWN_ARENA:STAGE13C_ARENA;return{...base,versions:{...base.versions,arenaId:selected.id,arenaVersion:selected.version},arena:selected,arenaConfigurationHashSha256:hashArenaDefinition(selected),contentHashSha256:canonicalSha256({schema:STAGE13C_SCHEMA,productionContentHash:base.contentHashSha256,arena:selected})};}
 
 export function validateStage13cArena(){validateArenaDefinition(STAGE13C_ARENA,2.6);const routes=[];for(let i=0;i<STAGE13C_ARENA.spawns.length;i++)for(let j=i+1;j<STAGE13C_ARENA.spawns.length;j++){const a=STAGE13C_ARENA.spawns[i]!,b=STAGE13C_ARENA.spawns[j]!,path=findPath(STAGE13C_ARENA,a.position,b.position,2.6);routes.push({from:a.id,to:b.id,connected:path!==undefined,waypoints:path?.length??0});}return{valid:true,largestRadius:2.6,pairs:routes.length,connected:routes.filter(r=>r.connected).length,routes,hash:hashArenaDefinition(STAGE13C_ARENA)};}
 
