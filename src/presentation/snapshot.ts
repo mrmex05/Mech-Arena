@@ -6,7 +6,7 @@ import { ARMOR_SECTOR_ARCS, distributeArmor } from "../combat/directional-armor.
 import { DIRECTIONAL_ARMOR_RULES } from "../content/combat-rules.js";
 
 export interface RenderCombatantSnapshot {
-  readonly id: string; readonly label: string; readonly buildId: string;
+  readonly id: string; readonly label: string; readonly displayName: string; readonly buildId: string; readonly chassisClass: string;
   readonly position: Vector2; readonly velocity: Vector2; readonly facingRadians: number;
   readonly collisionRadius: number; readonly lifecycle: string;
   readonly targetId?: string; readonly tacticalMode: string;
@@ -20,7 +20,10 @@ export interface RenderCombatantSnapshot {
   readonly navigationStatus?: string;
   readonly navigationDiagnostics: { readonly blockedTicks: number; readonly replans: number; readonly pathFailures: number; readonly recoveryAttempts: number };
   readonly movementAuthority: { readonly translationOpportunity: number; readonly translationUsed: number; readonly translationForfeitedByFacing: number; readonly rotationOpportunity: number; readonly rotationUsed: number };
+  readonly statistics: { readonly damageDealt: number; readonly damageTaken: number; readonly hits: number; readonly shots: number; readonly kos: number; readonly placement?: number };
 }
+
+export interface RenderElimination { readonly sequence:number; readonly tick:number; readonly eliminatedId:string; readonly creditedAttackerId?:string; }
 
 export interface RenderEvent {
   readonly sequence: number; readonly tick: number; readonly type: "FIRE"|"PROJECTILE"|"HIT"|"MISS"|"ARMOR_DAMAGE"|"STRUCTURE_DAMAGE"|"DESTROYED";
@@ -32,16 +35,19 @@ export interface RenderSnapshot {
   readonly tick: number; readonly simulationSeconds: number; readonly tickRate: number; readonly phase: string;
   readonly arena: { readonly width: number; readonly height: number; readonly obstacles: MatchState["configuration"]["arena"]["obstacles"]; readonly spawns: MatchState["configuration"]["arena"]["spawns"]; readonly armorSectors: typeof ARMOR_SECTOR_ARCS };
   readonly combatants: readonly RenderCombatantSnapshot[]; readonly operationalCount: number;
+  readonly eliminations: readonly RenderElimination[];
   readonly finish?: { readonly reason: string; readonly winnerId?: string };
 }
 
 function point(value: Readonly<Vector2> | undefined): Vector2 | undefined { return value === undefined ? undefined : Object.freeze({ x: value.x, y: value.y }); }
 
 export function toRenderSnapshot(match: Readonly<MatchState>): RenderSnapshot {
+  const placeholderNames=["Atlas","Blaze","Comet","Drift","Echo","Frost","Grit","Havoc"];
   const combatants = match.combatants.map((combatant, index) => {
     const max = distributeArmor(combatant.configuration.chassis.armor, DIRECTIONAL_ARMOR_RULES.distribution);
+    const telemetry=match.telemetry.combatants.find(item=>item.combatantId===combatant.id)!;
     return Object.freeze({
-      id: combatant.id, label: String(index + 1), buildId: combatant.configuration.buildDefinitionId,
+      id: combatant.id, label: String(index + 1), displayName:placeholderNames[index]!, buildId: combatant.configuration.buildDefinitionId, chassisClass:combatant.configuration.chassis.chassisClass,
       position: point(combatant.position) ?? Object.freeze({ x: 0, y: 0 }), velocity: point(combatant.velocity) ?? Object.freeze({ x: 0, y: 0 }),
       facingRadians: combatant.facingRadians ?? 0, collisionRadius: combatant.configuration.chassis.collisionRadius, lifecycle: combatant.lifecycle,
       ...(combatant.ai.currentTargetId === undefined ? {} : { targetId: combatant.ai.currentTargetId }), tacticalMode: combatant.ai.tactical.mode,
@@ -54,10 +60,12 @@ export function toRenderSnapshot(match: Readonly<MatchState>): RenderSnapshot {
       ...(combatant.navigation?.status === undefined ? {} : { navigationStatus: combatant.navigation.status }),
       navigationDiagnostics: Object.freeze({ blockedTicks: combatant.navigation?.diagnostics.blockedTicks ?? 0, replans: combatant.navigation?.diagnostics.replans ?? 0, pathFailures: combatant.navigation?.diagnostics.pathFailures ?? 0, recoveryAttempts: combatant.navigation?.diagnostics.recoveryAttempts ?? 0 }),
       movementAuthority: Object.freeze({ translationOpportunity: combatant.ai.movementAuthority.translationOpportunity, translationUsed: combatant.ai.movementAuthority.translationUsed, translationForfeitedByFacing: combatant.ai.movementAuthority.translationForfeitedByFacing, rotationOpportunity: combatant.ai.movementAuthority.rotationOpportunity, rotationUsed: combatant.ai.movementAuthority.rotationUsed }),
+      statistics:Object.freeze({damageDealt:telemetry.damageDealt,damageTaken:telemetry.damageTaken,hits:telemetry.hits,shots:telemetry.shots,kos:telemetry.kos,...(telemetry.placement===undefined?{}:{placement:telemetry.placement})}),
     });
   });
+  const eliminations=match.events.filter(event=>event.type==="MECH_DESTROYED").map(event=>{const payload=event.payload as Record<string,unknown>;return Object.freeze({sequence:event.sequence,tick:event.tick,eliminatedId:String(payload.combatantId),...(payload.creditedAttackerId===undefined?{}:{creditedAttackerId:String(payload.creditedAttackerId)})});});
   const finished = match.telemetry.finishReason === undefined ? undefined : Object.freeze({ reason: match.telemetry.finishReason, ...(match.telemetry.winnerId === undefined ? {} : { winnerId: match.telemetry.winnerId }) });
-  return Object.freeze({ schemaVersion: "render-snapshot-v1", matchId: match.id, seed: match.configuration.seedHex64, tick: match.tick, simulationSeconds: match.tick / match.configuration.rules.tickRate, tickRate: match.configuration.rules.tickRate, phase: match.phase, arena: Object.freeze({ width: match.configuration.arena.width, height: match.configuration.arena.height, obstacles: Object.freeze(match.configuration.arena.obstacles.map((item) => Object.freeze({ ...item }))), spawns: Object.freeze(match.configuration.arena.spawns.map((item) => Object.freeze({ ...item, position: Object.freeze({ ...item.position }) }))), armorSectors: ARMOR_SECTOR_ARCS }), combatants: Object.freeze(combatants), operationalCount: combatants.filter((item) => item.lifecycle === "ACTIVE").length, ...(finished === undefined ? {} : { finish: finished }) });
+  return Object.freeze({ schemaVersion: "render-snapshot-v1", matchId: match.id, seed: match.configuration.seedHex64, tick: match.tick, simulationSeconds: match.tick / match.configuration.rules.tickRate, tickRate: match.configuration.rules.tickRate, phase: match.phase, arena: Object.freeze({ width: match.configuration.arena.width, height: match.configuration.arena.height, obstacles: Object.freeze(match.configuration.arena.obstacles.map((item) => Object.freeze({ ...item }))), spawns: Object.freeze(match.configuration.arena.spawns.map((item) => Object.freeze({ ...item, position: Object.freeze({ ...item.position }) }))), armorSectors: ARMOR_SECTOR_ARCS }), combatants: Object.freeze(combatants), operationalCount: combatants.filter((item) => item.lifecycle === "ACTIVE").length, eliminations:Object.freeze(eliminations), ...(finished === undefined ? {} : { finish: finished }) });
 }
 
 export function toRenderEvents(events: readonly GameEvent<unknown>[], afterSequence = 0): readonly RenderEvent[] {

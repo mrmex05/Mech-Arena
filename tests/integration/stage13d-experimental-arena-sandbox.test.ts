@@ -89,7 +89,7 @@ test("experimental capture records configuration and playback has no authoritati
 test("movement debug fields are copied and cannot mutate authoritative state", () => {
   const host = new SandboxMatchHost(seed, { arena: "EXPERIMENTAL", mobility: "EXPERIMENTAL" });
   host.command("resume");
-  host.advance(180);
+  host.advance(360);
   const before = hashFinalState(host.authoritativeStateForTest());
   const snapshot = host.frame().current;
   assert.ok(snapshot.combatants.some(combatant => combatant.currentSpeed > 0));
