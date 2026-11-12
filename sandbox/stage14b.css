@@ -1,0 +1,6 @@
+.operator-panel{padding:.65rem;margin-bottom:.65rem;border:1px solid #42627d;border-radius:6px;background:#101f2e}
+.operator-panel .controls{margin:0}
+#auto-camera[aria-pressed="true"]{border-color:#65d48b;color:#bfffd1;background:#163526}
+#camera-mode{display:block;flex:1 0 100%;padding:.35rem .5rem;border-radius:3px;background:#07101a;color:#9edcff;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.event-emphasis{animation:event-pulse .55s ease-out}
+@keyframes event-pulse{0%{box-shadow:inset 0 0 0 3px #ffd166,0 0 28px #ffd16688}100%{box-shadow:none}}
