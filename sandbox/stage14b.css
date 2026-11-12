@@ -2,5 +2,7 @@
 .operator-panel .controls{margin:0}
 #auto-camera[aria-pressed="true"]{border-color:#65d48b;color:#bfffd1;background:#163526}
 #camera-mode{display:block;flex:1 0 100%;padding:.35rem .5rem;border-radius:3px;background:#07101a;color:#9edcff;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+#loop-status{display:block;margin:.55rem 0 .25rem;padding:.4rem .5rem;border-radius:3px;background:#07101a;color:#ffd166;font-weight:700}
+#loop-details{margin-bottom:.55rem;color:#b8c8d8;font-size:12px;line-height:1.45}
 .event-emphasis{animation:event-pulse .55s ease-out}
 @keyframes event-pulse{0%{box-shadow:inset 0 0 0 3px #ffd166,0 0 28px #ffd16688}100%{box-shadow:none}}

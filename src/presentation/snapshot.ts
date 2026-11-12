@@ -41,13 +41,13 @@ export interface RenderSnapshot {
 
 function point(value: Readonly<Vector2> | undefined): Vector2 | undefined { return value === undefined ? undefined : Object.freeze({ x: value.x, y: value.y }); }
 
-export function toRenderSnapshot(match: Readonly<MatchState>): RenderSnapshot {
+export function toRenderSnapshot(match: Readonly<MatchState>,displayNames?:readonly string[]): RenderSnapshot {
   const placeholderNames=["Atlas","Blaze","Comet","Drift","Echo","Frost","Grit","Havoc"];
   const combatants = match.combatants.map((combatant, index) => {
     const max = distributeArmor(combatant.configuration.chassis.armor, DIRECTIONAL_ARMOR_RULES.distribution);
     const telemetry=match.telemetry.combatants.find(item=>item.combatantId===combatant.id)!;
     return Object.freeze({
-      id: combatant.id, label: String(index + 1), displayName:placeholderNames[index]!, buildId: combatant.configuration.buildDefinitionId, chassisClass:combatant.configuration.chassis.chassisClass,
+      id: combatant.id, label: String(index + 1), displayName:displayNames?.[index]??placeholderNames[index]!, buildId: combatant.configuration.buildDefinitionId, chassisClass:combatant.configuration.chassis.chassisClass,
       position: point(combatant.position) ?? Object.freeze({ x: 0, y: 0 }), velocity: point(combatant.velocity) ?? Object.freeze({ x: 0, y: 0 }),
       facingRadians: combatant.facingRadians ?? 0, collisionRadius: combatant.configuration.chassis.collisionRadius, lifecycle: combatant.lifecycle,
       ...(combatant.ai.currentTargetId === undefined ? {} : { targetId: combatant.ai.currentTargetId }), tacticalMode: combatant.ai.tactical.mode,

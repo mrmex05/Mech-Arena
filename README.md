@@ -182,4 +182,6 @@ Stage 13E adds a bounded opt-in A/B variant of the Stage 13C arena that moves on
 Stage 14A turns the existing sandbox into a coherent single-match spectator vertical slice: pre-match roster, presentation-only countdown, compact combatant status, elimination feed, winner/results overlay, replay, and same-seed restart. Run `npm run sandbox -- 0000000000000003`; see `docs/STAGE14A_VERTICAL_SLICE_PRESENTATION.md`. Presentation remains a read-only consumer of authoritative simulation state and events.
 
 Stage 14B adds an event-prioritized automatic camera with bounded holds, active-cluster fallback, winner framing, replay-seek reset, and predictable manual override. Run `npm run sandbox -- 0000000000000003`; see `docs/STAGE14B_AUTOMATED_BROADCAST.md`.
+
+Stage 15A adds a deterministic simulated-viewer FIFO queue and Continuous Demo lifecycle around the existing single-match host. It supports unattended fresh matches, reproducible seeds, pause/resume, both stop modes, roster mapping, and short in-memory history while preserving Manual mode. See `docs/STAGE15A_PARTICIPANT_QUEUE_CONTINUOUS_LOOP.md`.
 Stage 13D exposes all four terrain/mobility experiment cells in the observational browser sandbox (`npm run sandbox`, then `http://127.0.0.1:4173/`); browser-only defaults do not alter production configuration.
