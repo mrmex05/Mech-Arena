@@ -1,0 +1,34 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {ParticipantIngress} from "../../src/presentation/participant-ingress.js";
+import {ContinuousMatchLoop} from "../../src/presentation/continuous-match-loop.js";
+const event=(i:number)=>({source:"Local",externalUserId:String(i),eventId:String(i),displayName:" Pilot "+i+"! "});
+test("ingress validates, namespaces, deduplicates and bounds admission",()=>{
+  const q=new ParticipantIngress(),send=(v:unknown)=>q.submit(v,[],0);
+  assert.equal(send(null),"invalid");
+  assert.equal(send(event(0)),"accepted");
+  assert.equal(send(event(0)),"duplicate-event");
+  assert.equal(send({...event(0),eventId:"again"}),"queued");
+  assert.equal(send({...event(0),source:"another"}),"accepted");
+  for(let i=1;i<=62;i++)assert.equal(send(event(i)),"accepted");
+  assert.equal(send(event(63)),"full");
+  for(let i=0;i<120;i++)send(null);
+  assert.equal(send(event(99)),"rate-limit");
+  assert.equal(q.submit(null,[],60000),"invalid");
+});
+test("external loop waits, admits FIFO, preserves active roster and permits post-match rejoin",()=>{
+  const loop=new ContinuousMatchLoop("0000000000000003",{arena:"EXISTING",mobility:"PRODUCTION"});
+  loop.command("loop-mode","EXTERNAL");loop.command("resume");
+  assert.equal(loop.frame().automation.phase,"WAITING");
+  loop.submit(event(1));loop.advance();assert.equal(loop.frame().automation.matchNumber,0);
+  loop.command("fillers",true);loop.advance();
+  assert.equal(loop.frame().current.combatants[0]?.displayName,"Pilot 1");
+  assert.equal(loop.submit({...event(1),eventId:"again"}),"active");
+  loop.submit(event(2));
+  for(let i=0;i<2000&&loop.frame().automation.history.length<1;i++)loop.advance(240);
+  const first=loop.frame().automation.history[0]!;
+  assert.ok(first.placements.some(p=>p.participantId==="external:local:1"));
+  assert.equal(loop.submit({...event(1),eventId:"again"}),"accepted");
+  for(let i=0;i<2000&&loop.frame().automation.history.length<2;i++)loop.advance(240);
+  assert.deepEqual(loop.frame().automation.history[1]!.participants.slice(0,2).map(p=>p.displayName),["Pilot 2","Pilot 1"]);
+});
