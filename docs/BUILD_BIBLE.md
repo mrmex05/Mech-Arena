@@ -1,6 +1,162 @@
 # Garage Gaming Live Mech Combat Simulator Build Bible
 
-This is the durable entry point for developers working on the headless Mech Combat Simulator v0.1. It describes the approved design direction and the repository as implemented through Stage 8D. It does not replace the authoritative design specification.
+## Resume here · implementation through Stage 15B
+
+Verified implementation HEAD `11e5ef6` on main. Eight viewers can enter a local queue, watch autonomous combat, see their placements and rejoin a later match. The local vertical slice works through HTTP. The intended livestream slice requires an actual TikTok viewer's chat command to complete that same path. TikTok first, Twitch later. Steve reports mobile recognition after his first brief LIVE. TikFinity Desktop login is the immediate blocker. Desktop broadcasting, actual LIVE ingestion, provider access and commercial permission remain open.
+
+### Run and recover on Windows
+
+Use Node 24.x and npm with the committed lockfile (TypeScript 5.9.2 and @types/node 24.5.2). In PowerShell:
+
+```powershell
+cd D:\GarageGamingLive\mech-combat-simulator
+git status --short --branch
+git log -1 --oneline
+npm ci
+npm run typecheck
+npm run build
+npm test
+npm run sandbox -- 0000000000000003
+```
+
+Install once on a fresh checkout. For daily operation only the last command is needed. Open http://127.0.0.1:4173/ and keep the server shell running. Ctrl+C shuts it down and clears the in-memory queue/history. If the port is busy, stop your previous server or set `$env:MECH_SANDBOX_PORT="4174"` before launch and adjust the browser URL. The supplied join helper uses port 4173.
+
+- Manual single match: select the seed and arena before starting. Start / Resume begins a three-second countdown. Pause freezes playback. Same-seed restart returns to pre-match. Save current stream, load the replay, then seek on the timeline. Return to live for another simulation.
+- Continuous Demo: Start / Resume admits eight of sixteen generated viewers. At 4× watch seeds ending in 3, 4 and 5. Five seconds of playback time at results precede each next admission. Stop After Current lets the result finish. Stop Now pauses immediately without recording a partial result. Return to idle before switching mode.
+- Choose Certified arena + production mobility for the production control. Original experimental or INNER each supports production or experimental mobility. The browser starts on original experimental + experimental mobility. Switch 2D Tactical / 2.5D Arena independently. Auto Camera starts on. Drag, zoom, orbit, reset, double-click or follow to take manual control. Toggle Auto Camera to resume direction.
+- External participation: generate the token before launching the server as described below. If stuck at WAITING, inspect the authenticated submissions, selected mode and queued count. Enable fillers explicitly to start with fewer than eight. Broader transport or platform problems require separate diagnosis.
+
+### State ownership and data flow
+
+1. `src/content` supplies builds, rules and arena inputs. `src/core/initialize-match.ts` and `step-match.ts` own seeded match state and fixed-step progression. `src/core/prng.ts` supplies xoshiro128**. Use 16 hexadecimal digits for the seed. Stable ordering, configuration identity and deterministic draws govern repeated outcomes.
+2. `src/arena` owns static geometry, LOS and radius-aware routes. `src/ai` selects targets and positioning, including approach/retreat/hold relative to weapon envelopes, angular movement, recovery and no-target search. `src/combat` resolves firing, heat, damage and elimination. `src/events` and `src/telemetry` supply ordered evidence. `src/headless` drives the same simulator without presentation.
+3. `src/presentation/sandbox-host.ts` owns one live match or indexed replay, countdown and capture. `snapshot.ts` copies authoritative state and events for the browser. `replay.ts` records presentation frames. `browser/app.ts`, `camera-director.ts` and `arena-2-5d.ts` consume those frames. Camera, labels, interpolation and cosmetic depth do not feed simulation state or RNG.
+4. `src/tools/run-sandbox.ts` owns the localhost HTTP listener and playback clock. `participant-ingress.ts` validates external joins. `continuous-match-loop.ts` owns waiting/admitted rosters, match numbering and the last ten completed summaries. Each admission creates a fresh SandboxMatchHost. Same participant ID may map to a different combatant on a later admission. The seed shuffles physical spawn assignment independently.
+
+### Current production combat reference
+
+| Combatant IDs | Chassis | Weapons | Total durability | Front/left/right/rear/structure | Max speed | Turn rad/s | Radius | Heat cap |
+|---|---|---|---:|---|---:|---:|---:|---:|
+| 01–02 | Light Skirmisher | 4 medium lasers | 50 | 14/7/7/7/15 | 7.5 | 3.5 | 1.5 | 70 |
+| 03–04 | Medium Generalist | 2 autocannons, 2 medium lasers | 100 | 28/14/14/14/30 | 6 | 2.8 | 1.8 | 80 |
+| 05–06 | Heavy Fire Support | 2 LRMs, 1 heavy energy, 1 medium laser | 150 | 42/21/21/21/45 | 4.5 | 2.1 | 2.1 | 90 |
+| 07–08 | Assault Brawler | 2 SRMs, 2 autocannons, 2 medium lasers | 200 | 56/28/28/28/60 | 3 | 1.4 | 2.4 | 100 |
+All classes cool 10 heat/s. Hot enters at 60% and clears at 55%. Critical enters at 85% and clears at 75%. Facing selects front/side/rear armor (40/20/20/20% split across four faces). Overflow reaches shared structure. Production movement shares turn and forward translation authority. Range effectiveness interpolates across weapon-specific distances, movement penalizes accuracy, maximum accuracy is 95% and minimum firing chance is 30%. See `src/content/{chassis,builds,equipment,combat-rules,movement}.ts`. Current builds have no ammo economy, jump jets, pilot skills or location-specific internal structures.
+
+| Weapon | Damage | Cooldown s | Heat | Base accuracy | Hard range | Delivery |
+|---|---:|---:|---:|---:|---:|---|
+| Medium laser | 6 | 2 | 8 | .85 | 72 | Instant |
+| Autocannon | 12 | 4 | 4 | .80 | 90 | Projectile, speed 60 |
+| LRM | 14 total | 5 | 12 | .75 | 102 | 10 missiles, speed 24 |
+| Heavy energy | 20 | 6 | 20 | .70 | 94 | Instant |
+| SRM | 16 total | 4 | 10 | .75 | 42 | 6 missiles, speed 36 |
+
+### Certification and evidence
+
+Tag `combat-baseline-v0.1` resolves to `b0e533d7cea075e38fbbc5dd31910a0d1fe88885`. Reproduce with `npm run certify:combat-baseline`. The 100-seed assertion also runs under `npm test` in `tests/integration/headless-batch.test.ts`. Expected hash `c25300936dad0a174bd20920f57e91126b1aa7b0899b2bd7113286076aac4fbf`. The committed report `benchmarks/combat-baseline-v01-certification.txt` records a repeated 1,000-seed hash, 958 victories, 42 zero-survivor finishes and zero timeouts. This measures repeatability for a fixed roster and configuration. It does not establish all-slot fairness or livestream readiness. Documentation pass checked stored evidence, with no new certification or test run.
+
+### Implementation history and evidence provenance
+
+Earlier milestone findings follow in the historical record below. Stage 11 milestones were renderer foundation (1ce4164), FFA ecology (0a261c8), replay/assets (2533049), timeline (f5a3ea9) and 2.5D (329b4d6). Stage 12A/B/C investigated pacing (13cef7d), opening geometry (0a78224) and volley lethality (74cad9a). For earlier commits and test evidence use `git log --reverse --oneline`, the milestone narratives and checked-in benchmark reports. A historical diagnostic value applies to its original configuration.
+
+The following stage summaries include prior operator and Codex reports from Steve’s migration handoff. Suite counts and Steve’s visual observations are historical. The local HTTP demonstration inspected the opening frame through the API. No fresh browser inspection was performed during migration.
+
+### Stage 13A–D: movement, terrain, sandbox
+- 13A `bcdcd8ffde3208e6c0fdb221af0bcc43965c200a`: isolated physical acceleration/braking, current forward speed, turn limits, shared budget, collision and recovery. Accel/brake Light 15/18, Medium 9/12, Heavy 5/7, Assault 2.5/3 units/s². Sharp turns may stop–turn–accelerate.
+- 13B `e40ecc5bc020cbedffa42129df0bf3c9a66d94b8`: opt-in mobility integrated with navigation; 32/32 fixtures, zero reported navigation/collision failures; 20 paired seeds, mean duration 26.842→28.417s.
+- 13C `962ff4c79f88d5b96269394f7b2ec59c7141e4cb`: experimental 120×90 arena, four central square buildings, two offset central blockers, four perimeter screens, eight inward-facing spawns; all 28 Assault spawn-pair routes connected. Same authoritative collision/LOS/pathfinding geometry.
+
+| 20-seed comparison | Mean match | First KO | Light deaths before 5s | Light survival |
+|---|---:|---:|---:|---:|
+| Old arena + production movement | 26.84s | 0.49s | 65% | 3.69s |
+| New arena + production movement | 44.54s | 2.38s | 45% | 9.21s |
+| Old arena + experimental movement | 28.42s | 0.49s | 67.5% | 3.65s |
+| New arena + experimental movement | 45.27s | 2.47s | 42.5% | 10.37s |
+
+Terrain was the dominant improvement. Opening LOS 85.7%→28.6%, legal fire 46.3%→25.9%; 80 matches completed without reported navigation failure, collision violation or timeout. First damage still 0.25s. Small sample, not proof of balance.
+- 13D `c7725393a76c176af936825a1af498c3a1f02fd2`: all four arena/mobility combinations in sandbox; experimental+experimental browser default at that stage only. Debug speed, paths, target, collision, blocked/replan/rotation, LOS/facing; experimental replay metadata; 354 tests and certified hash passed.
+- Art `4f5c907`: integrated 32 transparent 96×96 foot-anchored placeholder directional sprites (8 per chassis) in 2D and 2.5D. Source `D:\GarageGamingLive\mech art\{Assault Brawler, Heavy Fire Support, Light Skirmisher, Medium Generalist}\Idle\rotations`; importer `scripts/import-placeholder-mech-art.ps1`, doc `docs/PLACEHOLDER_MECH_ART_INTEGRATION.md`. 354 tests passed. Placeholder art, not final animation/art direction.
+
+### Stage 13E: INNER spawn variant
+Steve observed physical top/bottom center spawns trapped between corner mechs, including near-instant Light deaths. In one screenshot IDs 8 and 2 occupied those slots, but IDs do not identify fixed slots. Steve proposed moving those spawns to the inner side of existing horizontal screens, rather than adding buildings or buffing Lights. Implemented `d72cd8e`.
+- `stage13c-spawn-03`: (0,40)→(0,24); `stage13c-spawn-07`: (0,-40)→(0,-24). 4-unit clearance vs 2.4 Assault radius; other six spawns and ten obstacles unchanged; 28/28 routes connected.
+- 15 matched seeds, two moved slots: legal attackers 2→1; damage at 1s 40.200→7.067, 3s 59.649→27.873, 5s 82.669→38.207; first eliminations 8→5; mean survival 9.661→15.908s; wins 1→3; replans/failures 3/0→0/0.
+- Adjacent corner legal attackers 60→0, center/other 0→30. Exposure shifted rather than vanished. Small sample; no definitive all-slot fairness claim. 360/360 tests; repeat audit hash reported abbreviated `cafe083e…bee6d7`; certified hash unchanged.
+- Run `npm run experiment:stage13e`; comparison seeds `0000000000000012`, `0000000000000003`, `0000000000000002`, `0000000000000000`, `000000000000000d`. Docs `STAGE13E_INNER_SPAWN_PLACEMENT.md`, `benchmarks/stage13e-inner-spawn-placement.txt`. Keep INNER available/preferred for evaluation, not production-certified. Steve explicitly decided it is good enough for now because multiple arenas will eventually exist.
+
+### Stage 14A: presentation — `baa064e`
+Reused deterministic canvas renderer, health bars, immutable presentation snapshots/events, replay capture/seeking, same-seed restart, sprites, selectors. Added eight placeholder names/classes, three-second presentation-only countdown, compact health/damage/KO board, persistent elimination feed, winner and placement/results screen, authoritative damage/hit/KO/placement data, responsive layout. Initial suite 363/364 due to obsolete replay-length assumption; corrected and 21 affected tests passed. Independent 1,000-seed repeat matched; certified hash unchanged. Steve visually ran seed 3 and confirmed everything was present. Doc `docs/STAGE14A_VERTICAL_SLICE_PRESENTATION.md`.
+
+### Stage 14B: broadcast — `07a1154`
+Deterministic auto-camera based on copied snapshots/events, priority elimination→damage→hit/fire→active cluster, 3s bounded event hold, winner framing, backward seek clears stale camera/highlight state; brief damage/elimination emphasis. Auto Camera starts ON; drag, zoom, orbit, reset, double-click or follow selection disables it; toggle resumes. Existing replay and 2D/2.5D preserved. 369/369 tests, baseline unchanged. Steve visually confirmed camera changes focus during battle. Doc `docs/STAGE14B_AUTOMATED_BROADCAST.md`. Further cinematic quality is not a vertical-slice blocker.
+
+### Stage 15A: continuous loop — `c0a0bb2`
+Reused `SandboxMatchHost`, presentation/replay/camera. Deterministic simulated participant IDs, FIFO duplicate prevention, explicit participant-to-combatant mapping, lifecycle IDLE→COUNTDOWN→MATCH→RESULTS→next match, sequential reproducible seeds, fresh state each match, ten-match in-memory results history, pause/resume, stop after current, stop now, Manual/Continuous Demo selector. Demo refills to 16 before admission: 8 active, 8 waiting; generates another 8 before next admission. 378/378 tests, TypeScript and certified hash passed. Full three-match manual visual check not reported; automated tests cover unattended operation.
+
+### Stage 15B: external participants — `11e5ef6`
+Existing lifecycle now accepts external viewers in FIFO order, waits for eight unless explicit Allow simulated fillers enabled. Later arrivals wait for next match; active viewers can rejoin with fresh event ID once results appear. Authenticated loopback-only local HTTP endpoint; contract fields `source`, `externalUserId`, `displayName`, `eventId`. Source-namespaced identities, sanitized names, queue cap 64, submissions cap 120/minute, last 1,024 accepted event IDs remembered by source. Operator panel shows adapter readiness, queue size, sources, acceptance counts. 380/380 tests, TypeScript, certified hash passed. Live LOCAL HTTP test rejected unauthenticated request and accepted eight authenticated viewers visible in opening frame; two consecutive external matches, roster/results mapping and rejoin tested. This was not TikTok LIVE integration. No accounts/database/persistence.
+
+### External join contract and operator procedure
+
+Select External participation and Start / Resume. The loop waits for eight submissions unless the operator checks Allow simulated fillers. External viewers enter in FIFO order before fillers. Later arrivals wait for the next match. Manual and Continuous Demo use their existing rosters.
+
+POST JSON to http://127.0.0.1:4173/api/join with Authorization: Bearer followed by the MECH_JOIN_TOKEN environment value (minimum 32 characters). Set the token before launching the server. The listener binds to IPv4 loopback. The operator and local submitting applications share this credential.
+
+Example body:
+
+    {"source":"local","externalUserId":"17","displayName":"Pilot 17","eventId":"join-17"}
+
+Source, externalUserId and eventId each accept 1–64 ASCII letters, digits, periods, underscores or hyphens. Source is case-insensitive. User and event IDs are case-sensitive and scoped to source. Names normalize to NFC, retain letters, combining marks, numbers, spaces, periods, underscores and hyphens, and must have 1–40 code points after cleaning. Input names may contain up to 128 UTF-16 units. Request limit is 2048 bytes.
+
+Accepted submissions return HTTP 201. The queue holds 64 waiting viewers. The adapter remembers the last 1024 accepted event keys and allows 120 authenticated submissions per rolling minute in external mode. Inspect the JSON result for invalid, duplicate-event, queued, active, disabled, full or rate-limit. Active viewers may submit a fresh event at results or after Stop Now. Rejected events can be retried. All queue, counter and deduplication state is in memory. The operator counters cover join events, excluding transport authentication failures.
+
+From PowerShell in the repository:
+
+    $env:MECH_JOIN_TOKEN=[guid]::NewGuid().ToString("N")
+    Start-Process powershell -ArgumentList '-NoExit','-Command','npm run sandbox -- 0000000000000003'
+    1..8 | ForEach-Object { .\scripts\join-local.ps1 "viewer-$_" "Pilot $_" }
+
+Select External participation in the browser before running the third command. Both shells inherit the token from the same session. The helper uses default port 4173.
+
+HTTP outcomes from `src/tools/run-sandbox.ts`: 201 accepted, 400 invalid (including invalid JSON), 401 unauthorized, 405 post-required, 409 disabled/queued/active/duplicate-event/full, 413 oversize, 429 rate-limit, 503 token-unconfigured. Example response `{"result":"accepted"}`. The 1,024-entry cache is global, keyed by normalized source and event ID. The quota is shared across authenticated submissions passed to ingress in external mode. The join credential authenticates the local submitting application. It does not verify platform ownership of the asserted identity. Keep the endpoint local and the bearer token private.
+
+### Stage 16 decision gates and proposed backlog
+
+Conversation-derived direction, December 11, 2026. Steve owns platform access. The next Codex task, once requested, is a bounded feasibility diagnostic. First obtain the exact Desktop error or a redacted screenshot, identify which sign-in/connection step fails and check current official setup instructions. Mobile recognition on the free plan followed a brief phone LIVE. Desktop login and desktop LIVE Studio permission require independent confirmation.
+
+Prior research identified TikFinity Desktop's documented local Event API candidate `ws://localhost:21213/`. Verify the current documentation, free-tier availability, handshake and actual event fields before implementation. With authorized access, use a short LIVE and another viewer's exact `!join`. Verify stable user ID, message/event ID, name, text, reconnect behavior and data minimization. Label synthetic fixtures separately. No paid trial, reverse engineering or public listener is authorized.
+
+After feasibility, a thin local adapter should filter joins and carry stable IDs through bounded retries/backoff into the existing bearer-authenticated endpoint. Preserve explicit fillers and demo mode. Then verify broadcast access and run a controlled actual TikTok join → queue → countdown → battle → results → next match/rejoin. Platform authorization, commercial licensing and real payload availability are open decisions. Twitch follows TikTok.
+
+Future proposals include multiple arenas and final animation/art, more readable mobile battles, tactical cover and customization, persistent viewer identities and mech ownership, damage carryover, repairs, salvage, progression and economy. Gifts, likes and follows need product and platform decisions. A full-view website and shared gateway for other Garage Gaming Live titles are possible later directions. None has a delivery commitment. Steve considers INNER adequate for evaluation and wants to resume from Desktop login.
+
+### Navigation and recovery
+
+Start with [architecture](ARCHITECTURE.md), [decision log](DECISION_LOG.md), [test and determinism](TEST_AND_DETERMINISM.md), [art import](PLACEHOLDER_MECH_ART_INTEGRATION.md) and [contributor workflow](CONTRIBUTOR_WORKFLOW.md). Art lives under `assets/mechs/{light,medium,heavy,assault}` with `assets/mechs/manifest.json`. Validate with `npm run assets:validate`. The importer takes eight 256×256 transparent idle directions per class and produces 96×96 frames with a shared foot anchor. Missing frames fall back to primitives.
+
+- [STAGE11A5_FFA_ECOLOGY_AUDIT](STAGE11A5_FFA_ECOLOGY_AUDIT.md)
+- [STAGE11A_RENDERER_FOUNDATION](STAGE11A_RENDERER_FOUNDATION.md)
+- [STAGE11B_RENDERER_ASSET_REPLAY_FOUNDATION](STAGE11B_RENDERER_ASSET_REPLAY_FOUNDATION.md)
+- [STAGE11C_REPLAY_TIMELINE_VISUAL_INSPECTION](STAGE11C_REPLAY_TIMELINE_VISUAL_INSPECTION.md)
+- [STAGE11D_2_5D_ARENA_FEASIBILITY](STAGE11D_2_5D_ARENA_FEASIBILITY.md)
+- [STAGE12A_COMBAT_PACING_TACTICAL_OPPORTUNITY](STAGE12A_COMBAT_PACING_TACTICAL_OPPORTUNITY.md)
+- [STAGE12B_OPENING_ENGAGEMENT_GEOMETRY_AUDIT](STAGE12B_OPENING_ENGAGEMENT_GEOMETRY_AUDIT.md)
+- [STAGE12C_OPENING_VOLLEY_LETHALITY_AUDIT](STAGE12C_OPENING_VOLLEY_LETHALITY_AUDIT.md)
+- [STAGE13A_EXPERIMENTAL_PHYSICAL_MOBILITY](STAGE13A_EXPERIMENTAL_PHYSICAL_MOBILITY.md)
+- [STAGE13B_EXPERIMENTAL_MOBILITY_NAVIGATION_INTEGRATION](STAGE13B_EXPERIMENTAL_MOBILITY_NAVIGATION_INTEGRATION.md)
+- [STAGE13C_EXPERIMENTAL_TERRAIN_MOBILITY_ARENA](STAGE13C_EXPERIMENTAL_TERRAIN_MOBILITY_ARENA.md)
+- [STAGE13D_EXPERIMENTAL_ARENA_VISUAL_SANDBOX](STAGE13D_EXPERIMENTAL_ARENA_VISUAL_SANDBOX.md)
+- [STAGE13E_INNER_SPAWN_PLACEMENT](STAGE13E_INNER_SPAWN_PLACEMENT.md)
+- [STAGE14A_VERTICAL_SLICE_PRESENTATION](STAGE14A_VERTICAL_SLICE_PRESENTATION.md)
+- [STAGE14B_AUTOMATED_BROADCAST](STAGE14B_AUTOMATED_BROADCAST.md)
+- [STAGE15A_PARTICIPANT_QUEUE_CONTINUOUS_LOOP](STAGE15A_PARTICIPANT_QUEUE_CONTINUOUS_LOOP.md)
+- [STAGE15B](STAGE15B.md)
+
+On resuming, check branch, HEAD and pending changes, compare with the last implementation commit, and read the relevant report before changing code. Preserve local edits. Reproduce the seed-3 local demo if needed. Record separately what the operator saw, what a fixture demonstrated and what a live platform delivered.
+
+## Historical engineering record
+
+The following original notes retain stage-specific status, design decisions and benchmark context. For current operator procedures and roadmap use the sections above.
 
 Stage 6B implements the single Balanced doctrine's collective weapon engagement envelope, deterministic approach/retreat/hold objectives, and autonomous per-group fire control through the existing combat pipeline. The first standard seed is reproducible but reaches hard timeout with two survivors; this remains a Stage 7 diagnostic finding rather than a tuning change.
 
